@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "4f094a7a1e88b8fdcf1e1eadd108f597a7f508d7",
+  "date": "2026-11-24T12:20:01+01:00",
+  "subject": "Update `cmake-gn`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/4f094a7a1e88b8fdcf1e1eadd108f597a7f508d7",
+  "release": null,
+  "files": 3,
+  "additions": 8,
+  "deletions": 41,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update cmake-gn and consume V8/libc++ as GN packages",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "V8 and libc++ are now pulled in with `add_gn_package` and linked as `v8::static`, with a declared dependency on libuv 1.53.0. `js_headers` no longer adds libc++ include paths or definitions, `-fno-rtti`, `-nostdinc++`, or the Windows /MT flags to its consumers.",
+    "why": "Uses the package support in the newer cmake-gn.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If your build relied on `js_headers` adding these compiler flags or libc++ includes, set them yourself. A local V8 build now needs the `prebuilds` target, which writes its packages to `package/`."
+  }
+}

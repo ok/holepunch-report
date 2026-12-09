@@ -1,0 +1,23 @@
+{
+  "repo": "libjsi",
+  "sha": "7c853c84465dc98b617d92c44bfde5d9badff3e2",
+  "date": "2026-11-26T19:36:37+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjsi/commit/7c853c84465dc98b617d92c44bfde5d9badff3e2",
+  "release": null,
+  "files": 7,
+  "additions": 117,
+  "deletions": 136,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build moves to cmake-prelude: jsi is now header-only and the jsi_shared/jsi_static targets are gone",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The build now uses cmake-prelude's add_library_targets with no sources and links js::headers. It no longer creates the jsi_shared and jsi_static libraries. src/jsi.cc was removed, and the Instrumentation singleton is now a function-local static inside jsi_runtime_t::instrumentation(). The minimum CMake version goes from 3.25 to 4.0. Tests now use cmake-test, and a new CI workflow builds for Linux, Android, macOS, iOS and Windows.",
+    "why": "The commit title says only that the build switched to cmake-prelude and cmake-test. The diff suggests the library became header-only, so the static instance defined out of line in src/jsi.cc was moved into the header.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Stop linking jsi_shared or jsi_static. Link the targets that cmake-prelude generates (for example jsi::headers) plus a js library variant, and use CMake 4.0 or later. Your build must also compile a JSI runtime source itself, as the tests now do with jsi/jsi.cc."
+  }
+}

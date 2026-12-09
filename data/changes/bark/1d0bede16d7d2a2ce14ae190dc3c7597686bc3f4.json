@@ -1,0 +1,23 @@
+{
+  "repo": "bark",
+  "sha": "1d0bede16d7d2a2ce14ae190dc3c7597686bc3f4",
+  "date": "2026-12-09T11:01:08+01:00",
+  "subject": "Always pass `hosts` and only use provisioning profile for device builds (#12)",
+  "pr": 12,
+  "url": "https://github.com/holepunchto/bark/pull/12",
+  "release": null,
+  "files": 7,
+  "additions": 19,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Config always receives `hosts`; default template uses a provisioning profile only for iOS device builds",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The config function now gets `hosts` in every mode, not only when building. For `dev`, `run` and `test` it is the selected device's host, and `run` builds for those hosts. The `Context.hosts` type is no longer optional. The default template and the example now set `provisioningProfile` only when `hosts` includes `ios-arm64`, so iOS simulator builds no longer get one.",
+    "why": "Builds for the iOS simulator are not signed, so checking `platform === 'ios'` wrongly applied the provisioning profile to them. Checking `hosts` tells device builds apart from simulator builds.",
+    "why_source": "code-comments",
+    "for_app_developers": "Apps created from the old template still check `platform === 'ios'`. To stop simulator builds from using the provisioning profile, change that check to `hosts.includes('ios-arm64')`. Config code can now rely on `hosts` being set in every mode."
+  }
+}

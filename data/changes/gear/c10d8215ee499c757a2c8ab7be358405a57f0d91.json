@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "c10d8215ee499c757a2c8ab7be358405a57f0d91",
+  "date": "2026-11-20T23:24:51+02:00",
+  "subject": "feat: a release opens inside its repo (#68)",
+  "pr": 68,
+  "url": "https://github.com/holepunchto/gear/pull/68",
+  "release": null,
+  "files": 17,
+  "additions": 1034,
+  "deletions": 648,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Releases open inside their repo at /<repo>/releases/<tag>",
+    "category": "feature",
+    "impact": "medium",
+    "what": "New route /<repo>/releases/<tag> shows a signed release, or the steps of one in progress, under the repo's tabs. `?key=` picks the key when several keys have the same tag. When the repo is in the library, /releases/<key>/<id> and /releases/<key>/tag/<tag> now redirect there (303). New helpers: `findRelease`, `releasePath`, `signedHref`, `proposalHref`, `repoReleaseHref`. `releaseHref` now takes a `repo` argument, and `RepoRelease.pending` gains a `tag` field.",
+    "why": "So that release pages appear inside the repo they belong to.",
+    "why_source": "commit-message",
+    "for_app_developers": "Old release URLs now redirect to the repo page when the repo is in your library. Callers of `releaseHref` must pass the repo name."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "d285b0e4d0b7d93c2eb8b5a9880adc539d1340bf",
+  "date": "2026-11-24T16:10:10+01:00",
+  "subject": "Refuse a redial that gc dedupe drops when a connection is idle (#116)",
+  "pr": 116,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/116",
+  "release": "1.5.0",
+  "files": 2,
+  "additions": 10,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "At the cap, redials that dedupe would drop are refused even if a connection is idle",
+    "category": "fix",
+    "impact": "low",
+    "what": "At the cap, an inbound redial from a peer we already dial out to is decided only by the dedupe key comparison (using b4a.compare). It is no longer let in because an idle connection exists.",
+    "why": "Accepting a connection that GC dedupe will immediately drop wastes a slot.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed. Fewer short-lived duplicate connections when at the cap."
+  }
+}

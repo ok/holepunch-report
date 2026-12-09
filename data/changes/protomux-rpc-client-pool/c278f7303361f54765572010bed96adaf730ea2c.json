@@ -1,0 +1,23 @@
+{
+  "repo": "protomux-rpc-client-pool",
+  "sha": "c278f7303361f54765572010bed96adaf730ea2c",
+  "date": "2026-11-13T09:44:09+01:00",
+  "subject": "Cleanup CI + add lunte (#13)",
+  "pr": 13,
+  "url": "https://github.com/holepunchto/protomux-rpc-client-pool/pull/13",
+  "release": null,
+  "files": 2,
+  "additions": 13,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Clean up CI, add the lunte linter and run tests on Bare",
+    "category": "internal",
+    "impact": "none",
+    "what": "CI now uses the shared holepunchto actions, adds a security job and also runs the tests on Bare. The lint script now runs lunte as well as prettier.",
+    "why": "To tidy up CI, add linting and cover the Bare runtime.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do; the published module's code did not change."
+  }
+}

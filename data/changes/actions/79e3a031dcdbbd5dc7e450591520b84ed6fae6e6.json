@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "79e3a031dcdbbd5dc7e450591520b84ed6fae6e6",
+  "date": "2026-11-13T09:08:23+01:00",
+  "subject": "Add `setup-qemu` (#145)",
+  "pr": 145,
+  "url": "https://github.com/holepunchto/actions/pull/145",
+  "release": null,
+  "files": 1,
+  "additions": 14,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add setup-qemu action",
+    "category": "feature",
+    "impact": "low",
+    "what": "New setup-qemu action that installs the QEMU system emulators. It uses apt on Linux and Homebrew on macOS.",
+    "why": "To give workflows that need emulated targets a shared way to install QEMU.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Add holepunchto/actions/setup-qemu@v1 to jobs that need qemu-system. It does nothing on Windows."
+  }
+}

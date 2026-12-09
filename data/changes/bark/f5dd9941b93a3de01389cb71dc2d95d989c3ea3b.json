@@ -1,0 +1,23 @@
+{
+  "repo": "bark",
+  "sha": "f5dd9941b93a3de01389cb71dc2d95d989c3ea3b",
+  "date": "2026-12-07T12:00:29+01:00",
+  "subject": "Simplify some things (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/bark/pull/6",
+  "release": "0.2.4",
+  "files": 22,
+  "additions": 494,
+  "deletions": 186,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Compile modules as they are read, move build output to .cache/bark, add `bark clean`",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Types are now stripped, JSX lowered and `process.env.NODE_ENV` replaced as each module is read, so generated `.bark` entries and the global `process` shim are gone. `bark dev`, `run` and `test` now build into `.cache/bark`, replacing `.refresh`, `out-dev` and `out`. `bark build` always writes into `out/<platform>`, even for one platform. `pointer(t)` returns the bare-pointer instance directly. A new `bark clean` command removes `out` and `.cache/bark`.",
+    "why": "Simplifies the build. Compiling each module lets the packer see imports added by lowered JSX, and removes the need for wrapper entries.",
+    "why_source": "code-comments",
+    "for_app_developers": "Update `.gitignore` to `/.cache` and `/out`, and look for single-platform builds under `out/<platform>`. Code that read the global `process` at runtime will break, because only `process.env.NODE_ENV` is replaced. Custom `transforms` now run on JavaScript that is already compiled."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-heif",
+  "sha": "d95e99d73e664873248032fb735e3f552974d3ba",
+  "date": "2026-12-03T13:59:40+01:00",
+  "subject": "build: bump libheif to 1.23.7 (#34)",
+  "pr": 34,
+  "url": "https://github.com/holepunchto/bare-heif/pull/34",
+  "release": "1.2.3",
+  "files": 2,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled libheif to 1.23.7; corrupt-image error messages change",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The bundled libheif goes from 1.23.4 to 1.23.7. Decoding an image whose mdat data is corrupt now throws an error whose message contains 'NAL unit size is invalid' instead of 'Decoder plugin generated an error', and the test was updated to match.",
+    "why": "The commit message only says it bumps libheif. The new error message comes from the updated library.",
+    "why_source": "tests",
+    "for_app_developers": "If your code checks decode error messages for 'Decoder plugin generated an error', update the check or stop relying on the exact text."
+  }
+}

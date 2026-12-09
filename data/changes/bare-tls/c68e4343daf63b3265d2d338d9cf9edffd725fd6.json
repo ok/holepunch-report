@@ -1,0 +1,23 @@
+{
+  "repo": "bare-tls",
+  "sha": "c68e4343daf63b3265d2d338d9cf9edffd725fd6",
+  "date": "2026-11-17T15:49:37+01:00",
+  "subject": "Add privacy manifest (#52)",
+  "pr": 52,
+  "url": "https://github.com/holepunchto/bare-tls/pull/52",
+  "release": "4.1.0",
+  "files": 3,
+  "additions": 16,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add an Apple privacy manifest to the native module",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds PrivacyInfo.xcprivacy, which declares no tracking, no collected data and no accessed API types, and installs it with the module through cmake-bare ^1.15.0.",
+    "why": "Apple platforms expect privacy manifests for bundled native code.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "iOS/macOS app bundles get a privacy manifest for bare-tls. No code changes needed."
+  }
+}

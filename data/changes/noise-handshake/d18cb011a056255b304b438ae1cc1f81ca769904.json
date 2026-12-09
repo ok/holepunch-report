@@ -1,0 +1,23 @@
+{
+  "repo": "noise-handshake",
+  "sha": "d18cb011a056255b304b438ae1cc1f81ca769904",
+  "date": "2026-11-09T16:01:34-06:00",
+  "subject": "docs: fix typo 'recieve' -> 'receive' in README example (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/noise-handshake/pull/19",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix 'recieve' typo in README example",
+    "category": "docs",
+    "impact": "none",
+    "what": "Renames the `recieve` variable to `receive` in the README usage example.",
+    "why": "Fixes a spelling mistake.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "83724d1408bb0ee4dd13cf6f518076baee1f1d14",
+  "date": "2026-11-26T17:41:11+01:00",
+  "subject": "Update checksums",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/83724d1408bb0ee4dd13cf6f518076baee1f1d14",
+  "release": null,
+  "files": 1,
+  "additions": 13,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update prebuild checksums",
+    "category": "internal",
+    "impact": "none",
+    "what": "Replaces the SHA-256 checksums for all platform prebuilds.",
+    "why": "The prebuilt archives were rebuilt.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

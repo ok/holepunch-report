@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit",
+  "sha": "b9528e4a99ff3af2694da85e0a12f0c6875b03c0",
+  "date": "2026-11-24T19:35:19+01:00",
+  "subject": "Add `bare_worklet_abandon()` (#148)",
+  "pr": 148,
+  "url": "https://github.com/holepunchto/bare-kit/pull/148",
+  "release": "3.3.0",
+  "files": 7,
+  "additions": 176,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add bare_worklet_abandon() and allow lifecycle callbacks to be replaced or cleared at any time",
+    "category": "feature",
+    "impact": "medium",
+    "what": "New bare_worklet_abandon() clears all callbacks, including the exit callback, then destroys the worklet. Lifecycle callback setters can now be called at any time before the worklet is destroyed, including from inside a callback. A recursive lock is held while each callback runs, so a setter called while that callback runs on another thread waits for it to return.",
+    "why": "Some hosts can go away before the worklet has torn down, such as a language runtime that frees its callbacks on shutdown. They need a way to make sure no callback is called after that.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use bare_worklet_abandon() if your host may free its callback data before the worklet exits. Note that the on_* setters can now block while a callback is running on another thread."
+  }
+}

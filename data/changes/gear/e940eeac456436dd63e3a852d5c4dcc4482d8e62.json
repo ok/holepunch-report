@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "e940eeac456436dd63e3a852d5c4dcc4482d8e62",
+  "date": "2026-11-19T14:51:23+01:00",
+  "subject": "fix: move to the hp-relay blind peers (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/gear/pull/15",
+  "release": null,
+  "files": 3,
+  "additions": 161,
+  "deletions": 112,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Switch default blind peers to hp-relay and remove the retired Keet dev peers on start",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The default blind peers are now hp-relay-1 and hp-relay-3. On start, gip removes the two retired keys (qiys…, 4esc…) from stored config, adds any missing defaults, and applies the change to the current session, reusing the existing BlindPeering through setKeys when there is one. The OTA manifest (sources.json and the encoded hyperconf) points at the new peers, refreshes length hints and adds six repos: autobee, bare-tui, ble-swarm, blind-relay, which-runtime and bare-module-lexer.",
+    "why": "The old Keet dev blind peers are offline, so nothing pushed since then was seeded, and existing installs would otherwise keep the dead keys forever.",
+    "why_source": "commit-message",
+    "for_app_developers": "Existing installs will see the old blind peer keys disappear from their config after upgrading. Blind peers you added by hand are kept. Repos pushed while the old peers were offline should now get seeded through the new ones."
+  }
+}

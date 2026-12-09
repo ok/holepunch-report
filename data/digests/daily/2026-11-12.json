@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-12",
+  "headline": "Bare 1.38.0 removes deprecated APIs, bare-kit-swift adds a JavaScriptCore engine and needs Swift 6.1, and replicator-discovery is renamed hyperannounce",
+  "overview": "Bare 1.38.0 removes long-deprecated APIs and hides errors that come from other realms in uncaught-error handlers. The bare-kit mobile packages now offer other engines: QuickJS for Kotlin and JavaScriptCore for Swift, which also needs Swift 6.1. The libjs engine backends (Hermes, JerryScript, JSC, QuickJS, QuickJS-NG, mqjs) gained continuation-variable APIs, and many Bare modules and toolchains added FreeRTOS support. Elsewhere, compact-encoding gained big-endian codecs and stricter float checks, and protomux-wakeup changed how passive sessions behave.",
+  "highlights": [
+    {
+      "repo": "bare",
+      "sha": "b0bf5cde1199d275099cdaf555c97b1f8a44bfc7",
+      "reason": "Bare.simulator, Addon.load/resolve/cache and the legacy Thread forms are gone, so apps must move to new Thread(filename, source, opts), bare-thread and new Addon(url)."
+    },
+    {
+      "repo": "bare-kit-swift",
+      "sha": "93d34a663e5dc5389bf4b1302681431037db6ddb",
+      "reason": "Resolving the package now needs Swift 6.1, and you choose the JavaScriptCore engine with SwiftPM traits; enabling both traits breaks the build, and the JSC checksum in this commit is still all zeros."
+    },
+    {
+      "repo": "hyperannounce",
+      "sha": "abec6a3c970a1aa688f97dd3d25b132e9f099225",
+      "reason": "The replicator-discovery package is renamed to hyperannounce, so dependencies, require calls and checks on the destroyed error message need updating."
+    },
+    {
+      "repo": "hello-pear-react-native",
+      "sha": "133069a53527e7b6fa6721f1bb6ed1d4eeb0b168",
+      "reason": "With BareKit 0.16 the template needs a manual `npm run link` step for native addons, or the worklet fails at startup; worker code now lives directly in workers/main.js."
+    },
+    {
+      "repo": "bare",
+      "sha": "41f3fe976a4c169e1ef342c67259b47e0f099373",
+      "reason": "uncaughtException and unhandledRejection handlers no longer receive the original error or promise when it comes from another realm."
+    },
+    {
+      "repo": "compact-encoding",
+      "sha": "59808b5ee1bc5b834331230fc524c7c7c493b579",
+      "reason": "float32 and float64 encoding now throws on values that are not numbers, such as numeric strings."
+    },
+    {
+      "repo": "protomux-wakeup",
+      "sha": "9c00396c23e70d1debd20d60f2bf4ca9cdfecce9",
+      "reason": "Passive sessions created on muxers that are already connected no longer open wakeup channels until you call active()."
+    },
+    {
+      "repo": "bare-kit-kotlin",
+      "sha": "959eb3c987e051f6c378504ad343f3baba706a1b",
+      "reason": "QuickJS is now available as a separate bare-kit-kotlin-quickjs artifact, which you use instead of the default one and never alongside it."
+    }
+  ],
+  "stats": {
+    "changes": 50,
+    "repos": 33,
+    "by_impact": {
+      "medium": 15,
+      "high": 5,
+      "none": 9,
+      "low": 21
+    },
+    "by_category": {
+      "security": 1,
+      "breaking": 5,
+      "internal": 10,
+      "feature": 16,
+      "fix": 4,
+      "behaviour-change": 10,
+      "performance": 1,
+      "docs": 3
+    }
+  },
+  "model": "opus"
+}

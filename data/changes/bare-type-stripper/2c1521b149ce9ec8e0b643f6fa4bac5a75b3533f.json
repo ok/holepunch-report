@@ -1,0 +1,23 @@
+{
+  "repo": "bare-type-stripper",
+  "sha": "2c1521b149ce9ec8e0b643f6fa4bac5a75b3533f",
+  "date": "2026-12-04T15:32:22+01:00",
+  "subject": "Strip `default` exports (#28)",
+  "pr": 28,
+  "url": "https://github.com/holepunchto/bare-type-stripper/pull/28",
+  "release": "0.1.9",
+  "files": 2,
+  "additions": 17,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix type stripping in `export default` arrow functions",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The lexer now treats the `default` keyword like an operator, so an expression can follow it. As a result, the parameter and return type annotations in `export default (p: T): R => ...` are now stripped. Tests confirm that `default:` switch clauses, `default` as an object key and `a.default < b` are still handled correctly.",
+    "why": "Types in an arrow function exported with `export default` were not recognised and stripped.",
+    "why_source": "tests",
+    "for_app_developers": "Arrow functions exported with `export default` and type annotations now strip correctly. Output for these sources will differ from earlier versions, which did not strip them."
+  }
+}

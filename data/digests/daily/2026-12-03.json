@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-03",
+  "headline": "bare-build 2.0 reworks its options and output layout, bare-link 5, bare-ndk 0.4 and bare-native-test 0.2 follow, and Bare 1.40.0 fixes late timers from host callbacks",
+  "overview": "The day was mostly a coordinated move to bare-build 2.0. The bare-app-kit, bare-ui-kit, bare-gtk, bare-win-ui and bare-ndk runtimes now take it as an optional peer dependency, and bare-link, bare-native-test, bare-refresh-build and bare-refresh-loop changed their APIs to match. Bare 1.40.0 wakes the event loop when JavaScript called from outside the loop returns, and together with a bare-timers clock fix this means timers set from native callbacks fire on time; all the bundled runtimes picked it up. The JS engine libraries gained a js_on_stack_emptied() callback, and libjstl and libjnitl changed how they map exceptions to C++. Other changes include bare-ndk 0.4's rewrite to mirror Android's API, stricter argument checks in bare-bluetooth-linux, and a hypercore memory-leak fix.",
+  "highlights": [
+    {
+      "repo": "bare-build",
+      "sha": "726966297f3b2586ca19ecd1a8f88e1ce879de7b",
+      "reason": "bare-build 2.0 changes the build() signature, replaces --standalone/--package with --format, moves platform options under per-platform keys, requires identifier and changes the output layout, and the runtime packages now expect it."
+    },
+    {
+      "repo": "bare-ndk",
+      "sha": "b2efcd400ae337f89da903896323651efb7c2bc6",
+      "reason": "The bare-ndk 0.4 JS API now mirrors Android names, methods and events, so existing Android apps must be ported (bare-native and bare-pointer already moved to it)."
+    },
+    {
+      "repo": "bare-link",
+      "sha": "aa0df5988fd117b625159809cfa046b20de72526",
+      "reason": "bare-link 5 removes presets, yields typed resources instead of paths, and moves signing options and CLI flags under per-platform groups."
+    },
+    {
+      "repo": "bare-native-test",
+      "sha": "4507407685fd92318549fe960ad2da8ee7b6de55",
+      "reason": "run() now returns a result you check with result.ok, the cwd/config options are renamed to base/build, and the CLI flags change along with the move to bare-build v2."
+    },
+    {
+      "repo": "bare-bluetooth-linux",
+      "sha": "115415fad8e8630d80640906d9b77b4be91e5f4d",
+      "reason": "Public methods now validate their arguments and can throw synchronously, byte values must be Uint8Array, UUIDs must be in a form BlueZ accepts, and getters on a destroyed L2CAPChannel now throw."
+    },
+    {
+      "repo": "bare",
+      "sha": "f3b45dea6e59c7cfc308b5a7cb79a19bbd9dd3ce",
+      "reason": "Bare 1.40.0 wakes the event loop when JavaScript called from outside the loop returns, so timers set from host and UI callbacks now fire on time in every bundled runtime."
+    },
+    {
+      "repo": "hypercore",
+      "sha": "88b3f345a9da0a1711d31c4755b155e64347060f",
+      "reason": "Weak sessions can no longer create strong sessions and now emit an 'orphaned' event when all strong sessions are gone."
+    },
+    {
+      "repo": "hypercore",
+      "sha": "10f89f3368105e725ee5e6f9d8da6d04b7bac2bd",
+      "reason": "Fixes leaked block requests that kept disconnected peers in memory, which is worth upgrading for in long-running replicating apps."
+    }
+  ],
+  "stats": {
+    "changes": 88,
+    "repos": 48,
+    "by_impact": {
+      "low": 17,
+      "none": 29,
+      "medium": 33,
+      "high": 9
+    },
+    "by_category": {
+      "feature": 15,
+      "internal": 34,
+      "fix": 11,
+      "breaking": 17,
+      "behaviour-change": 9,
+      "docs": 2
+    }
+  },
+  "model": "opus"
+}

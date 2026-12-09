@@ -1,0 +1,23 @@
+{
+  "repo": "bare-app-kit",
+  "sha": "b938551cdaee17bb2d63b751d1a821e10e00418f",
+  "date": "2026-11-24T09:08:47+01:00",
+  "subject": "Reject embedded `NULL` bytes (#32)",
+  "pr": 32,
+  "url": "https://github.com/holepunchto/bare-app-kit/pull/32",
+  "release": "0.3.6",
+  "files": 8,
+  "additions": 47,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Paths and URLs containing null bytes are now rejected with a TypeError",
+    "category": "security",
+    "impact": "medium",
+    "what": "`Workspace.openURL`, `openFile`, `selectFile`, `iconForFile`, `isFilePackage`, `openApplication` and `urlForApplicationToOpenFile` now throw a `TypeError` if the string contains a null byte. The same check applies to `Image.withContentsOfFile`, the `PathControl.url` setter and the `SavePanel.directoryURL` setter. Native string conversion now uses the explicit string length, so strings are no longer cut off at an embedded null byte.",
+    "why": "A null byte would cut the C string or file path short, so the call could open a different file or URL than the one passed in (for example `https://attacker.example\\0.trusted.example`).",
+    "why_source": "code-comments",
+    "for_app_developers": "Calls with strings that contain null bytes now throw instead of silently using a shortened path or URL. Validate or catch these if you pass input you don't control."
+  }
+}

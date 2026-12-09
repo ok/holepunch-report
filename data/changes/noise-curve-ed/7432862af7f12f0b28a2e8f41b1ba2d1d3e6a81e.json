@@ -1,0 +1,23 @@
+{
+  "repo": "noise-curve-ed",
+  "sha": "7432862af7f12f0b28a2e8f41b1ba2d1d3e6a81e",
+  "date": "2026-11-09T20:48:42+01:00",
+  "subject": "Add `publish` workflow (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/noise-curve-ed/pull/9",
+  "release": null,
+  "files": 1,
+  "additions": 19,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add GitHub Actions workflow to publish to npm on version tags",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a workflow that publishes the package to npm when a v* tag is pushed, using the shared holepunchto actions.",
+    "why": "Automates npm releases from CI (inferred from the workflow).",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. The package API is unchanged."
+  }
+}

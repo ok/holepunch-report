@@ -1,0 +1,23 @@
+{
+  "repo": "bare-apk",
+  "sha": "7e26b878449e084db674925a8ba691261cbdf720",
+  "date": "2026-12-02T20:13:54+01:00",
+  "subject": "Read and return manifest permissions (#12)",
+  "pr": 12,
+  "url": "https://github.com/holepunchto/bare-apk/pull/12",
+  "release": "0.2.1",
+  "files": 4,
+  "additions": 9,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "readManifest() now returns the permissions the APK requests",
+    "category": "feature",
+    "impact": "low",
+    "what": "readManifest() now returns a new `permissions` field. It is an array of permission names taken from the `uses-permission:` lines of the manifest dump. The TypeScript types include the new field.",
+    "why": "The commit message only says it reads and returns manifest permissions. The likely reason is so callers can check which permissions an APK requests.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can read `permissions` from the readManifest() result, for example `['android.permission.INTERNET']`. Code that deep-compares the whole result object needs updating to include the new field."
+  }
+}

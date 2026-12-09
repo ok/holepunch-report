@@ -1,0 +1,23 @@
+{
+  "repo": "bare-encoding",
+  "sha": "f24ce377fe2a4c25fd99dc99eb092d51e7529a13",
+  "date": "2026-11-30T17:35:44+01:00",
+  "subject": "Support all `Buffer` encodings (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/bare-encoding/pull/4",
+  "release": "1.1.0",
+  "files": 18,
+  "additions": 923,
+  "deletions": 317,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Support all Buffer encodings, add ignoreBOM, and remove TextEncoderStream/TextDecoderStream",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`TextEncoder` and `TextDecoder` now take a label for `utf-16le`/`ucs2`, `latin1`/`binary`, `ascii`, `base64`, `base64url` and `hex` as well as UTF-8. `latin1` and `ascii` follow `Buffer`, not WHATWG `windows-1252`. `TextDecoder` gains an `ignoreBOM` option and getter; by default it now strips a leading BOM from UTF-8 and UTF-16LE input. Streaming decode holds back incomplete characters or base64 groups. `encodeInto` writes only whole characters or groups. The `TextEncoderStream` and `TextDecoderStream` classes, their globals, and the `bare-stream` dependency are removed. A pure-JS fallback is used outside Bare and Node.",
+    "why": "The commit message says the goal is to support every `Buffer` encoding through the WHATWG text encoding interfaces. The commit does not say why the stream classes were removed.",
+    "why_source": "commit-message",
+    "for_app_developers": "Code that uses `TextEncoderStream`/`TextDecoderStream` or the matching globals will break and needs another stream transform. UTF-8 decoding now drops a leading U+FEFF unless you pass `{ ignoreBOM: true }`."
+  }
+}

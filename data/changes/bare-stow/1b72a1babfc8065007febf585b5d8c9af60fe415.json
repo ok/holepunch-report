@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "1b72a1babfc8065007febf585b5d8c9af60fe415",
+  "date": "2026-11-27T17:53:32+01:00",
+  "subject": "Add `transforms` and `--transform` (#63)",
+  "pr": 63,
+  "url": "https://github.com/holepunchto/bare-stow/pull/63",
+  "release": "0.3.12",
+  "files": 10,
+  "additions": 531,
+  "deletions": 96,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add bundle transforms (`transforms`, `--transform`); link only addons the final bundle loads",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`stow()` and `link()` accept `transforms`, `transformOptions` and `resolveTransform`. The CLI adds `--transform` and `--transform-option`, which resolve `bare-stow-transform-<name>` packages. Transforms run in order after packing and before lowering and compression. Addons are now worked out from the transformed bundle's packages. `link()` packs and transforms each entry, and either function throws if an addon's package can't be found. Type definitions gain generics for option shapes.",
+    "why": "Lets external providers transform the bundle while keeping linked addons and assets consistent with what the bundle actually loads.",
+    "why_source": "code-comments",
+    "for_app_developers": "Pass the same transforms to `link()` as to `stow()`. Options given for a transform that isn't applied, or unknown options for a transform, now throw errors."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-25",
+  "headline": "Breaking changes land in pear-install, hyperjoin and the Go v2 libraries, localdrive closes symlink escapes, and new Bare sidecar SDKs ship for Go, Rust and .NET",
+  "overview": "Several breaking changes landed today. pear-install now expects you to pass in your own corestore and swarm, hyperjoin renamed its peer limit options, and bare-rpc-golang and compact-encoding-golang moved to /v2 module paths with new APIs. localdrive fixed a security hole that let symlinks and file operations escape the drive root, and hypercore fixed a replication stall in relay-style setups. There are new ways to run Bare sidecars from Go, Rust and .NET, and the Python and Swift sidecars now bundle Bare 1.38.0. Other changes: bare-tls now prefers post-quantum key exchange, cmake-fetch and cmake-prelude gained prebuild and find_package support, and hello-pear-bare-tui is a new terminal UI template.",
+  "highlights": [
+    {
+      "repo": "localdrive",
+      "sha": "0cca3440b271b437455c8f486f487bb393dc3549",
+      "reason": "Security fix: symlinks and file operations can no longer escape the drive root, so links pointing outside it now throw unless the drive uses followLinks: true, and put() on a symlinked key replaces the link itself."
+    },
+    {
+      "repo": "pear-install",
+      "sha": "6ac3d6a2e76afdb44dc5f74f899b2592b63c7b56",
+      "reason": "Breaking: Install now needs a Corestore and Hyperswarm from you, you must join discovery yourself and clean them up, and the bootstrap option is gone."
+    },
+    {
+      "repo": "hyperjoin",
+      "sha": "83a32074f8c6812c0801d97eb5b2a290abc22a91",
+      "reason": "Breaking: minPeers/maxPeers are now minConnections/maxConnections, the old names are ignored without an error, and outbound dialing stops once the minimum is reached."
+    },
+    {
+      "repo": "bare-rpc-golang",
+      "sha": "90cb048aba69fbf449337bd1ffda7281f94a3877",
+      "reason": "Breaking v2 rewrite with a /v2 module path, a context-based API, Router handlers and request cancellation, and the ipc package helpers have been removed."
+    },
+    {
+      "repo": "compact-encoding-golang",
+      "sha": "0ef74d6e446c1174572ed18083f57f9c621d34e4",
+      "reason": "Breaking v2 rework: a /v2 import path, codec values instead of NewX() constructors, sentinel errors, and invalid UTF-8 is now replaced with U+FFFD."
+    },
+    {
+      "repo": "hypercore",
+      "sha": "cd4cbd984f853821d0a85df149f613349b9ea024",
+      "reason": "Worth upgrading: fixes a replication stall that made get() and update({ wait: true }) hang in relay-style setups."
+    },
+    {
+      "repo": "bare-pipe",
+      "sha": "29adc477fc16df5cd50fc4fe8fdb30d3df23d9db",
+      "reason": "Pipes can now be opened from inherited Unix socket fds in sandboxes, but opening a TTY, TCP or UDP fd as a Pipe now throws EINVAL."
+    },
+    {
+      "repo": "bare-sidecar-golang",
+      "sha": "8fea8667efe4136f7163d25615f65ba4f1a81a0a",
+      "reason": "New: start Bare sidecars from Go with an IPC connection and a prebuild downloader, with similar first releases today for Rust and .NET."
+    }
+  ],
+  "stats": {
+    "changes": 74,
+    "repos": 39,
+    "by_impact": {
+      "low": 24,
+      "none": 23,
+      "medium": 17,
+      "high": 10
+    },
+    "by_category": {
+      "docs": 5,
+      "internal": 26,
+      "fix": 9,
+      "behaviour-change": 11,
+      "feature": 17,
+      "breaking": 4,
+      "security": 2
+    }
+  },
+  "model": "opus"
+}

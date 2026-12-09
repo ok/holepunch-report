@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-linux",
+  "sha": "115415fad8e8630d80640906d9b77b4be91e5f4d",
+  "date": "2026-12-03T16:02:16+01:00",
+  "subject": "feat: add argument validation and destroy guards (#78)",
+  "pr": 78,
+  "url": "https://github.com/holepunchto/bare-bluetooth-linux/pull/78",
+  "release": "0.9.3",
+  "files": 25,
+  "additions": 574,
+  "deletions": 59,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Validate arguments across the public API and make L2CAP channel getters throw once destroyed",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Adapter, Advertisement, Characteristic, Descriptor, Device, GattApplication, GattService and GattCharacteristic now check their arguments and throw TypeError or RangeError synchronously. Previously bad input was passed straight through, so a promise-returning method could reject later or BlueZ could reject the call. UUIDs must be either a short 16-bit hex string like '180d' or the full 128-bit form. Byte values must be Uint8Array. psm must be an integer from 0 to 65535 and rssi an integer from -32768 to 32767. transport and capability must be one of the listed values. Other changes: the default for registerAgent's capability changed from '' to 'NoInputNoOutput'. The GattCharacteristic value setter no longer converts plain arrays to Uint8Array. L2CAPChannel's psm, peer and mtu getters now throw a new BluetoothError.DESTROYED error after the channel is destroyed.",
+    "why": "The commit adds argument validation and destroy guards so invalid input fails early with a clear message.",
+    "why_source": "commit-message",
+    "for_app_developers": "Promise-returning methods can now throw synchronously, so wrap those calls in try/catch or make sure inputs are valid. Pass Uint8Array for all byte values and use a UUID form that BlueZ accepts, not '0x180d' or undashed hex. Check that nothing reads psm, peer or mtu on a destroyed L2CAPChannel. Calling registerAgent without a capability now registers it as 'NoInputNoOutput' instead of an empty string."
+  }
+}

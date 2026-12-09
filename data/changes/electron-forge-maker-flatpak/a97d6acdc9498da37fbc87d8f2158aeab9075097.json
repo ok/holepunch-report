@@ -1,0 +1,23 @@
+{
+  "repo": "electron-forge-maker-flatpak",
+  "sha": "a97d6acdc9498da37fbc87d8f2158aeab9075097",
+  "date": "2026-11-13T12:35:46+05:30",
+  "subject": "Bump forge (#16)",
+  "pr": 16,
+  "url": "https://github.com/holepunchto/electron-forge-maker-flatpak/pull/16",
+  "release": "1.0.0",
+  "files": 5,
+  "additions": 17,
+  "deletions": 11,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move to Electron Forge 8: the package is now ESM-only and needs Node.js 22.13.0 or later",
+    "category": "breaking",
+    "impact": "high",
+    "what": "index.js now uses ES module syntax and exports MakerFlatpak as the default export instead of through module.exports. package.json sets \"type\": \"module\", adds an engines requirement of node >=22.13.0, upgrades @electron-forge/maker-base from ^7.11.1 to ^8.0.1 and drops the git-pinned @electron/node-gyp dependency. The README now lists the requirements, and CI no longer uses allow-git.",
+    "why": "The README says Electron Forge 8 loads makers with import(), so the package had to become ESM. Removing the git dependency also let CI drop allow-git.",
+    "why_source": "commit-message",
+    "for_app_developers": "Upgrade to Electron Forge 8 and Node.js 22.13.0 or later before you update. require() of this package will fail, so load it with import, and stay on the 0.x releases if you use Forge 7."
+  }
+}

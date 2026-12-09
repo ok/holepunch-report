@@ -1,0 +1,23 @@
+{
+  "repo": "kademlia-routing-table",
+  "sha": "cdd277e25c8ddb9cd67ad9a380e8805e5f58c091",
+  "date": "2026-12-01T14:30:23+01:00",
+  "subject": "fix row 'remove' event emitting the wrong node (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/kademlia-routing-table/pull/7",
+  "release": "1.0.7",
+  "files": 2,
+  "additions": 33,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Row 'remove' event now emits the node that was actually removed",
+    "category": "fix",
+    "impact": "medium",
+    "what": "`Row.splice` used to emit the row's last node, not the node being removed. It now emits the removed node.",
+    "why": "Listeners got the wrong node whenever the removed node was not the last one in the row.",
+    "why_source": "tests",
+    "for_app_developers": "`row.on('remove', node)` handlers now get the right node. Check any code that worked around the old wrong value."
+  }
+}

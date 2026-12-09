@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "fcc0a09d221278a73acfa468dfea3043343df4ce",
+  "date": "2026-11-17T16:58:49+01:00",
+  "subject": "Add `STRIP` for libraries (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/cmake-prelude/pull/14",
+  "release": "0.1.7",
+  "files": 2,
+  "additions": 28,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add STRIP option for shared libraries",
+    "category": "feature",
+    "impact": "low",
+    "what": "add_library_targets() accepts STRIP, which defaults to off. When on, release builds of the shared library drop unused code and strip symbols that aren't exported.",
+    "why": "Libraries keep symbols by default so they stay available to debuggers and crash reporters.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass `STRIP ON` for smaller release shared libraries. STRIP can't be used with SOURCES NONE."
+  }
+}

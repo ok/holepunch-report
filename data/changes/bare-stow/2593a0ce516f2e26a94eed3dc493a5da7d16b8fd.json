@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "2593a0ce516f2e26a94eed3dc493a5da7d16b8fd",
+  "date": "2026-11-12T12:20:36+01:00",
+  "subject": "Update `bare-kit-{swift,kotlin}` pins (#54)",
+  "pr": 54,
+  "url": "https://github.com/holepunchto/bare-stow/pull/54",
+  "release": "0.3.7",
+  "files": 2,
+  "additions": 5,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Loosen Kotlin dependency pins and raise the bare-kit-swift minimum to 2.3.0",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Generated Gradle manifests now use patch ranges (`v0.6.+`, `v0.2.+`) for bare-rpc-kotlin, bare-kit-kotlin and bare-stow-host-kotlin instead of exact versions. Generated Swift packages now require bare-kit-swift from 2.3.0.",
+    "why": "Not stated. The diff suggests the goal is to pick up patch releases automatically and require a newer bare-kit-swift.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Regenerated Kotlin harnesses resolve the latest patch versions of these libraries, and Swift harnesses need bare-kit-swift 2.3.0 or later."
+  }
+}

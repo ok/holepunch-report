@@ -1,0 +1,23 @@
+{
+  "repo": "sqlite3-native",
+  "sha": "a54a26ade05e756d87f8e2c976a24c845fab855d",
+  "date": "2026-11-19T15:00:02+01:00",
+  "subject": "Handle errors from thread-safe function calls (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/sqlite3-native/pull/17",
+  "release": "0.1.2",
+  "files": 2,
+  "additions": 204,
+  "deletions": 110,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Return SQLite errors instead of crashing when JS callbacks can't run",
+    "category": "fix",
+    "impact": "medium",
+    "what": "VFS read, write, size, delete and access callbacks, plus the exec row callback, now check whether the thread-safe call into JS succeeded. If the call fails or the JS environment is gone, they no longer hit an assert. VFS operations return the matching SQLITE_IOERR_* code and exec stops with SQLITE_ABORT. The native open/close/exec/loadExtension bindings now take a context and callback instead of returning promises, and index.js wraps them back into promises.",
+    "why": "The old code asserted that every thread-safe call succeeded, so a failed call or a torn-down environment would abort the process.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The public promise API is unchanged. During shutdown, or if a VFS call cannot reach JS, exec() may now reject with an SQLite I/O or abort error instead of crashing the process. Code that calls the native binding directly must pass the new ctx and callback arguments."
+  }
+}

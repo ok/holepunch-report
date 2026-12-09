@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "5d42be66382e0a0039d17793575f01442cc64f76",
+  "date": "2026-11-20T15:09:27+05:30",
+  "subject": "Report what a run found (#213)",
+  "pr": 213,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/213",
+  "release": "0.3.1",
+  "files": 3,
+  "additions": 79,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add a language-neutral JSON conformance report via `npm run conformance -- --json`",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds an exported `report()` and a `--json` flag that print corpus version, implementation, summary counts and the `unsupported`, `uncovered`, `diverged` and `matched` sections. CONFORMANCE.md documents the shape.",
+    "why": "So reports from ports in different languages can be compared line by line.",
+    "why_source": "commit-message",
+    "for_app_developers": "Harnesses can emit this shape to compare against the reference. As first shipped, it counted cases of unsupported codecs as matched; #215 fixes that."
+  }
+}

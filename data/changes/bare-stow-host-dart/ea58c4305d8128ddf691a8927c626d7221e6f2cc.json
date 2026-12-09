@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-host-dart",
+  "sha": "ea58c4305d8128ddf691a8927c626d7221e6f2cc",
+  "date": "2026-11-24T14:53:32+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow-host-dart/commit/ea58c4305d8128ddf691a8927c626d7221e6f2cc",
+  "release": "0.1.0",
+  "files": 16,
+  "additions": 1709,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release of bare_stow_host for Dart: Ipc handle and frame codec",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the bare_stow_host package. It exports an `Ipc` class that wraps any byte stream and sink, such as a bare-kit `Worklet`, and carries a control channel and a user data channel over it. `Ipc` provides `ready`, `terminate()`/`close()`, `wait()`, `exitCode`, `exited(code, signal:)` and a timeout and grace-period kill. Errors are reported as `WorkerException`, with codes WORKER_ERROR, WORKER_EXITED, WORKER_KILLED, WORKER_CLOSED, WORKER_TIMEOUT and TRANSPORT_ERROR. The package also exports frame helpers (`encodeFrame`, `encodeControl`, `decodeControl`, `FrameDecoder`) whose output matches the JavaScript bare-stow-protocol encoding.",
+    "why": "It is the Dart counterpart of bare-stow-host, so Dart hosts can run stowed bundles with readiness, termination and exit reporting.",
+    "why_source": "commit-message",
+    "for_app_developers": "Add it with `dart pub add bare_stow_host` and wrap your worker transport in `Ipc(stream, sink, kill: ...)`. You must call `ipc.exited(code, signal:)` once the worker exits. Until you do, the end of a transport that closes unexpectedly is held back so the `Ipc` can fail with the exit reason."
+  }
+}

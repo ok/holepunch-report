@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-17",
+  "headline": "CMake toolchain overhaul limits which symbols addons export, gip-remote 2.x needs readers upgraded before writers, and Apple privacy manifests now ship with addons",
+  "overview": "Most of the day's work went into reworking the native build toolchain. cmake-prelude, cmake-bare, cmake-napi and cmake-test all got new keywords and stricter rules for which symbols addons export, Bare 1.38/1.39 moved its build onto this toolchain, and most lib* repos updated to match. gip-remote now stores objects compressed, which changes the storage format and breaks 1.x readers. Several native modules now ship Apple privacy manifests, and bare-link copies those manifests into Apple frameworks. Smaller fixes landed in libjsc, mirror-drive and protomux-wakeup.",
+  "highlights": [
+    {
+      "repo": "gip-remote",
+      "sha": "23d8050a8083adf2958ccae296c36dbe0c4829df",
+      "reason": "Objects are now stored compressed. 1.x readers return the compressed bytes as-is, which corrupts data, so upgrade every reader before any writer."
+    },
+    {
+      "repo": "cmake-napi",
+      "sha": "e7a88d34a3587555e50ebde41dbf86affa149896",
+      "reason": "Addons now export only the symbols you list, iOS simulator prebuild paths gain a -simulator suffix, and cross-compiles with no arch set now resolve to -unknown, so check symbol linking and prebuild paths."
+    },
+    {
+      "repo": "cmake-bare",
+      "sha": "494210e720432f23fba0cb089a82672d458b1fd4",
+      "reason": "On macOS, iOS and Windows, addons built without EXPORTS no longer export their other symbols, so code that links against them must list the symbols it needs with EXPORTS or EXPORTS_FROM."
+    },
+    {
+      "repo": "cmake-prelude",
+      "sha": "0705a1b65874888f5f149a87597cffdba6847134",
+      "reason": "STATIC_LINK, SHARED_LINK and SHARED are replaced by LINK STATIC, LINK SHARED and TYPE, so update your CMake calls."
+    },
+    {
+      "repo": "bare",
+      "sha": "c124f58ae37e86cc3dcb25e2cbcc396424a590c2",
+      "reason": "Bare's CMake targets have new names and the public API is exported with BARE_EXPORT, so embedders should check target names and define BARE_SHARED when importing the Windows DLL."
+    },
+    {
+      "repo": "cmake-bare",
+      "sha": "6ccd98cd38f0123ad0afae0d5abd4253e26953aa",
+      "reason": "Windows addons now link bare::shared instead of bare::import_library (which Bare 1.39 removed), so embedders who build their own Bare must provide bare::shared."
+    },
+    {
+      "repo": "bare-link",
+      "sha": "728f19c0a6e2133a2272c9ec0a817564c055dc69",
+      "reason": "Addon privacy manifests are now copied into Apple frameworks, and linking fails unless every host's prebuild ships the same manifest or none at all."
+    },
+    {
+      "repo": "libjsc",
+      "sha": "5606d03cb7e80dff4ae0987919eef3d01ba02177",
+      "reason": "Promises and their resolvers now stay alive until the deferred is settled, so holding a deferred across async work on JavaScriptCore is safe."
+    }
+  ],
+  "stats": {
+    "changes": 80,
+    "repos": 41,
+    "by_impact": {
+      "low": 23,
+      "none": 38,
+      "medium": 14,
+      "high": 5
+    },
+    "by_category": {
+      "performance": 1,
+      "internal": 42,
+      "breaking": 7,
+      "feature": 12,
+      "behaviour-change": 10,
+      "docs": 1,
+      "fix": 7
+    }
+  },
+  "model": "opus"
+}

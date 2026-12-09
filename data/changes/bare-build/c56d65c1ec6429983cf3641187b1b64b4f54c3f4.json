@@ -1,0 +1,23 @@
+{
+  "repo": "bare-build",
+  "sha": "c56d65c1ec6429983cf3641187b1b64b4f54c3f4",
+  "date": "2026-11-26T09:48:24+01:00",
+  "subject": "Use 16-character ID prefix (#84)",
+  "pr": 84,
+  "url": "https://github.com/holepunchto/bare-build/pull/84",
+  "release": "2.0.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Standalone executables extract to a temp directory named with a 16-character bundle ID prefix",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "At startup the portable runtime names its temporary extraction directory with the first 16 characters of the bundle ID, not the full ID.",
+    "why": "Not stated. A shorter ID keeps the temp path short.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Executables extract to `<tmpdir>/<app>-<16 chars>`. Update any tooling or cleanup that relied on the old full-ID path."
+  }
+}

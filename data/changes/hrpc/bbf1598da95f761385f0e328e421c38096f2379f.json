@@ -1,0 +1,23 @@
+{
+  "repo": "hrpc",
+  "sha": "bbf1598da95f761385f0e328e421c38096f2379f",
+  "date": "2026-11-13T17:08:12-06:00",
+  "subject": "Bump hrpc-test to ^0.2.0 (#22)",
+  "pr": 22,
+  "url": "https://github.com/holepunchto/hrpc/pull/22",
+  "release": "4.3.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump hrpc-test dev dependency to ^0.2.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Updated the hrpc-test devDependency from ^0.1.0 to ^0.2.0.",
+    "why": "Keeps the test tooling up to date.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

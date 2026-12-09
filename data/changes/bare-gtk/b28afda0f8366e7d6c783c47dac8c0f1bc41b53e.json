@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gtk",
+  "sha": "b28afda0f8366e7d6c783c47dac8c0f1bc41b53e",
+  "date": "2026-12-03T19:05:17+01:00",
+  "subject": "Update `bare-native-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-gtk/commit/b28afda0f8366e7d6c783c47dac8c0f1bc41b53e",
+  "release": "0.5.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump bare-native-test dev dependency to ^0.2.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "The `bare-native-test` dev dependency is updated to ^0.2.0.",
+    "why": "Routine test tooling update.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

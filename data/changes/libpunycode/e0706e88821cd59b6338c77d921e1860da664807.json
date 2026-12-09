@@ -1,0 +1,23 @@
+{
+  "repo": "libpunycode",
+  "sha": "e0706e88821cd59b6338c77d921e1860da664807",
+  "date": "2026-11-17T13:37:48+01:00",
+  "subject": "Update `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libpunycode/commit/e0706e88821cd59b6338c77d921e1860da664807",
+  "release": null,
+  "files": 2,
+  "additions": 2,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update cmake-test and simplify how tests pick the library type",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps `cmake-test` to ^0.1.6, and tests now link `punycode::<TYPE>` instead of choosing shared or static by hand.",
+    "why": "The new `cmake-test` version picks the library type itself.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "electron-forge-maker-snap",
+  "sha": "47562ece7d5a52543efc165edc82e08036ee444f",
+  "date": "2026-11-13T12:36:06+05:30",
+  "subject": "Bump forge (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/electron-forge-maker-snap/pull/19",
+  "release": "2.0.0",
+  "files": 7,
+  "additions": 18,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Maker is now ESM-only, targets Electron Forge 8 and requires Node.js 22.13.0 or later",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The package is now ESM: package.json sets \"type\": \"module\" and the maker class is a default export instead of being assigned to `module.exports`. The `@electron-forge/maker-base` dependency moves from ^7.11.1 to ^8.0.1, the `@electron/node-gyp` git dependency is removed, and `engines.node` is set to >=22.13.0. The README now lists these requirements. A packed tarball (pear-electron-forge-maker-snap-1.0.0.tgz) was also committed, and package.json still says version 1.0.0.",
+    "why": "Electron Forge 8 loads makers with `import()`, so the maker needs to be ESM and built on Forge 8's maker-base. The README states this.",
+    "why_source": "commit-message",
+    "for_app_developers": "Upgrade to Electron Forge 8 and Node.js 22.13.0 or later before using this version, and load the maker with `import` because `require()` no longer works. If you are staying on Forge 7, keep using the 1.x releases."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "librocksdb",
+  "sha": "848cdd583600672f1d60abf71280d7971c8f23d8",
+  "date": "2026-11-30T13:15:28+01:00",
+  "subject": "Expose more options (#48)",
+  "pr": 48,
+  "url": "https://github.com/holepunchto/librocksdb/pull/48",
+  "release": null,
+  "files": 4,
+  "additions": 145,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add periodic_compaction_seconds and the force-optimized bottommost compaction mode",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds periodic_compaction_seconds to the column family options (version 7, default 0 = disabled). Adds rocksdb_force_optimized_bottommost_level_compaction, which maps to RocksDB's kForceOptimized.",
+    "why": "Periodic compaction is the only compaction that rewrites the bottommost level, so exposing it lets apps reclaim space in old files.",
+    "why_source": "code-comments",
+    "for_app_developers": "Set periodic_compaction_seconds to have old SST files rewritten periodically. Use the new bottommost mode with compact-range if needed."
+  }
+}

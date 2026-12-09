@@ -1,0 +1,23 @@
+{
+  "repo": "bare-web-kit-gtk",
+  "sha": "4ba8f9ac8f6c713750c48e5601ef86a829cabcf1",
+  "date": "2026-11-24T09:08:35+01:00",
+  "subject": "Reject embedded `NULL` bytes (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/bare-web-kit-gtk/pull/15",
+  "release": "0.4.1",
+  "files": 2,
+  "additions": 22,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "loadURI and loadHTML now throw a TypeError on strings that contain null bytes",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "WebView.loadURI() and loadHTML() now throw a TypeError when uri, html or baseURI contains a '\\0' character. The native string reader now does the same check and also throws a TypeError when a string has embedded null bytes.",
+    "why": "The values are passed to WebKitGTK as C strings, so a null byte would silently cut them short.",
+    "why_source": "code-comments",
+    "for_app_developers": "Calls that used to load a silently cut-off URI or HTML document now throw a TypeError. If your input can contain '\\0', remove those characters or catch the error before calling these methods."
+  }
+}

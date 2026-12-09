@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ws",
+  "sha": "32970de94d69f3d21674f299c80e502b37a2f0f0",
+  "date": "2026-11-13T14:46:18+01:00",
+  "subject": "Update `bare-https` to v4 (#12)",
+  "pr": 12,
+  "url": "https://github.com/holepunchto/bare-ws/pull/12",
+  "release": "3.3.0",
+  "files": 3,
+  "additions": 9,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Upgrade bare-https to v4 and stop passing the WebSocket handshakeTimeout to the HTTPS server",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The `bare-https` dependency moves from ^3.0.0 to ^4.0.0. `WebSocketServerOptions` now extends `HTTPSSocketOptions` instead of `HTTPSServerConnectionOptions`. The server now sets `handshakeTimeout` to undefined in the options it passes to `createServer`, so the option only controls the WebSocket handshake.",
+    "why": "The commit moves the dependency to bare-https v4. A code comment explains that `handshakeTimeout` belongs to the WebSocket handshake and is unrelated to the TLS handshake before it, so passing it through meant disabling one would also disable the other.",
+    "why_source": "code-comments",
+    "for_app_developers": "For TypeScript users, secure-server options are now typed against bare-https v4's `HTTPSSocketOptions`, so check that your options still match. Setting or disabling `handshakeTimeout` on a WebSocketServer no longer changes the TLS handshake timeout."
+  }
+}

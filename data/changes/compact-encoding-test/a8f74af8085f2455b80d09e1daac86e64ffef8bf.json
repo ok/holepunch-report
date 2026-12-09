@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "a8f74af8085f2455b80d09e1daac86e64ffef8bf",
+  "date": "2026-11-18T18:22:28+05:30",
+  "subject": "Say what a float does at the edges of its range (#173)",
+  "pr": 173,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/173",
+  "release": "0.3.0",
+  "files": 5,
+  "additions": 38,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "float32 rounds before it overflows, and keeps subnormals",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Rounding happens before the overflow check: 3.4028235e38 writes the largest finite value and 3.4028236e38 writes infinity. Subnormals are kept (1.4e-45 writes `01000000`), and values below half the smallest subnormal round to zero. Three new float32 cases cover this.",
+    "why": "Finish tests found that subnormals and the order of rounding and overflow were unstated and had no cases.",
+    "why_source": "commit-message",
+    "for_app_developers": "A float32 encoder must round to nearest before checking for overflow and must not flush subnormals to zero."
+  }
+}

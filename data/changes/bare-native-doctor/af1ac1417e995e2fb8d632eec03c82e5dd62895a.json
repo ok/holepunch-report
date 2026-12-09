@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "af1ac1417e995e2fb8d632eec03c82e5dd62895a",
+  "date": "2026-12-09T12:01:09+01:00",
+  "subject": "feat: migrate beacon/lwp3 to the native app (#116)",
+  "pr": 116,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/116",
+  "release": null,
+  "files": 8,
+  "additions": 1936,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add Beacon (Meshtastic LoRa + Hypercore) and LWP3 (LEGO hub) modules to the native doctor app",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds two diagnostic modules to the native app. Beacon stores a Hypercore key in Meshtastic channel slot 1 over BLE and syncs the core's content over the Hyperswarm DHT. LWP3 connects to a LEGO hub over BLE, calibrates steering and drives a car with speed, steering and LED controls. The Android manifest now also requests the INTERNET permission.",
+    "why": "The commit title says the beacon and lwp3 demos are being moved into the native app. The INTERNET permission is needed for Hyperswarm networking.",
+    "why_source": "commit-message",
+    "for_app_developers": "The modules show how to use bare-bluetooth with bare-meshtastic and bare-lwp3 on iOS and Android. They retry while the user is entering the pairing PIN and wait 500 ms after stopping a scan before connecting, to avoid GATT error 133 on Android."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "2370cdb6bdc91fe3989cc7bcb0e4e7362b64274e",
+  "date": "2026-11-14T01:17:20+01:00",
+  "subject": "dep fix (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/gear/pull/4",
+  "release": null,
+  "files": 1,
+  "additions": 1484,
+  "deletions": 3828,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Empty commit with no message or changes",
+    "category": "internal",
+    "impact": "none",
+    "what": "The commit has no message and no file changes.",
+    "why": "No reason is given.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

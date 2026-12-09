@@ -1,0 +1,23 @@
+{
+  "repo": "bare-zlib",
+  "sha": "78def05428fade59f86fe3536a3ccbf334551305",
+  "date": "2026-11-20T09:16:23+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-zlib/commit/78def05428fade59f86fe3536a3ccbf334551305",
+  "release": "1.4.2",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build macOS and iOS prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now run darwin and iOS jobs on macos-15 instead of macos-14.",
+    "why": "Moves CI to a newer macOS runner image; the commit gives no reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do; this only changes the CI environment."
+  }
+}

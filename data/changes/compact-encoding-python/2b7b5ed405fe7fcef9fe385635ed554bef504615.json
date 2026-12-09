@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-python",
+  "sha": "2b7b5ed405fe7fcef9fe385635ed554bef504615",
+  "date": "2026-11-23T15:51:43+05:30",
+  "subject": "Read a float case's value as a float (#29)",
+  "pr": 29,
+  "url": "https://github.com/holepunchto/compact-encoding-python/pull/29",
+  "release": "0.1.2",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Conformance script reads integer-looking float case values as floats",
+    "category": "internal",
+    "impact": "none",
+    "what": "conformance.py now converts integer inputs in the floats category to float.",
+    "why": "The corpus writes 4e38 without an exponent, so Python's json parses it as an int and struct.pack refuses it.",
+    "why_source": "commit-message",
+    "for_app_developers": "No library change."
+  }
+}

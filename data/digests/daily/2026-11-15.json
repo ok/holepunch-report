@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-15",
+  "headline": "Quiet day: only an internal packaging cleanup in bare-rpc-python",
+  "overview": "The only change across the Holepunch organization was an internal one: bare-rpc-python removed its PyPI classifiers from pyproject.toml. It doesn't change any behaviour or API, and application developers don't need to do anything.",
+  "highlights": [],
+  "stats": {
+    "changes": 1,
+    "repos": 1,
+    "by_impact": {
+      "none": 1
+    },
+    "by_category": {
+      "internal": 1
+    }
+  },
+  "model": "opus"
+}

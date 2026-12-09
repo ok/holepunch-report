@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "7e79abdc9e33b5289316c1c722c7660d5de4b0b9",
+  "date": "2026-11-20T23:24:40+02:00",
+  "subject": "feat: install and clone a release from the Clone button (#40)",
+  "pr": 40,
+  "url": "https://github.com/holepunchto/gear/pull/40",
+  "release": null,
+  "files": 8,
+  "additions": 204,
+  "deletions": 49,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Clone button shows install commands for the latest signed release, and release share links change format",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "When a repo has a signed release, the Clone popover shows its tag and offers copyable commands: `npm install git+file://pear/0.<length>.<key>/<repo>#<tag>`, a git clone plus checkout pinned to the same repo length, and the `.npmrc` lines npm needs. Release pages get the same commands as two copy buttons. Release key share links are now `git+pear://0.<len>.<repo key>/<repo>?release=<key>` instead of `release+pear://<key>/<name>`. Follow still accepts the old links and bare keys.",
+    "why": "npm can't parse git+pear:// URLs, so it needs the git+file://pear/ form. Making the share link the repo's own clone link means it still works for cloning.",
+    "why_source": "commit-message",
+    "for_app_developers": "To install a release with npm, add `git=git+pear` and `allow-git=all` to the project's `.npmrc`. Shared release links now look like clone links; old release+pear:// links can still be followed. Anything that parses the old link format needs updating."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding",
+  "sha": "141870d32333980017b70b7f7e82b6347e296438",
+  "date": "2026-11-12T13:02:22Z",
+  "subject": "Name the codec that carries the value on decode too (#103)",
+  "pr": 103,
+  "url": "https://github.com/holepunchto/compact-encoding/pull/103",
+  "release": "3.7.0",
+  "files": 2,
+  "additions": 64,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Out-of-range decode errors match encode errors and use the int range for int56/int64",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Decode now gives the same codec suggestion as encode. uint64 suggests biguint64 and uint56 suggests nothing. Out-of-range int56 and int64 values now raise an int range error (int64 suggests bigint64) instead of the unsigned 'uint ... use biguint' message.",
+    "why": "int56 and int64 decoded through the unsigned codecs, so they reported the wrong type, the wrong range and a misleading suggestion.",
+    "why_source": "commit-message",
+    "for_app_developers": "Only the error message text changed. Update any code that matches decode error strings for uint56, uint64, int56 or int64."
+  }
+}

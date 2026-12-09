@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-python",
+  "sha": "515183fd288a9f21ac29d7c1287f105ef36b3d0a",
+  "date": "2026-11-23T15:52:06+05:30",
+  "subject": "Saturate a float too large for its width to an infinity (#30)",
+  "pr": 30,
+  "url": "https://github.com/holepunchto/compact-encoding-python/pull/30",
+  "release": "0.1.2",
+  "files": 2,
+  "additions": 25,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "float32 encodes values too large for its width as ±Infinity instead of raising",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "When struct.pack raises OverflowError, the float codecs now encode an infinity with the input's sign. For example, `float32` encodes 4e38 as +Infinity. Rounding still happens first, so values that round down to the largest finite float32 stay finite.",
+    "why": "A float codec should refuse no number: values it cannot represent exactly are rounded, and values it cannot reach become infinity. Closes #19.",
+    "why_source": "commit-message",
+    "for_app_developers": "Encoding an oversized value with float32 no longer raises OverflowError; it silently stores ±Infinity. Check ranges yourself if you need to detect overflow."
+  }
+}

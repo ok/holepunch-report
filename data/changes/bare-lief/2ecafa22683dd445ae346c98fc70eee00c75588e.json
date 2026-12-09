@@ -1,0 +1,23 @@
+{
+  "repo": "bare-lief",
+  "sha": "2ecafa22683dd445ae346c98fc70eee00c75588e",
+  "date": "2026-12-04T09:10:45+01:00",
+  "subject": "Update LIEF (#26)",
+  "pr": 26,
+  "url": "https://github.com/holepunchto/bare-lief/pull/26",
+  "release": "0.2.14",
+  "files": 6,
+  "additions": 9,
+  "deletions": 49,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled LIEF from 1.0.0 to commit 9ef0b7f",
+    "category": "internal",
+    "impact": "low",
+    "what": "Bumps LIEF to commit 9ef0b7f. Drops the local Mach-O string-table alignment patch and the ELF added-segment alignment patch, and keeps the Android packed-relocations patch. Name and path getters now convert LIEF's new string_view return values to std::string.",
+    "why": "Not stated. The commit only updates the bundled LIEF and drops two local patches.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The JS API is unchanged. The ELF and Mach-O behaviour the two dropped patches fixed may differ after this update."
+  }
+}

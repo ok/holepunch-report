@@ -1,0 +1,23 @@
+{
+  "repo": "bare-url",
+  "sha": "d61538c5f5db885b7be3b9aedd33ce4565596fed",
+  "date": "2026-12-03T12:01:37+01:00",
+  "subject": "Add `origin` getter (#54)",
+  "pr": 54,
+  "url": "https://github.com/holepunchto/bare-url/pull/54",
+  "release": "2.7.0",
+  "files": 4,
+  "additions": 104,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add the WHATWG `origin` getter to URL",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`URL` instances now have a read-only `origin` property. Special schemes give 'scheme://host' and omit credentials and the default port. A blob: URL gives the origin of its inner http(s) URL. file:, non-special URLs and other blob: URLs give 'null'. `origin` is also included in the inspect output.",
+    "why": "To implement the origin getter from the WHATWG URL spec.",
+    "why_source": "code-comments",
+    "for_app_developers": "You can now read `url.origin` as in browsers and Node.js. Inspected URL objects now show an `origin` field."
+  }
+}

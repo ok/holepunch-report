@@ -1,0 +1,23 @@
+{
+  "repo": "bare-yoga",
+  "sha": "04ce39974c053d3b9686965b7b70d72277ccf60a",
+  "date": "2026-12-02T21:00:35+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-yoga/commit/04ce39974c053d3b9686965b7b70d72277ccf60a",
+  "release": "0.1.3",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build macOS and iOS prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish CI workflows now use macos-15 instead of macos-14 for darwin and iOS targets.",
+    "why": "CI runner update; the commit message gives no further reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

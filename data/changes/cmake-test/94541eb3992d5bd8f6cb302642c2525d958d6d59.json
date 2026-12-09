@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-test",
+  "sha": "94541eb3992d5bd8f6cb302642c2525d958d6d59",
+  "date": "2026-11-16T13:10:25+01:00",
+  "subject": "Copy runtime DLLs next to tests (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/cmake-test/pull/4",
+  "release": "0.1.2",
+  "files": 1,
+  "additions": 11,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Windows: copy runtime DLLs next to test executables instead of adding them to PATH",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "On Windows, a post-build step now copies each test's runtime DLLs into the executable's directory. The PATH change in the test environment is removed.",
+    "why": "Windows searches system directories before PATH, so a DLL with the same name as a system DLL is only found if it sits next to the executable.",
+    "why_source": "code-comments",
+    "for_app_developers": "On Windows, test DLLs now appear in the test output directory. Tests no longer get PATH changes for DLL directories."
+  }
+}

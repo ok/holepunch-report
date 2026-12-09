@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer",
+  "sha": "097367591bd863ae1b95de863eadd2121e29cbcd",
+  "date": "2026-12-03T23:39:24+01:00",
+  "subject": "Fix flake (#262)",
+  "pr": 262,
+  "url": "https://github.com/holepunchto/blind-peer/pull/262",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix flaky Autobee bump coalescing test",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test's `cores()` stub now waits 100ms so calls stay in flight and bumps coalesce.",
+    "why": "To fix a flaky test.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

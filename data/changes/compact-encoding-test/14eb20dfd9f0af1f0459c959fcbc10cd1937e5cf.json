@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "14eb20dfd9f0af1f0459c959fcbc10cd1937e5cf",
+  "date": "2026-11-19T19:06:05+05:30",
+  "subject": "Close the reason check (#204)",
+  "pr": 204,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/204",
+  "release": "0.3.0",
+  "files": 1,
+  "additions": 0,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove the closed reason-check TODO",
+    "category": "internal",
+    "impact": "none",
+    "what": "Removes the TODO entry for checking zero-case reasons.",
+    "why": "The previous commit added that check.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

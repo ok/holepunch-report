@@ -1,0 +1,23 @@
+{
+  "repo": "bare-wdk-runtime",
+  "sha": "1be8894795eda796668d7282058ef717dc163e02",
+  "date": "2026-11-13T15:04:33+01:00",
+  "subject": "Update dependencies",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-wdk-runtime/commit/1be8894795eda796668d7282058ef717dc163e02",
+  "release": "3.0.1",
+  "files": 1,
+  "additions": 4,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Upgrade bare-tls and bare-https to new major versions and raise bare-fetch and bare-ws minimums",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "bare-tls goes from ^3.1.13 to ^4.0.0 and bare-https from ^3.0.0 to ^4.0.0. Both are major-version upgrades. bare-fetch's minimum rises to ^3.5.0 and bare-ws's to ^3.3.0.",
+    "why": "The commit message only says \"Update dependencies\". It gives no reason and does not list what the new major versions change.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "TLS and HTTPS behaviour now comes from new major versions, so test any code that uses tls, https, fetch or WebSocket after upgrading. Check the bare-tls and bare-https changelogs for API differences."
+  }
+}

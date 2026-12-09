@@ -1,0 +1,23 @@
+{
+  "repo": "librpc",
+  "sha": "af581a4806bfe1ba04a7dfe84b9ecca8706a4abc",
+  "date": "2026-11-09T17:47:35+01:00",
+  "subject": "Add cancellation support (#10)",
+  "pr": 10,
+  "url": "https://github.com/holepunchto/librpc/pull/10",
+  "release": null,
+  "files": 4,
+  "additions": 123,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add rpc_cancel message type for encoding and decoding cancellations",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a new message type `rpc_cancel = 4` with preencode, encode and decode support. A cancel message carries an id plus the same `message`, `code` and `status` fields used for errors. The decoder used to reject type 4 with `rpc_error`; it now decodes it.",
+    "why": "The commit title says it adds cancellation support. The new test checks the exact wire bytes and confirms a cancel message survives an encode/decode round trip.",
+    "why_source": "tests",
+    "for_app_developers": "You can now send and receive cancel messages by setting `type = rpc_cancel` and filling in `message`, `code` and `status`. Code that switches on `message.type` should add a branch for `rpc_cancel`, because peers can now send frames that used to fail to decode."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gif",
+  "sha": "2af630d2b0075fc066f80b5477f284da97911feb",
+  "date": "2026-11-19T15:30:37+01:00",
+  "subject": "Add encoder (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/bare-gif/pull/14",
+  "release": "1.3.0",
+  "files": 12,
+  "additions": 1785,
+  "deletions": 18,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add encode() and encodeAnimated() to write RGBA pixels as GIFs, plus TypeScript types",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds `encode(image, { colors })`, which turns one RGBA image into a GIF, and `encodeAnimated(image, { colors, loops, maxPixels })`, which turns full-canvas frames with timestamps into an animated GIF. Output is GIF89a. Each image gets a palette of 2–256 colours, kept exact when the colours fit. Pixels with alpha below 128 become transparent. Also adds `index.d.ts` and makes `decodeAnimated()` check `maxPixels`: it now throws unless the value is an integer between 0 and MAX_SAFE_INTEGER.",
+    "why": "To add GIF encoding next to the existing decoder. The stricter `maxPixels` check stops invalid values such as null or NaN from being treated as 'no budget'.",
+    "why_source": "tests",
+    "for_app_developers": "You can now produce GIFs with `encode()`/`encodeAnimated()`. Frame delays come from timestamp differences, rounded to 10 ms and capped at 655350 ms, and the last frame is shown as long as the one before it. Callers that pass a non-integer or negative `maxPixels` to `decodeAnimated()` will now get an error instead of a decode."
+  }
+}

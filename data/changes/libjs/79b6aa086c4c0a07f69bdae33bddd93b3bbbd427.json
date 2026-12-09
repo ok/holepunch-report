@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "79b6aa086c4c0a07f69bdae33bddd93b3bbbd427",
+  "date": "2026-11-11T12:18:29+01:00",
+  "subject": "Pass some data to the test",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/79b6aa086c4c0a07f69bdae33bddd93b3bbbd427",
+  "release": null,
+  "files": 1,
+  "additions": 4,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Test checks that the unhandled rejection handler receives its data pointer",
+    "category": "internal",
+    "impact": "none",
+    "what": "The unhandled rejection test now passes a data pointer and asserts the handler receives it.",
+    "why": "Adds test coverage.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

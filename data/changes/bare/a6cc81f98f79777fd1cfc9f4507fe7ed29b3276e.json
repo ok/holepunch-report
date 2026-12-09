@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "a6cc81f98f79777fd1cfc9f4507fe7ed29b3276e",
+  "date": "2026-11-10T10:05:23+01:00",
+  "subject": "Update prebuilds and `libnapi` (#269)",
+  "pr": 269,
+  "url": "https://github.com/holepunchto/bare/pull/269",
+  "release": "1.37.0",
+  "files": 2,
+  "additions": 4,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update engine prebuilds and libnapi; drop internal napi helper symbols from exports",
+    "category": "breaking",
+    "impact": "low",
+    "what": "Bumps libjs, the V8 prebuild checkout and libnapi. The exported symbol list gains `js_is_detachable_arraybuffer` and loses `napi_clear_last_error_info`, `napi_set_last_error_info` and the `napi_convert_*` helpers.",
+    "why": "Keeps the export list in sync with the updated libnapi and libjs, which no longer provide those helpers.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Addons can now call `js_is_detachable_arraybuffer`. Addons that linked the removed non-standard `napi_convert_*` or `napi_*_last_error_info` helpers will no longer resolve them."
+  }
+}

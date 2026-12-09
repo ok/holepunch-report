@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-android",
+  "sha": "7b47bf5f574c154d6024ea9f90ae7fb9f32491b4",
+  "date": "2026-11-18T12:42:17+01:00",
+  "subject": "test: use helper (#113)",
+  "pr": 113,
+  "url": "https://github.com/holepunchto/bare-bluetooth-android/pull/113",
+  "release": "0.11.8",
+  "files": 6,
+  "additions": 28,
+  "deletions": 181,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Tests use a shared helper to wait for Bluetooth to be on",
+    "category": "internal",
+    "impact": "none",
+    "what": "Repeated code that waited for the Bluetooth state in the tests was replaced with the `waitForOn` helper.",
+    "why": "Removes duplicated test code.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

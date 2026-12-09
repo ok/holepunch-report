@@ -1,0 +1,23 @@
+{
+  "repo": "kademlia-routing-table",
+  "sha": "4b9121ed388aceeb3025acafac5863070b7c8cdb",
+  "date": "2026-12-01T14:29:14+01:00",
+  "subject": "keep table.size in sync with row add/remove (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/kademlia-routing-table/pull/8",
+  "release": "1.0.7",
+  "files": 2,
+  "additions": 43,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "table.size now updates when nodes are added or removed through a row",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The size counter now changes inside `Row.add` and `Row.remove`, not in `RoutingTable.add` and `RoutingTable.remove`. Calling `row.add`/`row.remove` directly, for example in a 'full' handler, now updates `table.size`. Before, it left the count wrong.",
+    "why": "Swapping nodes through the row API, as the README suggests, made `table.size` drift from the real node count. A wrong count could make `random()` return null on a non-empty table.",
+    "why_source": "tests",
+    "for_app_developers": "If you add or remove nodes through the row API, `table.size` now matches `toArray().length`. Remove any manual size corrections you added to work around this."
+  }
+}

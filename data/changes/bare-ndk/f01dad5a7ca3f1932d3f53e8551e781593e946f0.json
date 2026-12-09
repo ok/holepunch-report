@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "f01dad5a7ca3f1932d3f53e8551e781593e946f0",
+  "date": "2026-12-03T12:24:46+01:00",
+  "subject": "Update `libjnitl` and integrate against all targets",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-ndk/commit/f01dad5a7ca3f1932d3f53e8551e781593e946f0",
+  "release": "0.4.0",
+  "files": 2,
+  "additions": 10,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update libjnitl and run CI on all Android architectures",
+    "category": "internal",
+    "impact": "low",
+    "what": "Pins libjnitl to `23c1070`. The integration CI now also runs on android ia32, arm64 and arm.",
+    "why": "To pick up a newer libjnitl and test every supported target.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

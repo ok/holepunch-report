@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "a5a5a2d7474968d1d4d403aaf001b21b45ccd576",
+  "date": "2026-11-20T23:24:52+02:00",
+  "subject": "docs: the release flow lives in the repo (#71)",
+  "pr": 71,
+  "url": "https://github.com/holepunchto/gear/pull/71",
+  "release": null,
+  "files": 1,
+  "additions": 56,
+  "deletions": 67,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "The release-flow docs now describe releases living inside the repo",
+    "category": "docs",
+    "impact": "none",
+    "what": "docs/release-flow.md was rewritten for the in-repo Releases tab, New release and release pages.",
+    "why": "To match the new release UI.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

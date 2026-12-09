@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peering",
+  "sha": "60a7233f62f3c9f250a0c25178afe2ca4565063a",
+  "date": "2026-11-10T17:52:04+01:00",
+  "subject": "Serialize bee bumps and list cores recursively when local trusted (#119)",
+  "pr": 119,
+  "url": "https://github.com/holepunchto/blind-peering/pull/119",
+  "release": "2.14.0",
+  "files": 1,
+  "additions": 39,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Autobase core listing is serialized and turns recursive once the bee is local trusted",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Bumps for an autobase are now coalesced, so only one `auto.cores()` listing runs at a time. Once `auto.isLocalTrusted()` returns true, cores are also listed recursively with a 10s timeout. After one recursive listing succeeds, later bumps do only the recursive listing. Errors now go through safetyCatch instead of being ignored.",
+    "why": "Stops overlapping core listings from running at once, and makes sure cores reachable only through recursion get mirrored when the bee is trusted locally.",
+    "why_source": "commit-message",
+    "for_app_developers": "For local-trusted autobases, blind peers may now mirror more cores (the ones found recursively). Listing work is no longer duplicated when bumps arrive in bursts. No API changes."
+  }
+}

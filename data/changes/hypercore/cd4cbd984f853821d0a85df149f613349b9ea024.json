@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "cd4cbd984f853821d0a85df149f613349b9ea024",
+  "date": "2026-11-25T12:06:50+01:00",
+  "subject": "fix stall (#955)",
+  "pr": 955,
+  "url": "https://github.com/holepunchto/hypercore/pull/955",
+  "release": "11.40.5",
+  "files": 2,
+  "additions": 172,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix replication stall when a peer can't upgrade the other but still needs to share its length",
+    "category": "fix",
+    "impact": "medium",
+    "what": "`_updateCanUpgradeAndSync` no longer drops the sync when an onsync is still in flight or when the remote's length changed during the check. In those cases it sets `needsSync` or re-evaluates. Data-triggered checks now only send a sync if the upgrade state changed.",
+    "why": "A relay that could not upgrade a peer sometimes never announced its new length. The peer then never fetched blocks from the relay, and `update({ wait: true })` could hang.",
+    "why_source": "tests",
+    "for_app_developers": "In relay-style setups, `get()` and `update({ wait: true })` that used to hang should now finish. No API changes."
+  }
+}

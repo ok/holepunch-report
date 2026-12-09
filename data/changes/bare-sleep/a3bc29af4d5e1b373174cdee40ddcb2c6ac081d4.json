@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sleep",
+  "sha": "a3bc29af4d5e1b373174cdee40ddcb2c6ac081d4",
+  "date": "2026-11-12T11:04:37+01:00",
+  "subject": "Use `uv_sleep()` on FreeRTOS (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/bare-sleep/pull/2",
+  "release": "1.0.1",
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use uv_sleep() for sleeping on FreeRTOS",
+    "category": "feature",
+    "impact": "low",
+    "what": "On FreeRTOS builds, the native binding now sleeps with libuv's uv_sleep(), the same path Windows uses, and no longer includes time.h. The nanosecond duration is rounded up to whole milliseconds. Other POSIX platforms still use the timespec-based path.",
+    "why": "The commit message doesn't say why. The diff suggests the time.h/timespec sleep path isn't suitable on FreeRTOS, so the binding uses libuv's portable sleep there.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "bare-sleep should now build and work on FreeRTOS targets. On FreeRTOS, as on Windows, sleeps are rounded up to whole milliseconds, so sub-millisecond sleeps take at least 1 ms."
+  }
+}

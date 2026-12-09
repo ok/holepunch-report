@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "175db852a6d0b8224edcd7df42daaedbacf56bcb",
+  "date": "2026-11-26T16:59:06+01:00",
+  "subject": "feat(bluetooth): list the peers found (#99)",
+  "pr": 99,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/99",
+  "release": null,
+  "files": 4,
+  "additions": 99,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Show discovered Bluetooth peers with signal strength",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a peers view mounted by the scan mode that lists each peer's name and RSSI, plus a log.mount hook in the main view.",
+    "why": "To show scan results in the UI.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No impact."
+  }
+}

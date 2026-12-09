@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-lower",
+  "sha": "f1d4585adbafd9b3f79521c2514d002f9f05b8cb",
+  "date": "2026-12-04T15:33:11+01:00",
+  "subject": "Add `/module` subpath (#10)",
+  "pr": 10,
+  "url": "https://github.com/holepunchto/bare-bundle-lower/pull/10",
+  "release": "0.1.5",
+  "files": 11,
+  "additions": 565,
+  "deletions": 159,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `bare-bundle-lower/module` subpath lowers a single module without building a bundle",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `lowerModule(url, source, opts)` at `bare-bundle-lower/module`. It takes the same target/format/jsx options as `lower()` plus an optional `type`, and returns `{ source, extension, added, required }`. Modules that a bundle would leave untouched, such as JSON, are returned unchanged. Option validation and error formatting moved into shared `lib/` helpers, and `lower()` behaves as before.",
+    "why": "Callers can lower one module before a bundle exists. Nothing is resolved, so the result lists the specifiers the caller still has to resolve: those added by lowering, like `react/jsx-runtime`, and those that now use the `require` condition.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use `require('bare-bundle-lower/module')` to lower one module, then resolve the specifiers in `added` and `required` yourself. Store the result under the returned `extension`: `.cjs` for an ES module converted to CommonJS, `.js` for other `.jsx` modules. Parse failures throw a SyntaxError with a `diagnostics` property."
+  }
+}

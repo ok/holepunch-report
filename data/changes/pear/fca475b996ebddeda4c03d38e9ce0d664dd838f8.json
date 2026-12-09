@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "fca475b996ebddeda4c03d38e9ce0d664dd838f8",
+  "date": "2026-11-20T08:45:15+01:00",
+  "subject": "add error handler to blind relay session (#1271)",
+  "pr": 1271,
+  "url": "https://github.com/holepunchto/pear/pull/1271",
+  "release": null,
+  "files": 4,
+  "additions": 124,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Blind relay keeps running after a relayed stream errors",
+    "category": "fix",
+    "impact": "low",
+    "what": "Adds an error handler to each accepted blind-relay session. Errors are now logged at trace level instead of going unhandled. Adds a test showing relaying continues after an ECONNRESET.",
+    "why": "An unhandled session error, for example when a peer disconnects, could take down the relay operation.",
+    "why_source": "tests",
+    "for_app_developers": "`pear blind-relay` is more stable when peers drop. Nothing to do."
+  }
+}

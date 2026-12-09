@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "256e0639d0b873211e7b6ef1970929c816b8d6ee",
+  "date": "2026-11-26T11:24:53+01:00",
+  "subject": "Disable fail-fast",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/256e0639d0b873211e7b6ef1970929c816b8d6ee",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Disable fail-fast in the CI matrix",
+    "category": "internal",
+    "impact": "none",
+    "what": "Sets `fail-fast: false` for the test matrix.",
+    "why": "So one failing platform doesn't cancel the other jobs.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

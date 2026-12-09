@@ -1,0 +1,23 @@
+{
+  "repo": "bare-realm",
+  "sha": "ed081e660d4629f7d8188371ebcea10ba231c72a",
+  "date": "2026-11-12T10:40:20+01:00",
+  "subject": "Fix script name in stack traces (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/bare-realm/pull/8",
+  "release": "2.1.1",
+  "files": 2,
+  "additions": 12,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix the script name shown in stack traces for realm.evaluate()",
+    "category": "fix",
+    "impact": "low",
+    "what": "The binding no longer adds the null terminator to the filename length it keeps. It now allocates `len + 1` bytes only for the buffer. A test checks that `evaluate` with `{ filename, offset }` produces stack frames such as `at script.js:11:`.",
+    "why": "The extra byte in the length made the filename passed to `evaluate` show up wrongly in stack traces.",
+    "why_source": "tests",
+    "for_app_developers": "Stack traces from code run with `realm.evaluate()` now show the `filename` you passed, with the line numbers adjusted by `offset`."
+  }
+}

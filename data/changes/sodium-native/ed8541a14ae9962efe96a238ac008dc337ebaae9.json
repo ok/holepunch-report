@@ -1,0 +1,23 @@
+{
+  "repo": "sodium-native",
+  "sha": "ed8541a14ae9962efe96a238ac008dc337ebaae9",
+  "date": "2026-11-26T12:23:28+01:00",
+  "subject": "Use `libnapish` (#257)",
+  "pr": 257,
+  "url": "https://github.com/holepunchto/sodium-native/pull/257",
+  "release": null,
+  "files": 2,
+  "additions": 4,
+  "deletions": 18,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build the Node addon with libnapish; source builds now require CMake 4.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "The N-API build now links the libnapish static library instead of using bare-compat-napi headers with NAPI_VERSION=9. cmake-npm and bare-compat-napi are removed, cmake-napi is bumped to ^1.5.0, and the minimum CMake version goes from 3.25 to 4.0.",
+    "why": "Probably to switch the N-API compatibility layer to libnapish and simplify the build setup.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Prebuilt users are not affected. If you build from source, you need CMake 4.0 or later."
+  }
+}

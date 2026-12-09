@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-kotlin",
+  "sha": "a37bd5607d3b48f5ac0825af2150ff31b7588372",
+  "date": "2026-11-11T18:47:18+01:00",
+  "subject": "Update Bare Kit to v3.1.0 (#26)",
+  "pr": 26,
+  "url": "https://github.com/holepunchto/bare-kit-kotlin/pull/26",
+  "release": "0.2.3",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled Bare Kit to v3.1.0",
+    "category": "feature",
+    "impact": "low",
+    "what": "The native library is now built against Bare Kit v3.1.0 instead of v3.0.1.",
+    "why": "Routine dependency update to pick up the newer Bare Kit release.",
+    "why_source": "commit-message",
+    "for_app_developers": "Worklets now run on Bare Kit v3.1.0. Check the Bare Kit release notes for runtime changes."
+  }
+}

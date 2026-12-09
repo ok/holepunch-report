@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "ddf13212d6967704f03a2b3ee0497a1716a53c03",
+  "date": "2026-11-25T17:28:50+01:00",
+  "subject": "Revert \"bumped pear-install\"",
+  "pr": null,
+  "url": "https://github.com/holepunchto/pear/commit/ddf13212d6967704f03a2b3ee0497a1716a53c03",
+  "release": null,
+  "files": 2,
+  "additions": 5,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Revert pear-install bump",
+    "category": "internal",
+    "impact": "none",
+    "what": "Puts pear-install back to ^1.5.0.",
+    "why": "Reverts the previous commit.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

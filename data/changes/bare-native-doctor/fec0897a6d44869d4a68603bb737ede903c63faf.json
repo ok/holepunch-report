@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "fec0897a6d44869d4a68603bb737ede903c63faf",
+  "date": "2026-12-09T17:36:33+01:00",
+  "subject": "feat: add macos build support (#118)",
+  "pr": 118,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/118",
+  "release": null,
+  "files": 2,
+  "additions": 23,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add macOS (darwin) build and run targets",
+    "category": "feature",
+    "impact": "low",
+    "what": "bark.config.js now returns a signed build config with native/Info.plist for the darwin platform. New build:macos and native:macos npm scripts were added.",
+    "why": "The commit title says this adds macOS build support.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use `npm run build:macos` or `npm run native:macos` to build or run the doctor app on Apple Silicon Macs."
+  }
+}

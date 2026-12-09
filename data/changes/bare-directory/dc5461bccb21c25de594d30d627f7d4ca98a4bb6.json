@@ -1,0 +1,23 @@
+{
+  "repo": "bare-directory",
+  "sha": "dc5461bccb21c25de594d30d627f7d4ca98a4bb6",
+  "date": "2026-11-18T14:45:39+01:00",
+  "subject": "Add privacy manifest (#5)",
+  "pr": 5,
+  "url": "https://github.com/holepunchto/bare-directory/pull/5",
+  "release": "0.1.2",
+  "files": 3,
+  "additions": 25,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add an Apple privacy manifest declaring file timestamp API use",
+    "category": "feature",
+    "impact": "low",
+    "what": "Added PrivacyInfo.xcprivacy, which declares no tracking and no collected data, plus use of the file timestamp API with reason 0A2A.1. CMake now installs it through add_bare_module's PRIVACY_MANIFEST option, which needs cmake-bare ^1.15.0.",
+    "why": "Apple asks for apps and SDKs that use certain APIs, such as file timestamps, to declare them in a privacy manifest.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "iOS and macOS app builds now get this module's privacy manifest with the native addon, which helps with App Store privacy requirements."
+  }
+}

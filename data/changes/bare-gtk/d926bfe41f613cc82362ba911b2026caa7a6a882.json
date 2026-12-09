@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gtk",
+  "sha": "d926bfe41f613cc82362ba911b2026caa7a6a882",
+  "date": "2026-12-03T15:45:29+01:00",
+  "subject": "Update `bare-build`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-gtk/commit/d926bfe41f613cc82362ba911b2026caa7a6a882",
+  "release": "0.5.0",
+  "files": 2,
+  "additions": 8,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Requires bare-build 2.x as an optional peer dependency",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The `bare-build` peer dependency changes from ^1.0.0 to ^2.0.0 and is now optional. `runtime.js` no longer imports `bare-build/constants` and uses the literal type `'executable'` for its prebuilds instead.",
+    "why": "The commit says it updates to the new `bare-build` major. Hardcoding the type string removes the runtime dependency on `bare-build`, which lets the peer dependency be optional.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you bundle with `bare-build`, upgrade to 2.x. Version 1.x no longer satisfies the peer range. Projects that don't use `bare-build` no longer need it installed."
+  }
+}

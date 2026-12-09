@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-dotnet",
+  "sha": "b7d41223f40460bacb171ad8d04b3e4ce2f57d98",
+  "date": "2026-11-24T14:26:36+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-dotnet/commit/b7d41223f40460bacb171ad8d04b3e4ce2f57d98",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README describing the project",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README naming the project as a .NET RPC library that is ABI compatible with librpc.",
+    "why": "Sets up the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "There's no code yet, so there's nothing to use."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "librocksdb",
+  "sha": "8941b3c4a391c3817d17fe5bf8d21faf07338553",
+  "date": "2026-11-13T15:53:44+01:00",
+  "subject": "Only build benchmarks with `BENCH=ON`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/librocksdb/commit/8941b3c4a391c3817d17fe5bf8d21faf07338553",
+  "release": null,
+  "files": 1,
+  "additions": 6,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build benchmarks only when BENCH=ON",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a BENCH CMake cache option, off by default. The bench directory is only built when it is on.",
+    "why": "Avoids building benchmarks in normal top-level builds.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. Pass -D BENCH=ON if you want the benchmarks."
+  }
+}

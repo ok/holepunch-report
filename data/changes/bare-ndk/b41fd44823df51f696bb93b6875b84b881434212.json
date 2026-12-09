@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "b41fd44823df51f696bb93b6875b84b881434212",
+  "date": "2026-11-24T09:02:07+01:00",
+  "subject": "Reject embedded `NULL` bytes (#31)",
+  "pr": 31,
+  "url": "https://github.com/holepunchto/bare-ndk/pull/31",
+  "release": "0.3.8",
+  "files": 5,
+  "additions": 36,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reject NUL bytes in WebView URLs and data and in bitmap file paths",
+    "category": "security",
+    "impact": "medium",
+    "what": "`WebView.loadURL`, `loadData`, `loadDataWithBaseURL` (baseURL, data and historyURL) and `BitmapFactory.decodeFile` now throw a `TypeError` if a string argument contains `\\0`.",
+    "why": "These strings are passed to Java and native code as C strings, where a NUL would cut them short and change their meaning, for example a spoofed host in a URL.",
+    "why_source": "code-comments",
+    "for_app_developers": "Calls that pass strings containing NUL bytes now throw. Check untrusted input before passing it, or catch the `TypeError`."
+  }
+}

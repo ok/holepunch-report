@@ -1,0 +1,23 @@
+{
+  "repo": "expo-cable",
+  "sha": "30417d2312a3c8d16a999c4e58f976514f7b9d65",
+  "date": "2026-12-07T16:25:56+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/expo-cable/commit/30417d2312a3c8d16a999c4e58f976514f7b9d65",
+  "release": "0.1.0",
+  "files": 13,
+  "additions": 775,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release of the expo-cable config plugin for building and linking Cable cores on prebuild",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds an Expo config plugin that runs on every prebuild. It builds Cable's `expo` target unless `cable dev` has left a development build in place. On iOS it links the generated Swift package into the app target. On Android it applies the generated include.gradle and dependencies.gradle scripts, adds JitPack to the project build script, and raises minSdkVersion to 29 and kotlinVersion to 2.4.20 when they are lower. When the iOS engine is V8, it also adds the extended-virtual-addressing entitlement.",
+    "why": "Cable's build output is kept out of git, so the plugin rebuilds it on each prebuild and wires it into the generated native projects. This means fresh clones and EAS Build need no extra step.",
+    "why_source": "code-comments",
+    "for_app_developers": "Install `cable` and `expo-cable` as dev dependencies and `react-native-bare-kit` as a dependency, run `npx cable init`, then `npx expo prebuild`. JitPack is only added automatically to Groovy build scripts; Kotlin build scripts get a warning instead. If you manage iOS signing yourself and use V8, enable Extended Virtual Addressing for your App ID."
+  }
+}

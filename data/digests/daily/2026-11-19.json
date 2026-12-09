@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-19",
+  "headline": "libjs reworks thread-safe functions to follow Node-API semantics across all engines and adds startup snapshots; make-pear-app now fails early when signing credentials are missing",
+  "overview": "The libjs engine family (libjs, libhermes, libjerry, libjsc, libqjs, libqjsng, libmqjs) got a coordinated rework of thread-safe functions. Calls can now return specific error codes, queues can be limited, and callbacks must handle a NULL env. libjs also gains startup snapshots, which the other engines stub out as unsupported. The prebuilt runtimes for Android, iOS, macOS, Windows and GTK move to Bare 1.38.0, and most native addons only got CI and cmake-bare tooling bumps. Other changes: Chromium prebuilds move to 159, new GIF encoding in bare-gif, a first release of pty-native, and crash fixes in sqlite3-native, msix-manager and bare-performance.",
+  "highlights": [
+    {
+      "repo": "libjs",
+      "sha": "ae9e0c3de32dfa6a1696345205de597d59dbecc2",
+      "reason": "Breaking: thread-safe function calls now return specific codes (js_queue_full, js_closing, js_invalid_state) instead of -1, and callbacks must handle a NULL env so they can free the data of dropped calls. The same rework landed in libhermes, libjerry, libjsc, libqjs, libqjsng and libmqjs."
+    },
+    {
+      "repo": "actions",
+      "sha": "47990fa4d97e1df05e815d47eb30057b4d1f076e",
+      "reason": "make-pear-app workflows on macOS or Windows that have no certificate inputs now fail early unless you set `signed: false`."
+    },
+    {
+      "repo": "libjs",
+      "sha": "bf6f164c894de2e298bfb01490d9ce5172e90d39",
+      "reason": "After an abort release, queued thread-safe calls no longer run in JavaScript. They reach your callback with a NULL env, so free their data there."
+    },
+    {
+      "repo": "libjs",
+      "sha": "8c104c8222baae0db37c2d932eb582a145e24145",
+      "reason": "New startup snapshot APIs let you boot an environment from a blob. Native callbacks must be registered as external references, and snapshot environments have no WebAssembly and no inspector."
+    },
+    {
+      "repo": "sqlite3-native",
+      "sha": "a54a26ade05e756d87f8e2c976a24c845fab855d",
+      "reason": "exec() now rejects with an SQLite error during shutdown instead of crashing the process. Code that calls the native binding directly must pass the new arguments."
+    },
+    {
+      "repo": "cmake-android",
+      "sha": "f5a4eface5ce31b044a1eb4c150b5d102464221b",
+      "reason": "add_dex now compiles Java with --release 11 by default, so code using newer Java features breaks unless you set your own --release flag."
+    },
+    {
+      "repo": "chromium-prebuilds",
+      "sha": "8a6f45491f84c32e244225eee5802852614b6398",
+      "reason": "Chromium moves to 159.0.8154.28 with the matching V8 API, and the CMake packages only accept this exact version."
+    },
+    {
+      "repo": "bare-gif",
+      "sha": "2af630d2b0075fc066f80b5477f284da97911feb",
+      "reason": "Adds encode() and encodeAnimated() for writing GIFs, and decodeAnimated() now rejects an invalid maxPixels."
+    }
+  ],
+  "stats": {
+    "changes": 89,
+    "repos": 45,
+    "by_impact": {
+      "medium": 17,
+      "low": 23,
+      "none": 39,
+      "high": 10
+    },
+    "by_category": {
+      "behaviour-change": 20,
+      "feature": 8,
+      "fix": 5,
+      "internal": 41,
+      "docs": 11,
+      "performance": 1,
+      "breaking": 3
+    }
+  },
+  "model": "opus"
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-directory",
+  "sha": "f04a572843660394b16284639b44f474f9ea6808",
+  "date": "2026-11-17T08:22:48+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-directory/commit/f04a572843660394b16284639b44f474f9ea6808",
+  "release": "0.1.1",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build macOS and iOS prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish CI workflows now use macos-15 runners instead of macos-14.",
+    "why": "CI runner update.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

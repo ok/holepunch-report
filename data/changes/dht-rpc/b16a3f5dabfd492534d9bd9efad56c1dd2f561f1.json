@@ -1,0 +1,23 @@
+{
+  "repo": "dht-rpc",
+  "sha": "b16a3f5dabfd492534d9bd9efad56c1dd2f561f1",
+  "date": "2026-12-01T14:47:59+01:00",
+  "subject": "Fill query candidates up to k from the routing table (#138)",
+  "pr": 138,
+  "url": "https://github.com/holepunchto/dht-rpc/pull/138",
+  "release": "6.30.0",
+  "files": 2,
+  "additions": 38,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Queries with node hints now fill up to k candidates from the routing table",
+    "category": "fix",
+    "impact": "low",
+    "what": "The query now takes the k closest nodes from the routing table and adds them until it has k pending nodes. Before, it asked for only k minus the number already pending, so hinted nodes that were also in that set left it short of k.",
+    "why": "Being short of k made hinted queries fall back to the bootstrap nodes even when the routing table could have filled k.",
+    "why_source": "tests",
+    "for_app_developers": "Queries started with a nodes hint contact bootstrap nodes less often when the routing table is well populated. No API change."
+  }
+}

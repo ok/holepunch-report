@@ -1,0 +1,23 @@
+{
+  "repo": "bare-win-ui",
+  "sha": "8855c6b741f345c344cc489aa9fc286d5f648b32",
+  "date": "2026-12-03T13:53:34+01:00",
+  "subject": "Update Bare",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-win-ui/commit/8855c6b741f345c344cc489aa9fc286d5f648b32",
+  "release": "0.3.13",
+  "files": 3,
+  "additions": 14,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundled runtime updated to Bare 1.40.0, with a test that timers set from XAML callbacks fire on time",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The bundled runtime moves from Bare 1.38.0 to 1.40.0 and `cmake-fetch` to ^1.6.0. A new test checks that a `setTimeout` scheduled from a XAML callback (an animation frame) fires within the expected time.",
+    "why": "The new test suggests that timers scheduled from XAML callbacks, which run outside the runtime's own loop, could fire late before this update.",
+    "why_source": "tests",
+    "for_app_developers": "Timers scheduled from inside WinUI event handlers should now fire on time with the updated runtime."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "b9d80337922f1146b973a6fb2cd3162e23e86fd4",
+  "date": "2026-11-17T12:00:33+01:00",
+  "subject": "Drop unparsed argument errors",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-prelude/commit/b9d80337922f1146b973a6fb2cd3162e23e86fd4",
+  "release": "0.1.4",
+  "files": 1,
+  "additions": 0,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Unknown arguments are no longer rejected",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Removes the FATAL_ERROR on unparsed arguments in add_library_targets() and add_executable_target().",
+    "why": "Not stated in the commit.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Misspelled or removed options are now silently ignored instead of failing configuration, so check option names carefully."
+  }
+}

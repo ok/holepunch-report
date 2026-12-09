@@ -1,0 +1,23 @@
+{
+  "repo": "bare-performance",
+  "sha": "ed5620373bea0172f1dd7677ddcd90908d48fb1f",
+  "date": "2026-11-19T14:12:13+01:00",
+  "subject": "Handle `NULL` env in thread-safe callback (#20)",
+  "pr": 20,
+  "url": "https://github.com/holepunchto/bare-performance/pull/20",
+  "release": "2.1.2",
+  "files": 2,
+  "additions": 18,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix crash and memory leak in GC tracking callback during environment teardown",
+    "category": "fix",
+    "impact": "low",
+    "what": "The GC entry callback now frees the entry and returns early when it receives a NULL env. The GC end hook now acquires the thread-safe function before calling it and releases it afterwards. If the acquire or the call fails, it frees the entry instead of asserting. HdrHistogram_c is also bumped from 0.11.9 to 0.12.0.",
+    "why": "The commit title says the goal is to handle a NULL env in the thread-safe callback. A NULL env is likely passed during environment shutdown, where the old code would dereference it and leak entries.",
+    "why_source": "commit-message",
+    "for_app_developers": "Using garbage collection tracking should no longer crash or leak memory when the JS environment shuts down. No API changes."
+  }
+}

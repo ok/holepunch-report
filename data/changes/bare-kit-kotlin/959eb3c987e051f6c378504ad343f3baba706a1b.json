@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-kotlin",
+  "sha": "959eb3c987e051f6c378504ad343f3baba706a1b",
+  "date": "2026-11-12T20:09:48+01:00",
+  "subject": "Add QuickJS variant (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/bare-kit-kotlin/pull/25",
+  "release": "0.2.4",
+  "files": 8,
+  "additions": 67,
+  "deletions": 29,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add QuickJS build as a separate bare-kit-kotlin-quickjs artifact",
+    "category": "feature",
+    "impact": "high",
+    "what": "A new `BARE_KIT_KOTLIN_ENGINE` CMake option and `bareKit.engine` Gradle property select V8 (the default) or QuickJS. The QuickJS build is published as `bare-kit-kotlin-quickjs`. Prebuilds are now stored per engine under `prebuilds/<engine>/android` and `prebuilds/<engine>/jvm`.",
+    "why": "QuickJS is much smaller than V8, so apps can trade engine performance for binary size.",
+    "why_source": "commit-message",
+    "for_app_developers": "To use QuickJS, depend on `com.github.holepunchto.bare-kit-kotlin:bare-kit-kotlin-quickjs:<tag>` instead of `bare-kit-kotlin`, and never depend on both. If you build locally with `-PbareKit.local`, install prebuilds under `prebuilds/<engine>/`."
+  }
+}

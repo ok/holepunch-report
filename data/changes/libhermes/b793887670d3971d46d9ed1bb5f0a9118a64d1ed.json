@@ -1,0 +1,23 @@
+{
+  "repo": "libhermes",
+  "sha": "b793887670d3971d46d9ed1bb5f0a9118a64d1ed",
+  "date": "2026-11-16T16:02:26+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/libhermes/pull/2",
+  "release": null,
+  "files": 3,
+  "additions": 46,
+  "deletions": 96,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build switched to cmake-prelude; library targets reorganised",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The hand-written js, js_shared and js_static CMake targets and their install() rule were replaced with add_library_targets from cmake-prelude. Tests now link `js::static`. Hermes and intrusive are now linked privately, and tests are registered through cmake-test.",
+    "why": "To standardise the build on the shared CMake helper packages.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If your CMake project linked js_static or js_shared, switch to the new targets, such as `js::static`. Add cmake-prelude and cmake-test to your dependencies when building from source."
+  }
+}

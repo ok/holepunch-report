@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module-lexer",
+  "sha": "60069143197cc338c9636070d2af40dbced6bc31",
+  "date": "2026-12-02T18:20:31+01:00",
+  "subject": "Support JSX (#49)",
+  "pr": 49,
+  "url": "https://github.com/holepunchto/bare-module-lexer/pull/49",
+  "release": "1.8.0",
+  "files": 2,
+  "additions": 376,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Support JSX: skip JSX text, lex code inside `{…}` expressions",
+    "category": "feature",
+    "impact": "medium",
+    "what": "When `<` appears where an expression can start and forms a properly closed JSX element or fragment, the lexer skips the JSX text and attributes. Code inside `{…}` expression containers is still lexed. A `<` that doesn't close as JSX, such as a comparison, a TypeScript generic arrow or a type assertion, is still treated as an operator. After `export default`, the lexer now expects an expression.",
+    "why": "Without this, JSX text such as `Don't` was read as the start of a string and broke detection of later `require`/`import` calls. The tests show this.",
+    "why_source": "tests",
+    "for_app_developers": "Lexing `.jsx`/`.tsx` sources now finds imports after and inside JSX reliably. Results for JSX-containing files may now include imports that were missed before. JSX nested more than 64 levels deep is not treated as JSX, and expression containers beyond that depth are skipped without lexing their contents."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "e737f5fa59570a2ecda5ed492b89f2c52ee63433",
+  "date": "2026-11-30T15:00:58+01:00",
+  "subject": "refactor(build): one config for every target (#102)",
+  "pr": 102,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/102",
+  "release": null,
+  "files": 2,
+  "additions": 46,
+  "deletions": 21,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use one build config for both iOS and Android",
+    "category": "internal",
+    "impact": "none",
+    "what": "native/build.js now picks provisioning-profile signing or keystore signing based on --host. It sets the app name, identifier and runtime, and skips signing when no credentials are present.",
+    "why": "To use a single config for every build target.",
+    "why_source": "commit-message",
+    "for_app_developers": "No impact."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "f537be10a47836f3677bd9b74d8c6ecc3a337ab5",
+  "date": "2026-11-18T18:05:36+05:30",
+  "subject": "Count the replacements each invalid form becomes (#171)",
+  "pr": 171,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/171",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 1,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`utf8-invalid-forms` states how many replacements each invalid example becomes",
+    "category": "docs",
+    "impact": "low",
+    "what": "The rule adds `f0 80 80 80` as a fourth example and says each example becomes one U+FFFD per byte: two, three, four and four.",
+    "why": "The rule gave no replacement counts, and those counts decide the answers of the cases built on it.",
+    "why_source": "commit-message",
+    "for_app_developers": "No fixture change. Each of these sequences decodes to one replacement per byte."
+  }
+}

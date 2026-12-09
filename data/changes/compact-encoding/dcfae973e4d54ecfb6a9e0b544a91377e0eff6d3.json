@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding",
+  "sha": "dcfae973e4d54ecfb6a9e0b544a91377e0eff6d3",
+  "date": "2026-11-12T12:47:14Z",
+  "subject": "Name the codec that carries an out-of-range value (#102)",
+  "pr": 102,
+  "url": "https://github.com/holepunchto/compact-encoding/pull/102",
+  "release": "3.7.0",
+  "files": 3,
+  "additions": 63,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Out-of-range encode errors now point to the right big codec, or to none",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Encode RangeErrors now suggest a codec that actually fits. uint64 says 'use biguint64' and int64 says 'use bigint64'. uint still says 'use biguint' and int still says 'use bigint'. uint56, int56, uint64be and int8–int48 no longer suggest any codec. The README now explains biguint64 and bigint64.",
+    "why": "The old message sent uint64 users to biguint, which uses different framing and length. Codecs that have no matching big codec now name nothing rather than the wrong one.",
+    "why_source": "commit-message",
+    "for_app_developers": "Only the error message text changed. If you match on the text, '..., use biguint' is now different or gone for the fixed-width codecs."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libjstl",
+  "sha": "b8a3bf17bc2b526230591bc2cf739f61b9d0fdbc",
+  "date": "2026-11-22T15:33:12+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjstl/commit/b8a3bf17bc2b526230591bc2cf739f61b9d0fdbc",
+  "release": null,
+  "files": 112,
+  "additions": 237,
+  "deletions": 275,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build moved to cmake-prelude/cmake-test; the library target now appears to be jstl::headers",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The `jstl` INTERFACE target and its hand-set properties were replaced by `add_library_targets`, which requires `cxx_std_20`. Tests are registered with `add_test_executables`, link `jstl::headers` and `js::<TYPE>`, and include `<jstl.h>` rather than a relative path. Prettier formatting scripts were also added.",
+    "why": "Not stated. The diff moves the build onto the shared cmake-prelude and cmake-test tooling in place of cmake-harden and hand-written CMake.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If your CMake links the old `jstl` target, check the exported target names. The tests now link `jstl::headers`. Include the library as `<jstl.h>`."
+  }
+}

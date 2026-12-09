@@ -1,0 +1,23 @@
+{
+  "repo": "dht-rpc",
+  "sha": "b5bf2e4eca5512097f6cf802bb22c5abc2ea9ef1",
+  "date": "2026-11-25T20:09:38+01:00",
+  "subject": "fix: attach the full-row handler before copying nodes on id change (#143)",
+  "pr": 143,
+  "url": "https://github.com/holepunchto/dht-rpc/pull/143",
+  "release": "6.30.0",
+  "files": 2,
+  "additions": 39,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix: rows created when the node id changes now get the full-row handler",
+    "category": "fix",
+    "impact": "low",
+    "what": "When the id changes and the routing table is rebuilt, the 'row' listener is now attached before the old nodes are copied in. Before this, rows created during the copy had no 'full' handler.",
+    "why": "Rows created during the copy missed the handler, so full-row handling never ran for them.",
+    "why_source": "tests",
+    "for_app_developers": "Routing table rows are maintained correctly after a node becomes persistent. No action needed."
+  }
+}

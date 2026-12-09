@@ -1,0 +1,23 @@
+{
+  "repo": "libjson",
+  "sha": "402d17da7460d727c543016dcfa851113c9aaef6",
+  "date": "2026-11-23T16:18:43+01:00",
+  "subject": "Switch to `cmake-prelude` + `cmake-test` and fix several issues",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjson/commit/402d17da7460d727c543016dcfa851113c9aaef6",
+  "release": null,
+  "files": 28,
+  "additions": 423,
+  "deletions": 210,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move build to cmake-prelude, fix json_equal/json_compare, and export symbols",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The CMake targets json, json_shared and json_static are replaced by targets from add_library_targets, which tests link as json::<TYPE>. Public functions are now marked with JSON_EXPORT for symbol visibility. json_equal used to always return false; it now compares values, including deep comparison of arrays and of objects regardless of key order. json_compare now returns proper -1/0/1 for strings, arrays and objects (objects compared in key order). wcscmp/wcslen are replaced with UTF-16-specific helpers.",
+    "why": "The commit message only says it switches to cmake-prelude + cmake-test and fixes several issues. The diff shows json_equal had an early `return false`, the compare helpers returned bool, and the array/object helpers were stubs.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you link the old json_shared or json_static targets, update your CMake to the new targets. json_equal and json_compare now return correct results, so code that relied on the old broken output will behave differently."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "fd50b59a20b803c7c10c995fc03df16ebe3072d5",
+  "date": "2026-11-18T13:48:47+01:00",
+  "subject": "Always strip dead code in release builds",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-prelude/commit/fd50b59a20b803c7c10c995fc03df16ebe3072d5",
+  "release": "0.1.11",
+  "files": 2,
+  "additions": 26,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Release builds always remove unused code",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Dead-code removal (`-dead_strip` / `--gc-sections`) is now always applied to release builds of shared libraries and executables. STRIP now controls only symbol stripping.",
+    "why": "Separates dead-code removal from symbol stripping so code size is reduced even when symbols are kept.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Release shared libraries, and executables with `STRIP OFF`, now drop code that no exported symbol reaches. Export anything that is only looked up at runtime."
+  }
+}

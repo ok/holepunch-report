@@ -1,0 +1,23 @@
+{
+  "repo": "bare-navigation-android",
+  "sha": "a890c779735ba743aa5d67e334e954714fb858ae",
+  "date": "2026-11-21T10:16:29+02:00",
+  "subject": "fix: build and ship BackHandlerBridge as a prebuilt DEX (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/bare-navigation-android/pull/2",
+  "release": "0.1.1",
+  "files": 1,
+  "additions": 14,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Ship the BackHandlerBridge Java class as a prebuilt DEX so apps no longer crash on start",
+    "category": "fix",
+    "impact": "high",
+    "what": "The CMake build now compiles android/BackHandlerBridge.java into a DEX file with add_dex and installs it next to the addon's prebuilds.",
+    "why": "The addon registers native methods on bare.navigation.android.BackHandlerBridge, but that class was never compiled or packaged. Without it, apps aborted on start because java_class was null in RegisterNatives.",
+    "why_source": "commit-message",
+    "for_app_developers": "Upgrade to a release that includes this fix. Earlier published packages had no DEX and crashed apps on launch. After upgrading, make sure your app build bundles the installed DEX file."
+  }
+}

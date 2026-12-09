@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "10b133456fc425ce77c81b9dc579b3802408b904",
+  "date": "2026-11-20T23:24:39+02:00",
+  "subject": "feat: settings behind a gear in the header (#37)",
+  "pr": 37,
+  "url": "https://github.com/holepunchto/gear/pull/37",
+  "release": null,
+  "files": 1,
+  "additions": 14,
+  "deletions": 21,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Settings moves out of the nav to a gear button in the header",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The Settings tab is removed from the desktop nav and the phone bottom bar, and a gear icon button next to the identity opens /settings instead. The phone bar goes back to four tabs: Library, Discover, Releases and Search.",
+    "why": "This keeps the phone bar at four tabs now that Releases has been added.",
+    "why_source": "commit-message",
+    "for_app_developers": "Settings is now the gear icon in the header rather than a nav tab. Update any docs or instructions that point users to a Settings tab."
+  }
+}

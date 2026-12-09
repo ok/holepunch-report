@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-test",
+  "sha": "dee810246dfb0bfe9a6345e47e99a5899ecf6043",
+  "date": "2026-12-04T18:34:25+01:00",
+  "subject": "Update `bare-device` (#24)",
+  "pr": 24,
+  "url": "https://github.com/holepunchto/bare-native-test/pull/24",
+  "release": "0.2.1",
+  "files": 2,
+  "additions": 9,
+  "deletions": 30,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bare-device and use its line events for app output",
+    "category": "internal",
+    "impact": "low",
+    "what": "Requires `bare-device` ^0.1.14. The app's output is now read from bare-device's `stdout`/`stderr` line events and `ended` promise, and the module's own line splitting is removed.",
+    "why": "The newer bare-device emits app output line by line, so the local line splitting is no longer needed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API change. TAP output is streamed and judged the same way as before."
+  }
+}

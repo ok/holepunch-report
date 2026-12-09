@@ -1,0 +1,23 @@
+{
+  "repo": "libnapish",
+  "sha": "8cbfe785283e4427a85009df1e387dc2f61832b8",
+  "date": "2026-11-24T15:33:43+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libnapish/commit/8cbfe785283e4427a85009df1e387dc2f61832b8",
+  "release": null,
+  "files": 38,
+  "additions": 2901,
+  "deletions": 1,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "First implementation of Bare's js.h and bare.h addon APIs on top of Node-API",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds a static library, napish::static, that implements the libjs `js_*` functions and Bare's `BARE_MODULE()` and `bare_module_register()` by calling Node-API. It targets Node-API version 10. The `js.h` types are aliases of the Node-API types. The commit also adds CMake build files, CI, an Apache-2.0 license and tests for module registration (C and C++), SharedArrayBuffer and threadsafe functions.",
+    "why": "The README says it lets addons written for Bare build as Node.js addons from the same source.",
+    "why_source": "commit-message",
+    "for_app_developers": "Link napish::static into a Node-API module, for example one built with cmake-napi, to build a Bare addon for Node.js 22.14 or later. Some functions don't behave as they do in Bare. `js_create_typed_function` creates an ordinary function. `js_create_external_string_utf8` copies the string and calls the finalizer right away. Almost every Node-API error comes back as `js_pending_exception`. The SharedArrayBuffer functions use experimental Node-API functions, so addons that call them need a Node.js version that provides them."
+  }
+}

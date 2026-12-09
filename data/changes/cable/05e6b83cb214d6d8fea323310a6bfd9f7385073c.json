@@ -5,7 +5,7 @@
   "subject": "Handle Windows teardown",
   "pr": null,
   "url": "https://github.com/holepunchto/cable/commit/05e6b83cb214d6d8fea323310a6bfd9f7385073c",
-  "release": null,
+  "release": "2.0.0-0",
   "files": 1,
   "additions": 5,
   "deletions": 1,

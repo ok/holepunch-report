@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-dart",
+  "sha": "b43a291cfbc577a302571e32a3c3f6ea3f132abf",
+  "date": "2026-11-24T14:33:57+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-dart/commit/b43a291cfbc577a302571e32a3c3f6ea3f132abf",
+  "release": "0.1.0",
+  "files": 29,
+  "additions": 1587,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release of the Dart bindings for Bare Kit: Worklet API, embedder hooks and prebuild download",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the `bare_kit` package. `Worklet.start()` runs a Bare script or bundle in its own thread. A `Worklet` is a `Stream<Uint8List>` and a `StreamSink<List<int>>` over `Bare.IPC`, with `exitCode`, `suspend`/`resume`/`wakeup`, `terminate` and `destroy`. The package also exports `optimizeForMemory`, `teardown`, `BareKitException` and `PeerClosedException`. `package:bare_kit/embedder.dart` adds `configureAndroid` and `configureFilenames` for framework packages such as `bare_kit_flutter`. A build hook bundles the Bare Kit shared library, either from local prebuilds or by downloading a checksummed archive from the release, and can be configured with `prebuilds` and `mirror` user defines.",
+    "why": "Gives Dart apps on Android, iOS, Linux, macOS and Windows a way to run Bare worklets.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Add `bare_kit`, start worklets with `Worklet.start()` and use them only from the isolate that started them. Close or destroy each worklet when done, and report errors over `Bare.IPC`, because an uncaught error in a worklet aborts the whole process. Flutter apps should use `bare_kit_flutter`."
+  }
+}

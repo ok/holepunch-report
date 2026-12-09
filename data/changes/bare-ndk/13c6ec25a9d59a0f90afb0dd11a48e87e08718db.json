@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "13c6ec25a9d59a0f90afb0dd11a48e87e08718db",
+  "date": "2026-12-03T12:17:01+01:00",
+  "subject": "Drop old self-dependency",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-ndk/commit/13c6ec25a9d59a0f90afb0dd11a48e87e08718db",
+  "release": "0.4.0",
+  "files": 1,
+  "additions": 0,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove the package's dev dependency on itself",
+    "category": "internal",
+    "impact": "none",
+    "what": "Removes `\"bare-ndk\": \"file:.\"` from devDependencies.",
+    "why": "It was no longer needed.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

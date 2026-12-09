@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sqlite",
+  "sha": "7b5495fafada08bcf6d9d214b326a29155cf75f9",
+  "date": "2026-11-18T14:45:31+01:00",
+  "subject": "Add privacy manifest (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/bare-sqlite/pull/25",
+  "release": "0.1.7",
+  "files": 3,
+  "additions": 34,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add an Apple privacy manifest to the native module",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds PrivacyInfo.xcprivacy, which declares no tracking or collected data, file-timestamp access (reasons C617.1 and 3B52.1) and disk-space access (reason E174.1). CMake now passes it to add_bare_module with INSTALL PRIVACY_MANIFEST, and the cmake-bare dev dependency goes up to ^1.15.0.",
+    "why": "The commit doesn't say. The manifest declares the file-timestamp and disk-space APIs this module uses, which Apple requires for App Store submissions.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "iOS and macOS apps that bundle bare-sqlite now get the module's privacy manifest, so you don't need to declare these API reasons yourself. No code changes are needed."
+  }
+}

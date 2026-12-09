@@ -1,0 +1,23 @@
+{
+  "repo": "librlimit",
+  "sha": "e3e08966659e3fad6d289c463cec8f56b7835869",
+  "date": "2026-11-13T15:34:37+01:00",
+  "subject": "Test on FreeRTOS",
+  "pr": null,
+  "url": "https://github.com/holepunchto/librlimit/commit/e3e08966659e3fad6d289c463cec8f56b7835869",
+  "release": null,
+  "files": 4,
+  "additions": 85,
+  "deletions": 35,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add FreeRTOS support, where open-files is always reported as unlimited",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a `src/freertos.c` backend that is used when CMAKE_SYSTEM_NAME is FreeRTOS. `rlimit_get(rlimit_open_files)` returns `rlimit_no_limit`. `rlimit_set` succeeds only for `rlimit_no_limit` or `rlimit_infer` and returns -1 for anything else. CI now also runs on Android, iOS and FreeRTOS (riscv32 and armv8m under QEMU).",
+    "why": "A code comment says FreeRTOS has no processes, so it has no resource limits to read and nothing that could enforce one.",
+    "why_source": "code-comments",
+    "for_app_developers": "librlimit can now be built for FreeRTOS. On FreeRTOS, any attempt to set a specific open-files limit returns -1."
+  }
+}

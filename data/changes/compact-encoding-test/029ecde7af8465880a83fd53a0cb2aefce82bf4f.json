@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "029ecde7af8465880a83fd53a0cb2aefce82bf4f",
+  "date": "2026-11-18T20:45:12+05:30",
+  "subject": "Record the combinators finish test (#188)",
+  "pr": 188,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/188",
+  "release": "0.3.0",
+  "files": 3,
+  "additions": 43,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Record the combinators finish test and fix how handover text is escaped",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds the 2026-11-18 combinators finish-test record, new TODO entries, and a README note to escape handover text by UTF-16 code unit.",
+    "why": "To record the run, which got 23 of 23 answers right, and the handover escaping bug it uncovered.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

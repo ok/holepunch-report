@@ -1,0 +1,23 @@
+{
+  "repo": "bare-wdk-runtime",
+  "sha": "b67cd9f54bfbd1f00ed9344258bf2e537c22eab4",
+  "date": "2026-11-27T14:44:52+01:00",
+  "subject": "Update `bare-punycode`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-wdk-runtime/commit/b67cd9f54bfbd1f00ed9344258bf2e537c22eab4",
+  "release": "3.0.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Upgrade bare-punycode from ^0.1.0 to ^0.2.0",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The bare-punycode range moves from ^0.1.0 to ^0.2.0. Because the version is below 1.0, this minor bump is a semver-breaking range change.",
+    "why": "The commit message does not give a reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If your code calls punycode directly, check the bare-punycode 0.2.0 changes and re-test your domain encoding and decoding."
+  }
+}

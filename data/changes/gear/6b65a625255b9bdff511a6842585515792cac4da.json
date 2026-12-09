@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "6b65a625255b9bdff511a6842585515792cac4da",
+  "date": "2026-11-20T23:24:30+02:00",
+  "subject": "feat: repo hero, clone popover and segmented tabs (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/gear/pull/8",
+  "release": null,
+  "files": 1,
+  "additions": 167,
+  "deletions": 85,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Repo hero with Fork and Clone buttons, a clone popover and segmented tabs",
+    "category": "feature",
+    "impact": "low",
+    "what": "The repo header shows a larger name, an Owner chip, and block/peer/commit stats. The inline clone bar is replaced by a Clone button that opens a popover with a Copy action. Copy now puts `git clone <url>` on the clipboard instead of the bare URL. Tabs become a segmented control.",
+    "why": "Phase 3 of the redesign.",
+    "why_source": "commit-message",
+    "for_app_developers": "The clipboard now gets the full `git clone` command instead of only the git+pear URL. Fork keeps the same 'create a writable copy' form."
+  }
+}

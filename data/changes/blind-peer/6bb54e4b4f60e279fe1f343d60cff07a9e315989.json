@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer",
+  "sha": "6bb54e4b4f60e279fe1f343d60cff07a9e315989",
+  "date": "2026-11-12T22:11:43+01:00",
+  "subject": "default wakeupGcTickTime to undefined instead of null (#249)",
+  "pr": 249,
+  "url": "https://github.com/holepunchto/blind-peer/pull/249",
+  "release": "3.18.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "wakeupGcTickTime now defaults to undefined instead of null",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The default for the `wakeupGcTickTime` constructor option changed from `null` to `undefined`.",
+    "why": "The commit doesn't say why. Most likely `undefined` lets the downstream wakeup component use its own default tick time, which a `null` would override.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you don't set `wakeupGcTickTime`, the wakeup GC tick may now follow the underlying library's default. Set it explicitly if you rely on a specific value."
+  }
+}

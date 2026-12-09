@@ -1,0 +1,23 @@
+{
+  "repo": "bare-daemon",
+  "sha": "ea8213f77ecff3311d43d87087010782b16523ce",
+  "date": "2026-11-23T14:31:39+01:00",
+  "subject": "Avoid truncating long paths (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/bare-daemon/pull/4",
+  "release": "1.2.6",
+  "files": 4,
+  "additions": 71,
+  "deletions": 11,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "spawn() no longer truncates long file and cwd paths",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The native binding used to copy `file` and `cwd` into fixed 4097-byte buffers. It now uses a 256-byte stack buffer and allocates heap memory for anything longer, so strings of any length are passed through whole. A test spawns with very long padded paths.",
+    "why": "The title says the fixed buffers truncated long paths.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can pass `file` and `cwd` paths longer than 4096 bytes to spawn() and they now arrive at the daemon intact. You don't need to change any code."
+  }
+}

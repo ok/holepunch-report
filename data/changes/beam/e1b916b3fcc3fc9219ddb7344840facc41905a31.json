@@ -1,0 +1,23 @@
+{
+  "repo": "beam",
+  "sha": "e1b916b3fcc3fc9219ddb7344840facc41905a31",
+  "date": "2026-12-04T09:36:25+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/beam/commit/e1b916b3fcc3fc9219ddb7344840facc41905a31",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README describing beam",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README naming the project and describing it as a 1-1 end-to-end P2P encrypted pipe on Pear.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do yet. The commit contains no code."
+  }
+}

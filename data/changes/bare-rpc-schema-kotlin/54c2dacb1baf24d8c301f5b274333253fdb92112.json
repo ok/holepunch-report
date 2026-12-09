@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-kotlin",
+  "sha": "54c2dacb1baf24d8c301f5b274333253fdb92112",
+  "date": "2026-12-07T10:49:39+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-kotlin/commit/54c2dacb1baf24d8c301f5b274333253fdb92112",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README describing the Kotlin code generator",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README naming the project as a Kotlin code generator for bare-rpc-schema.",
+    "why": "Starts the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do yet. The repository contains no code."
+  }
+}

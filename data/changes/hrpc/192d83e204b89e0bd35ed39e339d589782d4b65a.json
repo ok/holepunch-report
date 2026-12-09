@@ -1,0 +1,23 @@
+{
+  "repo": "hrpc",
+  "sha": "192d83e204b89e0bd35ed39e339d589782d4b65a",
+  "date": "2026-11-13T17:06:05-06:00",
+  "subject": "dispatch by the declared command id, not the handler position (#21)",
+  "pr": 21,
+  "url": "https://github.com/holepunchto/hrpc/pull/21",
+  "release": "4.3.2",
+  "files": 2,
+  "additions": 125,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Generated code sends and dispatches commands by declared id, not registration position",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The generated methods map now pairs each command name with the handler's id instead of its position in the handler list. When a route's id differs from its position (because of explicit ids, gaps or an offset), the command number sent on the wire changes and incoming frames go to the handler declared with that id.",
+    "why": "Before this fix, the wire used the handler's position, so the declared ids were ignored. Out-of-order or gapped ids sent and dispatched the wrong command numbers.",
+    "why_source": "commit-message",
+    "for_app_developers": "Regenerate your HRPC code and deploy it to both peers together. If any route's id differs from its position, peers still running older generated code will use different command numbers and won't interoperate."
+  }
+}

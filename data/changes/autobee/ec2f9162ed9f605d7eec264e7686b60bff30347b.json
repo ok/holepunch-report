@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "ec2f9162ed9f605d7eec264e7686b60bff30347b",
+  "date": "2026-12-01T18:16:06+01:00",
+  "subject": "Apply a round in one go: what is still to come is sorted into an undo… (#401)",
+  "pr": 401,
+  "url": "https://github.com/holepunchto/autobee/pull/401",
+  "release": "2.16.0",
+  "files": 8,
+  "additions": 301,
+  "deletions": 33,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Apply each round in one pass with a single tip undo; fix legacy pending-writer replay deadlock",
+    "category": "fix",
+    "impact": "medium",
+    "what": "A round of batches that sorts below the local tip now undoes the tip once and merges the rest into it, instead of undoing once per batch. The merge's weight guess never goes to the network: a claim it cannot check locally is ignored. A legacy (v2 or older) node from a pending writer can now apply when an already-added writer links it. Links from unadded writers admit nobody. The `appendLength` getter is restored on the local writer.",
+    "why": "Undoing per batch was wasteful. From-genesis replays of legacy history deadlocked because legacy nodes have no optimistic flag. The first fix let untrusted links admit writers, so admission is now limited to links from added writers.",
+    "why_source": "commit-message",
+    "for_app_developers": "Catch-up after receiving many concurrent batches should do fewer undos, which shows as lower `stats.undos`. Rooms with legacy oplog history can now replay from genesis without hanging."
+  }
+}

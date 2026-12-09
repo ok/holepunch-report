@@ -1,0 +1,23 @@
+{
+  "repo": "bare-win-ui",
+  "sha": "37b8d16004419a684ca6561a4fac7f6957ae40ec",
+  "date": "2026-12-03T15:45:35+01:00",
+  "subject": "Update `bare-build`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-win-ui/commit/37b8d16004419a684ca6561a4fac7f6957ae40ec",
+  "release": "0.4.0",
+  "files": 2,
+  "additions": 8,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Require `bare-build` 2.x as an optional peer dependency",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The `bare-build` peer dependency changes from ^1.0.0 to ^2.0.0 and is now marked optional. `runtime.js` no longer imports `bare-build/constants` and sets the prebuild type to the string `'executable'`.",
+    "why": "The commit message gives only the title. This is an update for `bare-build` 2, and since `runtime.js` no longer loads `bare-build`, the module works without it installed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Projects that package with `bare-build` 1.x will hit a peer dependency conflict and should upgrade to `bare-build` 2. Projects that don't use `bare-build` no longer need to install it."
+  }
+}

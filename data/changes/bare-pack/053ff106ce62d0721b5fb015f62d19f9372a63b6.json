@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pack",
+  "sha": "053ff106ce62d0721b5fb015f62d19f9372a63b6",
+  "date": "2026-11-26T12:56:11+01:00",
+  "subject": "Update `bare-module-traverse`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-pack/commit/053ff106ce62d0721b5fb015f62d19f9372a63b6",
+  "release": "3.2.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Widen the bare-module-traverse dependency to ^2.8.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "Changes the `bare-module-traverse` range from ~2.7.0 to ^2.8.0.",
+    "why": "Not stated. Presumably to pick up the 2.8 release and later minor versions.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Installs now pull in bare-module-traverse 2.8 or a later 2.x release."
+  }
+}

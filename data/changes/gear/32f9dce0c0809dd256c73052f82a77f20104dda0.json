@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "32f9dce0c0809dd256c73052f82a77f20104dda0",
+  "date": "2026-11-20T23:24:39+02:00",
+  "subject": "feat: releases in the top nav (#36)",
+  "pr": 36,
+  "url": "https://github.com/holepunchto/gear/pull/36",
+  "release": null,
+  "files": 1,
+  "additions": 25,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Releases tab added to the desktop top nav and the phone bottom bar",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a Releases link to the header nav and to the phone bottom bar, which goes from 4 to 5 columns, with a new shield icon. Library is no longer highlighted on /releases pages.",
+    "why": "Not stated. It makes the release pages reachable from the main navigation.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Release key pages are now one click away at /releases. Nothing to change on your side."
+  }
+}

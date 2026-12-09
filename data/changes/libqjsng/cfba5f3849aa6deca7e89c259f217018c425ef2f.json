@@ -1,0 +1,23 @@
+{
+  "repo": "libqjsng",
+  "sha": "cfba5f3849aa6deca7e89c259f217018c425ef2f",
+  "date": "2026-11-13T08:03:38+01:00",
+  "subject": "Only build shared library when supported",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjsng/commit/cfba5f3849aa6deca7e89c259f217018c425ef2f",
+  "release": null,
+  "files": 1,
+  "additions": 35,
+  "deletions": 27,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build and install the shared library only where the platform supports it",
+    "category": "fix",
+    "impact": "low",
+    "what": "The js_shared target and position-independent code are now enabled only when CMake reports shared library support.",
+    "why": "Makes builds work on targets that can't produce shared libraries.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "On platforms without shared library support, only the static library is built."
+  }
+}

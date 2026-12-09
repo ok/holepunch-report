@@ -1,0 +1,23 @@
+{
+  "repo": "libnormalize",
+  "sha": "bf5337f52b220411218d8828a8899ac219923c38",
+  "date": "2026-11-13T08:04:56+01:00",
+  "subject": "Only build shared library when supported",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libnormalize/commit/bf5337f52b220411218d8828a8899ac219923c38",
+  "release": null,
+  "files": 1,
+  "additions": 25,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build and install the shared library only on platforms that support shared libraries",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "CMake now reads the TARGET_SUPPORTS_SHARED_LIBS global property. The `normalize_shared` target and its install rule are only created when that property is true. Position-independent code is now enabled only in that case too. The static library is still always built and installed.",
+    "why": "Not stated. The diff suggests it lets the library build on targets without shared library support. The next commit adds FreeRTOS CI, which fits this reading.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "On platforms without shared library support, `normalize_shared` no longer exists, so link against the static library there. Other platforms are unaffected."
+  }
+}

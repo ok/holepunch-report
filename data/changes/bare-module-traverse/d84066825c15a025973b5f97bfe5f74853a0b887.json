@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module-traverse",
+  "sha": "d84066825c15a025973b5f97bfe5f74853a0b887",
+  "date": "2026-11-12T11:30:42+01:00",
+  "subject": "Skip default WASM fallback for FreeRTOS (#78)",
+  "pr": 78,
+  "url": "https://github.com/holepunchto/bare-module-traverse/pull/78",
+  "release": "2.7.6",
+  "files": 2,
+  "additions": 37,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "FreeRTOS hosts no longer fall back to WebAssembly addons by default",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The bare resolver's default `hosts` is now just `[host]` when `host` starts with `freertos-`. Before, it was `[host, 'wasi-wasm32']`. Other hosts keep the WASM fallback.",
+    "why": "Not stated. From the test, FreeRTOS targets should not resolve to `wasi-wasm32` prebuilds.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "On `freertos-*` hosts, an addon that only has a `wasi-wasm32` prebuild now throws `ADDON_NOT_FOUND`. To keep the fallback, pass `hosts` explicitly."
+  }
+}

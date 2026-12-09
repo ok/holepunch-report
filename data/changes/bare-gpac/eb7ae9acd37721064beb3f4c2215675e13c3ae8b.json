@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gpac",
+  "sha": "eb7ae9acd37721064beb3f4c2215675e13c3ae8b",
+  "date": "2026-11-19T17:38:18+01:00",
+  "subject": "ci: bump macOS runner to 15 (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/bare-gpac/pull/9",
+  "release": "0.1.1",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: move macOS and iOS prebuild/publish jobs to macos-15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now use macos-15 runners instead of macos-14 for the darwin and iOS targets.",
+    "why": "The commit message doesn't say why; it looks like a routine CI runner update.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. This is a CI-only change."
+  }
+}

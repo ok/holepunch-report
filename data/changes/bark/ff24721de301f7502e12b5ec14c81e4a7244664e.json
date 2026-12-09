@@ -1,0 +1,23 @@
+{
+  "repo": "bark",
+  "sha": "ff24721de301f7502e12b5ec14c81e4a7244664e",
+  "date": "2026-12-03T20:41:32+01:00",
+  "subject": "Add workflows",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bark/commit/ff24721de301f7502e12b5ec14c81e4a7244664e",
+  "release": "0.2.0",
+  "files": 2,
+  "additions": 59,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add CI and publish workflows",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds GitHub Actions workflows for lint and tests on Linux, macOS and Windows, and for publishing.",
+    "why": "Repository automation.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

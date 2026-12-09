@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "2bdbc6202d8a28696ed690cbbd745a96bd8064be",
+  "date": "2026-11-26T00:50:50+01:00",
+  "subject": "Addressed dialer skip described in #120 (#121)",
+  "pr": 121,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/121",
+  "release": "1.5.0",
+  "files": 2,
+  "additions": 13,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix dialer skipping a peer that came due during refresh",
+    "category": "fix",
+    "impact": "low",
+    "what": "`refresh()` now passes its own `now` to the next-wake scheduler, so a peer that becomes due while refresh is running is still scheduled.",
+    "why": "Fixes the dialer skip reported in issue #120.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed. Dials are no longer missed due to timing."
+  }
+}

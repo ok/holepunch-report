@@ -1,0 +1,23 @@
+{
+  "repo": "sodium-native",
+  "sha": "5fc667897d45fb634ac54a03347a2b2c8c45e00a",
+  "date": "2026-11-09T21:36:12+01:00",
+  "subject": "Use macOS 15 for builds",
+  "pr": null,
+  "url": "https://github.com/holepunchto/sodium-native/commit/5fc667897d45fb634ac54a03347a2b2c8c45e00a",
+  "release": "5.2.1",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build macOS and iOS prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now use macos-15 runners instead of macos-14 for darwin and iOS builds.",
+    "why": "Probably to move CI onto a newer runner image.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

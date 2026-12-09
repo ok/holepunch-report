@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sandbox",
+  "sha": "66855930ffa6eea395c45bee35d1546f21f20367",
+  "date": "2026-11-23T11:17:28+01:00",
+  "subject": "Skip Windows",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sandbox/commit/66855930ffa6eea395c45bee35d1546f21f20367",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 0,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove Windows from the CI test matrix",
+    "category": "internal",
+    "impact": "none",
+    "what": "Removes the windows-latest job from the integrate workflow's test matrix.",
+    "why": "Not stated in the commit.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do, but Windows is no longer tested in CI."
+  }
+}

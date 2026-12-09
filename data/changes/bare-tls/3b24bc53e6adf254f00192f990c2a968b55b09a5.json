@@ -1,0 +1,23 @@
+{
+  "repo": "bare-tls",
+  "sha": "3b24bc53e6adf254f00192f990c2a968b55b09a5",
+  "date": "2026-11-18T15:50:22+01:00",
+  "subject": "Publish privacy manifest",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-tls/commit/3b24bc53e6adf254f00192f990c2a968b55b09a5",
+  "release": "4.1.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Include the privacy manifest in the published npm package",
+    "category": "fix",
+    "impact": "low",
+    "what": "Adds PrivacyInfo.xcprivacy to the package.json files list.",
+    "why": "The manifest added in the previous commit was missing from the published package.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The privacy manifest is now available when you install from npm."
+  }
+}

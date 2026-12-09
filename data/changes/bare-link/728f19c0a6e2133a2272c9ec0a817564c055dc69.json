@@ -1,0 +1,23 @@
+{
+  "repo": "bare-link",
+  "sha": "728f19c0a6e2133a2272c9ec0a817564c055dc69",
+  "date": "2026-11-17T15:33:19+01:00",
+  "subject": "Support privacy manifests for Apple prebuilds (#36)",
+  "pr": 36,
+  "url": "https://github.com/holepunchto/bare-link/pull/36",
+  "release": "4.4.0",
+  "files": 19,
+  "additions": 260,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Copy each addon's privacy manifest into its Apple framework",
+    "category": "feature",
+    "impact": "medium",
+    "what": "If a prebuild has `<name>/PrivacyInfo.xcprivacy` next to it, the file is copied into the framework's resources and yielded. Linking now throws 'different privacy manifests' if the hosts in one framework have different manifests, or if only some of them have one.",
+    "why": "Apple bundles can declare their privacy behaviour in a privacy manifest, and all slices of a framework share one manifest, so every host must ship the same file.",
+    "why_source": "code-comments",
+    "for_app_developers": "Apple frameworks now include the privacy manifests that your addons ship. Make sure every host's prebuild ships the same manifest, or none at all, because otherwise linking fails."
+  }
+}

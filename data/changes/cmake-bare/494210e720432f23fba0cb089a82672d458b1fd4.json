@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-bare",
+  "sha": "494210e720432f23fba0cb089a82672d458b1fd4",
+  "date": "2026-11-17T17:11:16+01:00",
+  "subject": "Add `EXPORTS <symbols...>` and `EXPORTS_FROM <path>` (#47)",
+  "pr": 47,
+  "url": "https://github.com/holepunchto/cmake-bare/pull/47",
+  "release": "1.16.0",
+  "files": 4,
+  "additions": 157,
+  "deletions": 42,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add EXPORTS <symbols> and EXPORTS_FROM; restrict addon exports on all platforms",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "`EXPORTS` now takes an optional list of symbols, and `EXPORTS_FROM` reads symbols from a JSON array or a file with one symbol per line. A lone `EXPORTS` still exports everything. Without it, addons now export only the given symbols plus Bare's loader entry points on every platform: an exported symbols list on Apple, a version script on ELF, and a `.def` file on Windows with `WINDOWS_EXPORT_ALL_SYMBOLS` off. Before, only non-Apple ELF builds were restricted.",
+    "why": "Hiding symbols keeps addons self-contained. On ELF it also stops Bare's global symbols from replacing copies an addon vendors.",
+    "why_source": "code-comments",
+    "for_app_developers": "On macOS, iOS and Windows, addons built without `EXPORTS` no longer export their other symbols. If other code links against such an addon, list the symbols it needs with `EXPORTS` or `EXPORTS_FROM`."
+  }
+}

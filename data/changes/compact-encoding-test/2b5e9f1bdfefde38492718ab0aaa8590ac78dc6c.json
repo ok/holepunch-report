@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "2b5e9f1bdfefde38492718ab0aaa8590ac78dc6c",
+  "date": "2026-11-19T18:29:40+05:30",
+  "subject": "Make two mutants wrong (#201)",
+  "pr": 201,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/201",
+  "release": "0.3.0",
+  "files": 1,
+  "additions": 4,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Replace two mutants that were conformant answers",
+    "category": "internal",
+    "impact": "none",
+    "what": "Two entries in mutants.json, for `utf8-replaces-unpaired-surrogate` and `float-nan-quiet-bit`, now hold genuinely wrong readings instead of allowed alternatives.",
+    "why": "A mutant has to be a wrong reading, and these two matched answers the spec allows.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

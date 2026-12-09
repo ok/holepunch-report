@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "016fa353adebbab1c143018bb189d8f742a149e3",
+  "date": "2026-11-20T18:45:20+05:30",
+  "subject": "One word for one claim (#218)",
+  "pr": 218,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/218",
+  "release": null,
+  "files": 2,
+  "additions": 2,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`run()` entries use `uncovered` instead of `unsupported` for codecs with no cases",
+    "category": "breaking",
+    "impact": "low",
+    "what": "The per-codec key in `run()` results that holds the reason the corpus has no cases is renamed from `unsupported` to `uncovered`.",
+    "why": "`unsupported` was used for two different claims one call apart.",
+    "why_source": "commit-message",
+    "for_app_developers": "Code reading `run()` results should read `uncovered` instead of `unsupported`."
+  }
+}

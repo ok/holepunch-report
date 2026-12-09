@@ -1,0 +1,23 @@
+{
+  "repo": "bare-refresh-loop",
+  "sha": "d1418e633075287969a48c550b1b64e596dd7d71",
+  "date": "2026-12-07T14:41:03+01:00",
+  "subject": "Forward `args` (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/bare-refresh-loop/pull/14",
+  "release": "0.1.6",
+  "files": 5,
+  "additions": 28,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add an `args` option for launch arguments",
+    "category": "feature",
+    "impact": "low",
+    "what": "A new `args` option (default `[]`) is passed to `launch`. The default `launch` passes it on to `device.launch` along with `activate: true`. A test covers this.",
+    "why": "So apps can be started with command-line arguments during the refresh loop.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Pass `args` to launch the app with arguments. Custom `launch` functions get them as `opts.args`."
+  }
+}

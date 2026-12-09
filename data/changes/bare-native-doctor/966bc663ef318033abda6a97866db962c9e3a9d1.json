@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "966bc663ef318033abda6a97866db962c9e3a9d1",
+  "date": "2026-11-26T12:09:49+01:00",
+  "subject": "ci(ios): archive with the shared action (#95)",
+  "pr": 95,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/95",
+  "release": null,
+  "files": 1,
+  "additions": 5,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Package the iOS CI build with the shared archive action",
+    "category": "internal",
+    "impact": "none",
+    "what": "Replaces manual IPA zipping with holepunchto/actions/create-ios-package-archive.",
+    "why": "To reuse the shared CI action.",
+    "why_source": "commit-message",
+    "for_app_developers": "No impact."
+  }
+}

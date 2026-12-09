@@ -1,0 +1,23 @@
+{
+  "repo": "hello-pear-react-native",
+  "sha": "133069a53527e7b6fa6721f1bb6ed1d4eeb0b168",
+  "date": "2026-11-12T01:21:42+01:00",
+  "subject": "inline worker & bump bare-thread (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/hello-pear-react-native/pull/15",
+  "release": null,
+  "files": 8,
+  "additions": 1057,
+  "deletions": 1179,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Worker code inlined; BareKit 0.16 now needs a manual `npm run link` step for native addons",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The hello-pear-worker code is now copied into workers/main.js and its dependencies (corestore, hyperswarm, pear-runtime, and others) are added directly to the app. A new `inline-worker` script regenerates the copy. The template now uses react-native-bare-kit ^0.16.0, which does not link native addons automatically, so new `link`, `link:ios` and `link:android` scripts use bare-link to write addons into BareKit's directories under node_modules. The package version and pear.json `minver` were also reset from 1.0.0 to 0.0.0-rc.0.",
+    "why": "The commit title gives the goal as inlining the worker and bumping bare-thread. The docs say BareKit 0.16 includes the native runtime but needs explicit addon linking.",
+    "why_source": "commit-message",
+    "for_app_developers": "Run `npm run link` after every install or reinstall and after changing native worker dependencies, then rebuild the native app; if an addon is missing, the bundle still builds but the worklet fails when it starts. Edit workers/main.js directly instead of depending on hello-pear-worker, and check your version and `minver` values, since 0.0.0-rc.0 is lower than the previous 1.0.0."
+  }
+}

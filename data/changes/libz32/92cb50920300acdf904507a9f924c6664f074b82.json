@@ -1,0 +1,23 @@
+{
+  "repo": "libz32",
+  "sha": "92cb50920300acdf904507a9f924c6664f074b82",
+  "date": "2026-11-16T19:54:30+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libz32/commit/92cb50920300acdf904507a9f924c6664f074b82",
+  "release": null,
+  "files": 14,
+  "additions": 65,
+  "deletions": 136,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move the build to cmake-prelude library targets and add a Z32_EXPORT visibility macro",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The handwritten object, shared and static targets are replaced by `add_library_targets` from cmake-prelude, and tests and fuzzers now link `z32::static` or `z32::shared`. The `m` link dependency moves to a `z32_headers` interface target. The public `z32_*` functions in `z32.h` are now marked with a new `Z32_EXPORT` macro: dllexport/dllimport on Windows, depending on `Z32_BUILDING` or `Z32_SHARED`, and default visibility on GCC/Clang.",
+    "why": "This standardises the build and tests on Holepunch's shared CMake helpers (cmake-prelude and cmake-test).",
+    "why_source": "commit-message",
+    "for_app_developers": "If you consume libz32 through CMake, check the target names you link against. Tests now link the namespaced `z32::static` and `z32::shared` targets, and the old plain object target `z32` is no longer defined by hand. On Windows, define `Z32_SHARED` when you link the DLL."
+  }
+}

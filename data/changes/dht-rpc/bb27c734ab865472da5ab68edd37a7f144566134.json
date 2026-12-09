@@ -1,0 +1,23 @@
+{
+  "repo": "dht-rpc",
+  "sha": "bb27c734ab865472da5ab68edd37a7f144566134",
+  "date": "2026-11-20T16:51:21+01:00",
+  "subject": "Only accept a response from the node the request was sent to (#139)",
+  "pr": 139,
+  "url": "https://github.com/holepunchto/dht-rpc/pull/139",
+  "release": "6.30.0",
+  "files": 2,
+  "additions": 80,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Responses are only accepted from the host and port the request was sent to",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Incoming responses are now matched by tid and also by the sender's host and port. A reply from any other address is ignored. This includes the old relay pattern, where the relay target replied straight to the original requester. Those requests now time out.",
+    "why": "So another node cannot resolve an in-flight request by sending a reply with a matching tid. The tests show a third node trying exactly this.",
+    "why_source": "tests",
+    "for_app_developers": "If you use req.relay(), the reply must now come back through the node the request was sent to, for example by relaying back and having that node reply. A direct reply from the relay target now ends in REQUEST_TIMEOUT. res.from is now always the node you sent the request to."
+  }
+}

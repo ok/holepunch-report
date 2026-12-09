@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-27",
+  "headline": "hyperbeam v4 now requires a HyperDHT instance and uses z32 keys, bare-punycode 0.2 moves to a native addon, and bare-kit-rust 0.1.0 changes Linux and Android linking",
+  "overview": "The Bare Kit family moved to Bare Kit 3.4.0 (Bare 1.39.0) across Kotlin, Swift and Rust. bare-kit-rust 0.1.0 also changed how prebuilds link on Linux and Android. Two releases break existing code: hyperbeam 4 changes its constructor and key format and moves to the Apache-2.0 license, and bare-punycode 0.2 drops the npm punycode re-export. The bundling tools also changed: bare-stow adds transforms, bare-link adds link.packages(), and bare-bundle-lower is stricter. Other changes include pinned-version installs in pear-install, a --expose-gc flag in brittle, and a shared block cache option in librocksdb.",
+  "highlights": [
+    {
+      "repo": "hyperbeam",
+      "sha": "1b466d6c3839a426b415e4e47019f912fe3c39e2",
+      "reason": "Breaking: you must now pass in a HyperDHT instance and destroy it yourself, and v4 z32 keys do not work with v3 peers, so both sides must upgrade together."
+    },
+    {
+      "repo": "bare-punycode",
+      "sha": "7b33208b5dc12c297c4aee6e4ad903d434f98391",
+      "reason": "Breaking: the npm punycode re-export is replaced by a native addon, so extras like ucs2 and version are gone, a prebuild is needed for your platform, and invalid input now throws TypeError or RangeError. bare-node-runtime and bare-wdk-runtime pick this up."
+    },
+    {
+      "repo": "bare-kit-rust",
+      "sha": "bb1de157f6d872d402b90f380cfc1cd9955d228f",
+      "reason": "Linux apps that load native addons must now pass -Wl,--dynamic-list=$DEP_BARE_KIT_DYNAMIC_LIST from their build.rs, and custom prebuilds must include bare_kit.dynamic."
+    },
+    {
+      "repo": "bare-kit-rust",
+      "sha": "73825cdce9425138f390b1c5dd795341b11aa68b",
+      "reason": "Fixes Linux linking. Custom prebuilds passed via BARE_KIT_DIR must now include bare_kit.libs on Linux and Android, or the build script panics."
+    },
+    {
+      "repo": "pear-install",
+      "sha": "ea5d5f14bfddeb14f252a5ef0d4364798d12362c",
+      "reason": "Links that include a length now install that exact pinned version instead of the latest one."
+    },
+    {
+      "repo": "bare-bundle-lower",
+      "sha": "b4e836c4c83ac58d73f7edfdace593ad4b68dbe8",
+      "reason": "Bundles that converted silently before can now throw when a converted import() would resolve to a different module than require()."
+    },
+    {
+      "repo": "bare-stow",
+      "sha": "1b72a1babfc8065007febf585b5d8c9af60fe415",
+      "reason": "Adds bundle transforms and links only the addons the final bundle loads. Pass the same transforms to link(), because unused or unknown transform options now throw."
+    },
+    {
+      "repo": "hyperbeam",
+      "sha": "ab6e23d0596f7c792bf9d4bc8574e5242cb96f8d",
+      "reason": "Starting with v4, hyperbeam's license changes from MIT to Apache-2.0, so check it against your project's license policy."
+    }
+  ],
+  "stats": {
+    "changes": 32,
+    "repos": 24,
+    "by_impact": {
+      "low": 11,
+      "none": 7,
+      "medium": 11,
+      "high": 3
+    },
+    "by_category": {
+      "docs": 3,
+      "internal": 7,
+      "behaviour-change": 5,
+      "feature": 12,
+      "fix": 3,
+      "breaking": 2
+    }
+  },
+  "model": "opus"
+}

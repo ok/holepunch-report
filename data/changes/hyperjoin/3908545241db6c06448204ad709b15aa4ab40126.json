@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "3908545241db6c06448204ad709b15aa4ab40126",
+  "date": "2026-11-20T16:02:17+01:00",
+  "subject": "Rewrite ban detection (#111)",
+  "pr": 111,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/111",
+  "release": "1.4.0",
+  "files": 4,
+  "additions": 21,
+  "deletions": 30,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Ban events fire when the ban happens instead of on the next refresh",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Ban detection no longer polls `dialer.checkBans()`, which was removed. The dialer reports each newly banned peer once, through an `onban` hook, when the peer is rescheduled, and the replicator then emits 'ban' and increments `stats.bannedPeers`.",
+    "why": "Replaces polling with detection at the moment of the ban, per the TODO 'redesign w/o polling'.",
+    "why_source": "code-comments",
+    "for_app_developers": "Listen to the 'ban' event, which now fires sooner. Any code calling `dialer.checkBans()` will break."
+  }
+}

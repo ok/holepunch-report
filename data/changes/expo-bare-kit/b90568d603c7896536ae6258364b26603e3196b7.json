@@ -1,0 +1,23 @@
+{
+  "repo": "expo-bare-kit",
+  "sha": "b90568d603c7896536ae6258364b26603e3196b7",
+  "date": "2026-11-24T14:07:32+01:00",
+  "subject": "Add `engine` options and merge configuration runs (#10)",
+  "pr": 10,
+  "url": "https://github.com/holepunchto/expo-bare-kit/pull/10",
+  "release": "0.3.1",
+  "files": 14,
+  "additions": 380,
+  "deletions": 108,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add per-platform `engine` option, merge options from multiple plugin applications, allow package workers",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "Adds `ios.engine` (`v8` or `javascriptcore`) and `android.engine` (`v8` or `quickjs`). It also merges the options from every place the plugin is applied, so other config plugins can add their own workers. Worker entries can now be module specifiers such as `my-lib/worker.js`, and `workers` is optional. With V8 on iOS, the app and the notification extension now get the `com.apple.developer.kernel.extended-virtual-addressing` entitlement.",
+    "why": "Choosing JavaScriptCore or QuickJS leaves V8 out and makes the app much smaller. Merging lets libraries ship workers. V8 on iOS reserves more virtual memory at startup than an app may use by default.",
+    "why_source": "commit-message",
+    "for_app_developers": "If you sign iOS apps yourself and keep V8, enable Extended Virtual Addressing for your App IDs. EAS Build does this for you. Prebuild now fails if two workers share an import name, if a worker is listed twice with different options, or if engines or notification settings conflict between plugin applications."
+  }
+}

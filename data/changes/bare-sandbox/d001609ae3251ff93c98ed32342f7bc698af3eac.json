@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sandbox",
+  "sha": "d001609ae3251ff93c98ed32342f7bc698af3eac",
+  "date": "2026-11-23T14:44:11+01:00",
+  "subject": "Move validation and reject embedded `NULL` characters",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sandbox/commit/d001609ae3251ff93c98ed32342f7bc698af3eac",
+  "release": "0.1.1",
+  "files": 3,
+  "additions": 16,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Validate options in the Sandbox constructor and reject null characters in native code",
+    "category": "fix",
+    "impact": "low",
+    "what": "Input validation now runs in the `Sandbox` constructor instead of only in `spawn()`. The native binding also throws a TypeError for any string that contains a null character.",
+    "why": "Calling `new Sandbox(...)` directly used to skip validation, so a string with a null character could be cut short in native code and mean something different.",
+    "why_source": "tests",
+    "for_app_developers": "If you call `new Sandbox()` directly, it now throws a TypeError for invalid arguments or strings containing `\\0`, the same as `spawn()` does."
+  }
+}

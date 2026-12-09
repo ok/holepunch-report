@@ -1,0 +1,23 @@
+{
+  "repo": "gip-remote",
+  "sha": "e931da3ba49fb17e7229eb5f3d35f6fe49c8791d",
+  "date": "2026-11-24T22:30:33+01:00",
+  "subject": "versioned links (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/gip-remote/pull/9",
+  "release": "2.4.0",
+  "files": 10,
+  "additions": 340,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Versioned git+pear:// links now open read-only remotes pinned to that version; remote.url is unversioned",
+    "category": "breaking",
+    "impact": "high",
+    "what": "A link that carries `<fork>.<length>`, or an object link with `fork`/`length`, now opens a pinned remote fixed at that log length. Pinned remotes reject `push`, `pushRef`, `setHead`, `deleteBranch` and `deleteTag`, and `update()` does nothing. `ready()` throws if the fork doesn't match or the log is too short. New `remote.version` and `remote.pinned` getters are added. `remote.url` now returns the link the remote was opened with, so it is unversioned unless the remote is pinned. Before, it always returned `0.<current length>.<key>`.",
+    "why": "A position in a signed log always resolves to the same bytes, from any peer. Branches can be force-pushed and tags moved, so a link needs a version to point at fixed content.",
+    "why_source": "commit-message",
+    "for_app_developers": "Don't pass `remote.url` from an old version, or any versioned link, to a reader or writer that should follow latest. It now pins the remote and makes it read-only. Use an unversioned link instead. Before opening a pinned remote, replicate the log far enough (for example with `core.update({ wait: true })`), or `ready()` will reject."
+  }
+}

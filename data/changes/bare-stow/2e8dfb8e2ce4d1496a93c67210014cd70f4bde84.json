@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "2e8dfb8e2ce4d1496a93c67210014cd70f4bde84",
+  "date": "2026-11-13T07:47:03+01:00",
+  "subject": "Split out into subsections",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow/commit/2e8dfb8e2ce4d1496a93c67210014cd70f4bde84",
+  "release": "0.3.8",
+  "files": 1,
+  "additions": 36,
+  "deletions": 11,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Split README target and language docs into subsections",
+    "category": "docs",
+    "impact": "none",
+    "what": "Reorganised the README's Targets and Languages sections into one subsection each.",
+    "why": "Makes the docs easier to read.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

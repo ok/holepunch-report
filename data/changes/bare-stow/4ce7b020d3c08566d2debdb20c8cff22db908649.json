@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "4ce7b020d3c08566d2debdb20c8cff22db908649",
+  "date": "2026-12-04T15:32:51+01:00",
+  "subject": "Add `bundle()` and vendor stowed runtime dependencies (#72)",
+  "pr": 72,
+  "url": "https://github.com/holepunchto/bare-stow/pull/72",
+  "release": "0.4.2",
+  "files": 16,
+  "additions": 448,
+  "deletions": 134,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add stow.bundle(); bare-stow-runtime and bare-rpc now bundled from bare-stow under node_modules/.bare-stow",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "New `stow.bundle(entry, target, opts)` returns `{ bundle, base, files }`. The bundle is packed, transformed, lowered and compressed as for the target, but without the boot shim, and nothing is written to disk. bare-stow now ships its own copies of `bare-stow-runtime` and `bare-rpc`, now regular dependencies, and puts them in bundles under `node_modules/.bare-stow/` next to the entry. As a result the default `base` and the paths of offloaded files change. The RPC server context also receives a `url`.",
+    "why": "So entry packages don't need these dependencies and bundles don't contain paths from outside the app. `bundle()` serves hosts such as dev builds that run the bundle in place of a stowed one.",
+    "why_source": "commit-message",
+    "for_app_developers": "Entry packages no longer need `bare-stow-runtime` or `bare-rpc` as dependencies. Expect a different `base` and offloaded paths such as `index.bundle.d/node_modules/.bare-stow/...`. Use `stow.bundle()` for dev or hot-reload builds."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libhermes",
+  "sha": "8ce8f310f5f5260a673bb7a53a95971da62115c1",
+  "date": "2026-11-19T14:51:08+01:00",
+  "subject": "Align with `libjs` (#3)",
+  "pr": 3,
+  "url": "https://github.com/holepunchto/libhermes/pull/3",
+  "release": null,
+  "files": 2,
+  "additions": 294,
+  "deletions": 179,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rewrite thread-safe functions with queue limits, blocking calls and libjs error codes",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Thread-safe functions now enforce queue_limit. A blocking call waits for space, and a nonblocking call returns js_queue_full. Calls that used to return -1 now return js_closing or js_invalid_state, and the calling thread releases its hold when it gets js_closing. Destroying the env closes all thread-safe functions and passes any undelivered data to cb with env set to NULL. Creating a thread-safe function while the env is closing throws. Finalizers for external arraybuffers are now called with env set to NULL. New snapshot, external-reference, rebind, js_get_script_by_id and js_get_module_by_id functions are stubs that return unsupported.",
+    "why": "To match libjs thread-safe function semantics and API surface.",
+    "why_source": "commit-message",
+    "for_app_developers": "Handle js_queue_full, js_closing and js_invalid_state from thread-safe function calls instead of -1. Make sure your thread-safe function cb and external arraybuffer finalizers handle a NULL env."
+  }
+}

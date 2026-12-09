@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-rust",
+  "sha": "b00e72a3efaa0a379c11a3a40db8a6adc28d25cc",
+  "date": "2026-11-24T20:26:38+01:00",
+  "subject": "Use shared `upload-artifact`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-rust/commit/b00e72a3efaa0a379c11a3a40db8a6adc28d25cc",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use the shared upload-artifact action in the prebuild workflow",
+    "category": "internal",
+    "impact": "none",
+    "what": "Replaces the pinned `actions/upload-artifact` with `holepunchto/actions/upload-artifact@v1`.",
+    "why": "Not stated; switches to the shared Holepunch action.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

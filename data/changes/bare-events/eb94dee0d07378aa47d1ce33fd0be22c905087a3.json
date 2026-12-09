@@ -1,0 +1,23 @@
+{
+  "repo": "bare-events",
+  "sha": "eb94dee0d07378aa47d1ce33fd0be22c905087a3",
+  "date": "2026-11-30T08:08:44+01:00",
+  "subject": "Add `_newListener()` and `_removeListener()` hooks (#22)",
+  "pr": 22,
+  "url": "https://github.com/holepunchto/bare-events/pull/22",
+  "release": "2.10.0",
+  "files": 2,
+  "additions": 95,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add overridable `_newListener()` and `_removeListener()` hooks for subclasses",
+    "category": "feature",
+    "impact": "medium",
+    "what": "EventEmitter now has empty `_newListener(name, fn)` and `_removeListener(name, fn)` methods. They run just before the `newListener` and `removeListener` events, including when once-listeners fire and when `removeAllListeners()` runs. Internally, listener entries are now objects instead of arrays, and `_events` starts as `undefined` instead of an empty object.",
+    "why": "Subclasses can now react to listeners being added or removed without subscribing to the `newListener` or `removeListener` events. The tests check that each hook runs before its event and that `_removeListener` runs after the listener is already removed.",
+    "why_source": "tests",
+    "for_app_developers": "Override `_newListener` or `_removeListener` in a subclass to track listener changes. Code that read `emitter._events` directly will now find `undefined` on a fresh emitter and a different entry shape."
+  }
+}

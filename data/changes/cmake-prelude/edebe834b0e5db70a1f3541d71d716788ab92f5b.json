@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "edebe834b0e5db70a1f3541d71d716788ab92f5b",
+  "date": "2026-11-26T15:47:27+01:00",
+  "subject": "Add tests (#31)",
+  "pr": 31,
+  "url": "https://github.com/holepunchto/cmake-prelude/pull/31",
+  "release": "0.1.17",
+  "files": 22,
+  "additions": 487,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add tests and CI",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds fixture-based tests, lint and test scripts, and a multi-platform CI workflow.",
+    "why": "Covers exports and package install behaviour.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

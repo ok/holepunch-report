@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ui-kit",
+  "sha": "003fc12144c7a02bc5af85ffa79f8484bd7fd274",
+  "date": "2026-11-19T08:45:39+01:00",
+  "subject": "Update Bare and switch to `cmake-prelude`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-ui-kit/commit/003fc12144c7a02bc5af85ffa79f8484bd7fd274",
+  "release": "0.3.3",
+  "files": 2,
+  "additions": 26,
+  "deletions": 46,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundled runtime moves to Bare 1.38.0 and the build now uses cmake-prelude",
+    "category": "internal",
+    "impact": "low",
+    "what": "The bundled Bare goes from 1.35.1 to 1.38.0, and libpath is now pinned to commit a68d099. CMakeLists.txt now uses the cmake-prelude helpers `add_bare_module` and `add_executable_target`. The `bare_runtime` executable also links `bare::exports`. cmake-bare is now ^1.18.0, cmake-fetch ^1.5.5, and cmake-prelude ^0.1.11 is added.",
+    "why": "The commit message only says it updates Bare and switches the build to cmake-prelude.",
+    "why_source": "commit-message",
+    "for_app_developers": "The prebuilt `bare` iOS runtime now runs Bare 1.38.0. Nothing changes in the JavaScript API."
+  }
+}

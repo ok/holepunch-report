@@ -1,0 +1,23 @@
+{
+  "repo": "noise-handshake",
+  "sha": "ef56dad0c5be14ddee6aa610b7ecd525f9c2866e",
+  "date": "2026-11-09T15:57:29-06:00",
+  "subject": "Migrate to Prettier (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/noise-handshake/pull/17",
+  "release": null,
+  "files": 16,
+  "additions": 233,
+  "deletions": 183,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Switch from standard to Prettier and lunte, and run tests on Node and Bare",
+    "category": "internal",
+    "impact": "none",
+    "what": "Reformats the code with Prettier, replaces standard with Prettier plus lunte, and replaces the Node CI workflow with one that lints and runs tests on Node and Bare.",
+    "why": "To move the repo to Prettier-based formatting and linting.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do; the formatting changes don't affect behaviour."
+  }
+}

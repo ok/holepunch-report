@@ -1,0 +1,23 @@
+{
+  "repo": "libudx",
+  "sha": "e3845326b51fac4af9cac74ce7aaecec2f035a1c",
+  "date": "2026-11-18T09:36:15+01:00",
+  "subject": "fix: copy data packets queued on the send slow path (#341)",
+  "pr": 341,
+  "url": "https://github.com/holepunchto/libudx/pull/341",
+  "release": null,
+  "files": 3,
+  "additions": 117,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix: data packets queued on the send slow path now send a copy of the write buffers",
+    "category": "fix",
+    "impact": "medium",
+    "what": "When uv_udp_try_send returns EAGAIN, the data packet's buffers are now copied into one heap buffer before being queued with uv_udp_send. The copy is freed in on_stream_data_write.",
+    "why": "A write can be acked or cancelled before libuv actually sends the queued packet. At that point the application may reuse its buffer, and the wrong bytes would be sent. The ack, probe and relay slow paths already worked this way.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can safely reuse a write buffer once its ack callback fires, including when the write was cancelled. This costs an extra copy only when the socket's send buffer is full."
+  }
+}

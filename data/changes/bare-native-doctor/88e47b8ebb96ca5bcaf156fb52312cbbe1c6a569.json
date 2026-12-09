@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "88e47b8ebb96ca5bcaf156fb52312cbbe1c6a569",
+  "date": "2026-11-25T14:14:07+01:00",
+  "subject": "refactor(native/ui): split components (#92)",
+  "pr": 92,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/92",
+  "release": null,
+  "files": 17,
+  "additions": 569,
+  "deletions": 82,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Split the native UI into components and add an OS stats module",
+    "category": "internal",
+    "impact": "none",
+    "what": "Splits the native UI into a main view and picker, options, stats, logs, button and header components with a theme. Each test module exposes run(log, option), which can return a stop function. Adds an OS module for CPU and memory.",
+    "why": "To give the native app a reusable module and test layout.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No impact."
+  }
+}

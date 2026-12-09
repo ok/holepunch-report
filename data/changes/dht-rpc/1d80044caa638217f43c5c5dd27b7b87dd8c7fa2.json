@@ -1,0 +1,23 @@
+{
+  "repo": "dht-rpc",
+  "sha": "1d80044caa638217f43c5c5dd27b7b87dd8c7fa2",
+  "date": "2026-11-25T13:17:44+01:00",
+  "subject": "Use random tids (#140)",
+  "pr": 140,
+  "url": "https://github.com/holepunchto/dht-rpc/pull/140",
+  "release": "6.30.0",
+  "files": 2,
+  "additions": 45,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Request transaction ids are now random instead of sequential",
+    "category": "security",
+    "impact": "low",
+    "what": "Tids are now random 16-bit values taken from a 512-byte pool that is refilled with sodium randombytes. They no longer come from an incrementing counter. A tid can occasionally repeat among in-flight requests.",
+    "why": "So tids can't be predicted.",
+    "why_source": "code-comments",
+    "for_app_developers": "No API change. Don't rely on tids being sequential or unique."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "c2a9aedf429f077f81eb649cc4be9caf0649cce2",
+  "date": "2026-11-17T20:27:18+01:00",
+  "subject": "Drop `bare::import_library` (#285)",
+  "pr": 285,
+  "url": "https://github.com/holepunchto/bare/pull/285",
+  "release": "1.39.0",
+  "files": 1,
+  "additions": 0,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove the `bare::import_library` CMake target",
+    "category": "breaking",
+    "impact": "low",
+    "what": "The Windows-only `bare_import_library` / `bare::import_library` interface target is deleted.",
+    "why": "Not stated. It appears to be no longer needed after the move to `cmake-prelude` targets.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Windows CMake consumers that linked `bare::import_library` must link the shared library target directly."
+  }
+}

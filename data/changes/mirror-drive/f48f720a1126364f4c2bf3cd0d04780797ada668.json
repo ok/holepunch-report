@@ -1,0 +1,23 @@
+{
+  "repo": "mirror-drive",
+  "sha": "f48f720a1126364f4c2bf3cd0d04780797ada668",
+  "date": "2026-11-17T18:49:28+01:00",
+  "subject": "Add `publish.yml` workflow (#41)",
+  "pr": 41,
+  "url": "https://github.com/holepunchto/mirror-drive/pull/41",
+  "release": "1.14.3",
+  "files": 1,
+  "additions": 19,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add GitHub Actions workflow to publish to npm on version tags",
+    "category": "internal",
+    "impact": "none",
+    "what": "Added a publish workflow that runs when a `v*` tag is pushed.",
+    "why": "To automate npm releases.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

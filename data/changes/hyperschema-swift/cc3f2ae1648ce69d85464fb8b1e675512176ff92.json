@@ -1,0 +1,23 @@
+{
+  "repo": "hyperschema-swift",
+  "sha": "cc3f2ae1648ce69d85464fb8b1e675512176ff92",
+  "date": "2026-11-09T19:07:34+01:00",
+  "subject": "Clean intermediates after test runs",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hyperschema-swift/commit/cc3f2ae1648ce69d85464fb8b1e675512176ff92",
+  "release": "1.0.1",
+  "files": 2,
+  "additions": 21,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Tests force a Swift recompile on each run and check the number of output lines",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test helper deletes the Schema.build intermediates before each `swift run`. The cross-language test now also asserts that it gets one output line per case.",
+    "why": "SwiftPM's incremental build could miss a quick rewrite of main.swift and run an old binary.",
+    "why_source": "code-comments",
+    "for_app_developers": "Nothing to do. This only changes the test harness."
+  }
+}

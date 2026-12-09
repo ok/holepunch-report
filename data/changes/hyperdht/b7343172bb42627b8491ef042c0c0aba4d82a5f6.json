@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht",
+  "sha": "b7343172bb42627b8491ef042c0c0aba4d82a5f6",
+  "date": "2026-12-02T13:29:11+01:00",
+  "subject": "fix(persistent): destroy bumps cache on destroy (#321)",
+  "pr": 321,
+  "url": "https://github.com/holepunchto/hyperdht/pull/321",
+  "release": null,
+  "files": 2,
+  "additions": 16,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Destroying a DHT node now clears the bumps cache and stops its GC timer",
+    "category": "fix",
+    "impact": "low",
+    "what": "Persistent.destroy() now also destroys the bumps cache. This clears its entries and stops its garbage-collection interval.",
+    "why": "The bumps cache was left out of destroy, so its GC interval kept running after the node was destroyed.",
+    "why_source": "tests",
+    "for_app_developers": "Destroyed DHT nodes no longer leave a bumps-cache timer running. No code changes needed."
+  }
+}

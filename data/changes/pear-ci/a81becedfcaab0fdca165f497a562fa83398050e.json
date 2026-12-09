@@ -1,0 +1,23 @@
+{
+  "repo": "pear-ci",
+  "sha": "a81becedfcaab0fdca165f497a562fa83398050e",
+  "date": "2026-12-03T13:09:08+01:00",
+  "subject": "bump v0.2.0 (#10)",
+  "pr": 10,
+  "url": "https://github.com/holepunchto/pear-ci/pull/10",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Release v0.2.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps the package version from 0.1.2 to 0.2.0.",
+    "why": "Publishes the min-peers change as a release.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. This version includes the min-peers change."
+  }
+}

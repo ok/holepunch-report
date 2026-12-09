@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-fetch",
+  "sha": "e58447456aa11f86023f0d4e5e648ef324e7d520",
+  "date": "2026-11-25T20:54:17+01:00",
+  "subject": "Add `PACKAGE` and `INSTALL`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-fetch/commit/e58447456aa11f86023f0d4e5e648ef324e7d520",
+  "release": "1.6.0",
+  "files": 2,
+  "additions": 54,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "fetch_package() gains PACKAGE and INSTALL; prebuilds find their dependencies in the same archive",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`INSTALL` stops excluding the fetched package from `all`, so it is built and installed with the project. `PACKAGE <name>` writes find_package redirect config files so that `find_package(<name>)` resolves to the fetched build tree. Versions are matched with SameMajorVersion, or any version if the specifier has none. `fetch_prebuilds()` now prepends the archive to `CMAKE_PREFIX_PATH`, so packages in the archive find their dependencies there first.",
+    "why": "So that installed packages, such as prebuilds, can find fetched dependencies, and so that dependencies can ship with the project.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass `INSTALL` to ship a fetched dependency with your install. Pass `PACKAGE` for packages that don't use cmake-prelude when something later calls `find_package()` for them. A package is only added once, so the first `fetch_package()` call for it decides whether it is installed."
+  }
+}

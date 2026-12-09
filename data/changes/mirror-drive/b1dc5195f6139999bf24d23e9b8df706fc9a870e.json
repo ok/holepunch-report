@@ -1,0 +1,23 @@
+{
+  "repo": "mirror-drive",
+  "sha": "b1dc5195f6139999bf24d23e9b8df706fc9a870e",
+  "date": "2026-11-17T17:31:42+01:00",
+  "subject": "fix inflight range restore (#40)",
+  "pr": 40,
+  "url": "https://github.com/holepunchto/mirror-drive/pull/40",
+  "release": "1.14.3",
+  "files": 2,
+  "additions": 12,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix restoring the blobs core inflight range after a dedup preload",
+    "category": "fix",
+    "impact": "medium",
+    "what": "After a dedup preload, MirrorDrive put back the saved inflight range on the blobs core replicator. It passed the saved range as a single array, but setInflightRange expects two arguments. It now calls setInflightRange(inflight[0], inflight[1]). A test checks that the range is restored after a dedup mirror.",
+    "why": "Because the array was passed as one argument, the original inflight range was not restored correctly. The source drive's replicator kept a wrong inflight setting after a dedup mirror, which could affect later replication from that drive.",
+    "why_source": "tests",
+    "for_app_developers": "If you use `dedup: true`, the destination's blobs replicator now gets its original inflight range back once the mirror finishes. You don't need to change any code."
+  }
+}

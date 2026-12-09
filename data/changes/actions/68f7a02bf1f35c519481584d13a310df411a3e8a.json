@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "68f7a02bf1f35c519481584d13a310df411a3e8a",
+  "date": "2026-12-04T10:34:39+01:00",
+  "subject": "add pear-ci min-peers argument (#158)",
+  "pr": 158,
+  "url": "https://github.com/holepunchto/actions/pull/158",
+  "release": null,
+  "files": 1,
+  "additions": 11,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `min-peers` input in pear-ci",
+    "category": "feature",
+    "impact": "low",
+    "what": "pear-ci gains a `min-peers` input, default 1, which must be a positive integer. It is passed to pear-ci as `--min-peers`.",
+    "why": "To let callers require more synced peers before the action finishes.",
+    "why_source": "commit-message",
+    "for_app_developers": "Set `min-peers` to wait for more peers to sync. Invalid values fail input validation."
+  }
+}

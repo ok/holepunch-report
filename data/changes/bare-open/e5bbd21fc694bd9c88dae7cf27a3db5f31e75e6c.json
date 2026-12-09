@@ -1,0 +1,23 @@
+{
+  "repo": "bare-open",
+  "sha": "e5bbd21fc694bd9c88dae7cf27a3db5f31e75e6c",
+  "date": "2026-11-24T08:56:14+01:00",
+  "subject": "Reject embedded `NULL` bytes (#3)",
+  "pr": 3,
+  "url": "https://github.com/holepunchto/bare-open/pull/3",
+  "release": "1.0.5",
+  "files": 3,
+  "additions": 32,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "open() now throws TypeError if app or argument contains a NUL byte",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "open() now checks both `app` and `argument` for embedded '\\0' characters and throws a TypeError if it finds one. Before, the strings were cut short at the first NUL. The JS layer does the check, and the native binding checks again before it launches anything.",
+    "why": "The arguments go to the platform launcher as C strings, so an embedded NUL would silently cut them short and launch a different target from the one requested.",
+    "why_source": "code-comments",
+    "for_app_developers": "Calls whose app or argument contains a NUL byte now throw a TypeError and launch nothing. If you pass untrusted input to open(), be ready to catch this error."
+  }
+}

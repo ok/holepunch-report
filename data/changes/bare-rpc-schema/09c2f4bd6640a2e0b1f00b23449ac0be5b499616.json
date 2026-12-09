@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema",
+  "sha": "09c2f4bd6640a2e0b1f00b23449ac0be5b499616",
+  "date": "2026-12-07T14:04:24+01:00",
+  "subject": "Fix dependency declaration",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema/commit/09c2f4bd6640a2e0b1f00b23449ac0be5b499616",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use the published bare-rpc in devDependencies instead of a local path",
+    "category": "internal",
+    "impact": "none",
+    "what": "Changes the bare-rpc devDependency from file:../bare-rpc to ^2.2.0.",
+    "why": "The local file path only worked on the author's machine and broke installs elsewhere.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

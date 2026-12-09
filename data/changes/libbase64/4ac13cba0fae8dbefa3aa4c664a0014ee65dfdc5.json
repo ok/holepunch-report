@@ -1,0 +1,23 @@
+{
+  "repo": "libbase64",
+  "sha": "4ac13cba0fae8dbefa3aa4c664a0014ee65dfdc5",
+  "date": "2026-11-17T13:32:33+01:00",
+  "subject": "Update `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libbase64/commit/4ac13cba0fae8dbefa3aa4c664a0014ee65dfdc5",
+  "release": null,
+  "files": 2,
+  "additions": 2,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "cmake-test updated to 0.1.6; tests link the library with its `<TYPE>` placeholder",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumped cmake-test and replaced the manual shared/static choice in the tests with `base64::<TYPE>`.",
+    "why": "The newer cmake-test chooses the library type itself.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

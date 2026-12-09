@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "3bdf7cbb4c04d77570971a0945032a84c2f07145",
+  "date": "2026-11-16T15:39:52+01:00",
+  "subject": "Declare dependencies before returning",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/3bdf7cbb4c04d77570971a0945032a84c2f07145",
+  "release": null,
+  "files": 1,
+  "additions": 4,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "libuv and libutf are fetched again when a `js` target already exists",
+    "category": "fix",
+    "impact": "low",
+    "what": "The early-return check now comes after the `fetch_package` calls for libuv and libutf, so both are still declared when a `js` target already exists.",
+    "why": "Consumers that predefine `js` still need these dependencies to exist, which the commit title points to.",
+    "why_source": "commit-message",
+    "for_app_developers": "If your project predefines `js`, it gets the `uv` and `utf` targets again."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-bare",
+  "sha": "87c73f2a9eca822d2f61dd063e634e963f633491",
+  "date": "2026-11-17T15:09:47+01:00",
+  "subject": "Add `EXCLUDE_FROM` (#50)",
+  "pr": 50,
+  "url": "https://github.com/holepunchto/cmake-bare/pull/50",
+  "release": "1.15.0",
+  "files": 5,
+  "additions": 14,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add EXCLUDE_FROM <path> to link_bare_modules",
+    "category": "feature",
+    "impact": "low",
+    "what": "`link_bare_modules` accepts `EXCLUDE_FROM` with the path to a JSON module list. The addons that list selects are added to the exclusions.",
+    "why": "This lets you skip addons that are already linked into a library the receiver links.",
+    "why_source": "commit-message",
+    "for_app_developers": "To avoid linking an addon twice, pass the builtins list of the library you already link with `EXCLUDE_FROM`."
+  }
+}

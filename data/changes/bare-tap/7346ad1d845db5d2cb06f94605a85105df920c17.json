@@ -1,0 +1,23 @@
+{
+  "repo": "bare-tap",
+  "sha": "7346ad1d845db5d2cb06f94605a85105df920c17",
+  "date": "2026-12-02T19:42:21+01:00",
+  "subject": "Run Prettier",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-tap/commit/7346ad1d845db5d2cb06f94605a85105df920c17",
+  "release": "1.2.0",
+  "files": 1,
+  "additions": 13,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Format type definitions with Prettier",
+    "category": "internal",
+    "impact": "none",
+    "what": "Re-wraps long signatures in index.d.ts.",
+    "why": "To match the project's Prettier formatting.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

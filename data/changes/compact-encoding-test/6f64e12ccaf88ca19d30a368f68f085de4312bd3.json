@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "6f64e12ccaf88ca19d30a368f68f085de4312bd3",
+  "date": "2026-11-19T12:47:57+05:30",
+  "subject": "Say which bound the reference stops at (#194)",
+  "pr": 194,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/194",
+  "release": "0.3.0",
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Correct the wording about where a double stops holding every integer",
+    "category": "docs",
+    "impact": "low",
+    "what": "Rewords the explanation of the 2^53 bound and `decode-ceiling`. A double holds every integer up to 2^53 - 1 and only some above it.",
+    "why": "The previous wording was imprecise about which bound the reference stops at.",
+    "why_source": "commit-message",
+    "for_app_developers": "No change in behaviour, only a clearer explanation."
+  }
+}

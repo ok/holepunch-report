@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "f3b45dea6e59c7cfc308b5a7cb79a19bbd9dd3ce",
+  "date": "2026-12-03T10:30:55+01:00",
+  "subject": "Wake up event loop when outer calls from JavaScript return (#292)",
+  "pr": 292,
+  "url": "https://github.com/holepunchto/bare/pull/292",
+  "release": "1.40.0",
+  "files": 5,
+  "additions": 139,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Wake the event loop when JavaScript called from outside the loop returns",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Bare now registers a stack-emptied hook. When JavaScript finishes running outside `bare_run`/`bare_poll`, it signals the loop. This requires a newer libjs.",
+    "why": "Embedders using `bare_poll()` could sleep for the old timeout and miss shorter timers started by JavaScript called from host toolkit callbacks.",
+    "why_source": "code-comments",
+    "for_app_developers": "Embedders that integrate `bare_poll()` with a host run loop now get woken so they can poll again. Timers set from host callbacks fire on time without extra work."
+  }
+}

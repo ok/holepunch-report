@@ -1,0 +1,23 @@
+{
+  "repo": "bare-path",
+  "sha": "c906eb3e71130119b10dc3ee8a15e467204caae8",
+  "date": "2026-11-12T10:44:05+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-path/commit/c906eb3e71130119b10dc3ee8a15e467204caae8",
+  "release": "3.1.3",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI prebuild and publish workflows moved to macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The darwin and iOS prebuild and publish jobs now run on macos-15 instead of macos-14.",
+    "why": "Not stated; the change updates the CI runner image.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

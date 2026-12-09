@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "e07b1eabee0eaee8d2f3858cbcd968d010f27e4b",
+  "date": "2026-11-20T14:20:29+01:00",
+  "subject": "chore: bump ffmpeg to n9.1 (#276)",
+  "pr": 276,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/276",
+  "release": "1.7.3",
+  "files": 2,
+  "additions": 7,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Upgrade bundled FFmpeg from n9.0.1 to n9.1; some arbitrary channel masks are now rejected",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The bundled FFmpeg is now n9.1 instead of n9.0.1. A resampler test switched from a 16-channel mask of 0xffff to AV_CH_LAYOUT_HEXADECAGONAL (0x33f737). The test comment says resampling now rejects layouts where only one speaker of a pair is present.",
+    "why": "The commit doesn't say why FFmpeg was upgraded. The test was changed because the new version rejects channel layouts with only one speaker of a pair.",
+    "why_source": "code-comments",
+    "for_app_developers": "If you create a Resampler with a custom channel-layout bit mask, such as 0xffff, check that it doesn't include only one speaker of a pair. Use a standard layout instead, for example 0x33f737 for 16 channels."
+  }
+}

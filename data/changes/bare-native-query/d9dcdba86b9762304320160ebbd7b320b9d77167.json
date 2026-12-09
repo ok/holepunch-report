@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-query",
+  "sha": "d9dcdba86b9762304320160ebbd7b320b9d77167",
+  "date": "2026-12-02T14:08:47+01:00",
+  "subject": "Set up WebKit as well",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-native-query/commit/d9dcdba86b9762304320160ebbd7b320b9d77167",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: install WebKit in the GTK setup step",
+    "category": "internal",
+    "impact": "none",
+    "what": "The integrate workflow now sets webkit: true in the setup-gtk action.",
+    "why": "So the test environment has WebKit.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

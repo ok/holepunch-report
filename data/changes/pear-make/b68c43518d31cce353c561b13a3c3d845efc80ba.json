@@ -1,0 +1,23 @@
+{
+  "repo": "pear-make",
+  "sha": "b68c43518d31cce353c561b13a3c3d845efc80ba",
+  "date": "2026-11-10T11:19:28+01:00",
+  "subject": "start updater daemon on version flag too (#13)",
+  "pr": 13,
+  "url": "https://github.com/holepunchto/pear-make/pull/13",
+  "release": null,
+  "files": 1,
+  "additions": 14,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Running with the version flag now also starts the background updater",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The version flag still prints the version and exits, but it now also tries to spawn the updater daemon first. Storage, directory and update-window settings are worked out before the version check, and the spawn code moved into a shared `startUpdater` helper.",
+    "why": "Per the commit title, so the updater daemon also starts when only the version flag is used.",
+    "why_source": "commit-message",
+    "for_app_developers": "Checking the version can now start a background update process. If spawning fails, an error is written to stderr."
+  }
+}

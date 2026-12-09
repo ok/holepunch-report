@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-test",
+  "sha": "0528fa52f00b18c72a160ea456de65d0a2ea2266",
+  "date": "2026-11-17T13:21:22+01:00",
+  "subject": "Support `<name>::<TYPE>` links and add `OPTIONAL`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-test/commit/0528fa52f00b18c72a160ea456de65d0a2ea2266",
+  "release": "0.1.6",
+  "files": 2,
+  "additions": 61,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `<pkg>::<TYPE>` links and OPTIONAL runners for script tests",
+    "category": "feature",
+    "impact": "medium",
+    "what": "A LINK entry of the form `<pkg>::<TYPE>` links `<pkg>::shared` if that target exists, and `<pkg>::static` otherwise. add_test_script(s) gain OPTIONAL, which skips adding tests when the runner isn't a target, an existing file, or a program on PATH.",
+    "why": "Testing against the shared library also tests its exports. OPTIONAL handles runners that aren't built on every platform.",
+    "why_source": "code-comments",
+    "for_app_developers": "Use `LINK mylib::<TYPE>` to prefer the shared build of your library, and OPTIONAL for script tests whose runner may be missing."
+  }
+}

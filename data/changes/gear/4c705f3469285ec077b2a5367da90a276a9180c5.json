@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "4c705f3469285ec077b2a5367da90a276a9180c5",
+  "date": "2026-11-20T23:24:32+02:00",
+  "subject": "feat: file type icons in the file table (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/gear/pull/17",
+  "release": null,
+  "files": 2,
+  "additions": 145,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "File table shows icons by file type",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a FileIcon component that picks an icon and tint from the file's name or extension: code, native, JSON, docs, licence, config, shell, image or lockfile. The file table uses it instead of one generic file icon.",
+    "why": "Makes file types easier to tell apart in the file browser.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Only visual. `FileIcon` takes a `name` prop and can be reused elsewhere."
+  }
+}

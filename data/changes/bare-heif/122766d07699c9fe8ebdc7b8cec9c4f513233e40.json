@@ -1,0 +1,23 @@
+{
+  "repo": "bare-heif",
+  "sha": "122766d07699c9fe8ebdc7b8cec9c4f513233e40",
+  "date": "2026-11-20T11:46:57+01:00",
+  "subject": "Fix the linux and darwin-x64 prebuilds (#32)",
+  "pr": 32,
+  "url": "https://github.com/holepunchto/bare-heif/pull/32",
+  "release": "1.2.2",
+  "files": 3,
+  "additions": 10,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix Linux and darwin-x64 prebuilds picking up host image libraries",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The libheif port now passes CMAKE_DISABLE_FIND_PACKAGE_* for TIFF, JPEG, PNG and WebP, so libheif's heifio helper target can't link against whatever those libraries the build host has installed. On Linux, CI also installs libatomic1 and runs that step before the bare-base action.",
+    "why": "A code comment says heifio looks for these libraries even when the WITH_* switches are off, so it linked whatever the host happened to have. That broke the Linux and darwin-x64 prebuilds.",
+    "why_source": "code-comments",
+    "for_app_developers": "Prebuilds for Linux and darwin-x64 should now work without extra system libraries. If you build from source, the output no longer depends on whether libtiff, libjpeg, libpng or libwebp are installed on your machine."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libjstl",
+  "sha": "2eecf62068f022f6cc175c02547ca307995fb835",
+  "date": "2026-11-09T08:43:56+01:00",
+  "subject": "Handle exceptions in typed callbacks (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/libjstl/pull/19",
+  "release": null,
+  "files": 3,
+  "additions": 194,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "C++ exceptions in the typed (optimized) path of native functions now become JS errors",
+    "category": "fix",
+    "impact": "high",
+    "what": "The typed entry points of native functions now wrap the call in try/catch, with or without `js_env_t *` and scoped or unscoped. A caught exception is rethrown as a pending JS exception and an empty result is returned. A failure to unmarshall an argument on this path also becomes a JS error. The escapable scope only escapes a non-null result.",
+    "why": "The typed path is `noexcept`. Before this change, any exception thrown once the engine had optimized a call site would terminate the process instead of reaching JavaScript.",
+    "why_source": "tests",
+    "for_app_developers": "Native functions that throw now behave the same before and after the engine optimizes their call sites: JavaScript gets an error and the process keeps running. Hot code that throws no longer needs workarounds."
+  }
+}

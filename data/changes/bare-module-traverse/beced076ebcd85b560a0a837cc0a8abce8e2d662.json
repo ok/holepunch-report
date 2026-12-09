@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module-traverse",
+  "sha": "beced076ebcd85b560a0a837cc0a8abce8e2d662",
+  "date": "2026-12-02T20:13:36+01:00",
+  "subject": "Support `.jsx` and `.tsx` extensions (#82)",
+  "pr": 82,
+  "url": "https://github.com/holepunchto/bare-module-traverse/pull/82",
+  "release": "2.9.0",
+  "files": 3,
+  "additions": 41,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Resolve and type `.jsx` and `.tsx` files",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The bare resolver now tries `.jsx` and `.tsx` when a specifier has no extension. These files get their type the same way as `.js` and `.ts`: from `defaultType` or the package `type` field.",
+    "why": "To support JSX and TSX sources in module graphs.",
+    "why_source": "tests",
+    "for_app_developers": "An extensionless import like `./bar` can now resolve to `bar.jsx` or `bar.tsx`, typed like `.js` and `.ts`. If both a `.jsx`/`.tsx` file and a `.ts`/`.cts`/`.mts` file share a name, the order is `.js`, `.cjs`, `.mjs`, `.jsx`, `.ts`, `.cts`, `.mts`, `.tsx`."
+  }
+}

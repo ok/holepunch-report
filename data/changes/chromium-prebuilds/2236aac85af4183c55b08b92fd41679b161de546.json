@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "2236aac85af4183c55b08b92fd41679b161de546",
+  "date": "2026-11-25T16:44:41+01:00",
+  "subject": "Disable system instrumentation, ETW, and zlib",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/2236aac85af4183c55b08b92fd41679b161de546",
+  "release": null,
+  "files": 2,
+  "additions": 21,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Disable OS tracing, ETW stack walking and zlib in V8; link CoreFoundation on Apple",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Turns off `v8_enable_system_instrumentation`, `v8_enable_etw_stack_walking` and `v8_use_zlib`. On Apple platforms, the CMake package now also links `CoreFoundation.framework`.",
+    "why": "V8 would otherwise record to the OS tracing system on macOS and Windows and register an ETW provider when initialized. zlib was only used for snapshot and code-cache checksums, and V8 has its own checksum.",
+    "why_source": "code-comments",
+    "for_app_developers": "V8 trace events no longer reach OS tracing tools or ETW, and Windows stack walking through ETW is gone. Link through `v8::static` to pick up the new framework dependency."
+  }
+}

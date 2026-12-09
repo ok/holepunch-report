@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-host-python",
+  "sha": "2972efa5480c1450b6fa0c90882ba9e1cb03ae2f",
+  "date": "2026-12-07T16:08:18+01:00",
+  "subject": "Add `ipc.reloads()` (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/bare-stow-host-python/pull/14",
+  "release": "0.2.2",
+  "files": 3,
+  "additions": 70,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `ipc.reloads()` to get notified when the worker restarts its bundle in place",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a new async iterator, `IPC.reloads()`. It yields `None` each time the worker sends a `reload` message, meaning it has started its bundle again in place and is ready. The iterator ends when the handle closes or the worker fails. The first start is still signalled only through `ready`.",
+    "why": "The README says this lets apps rebuild state they kept in the bundle, such as subscriptions, after the bundle restarts in place (for example after a change during development).",
+    "why_source": "commit-message",
+    "for_app_developers": "Use `async for _ in ipc.reloads():` to set up bundle state again after each in-place restart. The loop ends cleanly on close or worker error, and errors still come through `read()` and `ready`."
+  }
+}

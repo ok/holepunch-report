@@ -1,0 +1,23 @@
+{
+  "repo": "libjstl",
+  "sha": "eaebaf340b65dc0654d98848be578a453db3c60a",
+  "date": "2026-11-24T20:06:20+01:00",
+  "subject": "Support building without the C++ standard library (#22)",
+  "pr": 22,
+  "url": "https://github.com/holepunchto/libjstl/pull/22",
+  "release": null,
+  "files": 41,
+  "additions": 2077,
+  "deletions": 1572,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Core header drops the C++ standard library; std support moves to <jstl/std.h>",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`<jstl.h>` no longer includes or uses the C++ standard library and builds with `-fno-exceptions -fno-rtti`. All marshalling for std types and the std-based helper overloads moved to the new `<jstl/std.h>`. Std types include `std::string`, `std::vector`, `std::array`, `std::tuple`, `std::span`, `std::optional`, `std::shared_ptr` and `std::unique_ptr`. Other changes:\n- Unmarshalling to `char *`, `utf8_t *` or `utf16_t *` was removed.\n- `js_property_t` stores the name as a pointer plus a length instead of copying it into a `std::string`.\n- `js_check_exception` was renamed to `js__check_exception`.\n- `js_handle_t` lost its virtual destructor.\n- New marshalling for `std::pair`, `std::string_view`, `std::u16string`, `std::u16string_view` and system_clock `time_point`; an invalid or out-of-range Date throws `RangeError`.",
+    "why": "The goal is to use the core library in freestanding environments such as FreeRTOS, without the C++ runtime. The README documents the change.",
+    "why_source": "commit-message",
+    "for_app_developers": "Add `#include <jstl/std.h>` wherever you use std types with jstl. Replace unmarshalling to `char *`/`utf8_t *`/`utf16_t *` with fixed-size arrays or `std::string`. Keep `js_property_t` name strings alive while the property is used, and rename any calls to `js_check_exception`."
+  }
+}

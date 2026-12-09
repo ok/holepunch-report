@@ -1,0 +1,23 @@
+{
+  "repo": "bare-web-kit-gtk",
+  "sha": "1599df7eb83c9632f7e21d6f24dc297925b68925",
+  "date": "2026-12-03T19:36:52+01:00",
+  "subject": "Update `bare-gtk` (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/bare-web-kit-gtk/pull/17",
+  "release": "0.5.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump bare-gtk dependency from ^0.4.0 to ^0.5.0",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The bare-gtk dependency range changes from ^0.4.0 to ^0.5.0.",
+    "why": "The commit only says it updates bare-gtk. A 0.x minor bump may contain breaking changes in bare-gtk.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If your app also depends on bare-gtk directly, update it to ^0.5.0 so the GTK widget classes match, and check the bare-gtk 0.5 changes for API differences."
+  }
+}

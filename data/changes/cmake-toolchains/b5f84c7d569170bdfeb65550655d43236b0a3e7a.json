@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-toolchains",
+  "sha": "b5f84c7d569170bdfeb65550655d43236b0a3e7a",
+  "date": "2026-11-13T18:13:37+01:00",
+  "subject": "Only link `freertos_qemu` in executables",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-toolchains/commit/b5f84c7d569170bdfeb65550655d43236b0a3e7a",
+  "release": "2.4.1",
+  "files": 2,
+  "additions": 23,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Link the FreeRTOS QEMU runner only into executables, not libraries",
+    "category": "fix",
+    "impact": "low",
+    "what": "`freertos_qemu` and the `--wrap=main` link options are now applied only to targets of type EXECUTABLE, through a `BUILD_INTERFACE` generator expression. Before, they were added to every target.",
+    "why": "A library that linked the runner would require it in any export set the library is installed with, so installing it failed.",
+    "why_source": "code-comments",
+    "for_app_developers": "With `FREERTOS_QEMU` on, you can now install libraries with `install(EXPORT ...)`."
+  }
+}

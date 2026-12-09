@@ -1,0 +1,23 @@
+{
+  "repo": "libutf",
+  "sha": "93ef32868b56dea1b32a3c7dfe281043a411a434",
+  "date": "2026-11-23T18:25:20+05:30",
+  "subject": "substitute U+FFFD for a surrogate that pairs with nothing (#18)",
+  "pr": 18,
+  "url": "https://github.com/holepunchto/libutf/pull/18",
+  "release": null,
+  "files": 4,
+  "additions": 39,
+  "deletions": 20,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "UTF-16 to UTF-8 conversion now writes U+FFFD for lone surrogates instead of dropping them",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "`utf16le_convert_to_utf8` now writes the 3-byte U+FFFD (EF BF BD) for each unpaired high or low surrogate, including one cut off at the end of the input. `utf8_length_from_utf16le` now counts 3 bytes for each such surrogate, matching the conversion.",
+    "why": "Dropping lone surrogates silently deleted data. Unicode section 3.9, Node's Buffer and TextEncoder all substitute U+FFFD, and the length function has to match the conversion so buffers sized with it are big enough.",
+    "why_source": "commit-message",
+    "for_app_developers": "UTF-8 output and computed lengths are now larger for input with unpaired surrogates. Always size output buffers with `utf8_length_from_utf16le` from this version, and expect U+FFFD in the output where data used to disappear."
+  }
+}

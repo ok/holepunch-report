@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-test",
+  "sha": "4b9be871cf0c784069b3b42b05976896cba56ed2",
+  "date": "2026-12-09T15:50:27+01:00",
+  "subject": "Use harness from runtimes themselves (#29)",
+  "pr": 29,
+  "url": "https://github.com/holepunchto/bare-native-test/pull/29",
+  "release": "0.3.0",
+  "files": 10,
+  "additions": 93,
+  "deletions": 38,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Load toolkit harness setup from the runtime's `harness` export, not built-in code",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "bare-native-test no longer has its own setup code for AppKit, GTK or WinUI that kept the app running after its last window closed. Instead it loads the runtime and, if the runtime exports a `harness` path for the current platform, requires that module before the tests. The README documents this runtime contract and updates the Window example.",
+    "why": "Each runtime and toolkit now defines how it behaves under a test harness, instead of bare-native-test hardcoding it for each toolkit.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If your custom runtime has no `harness` export, closing the last window during a test may now quit the app. Export `harness: { <platform>: require.resolve('./harness') }` with that setup, or use a runtime version that provides it."
+  }
+}

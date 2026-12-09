@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-gn",
+  "sha": "f7e7186f6895609f7e0404ae1c9d98a073cb6785",
+  "date": "2026-11-24T12:12:22+01:00",
+  "subject": "Support CMake packaged GN builds",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-gn/commit/f7e7186f6895609f7e0404ae1c9d98a073cb6785",
+  "release": "1.1.0",
+  "files": 2,
+  "additions": 180,
+  "deletions": 72,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add add_gn_package; add_gn_target now exports only GN public/dependent configs",
+    "category": "breaking",
+    "impact": "high",
+    "what": "New `add_gn_package(<name> [INSTALL])` finds a CMake package that the GN build wrote to `${GN_OUT_DIR}/package/<name>`. With INSTALL, it also installs that package to the root of the install prefix. `add_gn_target` now builds its interface from the target's `public_configs` and `all_dependent_configs` instead of the target's own `include_dirs`, `defines` and `libs`. It now also reads cflags (including per-language cflags), ldflags, lib_dirs and frameworks. Labels with or without a leading `//` are accepted, Windows `/C:/` paths are handled, and the `add_gn_static_library` helper has been removed.",
+    "why": "The commit adds support for consuming CMake packages produced by GN builds. A code comment says only the configs GN applies to dependents belong in a target's interface, not the flags the target itself is compiled with.",
+    "why_source": "code-comments",
+    "for_app_developers": "Defines, include dirs and libs that were only set on the GN target itself no longer reach CMake consumers. Expose them through `public_configs` or `all_dependent_configs` in GN, and stop calling `add_gn_static_library` directly. Use `add_gn_package` for GN builds that write CMake packages; their config files must use relative paths so they work from the build tree and after install."
+  }
+}

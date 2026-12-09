@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "5435f70bb01d28324adbd1254d5ae48b4927cb53",
+  "date": "2026-11-19T12:56:02+05:30",
+  "subject": "Say it precisely (#196)",
+  "pr": 196,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/196",
+  "release": "0.3.0",
+  "files": 1,
+  "additions": 5,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Make several rule explanations more precise",
+    "category": "docs",
+    "impact": "low",
+    "what": "Tightens the wording in `signed-range`, `bool-only-one-is-true` (Objective-C BOOL as signed char), `optional-buffer-zero-is-absent`, the record-order paragraph and `utf8-invalid-forms`.",
+    "why": "Some statements overstated or misattributed things, such as calling the optionalBuffer behaviour deliberate.",
+    "why_source": "commit-message",
+    "for_app_developers": "No behaviour change."
+  }
+}

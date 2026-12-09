@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "aae39e3b8e0822258024b16c66b6a8b34c067e5e",
+  "date": "2026-11-09T08:37:46+01:00",
+  "subject": "Keep handle scopes in a segment array (#82)",
+  "pr": 82,
+  "url": "https://github.com/holepunchto/libjs/pull/82",
+  "release": null,
+  "files": 3,
+  "additions": 190,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Store handle scopes in a reusable per-environment stack instead of allocating each one",
+    "category": "performance",
+    "impact": "low",
+    "what": "Opening a handle scope or escapable handle scope now uses a slot on a stack-like segment array owned by the environment, instead of `new`/`delete`. Scopes left open when the environment is destroyed are still not destroyed, but their storage is now freed after the isolate is disposed.",
+    "why": "Handle scopes are opened and closed often and always close in reverse order, so their storage can be kept as a stack and reused.",
+    "why_source": "code-comments",
+    "for_app_developers": "Keep closing handle scopes in strict reverse order, as before. Opening and closing them is now cheaper."
+  }
+}

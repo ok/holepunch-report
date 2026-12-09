@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-fetch",
+  "sha": "fc3ba5e97d10f40a4cd646e7a856540e4782295a",
+  "date": "2026-11-25T20:37:12+01:00",
+  "subject": "Add `fetch_prebuilds()` (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/cmake-fetch/pull/17",
+  "release": "1.6.0",
+  "files": 2,
+  "additions": 326,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add fetch_prebuilds() and ASSET/VERSION options to parse_fetch_specifier()",
+    "category": "feature",
+    "impact": "medium",
+    "what": "New `fetch_prebuilds(<specifier> CHECKSUMS <path> PACKAGES <names...> [VERSION] [INSTALL])` first tries `find_package()` for each package. For any it can't find, it downloads a `<target>.tar.xz` prebuild archive (target such as `darwin-arm64`), checks it against a sha256sum-format file and finds the packages inside the archive. `parse_fetch_specifier()` gains `ASSET` and `VERSION` options. Version specifiers now accept any number of components, such as `@1.2` or `@1.2.3.4`, where before only three were matched.",
+    "why": "To consume checksum-verified prebuilt CMake packages from GitHub releases or URLs.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use `fetch_prebuilds()` with a checked-in `SHA256SUMS` copy to pull prebuilt packages. Configuration fails if the archive has no checksum entry. Specifiers with versions of other than three components now resolve to the `v<version>` tag."
+  }
+}

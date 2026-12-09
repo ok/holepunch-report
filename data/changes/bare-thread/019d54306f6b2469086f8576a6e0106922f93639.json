@@ -1,0 +1,23 @@
+{
+  "repo": "bare-thread",
+  "sha": "019d54306f6b2469086f8576a6e0106922f93639",
+  "date": "2026-12-02T20:13:45+01:00",
+  "subject": "Follow symlinks when the resolver supports it (#33)",
+  "pr": 33,
+  "url": "https://github.com/holepunchto/bare-thread/pull/33",
+  "release": "1.4.1",
+  "files": 2,
+  "additions": 48,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Thread.prepare() follows symlinks when collecting module dependencies",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Thread.prepare() now gives the dependency traversal a resolver based on the module protocol's resolveSync. A module reached through a symlink is now read from its real location, and its dependencies are found from there. Module protocols other than version 0 throw an 'is not supported' error.",
+    "why": "This matches how the module loader behaves. Packages linked by a package manager, whose own dependencies sit next to them rather than inside them, can then be bundled correctly.",
+    "why_source": "code-comments",
+    "for_app_developers": "Thread bundles for apps that use symlinked node_modules layouts now include transitive dependencies under their real paths. Bundle entries for symlinked modules use the resolved file URL, not the symlink path."
+  }
+}

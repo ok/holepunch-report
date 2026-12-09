@@ -1,0 +1,23 @@
+{
+  "repo": "libjsc",
+  "sha": "b37cf087bf434507ec8f3d44bdb1f89fb5a319bf",
+  "date": "2026-11-12T08:46:59+01:00",
+  "subject": "Add continuation frame APIs (#33)",
+  "pr": 33,
+  "url": "https://github.com/holepunchto/libjsc/pull/33",
+  "release": null,
+  "files": 2,
+  "additions": 282,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add continuation snapshot and continuation variable APIs",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `js_get_continuation_snapshot`, `js_open_continuation_scope`/`js_close_continuation_scope`, `js_get_continuation_variable` and `js_open_continuation_variable_scope`. Finalizers run with an empty snapshot. Unhandled-rejection callbacks for promises rejected via `js_reject_deferred` see the snapshot that was active when the promise was rejected.",
+    "why": "To provide the continuation frame APIs from libjs. JavaScriptCore reports rejections late, so the snapshot is captured at rejection time.",
+    "why_source": "code-comments",
+    "for_app_developers": "You can now carry context values across async boundaries through these APIs. Propagation into promise reactions is not supported on JavaScriptCore; its test is skipped."
+  }
+}

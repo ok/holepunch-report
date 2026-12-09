@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-lower",
+  "sha": "5f5ad8db54d8062d3677239a0f2314a241f04813",
+  "date": "2026-11-30T10:06:03+01:00",
+  "subject": "Match Bare's ESM interop handling (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/bare-bundle-lower/pull/6",
+  "release": "0.1.3",
+  "files": 5,
+  "additions": 228,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Converted imports of CommonJS modules now follow Bare's default-export rules",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "With `format: 'cjs'`, converted imports go through a new `_interop_require_bare` helper instead of SWC's interop. The default export is `exports.default` when it exists and the whole `exports` otherwise, and `__esModule` is ignored. Helpers that are no longer used are dropped from the output.",
+    "why": "Makes lowered bundles behave like Bare's own loading of ES modules.",
+    "why_source": "code-comments",
+    "for_app_developers": "Default imports of CommonJS modules that set `__esModule` without a `default` export now return the whole `exports` object instead of `undefined`. Check code that relied on the old SWC/Babel interop."
+  }
+}

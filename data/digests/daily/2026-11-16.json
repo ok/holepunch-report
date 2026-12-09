@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-16",
+  "headline": "Native libraries move to cmake-prelude with new namespaced targets, `pear make` changes its output path, and Bare bundles can now record module types and be minified",
+  "overview": "Most of the day's work moved the native C libraries to the new cmake-prelude and cmake-test packages. This touches libjs, libutf, liburl, libpath, liblog and many others. CMake users need to switch to namespaced targets such as `js::static`, and on Windows they need to define `*_SHARED` when linking a DLL. Bare bundles can now record each module's type (bare-bundle, bare-pack), and the new bare-bundle-compress package, together with a `COMPRESSED` option in cmake-bare-bundle, minifies bundles at build time. At runtime, autobee, hyperjoin and blind-peer got fixes, libudx now delays acks, and `pear make` writes its output to a new location.",
+  "highlights": [
+    {
+      "repo": "pear",
+      "sha": "170542072998ba3080fc9f93eee395a9d653358c",
+      "reason": "`pear make` now writes binaries to `<path>/by-arch/<host>/app` instead of directly into `--path`, so build and release scripts need updating."
+    },
+    {
+      "repo": "libjs",
+      "sha": "52fa5c90aabf6eda6e0713997a7e268da987e253",
+      "reason": "Custom `v8` and `c++` targets are no longer supported: embedders have to use the chromium-prebuilds V8 and set `GN_DIR` and `GN_OUT_DIR`."
+    },
+    {
+      "repo": "libjs",
+      "sha": "984b60042c3c4b34aadd73bd96fc62e101fb6a8b",
+      "reason": "The libjs build now uses new target names (`js::shared`, `js::static`, `js_headers`), and Windows DLL consumers have to define `JS_SHARED`. Similar changes landed in the other native libraries the same day."
+    },
+    {
+      "repo": "bare",
+      "sha": "dbbd1a3a23e7c1184ebcfc88204e489b41ad75e8",
+      "reason": "Bare 1.38.0 adds build options to turn off dynamic addons, file system modules and the CLI. Builds that set `BARE_ENGINE_SHARED` must stop."
+    },
+    {
+      "repo": "libudx",
+      "sha": "0933c9cd6f2c48fbb039a69f002975b5801f0460",
+      "reason": "Receivers now delay acks and ack every second data packet. Wire timing changes and the `udx_stream_t` layout changed, so rebuild anything that depends on it."
+    },
+    {
+      "repo": "bare-pack",
+      "sha": "00ae226a3289e56d7e92f7efa6b9b7fd4fadb5d8",
+      "reason": "Packed bundles now record each module's type, which you can read with `bundle.type(url)`. Bundle output differs from earlier versions, so snapshot and byte-for-byte comparisons need updating."
+    },
+    {
+      "repo": "autobee",
+      "sha": "29370d7d7aa8af34b3e30263636afbd8a8c3ef53",
+      "reason": "Writers that were waiting on a dependency are now applied after a reboot once that dependency arrives. Upgrading to 2.13.7 is enough, with no code changes."
+    },
+    {
+      "repo": "hyperjoin",
+      "sha": "ebd270d8eb698136335429a7c99bffb39adf1b2b",
+      "reason": "Dials cut off by the app's own suspend no longer count toward backoff, so peers reconnect quickly after resume."
+    }
+  ],
+  "stats": {
+    "changes": 76,
+    "repos": 46,
+    "by_impact": {
+      "medium": 34,
+      "none": 16,
+      "low": 18,
+      "high": 8
+    },
+    "by_category": {
+      "fix": 9,
+      "internal": 23,
+      "feature": 12,
+      "behaviour-change": 18,
+      "breaking": 12,
+      "docs": 2
+    }
+  },
+  "model": "opus"
+}

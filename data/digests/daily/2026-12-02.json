@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-02",
+  "headline": "Breaking: bare-bluetooth-android now requires full 128-bit UUIDs and bare-pointer uses dp on Android. Also new today: Bark, pear-repo, and JSX/TypeScript support across the bundling tools.",
+  "overview": "Two releases today are breaking. bare-bluetooth-android now validates its arguments and needs full 128-bit UUIDs, and bare-pointer takes Android coordinates in dp instead of pixels. Several packages had their first release: Bark (a React app framework), pear-repo, bare-native-query, bare-bundle-type-strip and hyperdht-cache. JSX and TSX support was added across the bundling tools (bare-module-lexer, bare-module-traverse, bare-type-stripper, bare-bundle-lower). There are also fixes worth upgrading for in bare-gtk timers, bare-thread symlink bundling, bare-yoga teardown and hyperdht server relisting.",
+  "highlights": [
+    {
+      "repo": "bare-bluetooth-android",
+      "sha": "150aaf8e50c7b3e67540123bed2d0ea25ddfa689",
+      "reason": "Breaking: short UUIDs like '180D' no longer work and must be written in full 128-bit form, data must be a Uint8Array, and calling methods after destroy() throws DESTROYED."
+    },
+    {
+      "repo": "bare-pointer",
+      "sha": "53f6176028278427b70db321fbd41bff2abc43b9",
+      "reason": "Breaking: Android pointer coordinates are now in dp, so code that passes pixel offsets will press the wrong spot unless the screen density is 1."
+    },
+    {
+      "repo": "hyperdht",
+      "sha": "9e0a529d27c662a8b163c7ed33c2f608280f33a8",
+      "reason": "You can now close a server and immediately listen on the same keypair from a new one, but calling listen() on an already-closed server now throws SERVER_CLOSED."
+    },
+    {
+      "repo": "bare-gtk",
+      "sha": "5e282c7714e21526a8998fc711144ca4b8a99e06",
+      "reason": "Fix: timers set inside GTK signal or frame callbacks now fire on time instead of stalling until other activity happens."
+    },
+    {
+      "repo": "bark",
+      "sha": "4fc35b66433a937d85c4919bc0b4ad2c729199f6",
+      "reason": "First version of Bark, with a React app API, CLI commands, test helpers and templates; start an app with `npx bark create`."
+    },
+    {
+      "repo": "pear-repo",
+      "sha": "bfaf0bad717080696a175b8e53e6d3e26c02363b",
+      "reason": "First release of pear-repo, which builds, installs and over-the-air updates apps from git+pear:// sources."
+    },
+    {
+      "repo": "bare-bundle-type-strip",
+      "sha": "f18dad900f2c22a812f7446c8b3e386645604d31",
+      "reason": "New package that strips TypeScript types from Bare bundles; it throws on syntax it can't erase, such as enum."
+    },
+    {
+      "repo": "bare-thread",
+      "sha": "019d54306f6b2469086f8576a6e0106922f93639",
+      "reason": "Fix: Thread.prepare() now follows symlinks, so thread bundles in pnpm-style layouts include their transitive dependencies."
+    }
+  ],
+  "stats": {
+    "changes": 52,
+    "repos": 31,
+    "by_impact": {
+      "low": 11,
+      "high": 9,
+      "none": 16,
+      "medium": 16
+    },
+    "by_category": {
+      "feature": 19,
+      "breaking": 2,
+      "behaviour-change": 8,
+      "internal": 16,
+      "fix": 4,
+      "performance": 1,
+      "docs": 2
+    }
+  },
+  "model": "opus"
+}

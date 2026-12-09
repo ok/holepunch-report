@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer",
+  "sha": "b8d1b6fa6c71c326355f70dcd016461c8f3907ac",
+  "date": "2026-11-30T09:30:23+01:00",
+  "subject": "Expose storageOpts + set better default (#260)",
+  "pr": 260,
+  "url": "https://github.com/holepunchto/blind-peer/pull/260",
+  "release": "3.21.0",
+  "files": 3,
+  "additions": 56,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add storageOpts option and default blobGarbageCollectionForceThreshold to 0.5",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The default Corestore is now built on an explicit hypercore-storage instance. The new `storageOpts` option is passed through to that storage, and `blobGarbageCollectionForceThreshold` now defaults to 0.5. `treeCache` is now passed to the storage layer. Adds the hypercore-storage ^3.4.0 dependency.",
+    "why": "To let operators tune RocksDB storage settings and to set a better default for blob garbage collection.",
+    "why_source": "commit-message",
+    "for_app_developers": "Blind peers that create their own store will now use a blob GC force threshold of 0.5. Pass `storageOpts` to override it or set other storage options such as `blobFileSize`. This has no effect if you pass your own `store`."
+  }
+}

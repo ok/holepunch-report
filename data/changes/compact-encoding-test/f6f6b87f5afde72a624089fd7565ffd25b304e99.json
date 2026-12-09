@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "f6f6b87f5afde72a624089fd7565ffd25b304e99",
+  "date": "2026-11-20T19:56:01+05:30",
+  "subject": "track the unrepresentable marker missing from fixed-refuses-wrong-size (#221)",
+  "pr": 221,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/221",
+  "release": null,
+  "files": 1,
+  "additions": 3,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Track a missing unrepresentable marker on fixed-refuses-wrong-size in TODO.md",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a TODO entry about an issue found by the first libcompact run.",
+    "why": "A C port cannot pass 31 bytes to a codec that takes uint8_t[32].",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

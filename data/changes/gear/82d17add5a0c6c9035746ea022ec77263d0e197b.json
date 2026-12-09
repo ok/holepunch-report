@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "82d17add5a0c6c9035746ea022ec77263d0e197b",
+  "date": "2026-11-20T23:24:43+02:00",
+  "subject": "feat: release screens for mirror release keys (#50)",
+  "pr": 50,
+  "url": "https://github.com/holepunchto/gear/pull/50",
+  "release": null,
+  "files": 18,
+  "additions": 496,
+  "deletions": 307,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Release UI shows signed tags, adds pear install, and handles revoked or retired keys",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Release screens list signed tags, each with its own page. The Clone and install commands use the release key, and Pear apps get a pear install command. Rotating asks whether the old key is compromised and ends with a share link and, for apps, a package.json upgrade line. Revoked keys show a warning and drop out of badges and installs, followers can mark a key revoked, and the rotation-pointer screens are removed.",
+    "why": "The UI had to match the mirror release-key model and the new rotation and revocation flow.",
+    "why_source": "commit-message",
+    "for_app_developers": "Install commands now point at the release key, not a length-pinned repo key, so update any copied commands or docs that use the old form."
+  }
+}

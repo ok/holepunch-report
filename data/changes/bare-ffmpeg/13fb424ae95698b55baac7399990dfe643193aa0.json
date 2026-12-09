@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "13fb424ae95698b55baac7399990dfe643193aa0",
+  "date": "2026-12-04T16:24:22+01:00",
+  "subject": "fix: align native test runner with runtime (#284)",
+  "pr": 284,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/284",
+  "release": "1.7.6",
+  "files": 2,
+  "additions": 9,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update native test runner config for bare-native-test 0.2",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps bare-native and bare-native-test, switches to the --build-config flag, and moves iOS signing options under an ios key.",
+    "why": "Keeps the test runner config in line with the new bare-native-test version.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

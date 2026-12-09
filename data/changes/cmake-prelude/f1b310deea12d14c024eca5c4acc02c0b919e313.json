@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "f1b310deea12d14c024eca5c4acc02c0b919e313",
+  "date": "2026-11-18T11:40:44+01:00",
+  "subject": "Keep `.def` files out of object libraries as well (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/cmake-prelude/pull/19",
+  "release": "0.1.10",
+  "files": 1,
+  "additions": 6,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Don't give .def files to object libraries on Windows",
+    "category": "fix",
+    "impact": "low",
+    "what": "The `::exports` .def file now only reaches shared and module libraries, not every non-executable target.",
+    "why": "Object libraries reject module definition files.",
+    "why_source": "code-comments",
+    "for_app_developers": "Linking `::exports` into an object library on Windows no longer breaks the build."
+  }
+}

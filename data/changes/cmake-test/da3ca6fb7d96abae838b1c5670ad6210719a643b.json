@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-test",
+  "sha": "da3ca6fb7d96abae838b1c5670ad6210719a643b",
+  "date": "2026-11-17T11:41:32+01:00",
+  "subject": "Support test scripts and add `DISABLED` and `BASE_DIRECTORY` (#10)",
+  "pr": 10,
+  "url": "https://github.com/holepunchto/cmake-test/pull/10",
+  "release": "0.1.5",
+  "files": 2,
+  "additions": 155,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add script tests and the DISABLED and BASE_DIRECTORY options",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds add_test_script and add_test_scripts, which run a file through a RUNNER (a target or a command). add_test_executables and add_test_scripts gain BASE_DIRECTORY, which sets both test naming and how relative paths resolve, and DISABLED, which builds or registers tests but doesn't run them. Every DISABLED entry must be one of the tests, otherwise configuration fails.",
+    "why": "Supports tests run by an interpreter or runner, and lets you skip specific tests without removing them.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use add_test_scripts(... RUNNER <cmd>) for script-based tests and DISABLED to skip tests. Script test names keep the file extension. Executable test names drop it."
+  }
+}

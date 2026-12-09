@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "c444be777b16ebca993011056e2fa9a795956e18",
+  "date": "2026-11-09T07:59:16+01:00",
+  "subject": "Take the callable directly in `call_into_native` (#80)",
+  "pr": 80,
+  "url": "https://github.com/holepunchto/libjs/pull/80",
+  "release": null,
+  "files": 2,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Pass callables to the internal native-call helper directly instead of via std::function",
+    "category": "performance",
+    "impact": "low",
+    "what": "The internal `call_into_native` helper is now a template that takes the callable directly instead of a `std::function`. A stress test's loop count went from 200,000 to 1,000,000.",
+    "why": "The diff suggests it avoids the cost of wrapping each call into native code in a `std::function`.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API change. Native callbacks may cost a little less per call."
+  }
+}

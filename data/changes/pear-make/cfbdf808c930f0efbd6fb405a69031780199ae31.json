@@ -1,0 +1,23 @@
+{
+  "repo": "pear-make",
+  "sha": "cfbdf808c930f0efbd6fb405a69031780199ae31",
+  "date": "2026-11-11T22:12:38+01:00",
+  "subject": "Use prod links in readme (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/pear-make/pull/15",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "README install commands now use the production pear:// link",
+    "category": "docs",
+    "impact": "low",
+    "what": "The `pear://TODO` placeholders in the README's `pear install` and `npx pear-install` commands are replaced with the production key `pear://u3d888539k964t6omfzxdmf1a9c4jx4iiprm8jyt56x91izm78sy`.",
+    "why": "So the README install instructions point to the real production link.",
+    "why_source": "commit-message",
+    "for_app_developers": "Install from the production link shown in the README."
+  }
+}

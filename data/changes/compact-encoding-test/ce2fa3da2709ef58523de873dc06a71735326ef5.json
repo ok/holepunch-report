@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "ce2fa3da2709ef58523de873dc06a71735326ef5",
+  "date": "2026-11-13T18:13:41+05:30",
+  "subject": "Build against 3.7.0 and record the non-number question (#155)",
+  "pr": 155,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/155",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Pin compact-encoding 3.7.0; values that aren't numbers stay outside the spec",
+    "category": "docs",
+    "impact": "low",
+    "what": "The reference pin moves to 3.7.0, where the float codecs also refuse non-numbers. CODECS.md now says the spec has no rule for values that aren't numbers and leaves that to each implementation. No answers changed.",
+    "why": "The old paragraph said the float codecs coerce such values, which is no longer true as of upstream #101.",
+    "why_source": "commit-message",
+    "for_app_developers": "No fixture changes. How a port handles input that isn't a number is up to the port."
+  }
+}

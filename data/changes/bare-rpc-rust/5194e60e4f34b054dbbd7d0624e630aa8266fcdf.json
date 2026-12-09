@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-rust",
+  "sha": "5194e60e4f34b054dbbd7d0624e630aa8266fcdf",
+  "date": "2026-11-24T14:27:51+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-rust/commit/5194e60e4f34b054dbbd7d0624e630aa8266fcdf",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README that names the project and links to librpc.",
+    "why": "Sets up the repository.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do. The commit adds no code yet."
+  }
+}

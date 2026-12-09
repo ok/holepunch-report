@@ -1,0 +1,23 @@
+{
+  "repo": "noise-handshake",
+  "sha": "e9926e02386b5ab99099953030d1dbb6f2e0f501",
+  "date": "2026-11-09T20:49:54+01:00",
+  "subject": "Add `publish` workflow (#20)",
+  "pr": 20,
+  "url": "https://github.com/holepunchto/noise-handshake/pull/20",
+  "release": "4.2.1",
+  "files": 1,
+  "additions": 19,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add GitHub workflow to publish to npm on version tags",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a GitHub Actions workflow that publishes the package when a v* tag is pushed.",
+    "why": "Automates releases.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

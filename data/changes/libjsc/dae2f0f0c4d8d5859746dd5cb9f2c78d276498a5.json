@@ -1,0 +1,23 @@
+{
+  "repo": "libjsc",
+  "sha": "dae2f0f0c4d8d5859746dd5cb9f2c78d276498a5",
+  "date": "2026-11-16T15:48:20+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#34)",
+  "pr": 34,
+  "url": "https://github.com/holepunchto/libjsc/pull/34",
+  "release": null,
+  "files": 3,
+  "additions": 43,
+  "deletions": 98,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build switched to cmake-prelude and cmake-test, replacing hand-written library targets",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The hand-written `js`, `js_shared` and `js_static` targets and the `install()` rule were removed. Library targets now come from cmake-prelude's `add_library_targets`, with export turned off. Tests link against `js::static`. libjs headers are attached to the `js_headers` target.",
+    "why": "To use the shared CMake tooling instead of custom target definitions.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If your CMake build referenced `js_shared` or `js_static`, or relied on the install rule, switch to the targets cmake-prelude now generates (for example `js::static`)."
+  }
+}

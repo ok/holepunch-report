@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "1ae3452b68145fa1da93a7ac02acc8830d9fddc4",
+  "date": "2026-11-12T09:08:49+01:00",
+  "subject": "remove libatomic check (#1265)",
+  "pr": 1265,
+  "url": "https://github.com/holepunchto/pear/pull/1265",
+  "release": "3.8.0-rc.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Linux startup no longer checks for libatomic",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Removes the Linux boot check that loaded rocksdb-native and exited with libatomic install instructions if loading failed.",
+    "why": "Not stated in the commit.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "On Linux systems without libatomic, Pear no longer prints install hints at startup. A missing library will now cause a failure later, with a different error."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ui-kit",
+  "sha": "61b6aa53a132f6230c661e3c46f3011fa01dae4c",
+  "date": "2026-12-03T14:05:47+01:00",
+  "subject": "Update Bare (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/bare-ui-kit/pull/25",
+  "release": "0.3.5",
+  "files": 4,
+  "additions": 13,
+  "deletions": 21,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundled runtime moves to Bare 1.40.0 and timers set from display link callbacks now fire on time",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The bundled Bare goes to 1.40.0. The runtime no longer installs a CFRunLoop observer that ran the Bare loop each time the main run loop was about to wait. A new test checks that a 100 ms `setTimeout` set after a display-link frame fires within 1 s.",
+    "why": "The new test suggests timers scheduled from callbacks outside the runtime's loop, such as display links, were not firing on time. The newer Bare apparently makes the observer unnecessary.",
+    "why_source": "tests",
+    "for_app_developers": "Timers and other work scheduled from native callbacks such as display link ticks should now run on time. Code that relied on the Bare loop running every time the main run loop goes idle may see different scheduling."
+  }
+}

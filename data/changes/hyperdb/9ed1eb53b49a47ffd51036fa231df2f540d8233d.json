@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdb",
+  "sha": "9ed1eb53b49a47ffd51036fa231df2f540d8233d",
+  "date": "2026-11-18T14:02:28-06:00",
+  "subject": "skip indexes newer than the record version on insert and delete (#118)",
+  "pr": 118,
+  "url": "https://github.com/holepunchto/hyperdb/pull/118",
+  "release": "6.11.2",
+  "files": 2,
+  "additions": 111,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Inserts and deletes skip indexes newer than the current db version",
+    "category": "fix",
+    "impact": "medium",
+    "what": "On insert, index keys are now only written for indexes whose version is at or below the active db version. Before, an index newer than that version still got entries. On delete, each skipped index now gets an empty update list, so the per-index updates stay matched to their indexes.",
+    "why": "Writing entries into an index newer than the db version left stale data in it. On delete, skipped indexes got no update list, so the list no longer matched up with the collection's indexes. The tests cover reading a new index after deleting an old row.",
+    "why_source": "tests",
+    "for_app_developers": "If you call setVersions() with a db version older than an index, writes no longer add entries to that index, and rewriting a record removes any entries it already had there. After you delete a pre-existing row, a newly added index returns correct results."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "udx-native",
+  "sha": "a0a122ece29388cd2a692b528a44880e465ee937",
+  "date": "2026-11-26T17:54:40+01:00",
+  "subject": "Use `libnapish` (#117)",
+  "pr": 117,
+  "url": "https://github.com/holepunchto/udx-native/pull/117",
+  "release": "1.22.3",
+  "files": 2,
+  "additions": 4,
+  "deletions": 18,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Switch Node-API build to libnapish and require CMake 4.0",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The Node-API addon now links the libnapish static library. This replaces the bare-compat-napi headers and the hardcoded NAPI_VERSION=9 define. The cmake-npm and bare-compat-napi dependencies were removed, cmake-napi was bumped to ^1.5.0, and the minimum CMake version went from 3.25 to 4.0.",
+    "why": "Not stated. The diff shows it consolidates the Node-API compatibility layer into libnapish.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No change to the JS API. If you build udx-native from source, you now need CMake 4.0 or newer. Prebuilt binaries are unaffected."
+  }
+}

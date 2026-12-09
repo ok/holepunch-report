@@ -1,0 +1,23 @@
+{
+  "repo": "rocksdb-native",
+  "sha": "d1acb44921c5c000dd504272d2923aa040497d89",
+  "date": "2026-12-01T13:59:25+01:00",
+  "subject": "Support direct blob writes (#143)",
+  "pr": 143,
+  "url": "https://github.com/holepunchto/rocksdb-native/pull/143",
+  "release": "3.21.0",
+  "files": 4,
+  "additions": 63,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Adds blob direct writes and an `allowConcurrentMemtableWrite` option",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Column families accept new `enableBlobDirectWrite` (default false) and `blobDirectWritePartitions` (default 1) options. The database accepts a new `allowConcurrentMemtableWrite` option (default true).",
+    "why": "Exposes RocksDB's blob direct write mode. That mode can't be used with concurrent memtable writes.",
+    "why_source": "tests",
+    "for_app_developers": "To use blob direct writes, set `enableBlobFiles`, `enableBlobDirectWrite` and `allowConcurrentMemtableWrite: false`. Otherwise `ready()` rejects with a concurrent memtable writes error."
+  }
+}

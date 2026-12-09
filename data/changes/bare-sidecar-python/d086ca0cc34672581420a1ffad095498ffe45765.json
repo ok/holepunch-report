@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-python",
+  "sha": "d086ca0cc34672581420a1ffad095498ffe45765",
+  "date": "2026-11-30T13:36:29+01:00",
+  "subject": "Update Bare and align with `bare-sidecar`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-python/commit/d086ca0cc34672581420a1ffad095498ffe45765",
+  "release": null,
+  "files": 6,
+  "additions": 116,
+  "deletions": 124,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Sidecar now always exits when Bare.IPC closes, and closes IPC when the host ends it; Bare 1.39.0",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Before, adding your own `close` listener to `Bare.IPC` stopped the automatic `Bare.exit()`. Now the runtime always exits when IPC closes. The IPC pipe now uses `allowHalfOpen: false`, so the sidecar closes its side as soon as the host ends the connection. The bundled Bare runtime is updated to 1.39.0. The `spawn()` docstring now says a relative `entry` is resolved against the process's working directory.",
+    "why": "According to the code comment, closing the sidecar's side once the host ends its side lets the process exit when the host goes away without closing the connection. The commit says this matches the behaviour of `bare-sidecar`.",
+    "why_source": "code-comments",
+    "for_app_developers": "You can no longer keep the process alive or choose its exit code by adding a `close` listener on `Bare.IPC`. Set `Bare.exitCode` or handle `Bare.on('exit')` instead, as the updated test fixture does. Your sidecar can't keep writing once the host has ended its side, because the connection now closes."
+  }
+}

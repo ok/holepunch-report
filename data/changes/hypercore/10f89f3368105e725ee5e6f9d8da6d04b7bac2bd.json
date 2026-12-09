@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "10f89f3368105e725ee5e6f9d8da6d04b7bac2bd",
+  "date": "2026-12-03T17:53:28-06:00",
+  "subject": "Fix request leak (#963)",
+  "pr": 963,
+  "url": "https://github.com/holepunchto/hypercore/pull/963",
+  "release": "11.41.1",
+  "files": 2,
+  "additions": 70,
+  "deletions": 22,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix leaked block requests that kept disconnected peers in memory",
+    "category": "fix",
+    "impact": "medium",
+    "what": "A block request's `processing` state is now a counter instead of a boolean. Each incoming-data handler releases the request it marked, not whatever request is currently stored at that index. The unused `_markProcessed` was removed.",
+    "why": "If a block resolved locally while its data was still being processed, stale BlockRequests stayed in other peers' wants. Those requests kept disconnected peers in memory.",
+    "why_source": "tests",
+    "for_app_developers": "Long-running replicating apps should use less memory, because peers are now freed after they disconnect. No API changes."
+  }
+}

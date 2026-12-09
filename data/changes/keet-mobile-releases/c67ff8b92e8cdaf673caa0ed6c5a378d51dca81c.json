@@ -1,0 +1,23 @@
+{
+  "repo": "keet-mobile-releases",
+  "sha": "c67ff8b92e8cdaf673caa0ed6c5a378d51dca81c",
+  "date": "2026-11-19T14:55:33+02:00",
+  "subject": "Update CHANGELOG.md",
+  "pr": null,
+  "url": "https://github.com/holepunchto/keet-mobile-releases/commit/c67ff8b92e8cdaf673caa0ed6c5a378d51dca81c",
+  "release": null,
+  "files": 1,
+  "additions": 10,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Changelog adds 4.26.1 and 4.26.2 entries",
+    "category": "docs",
+    "impact": "none",
+    "what": "Adds 4.26.1 and 4.26.2 sections to CHANGELOG.md. Each one only says \"General bug fixes and stability improvements.\"",
+    "why": "To record two patch releases.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. The notes don't say what was fixed."
+  }
+}

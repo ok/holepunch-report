@@ -1,0 +1,23 @@
+{
+  "repo": "dl-native",
+  "sha": "8b1bd72734a9a8d3acf93366bc78faf36ca8dace",
+  "date": "2026-11-24T09:30:18+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/dl-native/commit/8b1bd72734a9a8d3acf93366bc78faf36ca8dace",
+  "release": "1.0.2",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI prebuilds for macOS and iOS now run on macos-15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows moved from macos-14 to macos-15 runners.",
+    "why": "Updates the CI runner image.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

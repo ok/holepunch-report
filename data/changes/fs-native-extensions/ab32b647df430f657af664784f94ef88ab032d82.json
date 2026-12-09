@@ -1,0 +1,23 @@
+{
+  "repo": "fs-native-extensions",
+  "sha": "ab32b647df430f657af664784f94ef88ab032d82",
+  "date": "2026-11-18T14:49:07+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/fs-native-extensions/commit/ab32b647df430f657af664784f94ef88ab032d82",
+  "release": "1.5.4",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build Apple prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish CI workflows now run Darwin and iOS jobs on macos-15 instead of macos-14.",
+    "why": "Updates the CI build environment.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

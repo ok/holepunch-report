@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pack",
+  "sha": "00ae226a3289e56d7e92f7efa6b9b7fd4fadb5d8",
+  "date": "2026-11-16T11:05:04+01:00",
+  "subject": "Forward `type` to `bare-bundle` (#41)",
+  "pr": 41,
+  "url": "https://github.com/holepunchto/bare-pack/pull/41",
+  "release": "3.2.0",
+  "files": 3,
+  "additions": 78,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Record each module's type (script, module, json, addon, etc.) in packed bundles",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Each bundled module is now written with a `type` (script, module, json, bundle, addon, binary or text), taken from how `bare-module-traverse` reached it. Files that are also included as assets get no type, so the loader infers it from the extension. The minimum `bare-bundle` version is now ^1.12.0.",
+    "why": "An asset may be reached as an asset first, in which case its type follows its extension rather than how it is imported. Leaving the type out lets the loader infer it.",
+    "why_source": "code-comments",
+    "for_app_developers": "Packed bundles now carry per-module types that `bundle.type(url)` can read. Bundle output differs from earlier versions, so update any snapshot or byte-for-byte comparisons."
+  }
+}

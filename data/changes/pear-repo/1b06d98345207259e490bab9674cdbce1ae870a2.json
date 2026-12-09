@@ -1,0 +1,23 @@
+{
+  "repo": "pear-repo",
+  "sha": "1b06d98345207259e490bab9674cdbce1ae870a2",
+  "date": "2026-12-04T14:19:26+01:00",
+  "subject": "win fix (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/pear-repo/pull/4",
+  "release": "0.0.2",
+  "files": 14,
+  "additions": 2974,
+  "deletions": 3301,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Windows shell fix; gip pinning of unpinned links removed, with its 'resolved' and 'unpinned' ops",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The shell helper now runs commands on Windows through Node's built-in `shell` option instead of calling `cmd /d /s /c` itself. When a link has no tag, semver or ref to resolve, install/make no longer asks `gip resolve` to pin it to `<fork>.<length>`, and the `resolved` and `unpinned` ops are gone. `Versions.gip()` and `Place.hosts()` were also removed, and the tests were restructured, with the e2e tests merged into `test/index.test.js`.",
+    "why": "The title is 'win fix', so the shell change is presumably meant to make lifecycle commands run correctly on Windows. The commit message gives no reason for dropping gip pinning.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Stop listening for the `resolved` and `unpinned` ops. A link without a release tag is now cloned as whatever is currently served, not pinned to a length."
+  }
+}

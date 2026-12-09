@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "148029341e0798a50e186304fe3b91d2c0768066",
+  "date": "2026-11-26T09:34:28+01:00",
+  "subject": "Disable snapshot compression",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/148029341e0798a50e186304fe3b91d2c0768066",
+  "release": null,
+  "files": 1,
+  "additions": 5,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Disable V8 snapshot compression",
+    "category": "performance",
+    "impact": "low",
+    "what": "Sets `v8_enable_snapshot_compression = false`, so the snapshot is embedded uncompressed. V8 enabled compression on Android by default.",
+    "why": "Compression depends on zlib, which is now disabled. An uncompressed snapshot also avoids decompression each time an isolate is created.",
+    "why_source": "code-comments",
+    "for_app_developers": "On Android, isolates should start faster, but the binary is larger."
+  }
+}

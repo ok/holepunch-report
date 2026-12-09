@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "207beb6f7d8b1b0e5b3c370e50010b99349f9ca1",
+  "date": "2026-11-18T17:16:27+05:30",
+  "subject": "Point the floats and buffers sections at the short-width rule (#169)",
+  "pr": 169,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/169",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 2,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Floats and Buffers sections point to the short-input rejection rule",
+    "category": "docs",
+    "impact": "low",
+    "what": "The Floats and Buffers introductions now cite `decode-rejects-a-short-width` for input shorter than the width.",
+    "why": "Neither section said that a decoder rejects short input.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No change in answers. Float and fixed decoders reject input shorter than their width."
+  }
+}

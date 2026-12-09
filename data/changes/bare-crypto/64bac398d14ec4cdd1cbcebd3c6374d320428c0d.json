@@ -1,0 +1,23 @@
+{
+  "repo": "bare-crypto",
+  "sha": "64bac398d14ec4cdd1cbcebd3c6374d320428c0d",
+  "date": "2026-12-09T12:31:16+01:00",
+  "subject": "Add 'hkdf()' (#56)",
+  "pr": 56,
+  "url": "https://github.com/holepunchto/bare-crypto/pull/56",
+  "release": "1.17.0",
+  "files": 7,
+  "additions": 361,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add hkdf() and hkdfSync() for HKDF key derivation (RFC 5869)",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds hkdf(digest, ikm, salt, info, keylen[, callback]), backed by BoringSSL, plus a hkdfSync alias for Node.js compatibility. Inputs can be strings, ArrayBuffers or views. It returns an ArrayBuffer, or passes one to the callback on a microtask. keylen must be between 1 and 255 times the digest size, or a RangeError is thrown.",
+    "why": "Adds HKDF key derivation. The hkdfSync alias is commented as being there for Node.js compatibility.",
+    "why_source": "code-comments",
+    "for_app_developers": "You can now derive keys with crypto.hkdf or crypto.hkdfSync. Unlike Node, which returns the key as an ArrayBuffer, the callback form here also runs synchronously before it calls back."
+  }
+}

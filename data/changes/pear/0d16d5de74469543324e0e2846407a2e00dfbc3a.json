@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "0d16d5de74469543324e0e2846407a2e00dfbc3a",
+  "date": "2026-11-12T10:41:06+01:00",
+  "subject": "Move sidecar out of deprecated subsystem dir (#1264)",
+  "pr": 1264,
+  "url": "https://github.com/holepunchto/pear/pull/1264",
+  "release": null,
+  "files": 21,
+  "additions": 17,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Sidecar code moved from subsystems/sidecar to sidecar/",
+    "category": "internal",
+    "impact": "none",
+    "what": "Moves the sidecar files to `sidecar/` and updates the relative require paths.",
+    "why": "The subsystems directory is deprecated.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do unless you require internal sidecar files by path."
+  }
+}

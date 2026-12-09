@@ -1,0 +1,23 @@
+{
+  "repo": "bare-punycode",
+  "sha": "7b33208b5dc12c297c4aee6e4ad903d434f98391",
+  "date": "2026-11-27T13:33:42+01:00",
+  "subject": "Use `libpunycode` (#3)",
+  "pr": 3,
+  "url": "https://github.com/holepunchto/bare-punycode/pull/3",
+  "release": "0.2.0",
+  "files": 13,
+  "additions": 510,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Replace the npm `punycode` re-export with a native addon built on libpunycode",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The module no longer re-exports the npm `punycode` package. It is now a native Bare addon, built on libpunycode and libutf, that exports only `encode`, `decode`, `toASCII` and `toUnicode`. Non-string input throws a `TypeError`. Invalid Punycode passed to `decode` throws a `RangeError`. The package now includes prebuilds for Linux, Android, macOS, iOS and Windows, plus TypeScript types.",
+    "why": "The commit title gives the reason as using `libpunycode`, which moves encoding and decoding into native code. The commit message gives no further reason.",
+    "why_source": "commit-message",
+    "for_app_developers": "Code that used other exports from the npm `punycode` package, such as `ucs2` or `version`, will stop working and needs another source for them. Check that your target platform has a prebuild, and update error handling to expect `TypeError` for non-string input and `RangeError` for invalid input."
+  }
+}

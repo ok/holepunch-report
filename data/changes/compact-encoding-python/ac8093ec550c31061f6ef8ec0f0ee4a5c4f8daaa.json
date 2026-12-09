@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-python",
+  "sha": "ac8093ec550c31061f6ef8ec0f0ee4a5c4f8daaa",
+  "date": "2026-11-21T12:17:35+05:30",
+  "subject": "Reject a frame announcing more bytes than follow it (#28)",
+  "pr": 28,
+  "url": "https://github.com/holepunchto/compact-encoding-python/pull/28",
+  "release": "0.1.2",
+  "files": 2,
+  "additions": 16,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "frame decode raises OutOfBounds when the announced length is longer than the remaining buffer",
+    "category": "fix",
+    "impact": "medium",
+    "what": "`frame(...).decode` now raises OutOfBounds if the length prefix runs past the end of the buffer. Before, it decoded the inner value and left the cursor beyond the end of the buffer.",
+    "why": "Decode trusted the announced length, so a truncated frame was accepted and left the state invalid. Closes #18.",
+    "why_source": "commit-message",
+    "for_app_developers": "Truncated or malformed frames now raise OutOfBounds instead of returning a value. Handle the error where you decode untrusted input."
+  }
+}

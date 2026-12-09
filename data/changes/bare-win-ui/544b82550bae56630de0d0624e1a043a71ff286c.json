@@ -1,0 +1,23 @@
+{
+  "repo": "bare-win-ui",
+  "sha": "544b82550bae56630de0d0624e1a043a71ff286c",
+  "date": "2026-12-05T08:01:22+01:00",
+  "subject": "Handle `Bare.exit()` (#42)",
+  "pr": 42,
+  "url": "https://github.com/holepunchto/bare-win-ui/pull/42",
+  "release": "0.4.1",
+  "files": 1,
+  "additions": 25,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`Bare.exit()` now closes the WinUI app",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The runtime registers an exit handler that calls `Application::Current().Exit()` when `Bare.exit()` is called. During shutdown it then skips terminating and running Bare again. The poller thread also stops once the dispatcher queue no longer accepts work.",
+    "why": "The commit message gives only the title. Going by the diff, the runtime previously did not respond to `Bare.exit()` and did not handle the case where Bare had already exited during shutdown.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Calling `Bare.exit()` now closes the WinUI application, and the runtime shuts down cleanly afterwards."
+  }
+}

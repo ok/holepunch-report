@@ -1,0 +1,23 @@
+{
+  "repo": "udx-native",
+  "sha": "238dc47a05f7bc92d7cf1e71f1375bfccd55da78",
+  "date": "2026-11-18T11:10:30+01:00",
+  "subject": "Bump `libudx` to `040a316`  (#114)",
+  "pr": 114,
+  "url": "https://github.com/holepunchto/udx-native/pull/114",
+  "release": "1.22.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled libudx to 040a316",
+    "category": "internal",
+    "impact": "low",
+    "what": "The libudx native library is now fetched at commit 040a316 instead of 9c9a0e7.",
+    "why": "Not stated. It picks up newer libudx code, but the commit doesn't say what changed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API changes in this repo. Any change in behaviour would come from libudx, so check the libudx history between 9c9a0e7 and 040a316 if you need the details."
+  }
+}

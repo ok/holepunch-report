@@ -1,0 +1,23 @@
+{
+  "repo": "libcompact",
+  "sha": "d01448ace377873799afa89523fc6cb5062bdb6b",
+  "date": "2026-11-27T20:50:17+05:30",
+  "subject": "record that the utf8 divergences are deliberate (#18)",
+  "pr": 18,
+  "url": "https://github.com/holepunchto/libcompact/pull/18",
+  "release": null,
+  "files": 2,
+  "additions": 2,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Mark the utf8 decode differences as deliberate",
+    "category": "internal",
+    "impact": "none",
+    "what": "Removes the utf8 decode entry from TODO.md and updates the test comment to say the differences are by design.",
+    "why": "Returning the raw bytes is intended; replacement is handled by the new decoder.",
+    "why_source": "code-comments",
+    "for_app_developers": "Nothing to do."
+  }
+}

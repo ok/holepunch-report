@@ -1,0 +1,23 @@
+{
+  "repo": "libqjs",
+  "sha": "dca1860bc1ab36d036f5b07ba737998530fd3525",
+  "date": "2026-11-13T16:48:49+01:00",
+  "subject": "Use shared actions",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjs/commit/dca1860bc1ab36d036f5b07ba737998530fd3525",
+  "release": null,
+  "files": 1,
+  "additions": 7,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Switch CI workflow to shared Holepunch actions",
+    "category": "internal",
+    "impact": "none",
+    "what": "Renamed the test workflow to `integrate.yml`, which now uses the shared bare-base and compile-prebuilds actions.",
+    "why": "CI housekeeping.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

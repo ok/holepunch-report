@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "03f4dddfd58fb41b89eddc3d34eb841d13cc5f7a",
+  "date": "2026-11-20T23:24:40+02:00",
+  "subject": "feat: keep Gear proposals and pear CLI requests apart (#42)",
+  "pr": 42,
+  "url": "https://github.com/holepunchto/gear/pull/42",
+  "release": null,
+  "files": 6,
+  "additions": 113,
+  "deletions": 31,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Separate copies of a pending proposal for Gear co-signers and the pear CLI; Gear signatures get a gear: prefix",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "A pending proposal now offers two labelled copies: the proposal for Gear co-signers, and the full `pear multisig sign <request> <name>` command for the pear CLI. The pear copy opens by default when a signer still to sign isn't known to use Gear. Signatures Gear hands out are now prefixed `gear:`; pasting one strips the prefix and records that signer as a Gear seat. Pasting a proposal for a key your Gear seat isn't on now also returns the pear CLI command for it.",
+    "why": "`pear multisig sign` failed with \"Invalid signing request\" when given a Gear proposal, because the proposal wraps the raw request.",
+    "why_source": "commit-message",
+    "for_app_developers": "Signatures copied from Gear now start with `gear:`. A Gear version without this change may not strip the prefix (the diff doesn't show the older code). Signers using the pear CLI should copy the command from \"For the pear CLI\", not the proposal."
+  }
+}

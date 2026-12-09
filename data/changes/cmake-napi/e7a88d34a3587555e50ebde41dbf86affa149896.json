@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-napi",
+  "sha": "e7a88d34a3587555e50ebde41dbf86affa149896",
+  "date": "2026-11-17T14:41:18+01:00",
+  "subject": "Align with `cmake-bare` and add tests (#13)",
+  "pr": 13,
+  "url": "https://github.com/holepunchto/cmake-napi/pull/13",
+  "release": "1.5.0",
+  "files": 21,
+  "additions": 699,
+  "deletions": 79,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Restrict addon exports, add HOST/INSTALL options, cache headers, load runtime deps",
+    "category": "breaking",
+    "impact": "high",
+    "what": "On Linux and macOS, addons now export only the Node-API loader symbols, and `WINDOWS_EXPORT_ALL_SYMBOLS` is no longer set. `add_napi_module` gains `INSTALL OFF` and `INSTALL TARGET <t>...`, which installs shared-library dependencies into a `<name>/` directory next to the addon. The addon gets an rpath to that directory, and on Windows the delay-load hook loads it from there. Other changes: a `HOST` option on the platform/arch/environment/target helpers, a new `napi_simulator`, and an `environment` of `simulator` for iOS simulator builds. When cross-compiling with no arch set, the arch is now `unknown`. Headers are downloaded atomically to `${CMAKE_BINARY_DIR}/_napi` and reused, and `node.lib` moves to `lib/<arch>/`.",
+    "why": "To align with `cmake-bare`, support shipping runtime dependencies alongside addons, and add tests. Code comments say the host arch was dropped as a cross-compile fallback because it 'says nothing about the target'.",
+    "why_source": "code-comments",
+    "for_app_developers": "Code that relied on other addon symbols being exported, or on all symbols being exported on Windows, must export them explicitly. Check prebuild paths: iOS simulator targets now carry a `-simulator` suffix, and cross-compiles with no arch set now resolve to `-unknown`. Use `INSTALL TARGET` to ship dependent shared libraries, and on Windows also add `/DELAYLOAD:<lib>.dll` for each one."
+  }
+}

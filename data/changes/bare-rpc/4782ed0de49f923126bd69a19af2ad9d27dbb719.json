@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc",
+  "sha": "4782ed0de49f923126bd69a19af2ad9d27dbb719",
+  "date": "2026-11-10T14:21:45+01:00",
+  "subject": "Add cancellation support (#52)",
+  "pr": 52,
+  "url": "https://github.com/holepunchto/bare-rpc/pull/52",
+  "release": "2.0.0",
+  "files": 17,
+  "additions": 1004,
+  "deletions": 47,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add request cancellation, timeouts, AbortSignal support and a CANCEL wire message",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds `req.cancel(reason)` and `signal`/`timeout` options to `rpc.request(command, opts)`. A new CANCEL message (type 4) tells the peer to stop. On the answering side, requests and events get a `signal` that aborts when the peer cancels or the session ends. Adds the `CANCELLED` and `TIMEOUT` error codes. Destroying a response stream before the answer arrives now cancels the request.",
+    "why": "Callers need a way to give up on in-flight requests and to let handlers stop work early. The README documents the semantics in detail.",
+    "why_source": "code-comments",
+    "for_app_developers": "Use `req.cancel()`, `{ timeout }` or `{ signal }` to stop requests, and pass `req.signal` into handler work. A cancel is sent when you cancel or destroy a response stream early, and peers on older versions fail the session with `UNKNOWN_MESSAGE` when they receive one."
+  }
+}

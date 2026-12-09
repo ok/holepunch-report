@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "52b9be958224154a029b590fcd7cef04c9eb465a",
+  "date": "2026-11-22T01:44:27+01:00",
+  "subject": "dep bump (#84)",
+  "pr": 84,
+  "url": "https://github.com/holepunchto/gear/pull/84",
+  "release": null,
+  "files": 2,
+  "additions": 76,
+  "deletions": 21,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move several Hypercore packages from devDependencies to dependencies",
+    "category": "internal",
+    "impact": "low",
+    "what": "corestore, hypercore-id-encoding, hyperdht, hyperswarm and which-runtime moved to dependencies. hypercore-sign-lib and sodium-native were added there. hypercore-sign-lib is now listed in both sections.",
+    "why": "Not stated. Most likely the app needs these packages at runtime.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Production installs now pull in these packages. Reinstall dependencies."
+  }
+}

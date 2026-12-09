@@ -1,0 +1,23 @@
+{
+  "repo": "bare-device",
+  "sha": "0a2b4b41ab19669cbc5abfa0921cc0b699cb4863",
+  "date": "2026-12-05T08:01:16+01:00",
+  "subject": "Disable GTK portals (#36)",
+  "pr": 36,
+  "url": "https://github.com/holepunchto/bare-device/pull/36",
+  "release": "0.1.15",
+  "files": 1,
+  "additions": 3,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Disable GTK desktop portals when running Linux apps under Xvfb",
+    "category": "performance",
+    "impact": "low",
+    "what": "Apps launched under the virtual Xvfb display now get `GDK_DEBUG=no-portals` set, unless the caller's environment overrides it.",
+    "why": "The virtual display has no desktop portals, and GTK waits 25 seconds for each one before giving up.",
+    "why_source": "code-comments",
+    "for_app_developers": "GTK apps launched on a Linux machine with no display, such as a CI runner, should start without the long portal timeouts."
+  }
+}

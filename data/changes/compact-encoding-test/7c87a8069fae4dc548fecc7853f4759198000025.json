@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "7c87a8069fae4dc548fecc7853f4759198000025",
+  "date": "2026-11-19T12:51:49+05:30",
+  "subject": "Point the buffer and fixed-width sections at the right rules (#195)",
+  "pr": 195,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/195",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 3,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Point the fixed-width and buffer sections at the right decoder rules",
+    "category": "docs",
+    "impact": "low",
+    "what": "The fixed-width section now references `decode-rejects-a-short-width`. The buffers section notes that `raw` follows `raw-takes-the-rest` rather than `decode-consumes-its-form`. A TODO is added about unchecked reasons.",
+    "why": "The sections pointed at incomplete or wrong rules.",
+    "why_source": "commit-message",
+    "for_app_developers": "No behaviour change. Cross-references only."
+  }
+}

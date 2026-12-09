@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "4f7b304e80f276df28ecacd75b1f2f85701d253a",
+  "date": "2026-11-11T15:43:29+05:30",
+  "subject": "Record orderedRecord and orderedStringRecord (#143)",
+  "pr": 143,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/143",
+  "release": "0.3.0",
+  "files": 5,
+  "additions": 11,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add orderedRecord and orderedStringRecord to the taxonomy, with no cases yet",
+    "category": "feature",
+    "impact": "low",
+    "what": "`orderedStringRecord` is now listed in `index.json` as a combinator with no fixtures, and the coverage test now accepts `orderedRecord` as a known helper. CODECS.md now tells callers who need a fixed key order to use `orderedRecord`.",
+    "why": "The reference added these codecs, and the corpus has to know every codec the reference exports.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No answers changed. If you need records with a stable key order, use `orderedRecord`. A plain `record` with more than one key still isn't portable."
+  }
+}

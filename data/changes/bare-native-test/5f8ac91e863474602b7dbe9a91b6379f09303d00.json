@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-test",
+  "sha": "5f8ac91e863474602b7dbe9a91b6379f09303d00",
+  "date": "2026-12-07T15:56:13+01:00",
+  "subject": "Add `args` option and support `--` (#26)",
+  "pr": 26,
+  "url": "https://github.com/holepunchto/bare-native-test/pull/26",
+  "release": "0.2.2",
+  "files": 7,
+  "additions": 39,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add an `args` option and pass CLI arguments after `--` to the app",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`run()` takes a new `args` option, and the CLI passes everything after `--` to the app unparsed. The app reads them from `Bare.argv`. The arguments come after any the platform needs, such as `-ApplePersistenceIgnoreState YES` on macOS. Also requires `bare-device` ^0.1.16.",
+    "why": "So tests can receive launch arguments.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use `bare-native-test test.js -- --verbose` or `run(entry, { args: [...] })` and read the values from the end of `Bare.argv`."
+  }
+}

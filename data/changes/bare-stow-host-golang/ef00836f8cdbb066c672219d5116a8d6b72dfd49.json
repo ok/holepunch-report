@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-host-golang",
+  "sha": "ef00836f8cdbb066c672219d5116a8d6b72dfd49",
+  "date": "2026-11-24T15:14:18+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow-host-golang/commit/ef00836f8cdbb066c672219d5116a8d6b72dfd49",
+  "release": null,
+  "files": 13,
+  "additions": 2062,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release of the Go host for the bare-stow lifecycle",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the `stow` package. `Wrap(transport, *Options)` returns an `*IPC` that carries control and user data frames over any `io.ReadWriteCloser` and sends a `configure` frame with the grace period. `IPC` provides Ready(ctx), Read/Write for user data, Wait, ExitCode, Terminate, Close and Exited. Failures are returned as `*WorkerError` with one of the codes WORKER_ERROR, WORKER_EXITED, WORKER_KILLED, WORKER_CLOSED, WORKER_TIMEOUT or TRANSPORT_ERROR. Options are Kill, Timeout, and Grace (defaults to 5s).",
+    "why": "Gives Go hosts the same lifecycle as the JavaScript bare-stow-host for workers launched with bare-stow, such as through bare-sidecar-golang.",
+    "why_source": "commit-message",
+    "for_app_developers": "Wrap your transport and call `IPC.Exited(code, signal)` when the worker process exits. If you don't, a crashed worker's end is held back and Read, Wait and Close can block. Use `errors.As` to get a `*WorkerError`. The module requires Go 1.26."
+  }
+}

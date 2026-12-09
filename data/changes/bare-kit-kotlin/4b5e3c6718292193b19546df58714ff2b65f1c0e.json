@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-kotlin",
+  "sha": "4b5e3c6718292193b19546df58714ff2b65f1c0e",
+  "date": "2026-12-01T19:20:29+01:00",
+  "subject": "Keep `bare_kit::exports` out of the `OBJECT` library",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-kotlin/commit/4b5e3c6718292193b19546df58714ff2b65f1c0e",
+  "release": "0.2.9",
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Link bare_kit::exports only into the shared library",
+    "category": "fix",
+    "impact": "low",
+    "what": "`bare_kit::exports` is now linked only to the shared library target, not to the intermediate OBJECT library.",
+    "why": "The commit title says the exports target should stay out of the OBJECT library. It is only needed when linking the final shared library.",
+    "why_source": "commit-message",
+    "for_app_developers": "No API change. This only adjusts how the native library is built."
+  }
+}

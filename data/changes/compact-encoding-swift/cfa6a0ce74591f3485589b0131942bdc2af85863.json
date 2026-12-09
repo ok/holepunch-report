@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-swift",
+  "sha": "cfa6a0ce74591f3485589b0131942bdc2af85863",
+  "date": "2026-11-25T18:46:36+05:30",
+  "subject": "reject a decode count that Int cannot hold (#26)",
+  "pr": 26,
+  "url": "https://github.com/holepunchto/compact-encoding-swift/pull/26",
+  "release": null,
+  "files": 4,
+  "additions": 27,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Buffer and Frame decoding throws instead of crashing when the length prefix is too large for Int",
+    "category": "fix",
+    "impact": "medium",
+    "what": "`Primitive.Buffer` and `Primitive.Frame` now convert the decoded length with `Int(exactly:)` and throw `DecodingError.outOfBounds` if it doesn't fit. Before, a prefix such as `UInt.max` crashed the process when it was converted to `Int`.",
+    "why": "Converting a very large `UInt` length to `Int` crashes at runtime. The tests show that untrusted input with a 0xff-prefixed varint could trigger this.",
+    "why_source": "tests",
+    "for_app_developers": "Malformed or hostile input can no longer crash your process this way. You get a catchable `DecodingError.outOfBounds` instead."
+  }
+}

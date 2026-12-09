@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-swift",
+  "sha": "3c0e531aa52e799b34eb6e9548184061bcb88e0b",
+  "date": "2026-11-25T18:46:41+05:30",
+  "subject": "sort record keys by their UTF-8 bytes (#27)",
+  "pr": 27,
+  "url": "https://github.com/holepunchto/compact-encoding-swift/pull/27",
+  "release": null,
+  "files": 2,
+  "additions": 9,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Record codec sorts keys by their UTF-8 bytes instead of Swift string order",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "`Primitive.Record` now sorts keys by comparing their UTF-8 bytes in order, instead of using Swift `String` `<`, during preencode and encode.",
+    "why": "Swift string comparison treats Unicode-equivalent strings as equal even when their bytes differ (normalisation), so it can order keys differently from other compact-encoding implementations.",
+    "why_source": "code-comments",
+    "for_app_developers": "Encoded bytes can change for records with keys that are Unicode-equivalent but stored differently. The new order matches other implementations. Decoding is not affected."
+  }
+}

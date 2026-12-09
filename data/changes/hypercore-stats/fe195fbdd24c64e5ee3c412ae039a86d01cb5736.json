@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore-stats",
+  "sha": "fe195fbdd24c64e5ee3c412ae039a86d01cb5736",
+  "date": "2026-11-26T09:46:20+01:00",
+  "subject": "add rocksdb stats (#23)",
+  "pr": 23,
+  "url": "https://github.com/holepunchto/hypercore-stats/pull/23",
+  "release": "2.6.0",
+  "files": 2,
+  "additions": 134,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add cached RocksDB property stats and Prometheus gauges for corestore and app data",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a new async getRocksdbProperties() method that reads 10 RocksDB properties, such as live SST and blob file sizes, pending compaction bytes and estimated key count. It reads them from the store's hypercore db ('corestore') and from its default column family ('app'). Results are cached for the new rocksdbPropertiesExpiryMs option (default 60s), and concurrent calls share one read. registerPrometheusMetrics now also registers 10 gauges named rocksdb_property_*, each with a 'data' label.",
+    "why": "The code comments say some of these properties walk every SST and blob file, so they are cached to keep storage size and compaction metrics cheap to collect.",
+    "why_source": "code-comments",
+    "for_app_developers": "If you pass a store, you get RocksDB storage metrics in Prometheus, and you can tune how often they refresh with rocksdbPropertiesExpiryMs. These metrics only appear in Prometheus output, not in toJson() or toString(), and dashboards will see 10 extra metric families."
+  }
+}

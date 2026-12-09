@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-01",
+  "headline": "bare-stow 0.4 rollout breaks targets, transforms and expo-bare-kit workers; HyperDB 7 drops Hyperbee v1; librocksdb changes its options API",
+  "overview": "Much of the day went to moving the bare-stow ecosystem to 0.4. Targets, transforms and expo-bare-kit now require it and use a new interface, including the `start({ ipc })` worker signature. HyperDB 7.0.0 removes the Hyperbee v1 engine and replaces db.changes() with db.batches(). librocksdb removed options versioning and renamed its CMake targets, and rocksdb-native 3.21.0 adds blob direct writes. Other changes: kademlia-routing-table 1.0.7 fixes closest() and changes its licence to Apache-2.0, bare-bluetooth-apple adds strict argument validation, and fixes landed in autobee and pear.",
+  "highlights": [
+    {
+      "repo": "hyperdb",
+      "sha": "a6b88fe016c22cfbb076b63ea2aacd8646b3b6c6",
+      "reason": "HyperDB 7.0.0 drops the Hyperbee v1 engine, so HyperDB.bee needs Hyperbee2, and db.changes() is replaced by db.batches()."
+    },
+    {
+      "repo": "expo-bare-kit",
+      "sha": "80e43bb3ae270c3bedd66c2d76aa46d7742d7a75",
+      "reason": "Every worker, including the push worker, must change from `start(ipc)` to `start({ ipc })`."
+    },
+    {
+      "repo": "bare-stow-target-react-native",
+      "sha": "aca5f226a3eea1eaf3fa0af394904b34c0554a59",
+      "reason": "This target requires bare-stow 0.4 and replaces the target.syntax/modules/linking fields and `options` with resolve(), linked and languageOptions; the Pear runtime target and obfuscate transform have matching changes."
+    },
+    {
+      "repo": "librocksdb",
+      "sha": "bfd1244f80b183c421740dac4e39aae4c837290f",
+      "reason": "Init and flush signatures change, and options structs must now be initialised with *_init or the fields you leave out are sent as zeros instead of defaults."
+    },
+    {
+      "repo": "bare-bluetooth-apple",
+      "sha": "3560c50b7a8e8f91bdeb4b29669d8885dd167b2b",
+      "reason": "Public APIs now reject malformed UUIDs, non-Uint8Array payloads and non-boolean flags, and throw DESTROYED when called after destroy()."
+    },
+    {
+      "repo": "libjnitl",
+      "sha": "980b16878ebf290f4124e686abcc4844d7db13b2",
+      "reason": "std support moves into <jnitl/std.h> with a new CMake target, and the array types are unified under java_array_t<T>."
+    },
+    {
+      "repo": "kademlia-routing-table",
+      "sha": "96e7cb655b5d047c2a5c710e25c549aeff256b62",
+      "reason": "closest() now returns the k nodes that are actually nearest by XOR distance, which changes DHT lookup results; table.size and row 'remove' events are fixed in the same release."
+    },
+    {
+      "repo": "autobee",
+      "sha": "ec2f9162ed9f605d7eec264e7686b60bff30347b",
+      "reason": "Fixes a deadlock when rooms with legacy history replay from genesis, and catch-up after many concurrent batches now does fewer undos."
+    }
+  ],
+  "stats": {
+    "changes": 39,
+    "repos": 25,
+    "by_impact": {
+      "high": 10,
+      "low": 12,
+      "medium": 11,
+      "none": 6
+    },
+    "by_category": {
+      "behaviour-change": 4,
+      "fix": 10,
+      "internal": 8,
+      "breaking": 9,
+      "docs": 5,
+      "feature": 3
+    }
+  },
+  "model": "opus"
+}

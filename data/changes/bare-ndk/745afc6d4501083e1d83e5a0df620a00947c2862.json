@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "745afc6d4501083e1d83e5a0df620a00947c2862",
+  "date": "2026-12-03T13:51:41+01:00",
+  "subject": "Handle empty character sequences",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-ndk/commit/745afc6d4501083e1d83e5a0df620a00947c2862",
+  "release": "0.4.1",
+  "files": 2,
+  "additions": 10,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix passing an empty string where a CharSequence is expected",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Converting an empty JS string to a Java `CharSequence` now skips the UTF-16 read. Before, an empty vector's null buffer was passed, which asks for the string's length instead of reading it. A test checks that `setText('Hello').setText('')` leaves the text empty.",
+    "why": "An empty vector has no data pointer, and a null buffer asks for the length instead of copying the string.",
+    "why_source": "code-comments",
+    "for_app_developers": "Passing `''` to text setters such as `setText` now clears the text as expected."
+  }
+}

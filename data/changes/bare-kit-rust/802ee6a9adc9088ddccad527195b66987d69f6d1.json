@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-rust",
+  "sha": "802ee6a9adc9088ddccad527195b66987d69f6d1",
+  "date": "2026-11-27T13:02:35+01:00",
+  "subject": "Fix Android linking",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-rust/commit/802ee6a9adc9088ddccad527195b66987d69f6d1",
+  "release": "0.1.0",
+  "files": 4,
+  "additions": 9,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix Android linking by recording system libraries in the prebuild",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Android now uses the same ELF linker launcher as Linux, writing system libraries to `bare_kit.libs`. `build.rs` links the libraries listed there instead of hardcoding `android` and `log`. The linker scripts were renamed to `linker-coff.cmake` and `linker-elf.cmake`.",
+    "why": "Android had the same problem as Linux: the relocatable link pulled system libraries in statically.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Android builds now link the system libraries listed in the prebuild. Custom Android prebuilds passed via `BARE_KIT_DIR` must now include `bare_kit.libs`."
+  }
+}

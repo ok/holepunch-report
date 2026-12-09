@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-toolchains",
+  "sha": "cfd26c487f1c5240bf1dc104093dace62887252d",
+  "date": "2026-11-13T10:04:40+01:00",
+  "subject": "Support running FreeRTOS tests under QEMU (#59)",
+  "pr": 59,
+  "url": "https://github.com/holepunchto/cmake-toolchains/pull/59",
+  "release": "2.4.0",
+  "files": 10,
+  "additions": 204,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `FREERTOS_QEMU` option to run FreeRTOS tests under QEMU with CTest",
+    "category": "feature",
+    "impact": "medium",
+    "what": "With `-DFREERTOS_QEMU=ON`, the FreeRTOS toolchains link executables with picolibc's semihosting startup code and a memory layout for the QEMU machine (`mps2-an505` for Armv8-M, `virt` for RISC-V). They also set `CMAKE_CROSSCOMPILING_EMULATOR` to a script that runs QEMU and passes the arguments through. The README now uses `--toolchain` in its example, and CI installs QEMU.",
+    "why": "So that code can be tested without a physical board. Semihosting provides the console, the command line and the exit status.",
+    "why_source": "code-comments",
+    "for_app_developers": "Configure with `-DFREERTOS_QEMU=ON` and put `qemu-system-arm` or `qemu-system-riscv32` on PATH, then run your tests with `ctest`. Arguments are split on spaces."
+  }
+}

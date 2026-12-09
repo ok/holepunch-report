@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "430357e9310eb3ec99910bd948b98863824b0be7",
+  "date": "2026-11-25T16:14:57+01:00",
+  "subject": "Add missing `needs` entry",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/430357e9310eb3ec99910bd948b98863824b0be7",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add missing version dependency to the release job",
+    "category": "internal",
+    "impact": "none",
+    "what": "The release job now lists `version` in `needs`.",
+    "why": "The job uses the version output when tagging the release.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

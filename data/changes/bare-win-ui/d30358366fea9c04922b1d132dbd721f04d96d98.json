@@ -1,0 +1,23 @@
+{
+  "repo": "bare-win-ui",
+  "sha": "d30358366fea9c04922b1d132dbd721f04d96d98",
+  "date": "2026-12-02T20:24:07+01:00",
+  "subject": "Add `placeholderForeground` (#38)",
+  "pr": 38,
+  "url": "https://github.com/holepunchto/bare-win-ui/pull/38",
+  "release": "0.3.12",
+  "files": 5,
+  "additions": 75,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `TextBox.placeholderForeground`",
+    "category": "feature",
+    "impact": "low",
+    "what": "`TextBox` has a new `placeholderForeground` property for getting and setting the brush used to draw the placeholder text. Setting it to `null` clears it. The getter returns the same wrapper object that was set.",
+    "why": "The commit message gives only the title. It exposes the WinUI `PlaceholderForeground` property so apps can style placeholder text.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Set `box.placeholderForeground = new SolidColorBrush(...)` to change the colour of placeholder text."
+  }
+}

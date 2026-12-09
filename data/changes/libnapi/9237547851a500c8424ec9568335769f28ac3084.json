@@ -1,0 +1,23 @@
+{
+  "repo": "libnapi",
+  "sha": "9237547851a500c8424ec9568335769f28ac3084",
+  "date": "2026-11-26T18:42:41+01:00",
+  "subject": "Add workflow",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libnapi/commit/9237547851a500c8424ec9568335769f28ac3084",
+  "release": null,
+  "files": 1,
+  "additions": 70,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add CI workflow",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a GitHub Actions workflow that builds for Linux, Android, macOS, iOS and Windows, and runs tests on the desktop platforms.",
+    "why": "Continuous integration.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "awesome-pears",
+  "sha": "da06d52189790f827922615bb47649429077ba3d",
+  "date": "2026-11-25T17:21:22+01:00",
+  "subject": "Add eight PeerLoom apps to Community Deployments (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/awesome-pears/pull/8",
+  "release": null,
+  "files": 1,
+  "additions": 16,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add eight PeerLoom apps to Community Deployments",
+    "category": "docs",
+    "impact": "low",
+    "what": "Adds PearCal, PearCinema, PearCircle, PearGuard, PearList, PearOffice, PearTune and PeerLoom Seeder to the README's Community Deployments list, with links to their sites and repos.",
+    "why": "The commit message says these Bare/bare-kit apps use Hyperswarm and HyperDHT and are released and installable now. They join PearPetal, which was already listed.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can use these repos as real-world examples of Bare and bare-kit apps on desktop, mobile and server. No code changes are needed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libqjs",
+  "sha": "da91a16e0771e1aac28a0cef8c3c3f40c344d7d5",
+  "date": "2026-11-26T18:55:56+01:00",
+  "subject": "Align with `libjs`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjs/commit/da91a16e0771e1aac28a0cef8c3c3f40c344d7d5",
+  "release": null,
+  "files": 1,
+  "additions": 46,
+  "deletions": 45,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Code cache APIs now return a handle released with `js_release_code_cache`",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The `js_create_script_code_cache`, `js_create_module_code_cache` and `js_create_function_code_cache` functions now return `const void *` data plus a `js_code_cache_t *` handle. That handle must be released with the new `js_release_code_cache` instead of `free()`. `js_take_snapshot` gains a `js_snapshot_t **` output, and a stub `js_release_snapshot` is added.",
+    "why": "To match the updated libjs API. A code cache holds its own copy of the bytecode so it can outlive its context.",
+    "why_source": "code-comments",
+    "for_app_developers": "Update calls to pass a `js_code_cache_t **` and call `js_release_code_cache` on it instead of `free()` on the data."
+  }
+}

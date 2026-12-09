@@ -1,0 +1,23 @@
+{
+  "repo": "bark",
+  "sha": "84b6e654136c8afbae1c9533c5aa3ad797a3f93c",
+  "date": "2026-12-04T18:24:18+01:00",
+  "subject": "fix(test): pass the device name and platform (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/bark/pull/4",
+  "release": "0.2.3",
+  "files": 1,
+  "additions": 2,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix `bark test` so it runs on the device and platform you choose",
+    "category": "fix",
+    "impact": "medium",
+    "what": "`bark test` now passes the selected device's platform and name to bare-native-test, where before it passed the device object.",
+    "why": "`--platform` and `--device` were not reaching the test runner in the form it expected.",
+    "why_source": "commit-message",
+    "for_app_developers": "`bark test --platform`/`--device` now target the chosen device."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libjsc",
+  "sha": "bc41188c69568604099a821c4939d0be6450eebe",
+  "date": "2026-11-13T16:48:56+01:00",
+  "subject": "Use shared actions",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjsc/commit/bc41188c69568604099a821c4939d0be6450eebe",
+  "release": null,
+  "files": 1,
+  "additions": 7,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI switched to shared holepunchto actions",
+    "category": "internal",
+    "impact": "none",
+    "what": "The CI workflow was renamed to Integrate and now uses shared build actions.",
+    "why": "To reuse common CI setup.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

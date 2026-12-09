@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ui-kit",
+  "sha": "0806058efd72a46f69faf1fadec18ce1ae966263",
+  "date": "2026-12-03T18:43:15+01:00",
+  "subject": "Break cyclic test dependency",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-ui-kit/commit/0806058efd72a46f69faf1fadec18ce1ae966263",
+  "release": null,
+  "files": 8,
+  "additions": 97,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move test helpers in-repo to break a cyclic dev dependency",
+    "category": "internal",
+    "impact": "none",
+    "what": "The tests now use local `afterAnimationFrame` and `Pointer` helpers built on bare-ui-kit-touch, replacing bare-animation-frame, bare-pointer and the self-reference to bare-ui-kit.",
+    "why": "The commit message says it breaks a cyclic test dependency.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

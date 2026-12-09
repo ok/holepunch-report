@@ -1,0 +1,23 @@
+{
+  "repo": "bare-daemon",
+  "sha": "bce6844db8cc31c08c4951e74e0e204246b0bcbd",
+  "date": "2026-11-24T20:18:57+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-daemon/commit/bce6844db8cc31c08c4951e74e0e204246b0bcbd",
+  "release": null,
+  "files": 2,
+  "additions": 4,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Node-API build switched from bare-compat-napi to libnapish; CMake 4.0 now required",
+    "category": "internal",
+    "impact": "low",
+    "what": "The N-API addon now links `napish::static`, fetched from libnapish. This replaces the bare-compat-napi headers and the NAPI_VERSION=9 define. bare-compat-napi and cmake-npm were removed, cmake-napi was bumped to ^1.5.0, and the minimum CMake version went from 3.31 to 4.0.",
+    "why": "The commit message doesn't say why. The diff only shows the Node-API compatibility layer moving to libnapish.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The JavaScript API is unchanged. If you build the addon from source, you now need CMake 4.0 or newer."
+  }
+}

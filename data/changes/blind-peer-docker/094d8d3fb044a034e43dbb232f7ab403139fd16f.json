@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-docker",
+  "sha": "094d8d3fb044a034e43dbb232f7ab403139fd16f",
+  "date": "2026-12-07T10:49:55+01:00",
+  "subject": "bump hypercore 11.41.1 (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/blind-peer-docker/pull/8",
+  "release": "1.17.0-r3",
+  "files": 1,
+  "additions": 5,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Commit with no message or diff in the input",
+    "category": "internal",
+    "impact": "none",
+    "what": "The input has no message or diff for this commit, so its content is unknown.",
+    "why": "No reason can be found because the input has no message or diff.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to act on based on the information in the input."
+  }
+}

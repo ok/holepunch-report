@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "d038d02898176c126fb5c4f96afad817abd1be02",
+  "date": "2026-11-17T01:54:28+01:00",
+  "subject": "Only reset dial backoff for failures while offline (#103)",
+  "pr": 103,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/103",
+  "release": "1.3.2",
+  "files": 3,
+  "additions": 27,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Coming back online only resets backoff for peers that failed while offline",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "When the network comes back online, dial backoff is reset only for peers whose last attempt or disconnect happened after we went offline. Previously every peer was reset. `dialer.resetBackoff(since)` takes an optional timestamp.",
+    "why": "Only failures that happened while we were offline were our fault. Earlier failures still reflect the remote peer.",
+    "why_source": "commit-message",
+    "for_app_developers": "Peers that were failing before an outage keep their backoff after reconnecting to the network."
+  }
+}

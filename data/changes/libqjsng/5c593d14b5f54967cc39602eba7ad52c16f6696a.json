@@ -1,0 +1,23 @@
+{
+  "repo": "libqjsng",
+  "sha": "5c593d14b5f54967cc39602eba7ad52c16f6696a",
+  "date": "2026-11-19T15:22:50+01:00",
+  "subject": "Align thread-safe function abort behavior",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjsng/commit/5c593d14b5f54967cc39602eba7ad52c16f6696a",
+  "release": null,
+  "files": 1,
+  "additions": 5,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Aborting a thread-safe function stops dispatching items already queued",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "After a release in abort mode, items still queued are no longer passed to JavaScript. They are handed to the callback with a NULL env when the function closes.",
+    "why": "To match libjs abort behaviour.",
+    "why_source": "commit-message",
+    "for_app_developers": "Don't expect queued work to run normally after an abort release. Clean it up in the callback when env is NULL."
+  }
+}

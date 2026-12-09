@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-cli",
+  "sha": "d5e9912c744867690fcb4ff27ea1b53575928bdd",
+  "date": "2026-11-12T12:17:08+07:00",
+  "subject": "log notification payload (#60)",
+  "pr": 60,
+  "url": "https://github.com/holepunchto/blind-peer-cli/pull/60",
+  "release": "1.16.1",
+  "files": 1,
+  "additions": 2,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Include base64 notification payload in 'Notification sent' log in debug mode",
+    "category": "feature",
+    "impact": "low",
+    "what": "When debug is on, the 'Notification sent' log entry now has a `payload` field holding the notification payload as base64.",
+    "why": "To make notification payloads visible when debugging.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Debug logs now contain notification payloads. If debug logs are shipped elsewhere, check that this content is acceptable to store there."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sqlite",
+  "sha": "6a72cce724f9083f3b5d8105cf078e6ace1f8773",
+  "date": "2026-11-24T08:56:19+01:00",
+  "subject": "Reject embedded `NULL` bytes (#27)",
+  "pr": 27,
+  "url": "https://github.com/holepunchto/bare-sqlite/pull/27",
+  "release": "0.1.8",
+  "files": 3,
+  "additions": 108,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reject NUL bytes in database location, extension path/entry point and named parameter keys",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Opening a database, or calling loadExtension, with a location, path or entry point that contains '\\0' now throws INVALID_ARGUMENT. Previously the string was silently cut off at the NUL. Named-parameter keys that contain a NUL are now treated as unknown and throw. Locations and keys are no longer cut off at the old fixed buffer sizes (4096 bytes for locations, 256 for keys), so long paths now work.",
+    "why": "These values go to SQLite as C strings, so an embedded NUL would cut them short. A path like 'file.db\\0.bak' could then open or create a different file than intended.",
+    "why_source": "code-comments",
+    "for_app_developers": "Code that passed strings containing '\\0', for example from untrusted input, will now get an INVALID_ARGUMENT error instead of silently opening a shortened path or binding a shortened key. Paths longer than 4096 bytes now open correctly. Paths longer than SQLite allows fail with CANTOPEN."
+  }
+}

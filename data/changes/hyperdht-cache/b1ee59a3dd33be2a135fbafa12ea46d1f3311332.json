@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht-cache",
+  "sha": "b1ee59a3dd33be2a135fbafa12ea46d1f3311332",
+  "date": "2026-12-02T20:37:43+01:00",
+  "subject": "add ci scripts",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hyperdht-cache/commit/b1ee59a3dd33be2a135fbafa12ea46d1f3311332",
+  "release": "1.0.0",
+  "files": 2,
+  "additions": 47,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add CI workflow files for integration and publishing",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds integrate.yml and publish.yml workflow definitions at the repository root.",
+    "why": "Sets up CI.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

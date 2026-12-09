@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "9063af8a198030b882593483e70e6edff1132018",
+  "date": "2026-11-25T09:09:05+01:00",
+  "subject": "feat(beacon): store core in LoRa radio (#88)",
+  "pr": 88,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/88",
+  "release": "1.9.0",
+  "files": 7,
+  "additions": 941,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add a Beacon test that stores a hypercore key in a Meshtastic LoRa radio's channel slot",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a Beacon tab to the Expo app and a matching Bare worklet. The worklet uses bare-meshtastic over BLE to write a 32-byte hypercore key into channel slot 1 (labelled 'beacon') through the radio's PSK field, then reads it back. Phones then read the core over Hyperswarm, or append to it if they wrote it. It also adds hyperswarm, z32 and bare-meshtastic, and bumps the app version to 1.8.1.",
+    "why": "Code comments say the PSK is capped at 32 bytes, which is exactly a hypercore key, and every connecting phone receives the channel slots. That lets the radio act as a dead drop for one key.",
+    "why_source": "code-comments",
+    "for_app_developers": "This is an example of driving bare-meshtastic and bare-bluetooth with Corestore and Hyperswarm in a worklet. Comments cover iOS pairing retries, a delay to avoid Android GATT error 133, and waiting for dht.ready() before lookups."
+  }
+}

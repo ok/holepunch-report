@@ -1,0 +1,23 @@
+{
+  "repo": "rocksdb-native",
+  "sha": "f68380b54b64accc89baaa4b3d240e3e0a1ab8a2",
+  "date": "2026-11-13T11:56:24+01:00",
+  "subject": "Rejects batches instead of hanging when open fails (#128)",
+  "pr": 128,
+  "url": "https://github.com/holepunchto/rocksdb-native/pull/128",
+  "release": "3.19.5",
+  "files": 3,
+  "additions": 32,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Batches now reject instead of hanging when the database fails to open",
+    "category": "fix",
+    "impact": "medium",
+    "what": "When a batch's internal flush fails, for example because the database is locked by another instance, the batch now rejects `flush()` and every pending operation promise. Before, they hung forever. The commit also bumps librocksdb.",
+    "why": "Pending reads and writes never settled when opening the database failed.",
+    "why_source": "commit-message",
+    "for_app_developers": "Operations on a database that cannot open, such as a locked directory, now reject with the open error. Handle those rejections instead of relying on timeouts."
+  }
+}

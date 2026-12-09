@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-toolchains",
+  "sha": "3ae14ba7103b8cf0ca9dd5418d6984b5df7e5447",
+  "date": "2026-11-18T14:01:43+01:00",
+  "subject": "Put functions and data in their own sections on Linux (#64)",
+  "pr": 64,
+  "url": "https://github.com/holepunchto/cmake-toolchains/pull/64",
+  "release": "2.4.2",
+  "files": 20,
+  "additions": 78,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Linux toolchains now compile with `-ffunction-sections -fdata-sections`",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "All Linux toolchains, glibc and musl, now add `-ffunction-sections -fdata-sections` to the C and C++ flags, as the Android NDK does.",
+    "why": "So that linking with `--gc-sections` can remove unused functions and data.",
+    "why_source": "code-comments",
+    "for_app_developers": "Object files now contain one section per function and data object. If you link with `-Wl,--gc-sections`, Linux binaries can get smaller."
+  }
+}

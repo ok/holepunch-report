@@ -1,0 +1,23 @@
+{
+  "repo": "bare-refresh-loop",
+  "sha": "ee19fc33e690b27ae36893f24bae598f522f757b",
+  "date": "2026-12-07T08:17:46+01:00",
+  "subject": "Write directly to `out-dev` by default",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-refresh-loop/commit/ee19fc33e690b27ae36893f24bae598f522f757b",
+  "release": "0.1.5",
+  "files": 2,
+  "additions": 2,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Default output directory changes from out-dev/<host> to out-dev",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`out` now defaults to `<base>/out-dev` instead of `<base>/out-dev/<host>`. bare-build writes a directory for the platform inside it.",
+    "why": "bare-build already creates a directory per platform, so adding the host to the path again was redundant.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Built apps are now in a different place by default. Update any scripts or ignore rules that expect `out-dev/<host>`, or set `out` explicitly."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hrpc-python",
+  "sha": "fa719f0a557b3b489c33eec54b55e4eb6b9495d2",
+  "date": "2026-11-09T18:52:40+01:00",
+  "subject": "Update to latest `bare-rpc-python` (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/hrpc-python/pull/17",
+  "release": null,
+  "files": 3,
+  "additions": 6,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Generated stream destroy() is now synchronous to match bare-rpc 0.2",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Generated code for outgoing stream wrappers now defines `destroy(error=None)` as a plain method instead of `async`, and the generated dispatch code calls it without `await`. CI now pins `bare-rpc~=0.2.0` instead of `~=0.1.0`.",
+    "why": "The commit updates to the latest bare-rpc-python. In that version, the underlying stream's destroy is no longer awaited.",
+    "why_source": "commit-message",
+    "for_app_developers": "Regenerate your bindings and install bare-rpc 0.2.x. Remove `await` from `outgoing.destroy(...)` calls in your handlers, because destroy now returns None and awaiting it raises a TypeError."
+  }
+}

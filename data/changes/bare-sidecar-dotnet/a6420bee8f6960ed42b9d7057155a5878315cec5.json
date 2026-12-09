@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-dotnet",
+  "sha": "a6420bee8f6960ed42b9d7057155a5878315cec5",
+  "date": "2026-11-30T14:05:35+01:00",
+  "subject": "Avoid premature finalization",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-dotnet/commit/a6420bee8f6960ed42b9d7057155a5878315cec5",
+  "release": null,
+  "files": 1,
+  "additions": 4,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix Windows IPC handle being closed early by the garbage collector",
+    "category": "fix",
+    "impact": "medium",
+    "what": "On Windows, finalization of the temporary named-pipe client is now suppressed after the connection is set up, so its finalizer can no longer close the handle that is passed to the child process.",
+    "why": "The client's finalizer could close the pipe handle that the remote end still owned, so the IPC handle could be closed too early.",
+    "why_source": "code-comments",
+    "for_app_developers": "Update if you use Windows. The IPC connection no longer breaks unexpectedly after a garbage collection."
+  }
+}

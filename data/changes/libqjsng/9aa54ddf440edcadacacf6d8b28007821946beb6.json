@@ -1,0 +1,23 @@
+{
+  "repo": "libqjsng",
+  "sha": "9aa54ddf440edcadacacf6d8b28007821946beb6",
+  "date": "2026-11-26T18:56:37+01:00",
+  "subject": "Align with `libjs`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjsng/commit/9aa54ddf440edcadacacf6d8b28007821946beb6",
+  "release": null,
+  "files": 1,
+  "additions": 35,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Code cache and snapshot functions now return a handle that must be released",
+    "category": "breaking",
+    "impact": "high",
+    "what": "js_create_script_code_cache, js_create_module_code_cache and js_create_function_code_cache now take `const void **data` and a `js_code_cache_t **result`, and the cache is freed with js_release_code_cache. js_take_snapshot has the same new signature, and js_release_snapshot is added as a stub.",
+    "why": "A code cache may outlive the context that created it, so it holds its own copy of the bytecode.",
+    "why_source": "code-comments",
+    "for_app_developers": "Update your calls to the new signatures, and free caches with js_release_code_cache instead of free() on the data."
+  }
+}

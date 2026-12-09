@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "e7df7f4dde05f94a1a28be8e165e3d6c5fa7f0e2",
+  "date": "2026-11-20T23:24:33+02:00",
+  "subject": "feat: release keys, M-of-N signed release cores (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/gear/pull/19",
+  "release": null,
+  "files": 6,
+  "additions": 1070,
+  "deletions": 73,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add ReleaseKey module for M-of-N signed release cores (not wired into the UI yet)",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds `src/lib/server/releases/`, a plain-JS ReleaseKey class built on hyper-multisig. Each proposal goes into a one-shot staging core and is shared as a z32 envelope; signers inspect and sign it, and anyone holding a quorum of responses can commit it to the release core. Adds docs/release-keys.md, brittle tests run under Bare via `npm test`, and new dependencies including hyper-multisig, hypercore-signing-request, compact-encoding and z32.",
+    "why": "So that only a quorum of named signers can publish a release.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing changes in the app yet. Note that hyper-multisig pulls hyperdrive into the dependency tree, which may affect Bare/Android bundling."
+  }
+}

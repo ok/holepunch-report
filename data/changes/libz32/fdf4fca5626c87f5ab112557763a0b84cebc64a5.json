@@ -1,0 +1,23 @@
+{
+  "repo": "libz32",
+  "sha": "fdf4fca5626c87f5ab112557763a0b84cebc64a5",
+  "date": "2026-11-30T08:31:19+01:00",
+  "subject": "Rework as header-only library",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libz32/commit/fdf4fca5626c87f5ab112557763a0b84cebc64a5",
+  "release": null,
+  "files": 6,
+  "additions": 30,
+  "deletions": 60,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Make libz32 header-only: no compiled library and C11 required",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`src/z32.c` and the exported wrapper functions are removed. `z32_encode_utf8`, `z32_decode_utf8`, `z32_encode_utf16le` and `z32_decode_utf16le` are now `static inline` functions defined directly in `z32.h`, and the `Z32_EXPORT` macro is gone. The build now has no sources and requires C11 (`c_std_11`) instead of C99. `z32__inverse_alphabet` changes from `char` to `int8_t`. A test checks that the header compiles as C++.",
+    "why": "The commit message only says the library was reworked as header-only. Since every function was already inline in the header, the compiled library added nothing.",
+    "why_source": "commit-message",
+    "for_app_developers": "Link against `z32::headers` instead of the static or shared library, and compile with C11 or later. The library no longer exports any symbols, so code that loads libz32 as a shared library or links to its exported functions must include `z32.h` instead."
+  }
+}

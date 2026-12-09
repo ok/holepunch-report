@@ -1,0 +1,23 @@
+{
+  "repo": "bare-exif",
+  "sha": "44f2b30a2172c56e36d71b6975911fe4654c26da",
+  "date": "2026-11-19T17:37:32+01:00",
+  "subject": "ci: bump macOS runner to 15 (#23)",
+  "pr": 23,
+  "url": "https://github.com/holepunchto/bare-exif/pull/23",
+  "release": "1.2.1",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: move macOS and iOS prebuild/publish jobs to macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "Changed the prebuild and publish workflows to run darwin and iOS jobs on macos-15 runners instead of macos-14.",
+    "why": "Updates the CI runner image.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

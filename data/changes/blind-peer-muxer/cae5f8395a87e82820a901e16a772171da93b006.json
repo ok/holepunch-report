@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-muxer",
+  "sha": "cae5f8395a87e82820a901e16a772171da93b006",
+  "date": "2026-11-16T12:39:31+01:00",
+  "subject": "Fix push notif tests (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/blind-peer-muxer/pull/19",
+  "release": "1.9.0",
+  "files": 1,
+  "additions": 4,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update push notification tests to include upgradeLength",
+    "category": "internal",
+    "impact": "none",
+    "what": "The notification fixtures in the tests now include `upgradeLength: 0`.",
+    "why": "The tests had to match the decoded notification shape.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "pear-install",
+  "sha": "8bc6e004bba15dc7087047b26f5a498e70af3bf3",
+  "date": "2026-11-12T04:29:24+08:00",
+  "subject": "Add --arch flag (#40)",
+  "pr": 40,
+  "url": "https://github.com/holepunchto/pear-install/pull/40",
+  "release": "1.6.0",
+  "files": 4,
+  "additions": 19,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New --arch flag and arch option to install for another CPU architecture",
+    "category": "feature",
+    "impact": "low",
+    "what": "The CLI now has `--arch <arch>` and `Install`/`InstallCmd` accept an `arch` option, defaulting to `process.arch`. It picks the `/by-arch/<platform>-<arch>/app/` folder to install from. The platform is still the current OS.",
+    "why": "Lets users install a build for another architecture on the same OS, such as x64 on an arm64 machine.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Pass `arch: 'x64'` or `'arm64'`, or use `--arch`, to install a build for a non-native architecture. If you leave it out, nothing changes."
+  }
+}

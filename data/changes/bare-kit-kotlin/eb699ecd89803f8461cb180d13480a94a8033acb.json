@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-kotlin",
+  "sha": "eb699ecd89803f8461cb180d13480a94a8033acb",
+  "date": "2026-12-04T09:38:08+01:00",
+  "subject": "Update Bare Kit to v3.5.0 (#37)",
+  "pr": 37,
+  "url": "https://github.com/holepunchto/bare-kit-kotlin/pull/37",
+  "release": "0.2.10",
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled Bare Kit to v3.5.0",
+    "category": "feature",
+    "impact": "low",
+    "what": "Bare Kit is bumped from v3.4.0 to v3.5.0, and the QuickJS engine is pinned to a newer libqjs commit.",
+    "why": "Routine dependency update.",
+    "why_source": "commit-message",
+    "for_app_developers": "Worklets run on Bare Kit v3.5.0. Check the Bare Kit release notes for runtime changes."
+  }
+}

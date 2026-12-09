@@ -1,0 +1,23 @@
+{
+  "repo": "snake-mobile",
+  "sha": "e3b9df5436aa699df5d4efd8fd4362fb3f7146d8",
+  "date": "2026-11-23T11:15:50+01:00",
+  "subject": "align with app from presentation & add multisig (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/snake-mobile/pull/4",
+  "release": null,
+  "files": 22,
+  "additions": 267,
+  "deletions": 729,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move releases to external unsigned-build CI, add multisig, change bundle ID and update/restart flow",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The EAS build and publish workflows, eas.json and RELEASING.md are removed. In their place, new `build:ios` and `build:android` scripts produce unsigned artifacts in `dist/`, and signing and publishing now happen in holepunchto/pear-snake-ci-build. The bundle ID and Android package change from `com.anonymous.snake` to `to.holepunch.snake`. `pear.json` adds a multisig config (5 keys, quorum 3), and `package.json` now has a real `upgrade` link. A `BUILD_NUMBER` env var, validated as an integer from 1 to 2100000000, sets the iOS buildNumber and Android versionCode. The worker now sends `ready` before the swarm announce finishes. It sends a new `flushed` message once the announce completes and retries with a refresh every 5s until then. The game screen shows an `announcing`/`online` status and displays the join code by default. After an update is applied, the app tries `reloadAppAsync`. If the reload is unavailable, fails, or the app is still running after 10 seconds, the banner tells the user to fully restart the app.",
+    "why": "The commit aligns the repo with the app from the presentation, adds multisig for production updates, and moves signing to a separate CI repo. That way this repo only holds build configuration and never handles signing credentials.",
+    "why_source": "commit-message",
+    "for_app_developers": "Builds under the new ID are a different app from existing `com.anonymous.snake` installs. EAS-based releases no longer work from this repo: run prebuild, then `npm run build:ios` or `npm run build:android` (Android needs Gradle 9), and sign through pear-snake-ci-build. Production OTA updates now need 3 of 5 multisig signatures, and only reach users if `package.json` `version` is newer than both the native app and the running bundle. Bumping only the build number is not enough. Code that handles worker messages should expect `ready` before announcing finishes and a separate `flushed` message afterwards."
+  }
+}

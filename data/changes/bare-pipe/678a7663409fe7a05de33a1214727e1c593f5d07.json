@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pipe",
+  "sha": "678a7663409fe7a05de33a1214727e1c593f5d07",
+  "date": "2026-11-26T08:31:38+01:00",
+  "subject": "Forward shutdown errors (#46)",
+  "pr": 46,
+  "url": "https://github.com/holepunchto/bare-pipe/pull/46",
+  "release": "4.4.2",
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Errors from shutting down a pipe are now passed to the stream, except ENOTCONN",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "_onfinal now receives the shutdown error and passes it to the stream's final callback. ENOTCONN is still ignored. Before, shutdown errors were always dropped.",
+    "why": "So that failures when shutting down a pipe reach the stream instead of being silently ignored. ENOTCONN is filtered out so a peer that has already disconnected doesn't count as an error.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Calling end() on a Pipe can now emit an 'error' event if shutdown fails. Make sure you have error handlers attached."
+  }
+}

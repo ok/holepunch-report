@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "906ed70f9fe7d7e62391ea3cac4104ff1092cad8",
+  "date": "2026-11-19T12:47:21+05:30",
+  "subject": "Stop saying the reference lacks the big-endian codecs (#192)",
+  "pr": 192,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/192",
+  "release": "0.3.0",
+  "files": 8,
+  "additions": 8,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Correct the claim that the reference lacks the big-endian codecs",
+    "category": "docs",
+    "impact": "low",
+    "what": "The `reason` text in six big-endian fixture directories and the spec now say that the reference (3.7.0) carries all eight big-endian codecs. Previously they claimed only libcompact had them.",
+    "why": "The old reason was wrong, as a document review found.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do. These codecs are not reference gaps."
+  }
+}

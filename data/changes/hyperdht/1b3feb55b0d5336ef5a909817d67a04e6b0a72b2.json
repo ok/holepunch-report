@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht",
+  "sha": "1b3feb55b0d5336ef5a909817d67a04e6b0a72b2",
+  "date": "2026-11-24T12:45:28+01:00",
+  "subject": "Feat/Firewall busy reply (#327)",
+  "pr": 327,
+  "url": "https://github.com/holepunchto/hyperdht/pull/327",
+  "release": "6.37.0",
+  "files": 5,
+  "additions": 79,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New server accept hook lets busy servers reject connections fast with PEER_BUSY",
+    "category": "feature",
+    "impact": "medium",
+    "what": "createServer takes a new `accept(remotePublicKey, remoteHandshakePayload)` option. It runs after the firewall passes. If it returns false or throws, the server replies with ERROR.TRY_LATER and does not open a stream or start holepunching. Clients that get a TRY_LATER reply now fail with a new PEER_BUSY error instead of the generic SERVER_ERROR.",
+    "why": "Busy servers can tell clients to retry later instead of dropping them silently, so connects fail fast.",
+    "why_source": "code-comments",
+    "for_app_developers": "Use `accept` to turn away connections when your server is busy, and handle PEER_BUSY on the client, for example by retrying later. Any code that matched SERVER_ERROR for TRY_LATER replies will now get PEER_BUSY. An `accept` hook that throws is treated as busy."
+  }
+}

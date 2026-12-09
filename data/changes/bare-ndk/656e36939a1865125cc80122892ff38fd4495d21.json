@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "656e36939a1865125cc80122892ff38fd4495d21",
+  "date": "2026-12-03T13:57:05+01:00",
+  "subject": "Update Bare (#35)",
+  "pr": 35,
+  "url": "https://github.com/holepunchto/bare-ndk/pull/35",
+  "release": "0.4.1",
+  "files": 2,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update Bare to 1.40.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "The runtime now builds against Bare 1.40.0, and cmake-fetch is bumped to ^1.6.0.",
+    "why": "To keep up with the latest Bare release.",
+    "why_source": "commit-message",
+    "for_app_developers": "Apps built with this runtime run on Bare 1.40.0."
+  }
+}

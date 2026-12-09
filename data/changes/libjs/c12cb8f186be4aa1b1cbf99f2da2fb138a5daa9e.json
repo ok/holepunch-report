@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "c12cb8f186be4aa1b1cbf99f2da2fb138a5daa9e",
+  "date": "2026-11-26T15:30:41+01:00",
+  "subject": "Update checksums",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/c12cb8f186be4aa1b1cbf99f2da2fb138a5daa9e",
+  "release": null,
+  "files": 3,
+  "additions": 17,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Refresh prebuild checksums and register exports when the `js` target already exists",
+    "category": "internal",
+    "impact": "low",
+    "what": "Updates the prebuild SHA-256 checksums and bumps `cmake-prelude` to ^0.1.14. The early-return CMake branch now checks for an existing `js` target instead of `js_headers`, and calls `add_library_exports(js EXPORTS_FROM src/exports.json)` for that target.",
+    "why": "Not stated. The diff suggests the exported symbol list should also be applied when an embedder already provides the `js` target.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If your CMake build defines the `js` target before including libjs, the exports from `src/exports.json` are now attached to it. Otherwise nothing changes."
+  }
+}

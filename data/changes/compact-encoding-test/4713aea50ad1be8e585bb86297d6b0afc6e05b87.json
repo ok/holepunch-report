@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "4713aea50ad1be8e585bb86297d6b0afc6e05b87",
+  "date": "2026-11-20T12:40:01+05:30",
+  "subject": "Say how a port runs the corpus (#210)",
+  "pr": 210,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/210",
+  "release": "0.3.0",
+  "files": 3,
+  "additions": 171,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add CONFORMANCE.md and an example harness for running the corpus",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds CONFORMANCE.md, which explains how a port reads the fixtures, builds declared codecs, runs cases, compares answers field by field, and when `unrepresentable` and `alternatives` count as conformant. Adds conformance.js (`npm run conformance`), a harness run against the reference.",
+    "why": "To make the harness contract explicit and executable before ports run the corpus.",
+    "why_source": "commit-message",
+    "for_app_developers": "Build your port's harness from CONFORMANCE.md. Read expected answers only from `answers.json` and compare them field by field. Report unsupported codecs as declarations, not failures."
+  }
+}

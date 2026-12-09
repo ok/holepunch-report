@@ -1,0 +1,23 @@
+{
+  "repo": "bare-tls",
+  "sha": "8cd8c93103992301ca39b5978a5b31e0bbd843b6",
+  "date": "2026-12-04T08:45:28+01:00",
+  "subject": "Don't hold on to SSL context after termination (#60)",
+  "pr": 60,
+  "url": "https://github.com/holepunchto/bare-tls/pull/60",
+  "release": "4.2.1",
+  "files": 4,
+  "additions": 93,
+  "deletions": 18,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Free sockets still open when the environment tears down, e.g. on thread exit",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The SSL context now tracks its open sockets. On teardown, any socket not yet destroyed is freed before the context.",
+    "why": "Open sockets still held a reference to the SSL context after termination. The new test checks that a thread can exit with sockets left open.",
+    "why_source": "commit-message",
+    "for_app_developers": "Threads or environments that exit with TLS sockets still open now shut down cleanly. No API changes."
+  }
+}

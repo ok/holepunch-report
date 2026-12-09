@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-runtime",
+  "sha": "af683c0cae1dd4dd2aecac90c0e2887b4ead7fba",
+  "date": "2026-12-07T13:17:49+01:00",
+  "subject": "Handle uncaught exceptions (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/bare-stow-runtime/pull/9",
+  "release": "0.1.3",
+  "files": 5,
+  "additions": 71,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Runtime no longer shuts down on uncaught errors that the bundle handles itself",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The runtime still listens for `uncaughtException` and `unhandledRejection` on `Bare`. It now shuts down with exit code 1 only when it is the only listener for that event. If the bundle has added its own listener, the error is left to the bundle and the worker keeps running.",
+    "why": "To match Bare's own behaviour, where an uncaught error is left to the application once it listens for it.",
+    "why_source": "code-comments",
+    "for_app_developers": "If your bundle listens for these events on `Bare`, uncaught errors no longer terminate the worker or get reported to the host. Your handler must deal with them, including any shutdown."
+  }
+}

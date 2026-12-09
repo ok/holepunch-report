@@ -1,0 +1,23 @@
+{
+  "repo": "bare-build",
+  "sha": "11858bcd1756a14b980d7173c00feb4fcc4a51a6",
+  "date": "2026-12-04T14:39:51+01:00",
+  "subject": "Forward `aliases` (#91)",
+  "pr": 91,
+  "url": "https://github.com/holepunchto/bare-build/pull/91",
+  "release": "2.2.0",
+  "files": 4,
+  "additions": 43,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `aliases` option maps unrecognised file extensions to known ones",
+    "category": "feature",
+    "impact": "low",
+    "what": "An `aliases` option, such as `{ '.jsx': '.js' }`, is passed to bare-pack and bare-link. Aliased modules are typed and stored under the target extension.",
+    "why": "Lets builds include modules whose extensions bare-module-traverse doesn't recognise.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use `aliases` for custom extensions. `readModule` must return source of the aliased type, and the module's path in the bundle uses the aliased extension."
+  }
+}

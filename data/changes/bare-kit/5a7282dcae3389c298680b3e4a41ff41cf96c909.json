@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit",
+  "sha": "5a7282dcae3389c298680b3e4a41ff41cf96c909",
+  "date": "2026-11-18T10:56:33+01:00",
+  "subject": "Update `cmake-prelude` and `cmake-bare`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit/commit/5a7282dcae3389c298680b3e4a41ff41cf96c909",
+  "release": "3.2.1",
+  "files": 3,
+  "additions": 12,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update cmake-prelude and cmake-bare, and exclude Bare's builtins via the bare::static target",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps cmake-bare to ^1.17.0 and cmake-prelude to ^0.1.9, and passes bare::static to EXCLUDE_FROM in link_bare_modules instead of a source path.",
+    "why": "Lets the build use the newer helper APIs.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

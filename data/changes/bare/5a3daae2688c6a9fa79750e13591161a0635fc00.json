@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "5a3daae2688c6a9fa79750e13591161a0635fc00",
+  "date": "2026-11-11T14:41:39+01:00",
+  "subject": "Update prebuilds (#275)",
+  "pr": 275,
+  "url": "https://github.com/holepunchto/bare/pull/275",
+  "release": "1.37.1",
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update libjs and the V8 prebuild checkout",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps the libjs commit and the prebuild drive checkout.",
+    "why": "Routine dependency update.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

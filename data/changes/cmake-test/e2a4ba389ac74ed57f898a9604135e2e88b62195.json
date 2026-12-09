@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-test",
+  "sha": "e2a4ba389ac74ed57f898a9604135e2e88b62195",
+  "date": "2026-11-16T15:00:54+01:00",
+  "subject": "Do nothing when no DLLs need copying (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/cmake-test/pull/8",
+  "release": "0.1.4",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Windows: DLL copy target runs a no-op when there are no DLLs",
+    "category": "fix",
+    "impact": "low",
+    "what": "When there are no DLLs to copy, the per-directory copy target now runs `cmake -E true` instead of an empty command.",
+    "why": "Per the commit title, the target should do nothing when no DLLs need copying. The empty command it previously generated presumably caused problems.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Windows test directories without runtime DLLs should build cleanly."
+  }
+}

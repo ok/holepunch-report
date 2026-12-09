@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module-lexer",
+  "sha": "b7e360b96905f3a73fb10f6013a264d1837b6132",
+  "date": "2026-12-09T04:32:15+01:00",
+  "subject": "Detect module syntax (#52)",
+  "pr": 52,
+  "url": "https://github.com/holepunchto/bare-module-lexer/pull/52",
+  "release": "1.9.0",
+  "files": 5,
+  "additions": 587,
+  "deletions": 267,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Add `moduleSyntax` flag to lex results",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`lex()` now returns `moduleSyntax: boolean` with `imports` and `exports`. It is true when the input has an `import` or `export` statement (including `export default`) or uses `import.meta`. Dynamic `import()`, TypeScript `import x = require()`, `export =` and type-only imports or exports do not count.",
+    "why": "Lets callers tell whether a source must be an ES module.",
+    "why_source": "code-comments",
+    "for_app_developers": "Use `result.moduleSyntax` to decide between ESM and CJS handling. The result object now has an extra key, so code that deep-compares whole results needs updating."
+  }
+}

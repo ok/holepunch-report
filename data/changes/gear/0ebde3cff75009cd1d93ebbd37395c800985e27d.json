@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "0ebde3cff75009cd1d93ebbd37395c800985e27d",
+  "date": "2026-11-20T23:24:38+02:00",
+  "subject": "feat: rotate a release key to new signers (#39)",
+  "pr": 39,
+  "url": "https://github.com/holepunchto/gear/pull/39",
+  "release": null,
+  "files": 17,
+  "additions": 841,
+  "deletions": 96,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rotate a release key to new signers with a final signed ROTATE entry",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds `proposeRotate(to)` and `rotatedTo()` to `ReleaseKey`, and a rotate flow in Gear. Gear creates the new key, then a ROTATE entry `{ type, previous, to }` goes through the normal propose, sign and commit flow on the old key. Once it commits, `propose`, `proposeRotate`, `inspect` and `commit` throw \"Release key was rotated\". `inspect` now accepts ROTATE records and refuses a rotation that points at its own key. `get()` can now return a ROTATE entry. Badges and repo views follow rotations up to 8 hops. Followers move to the new key automatically.",
+    "why": "Signers and quorum are fixed for a key, so changing them needs a new key plus a signed pointer to it from the old one.",
+    "why_source": "commit-message",
+    "for_app_developers": "Code that calls `ReleaseKey.get()` or `inspect()` must handle `{ type: ROTATE, previous, to }` records. After a rotation commits, expect further proposals and commits on the old key to throw."
+  }
+}

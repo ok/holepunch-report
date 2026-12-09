@@ -1,0 +1,23 @@
+{
+  "repo": "bare-app-kit",
+  "sha": "715c50aec09c4ccc824f4e8c80b24342e48b96e0",
+  "date": "2026-11-19T08:50:53+01:00",
+  "subject": "chore: bump bare to 1.38.0 (#30)",
+  "pr": 30,
+  "url": "https://github.com/holepunchto/bare-app-kit/pull/30",
+  "release": "0.3.5",
+  "files": 2,
+  "additions": 27,
+  "deletions": 46,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundled runtime moves to Bare 1.38.0 and the build switches to cmake-bare 1.17 helpers",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The `bare` runtime executable is now built against Bare 1.38.0 (was 1.35.1). The CMake build now uses the `add_bare_module` and `add_executable_target` helpers from cmake-bare 1.17 and cmake-prelude. The executable explicitly exports `bare_native_terminates_after_last_window_closed`.",
+    "why": "Keeps the runtime current with Bare; the build rewrite follows the newer cmake-bare API. The commit gives no other reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Apps launched with this runtime now run on Bare 1.38.0. If you build from source, you need cmake-bare ^1.17.0 and cmake-prelude."
+  }
+}

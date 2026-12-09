@@ -1,0 +1,23 @@
+{
+  "repo": "gip-transport",
+  "sha": "91938a1d9c4405db3785679cb2061cfe83b1a730",
+  "date": "2026-11-20T23:07:43+02:00",
+  "subject": "Conformance, fuzz, chaos and corpus suites, the fixes they found, and streaming (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/gip-transport/pull/7",
+  "release": "3.1.0",
+  "files": 25,
+  "additions": 4498,
+  "deletions": 369,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Remote helper now follows git's protocol: non-fast-forward, lease and atomic checks, streaming, no announcing",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "Pushes not marked with force are now refused as \"non-fast-forward\" or \"fetch first\". The helper now supports `--force-with-lease`, `--atomic` and `--dry-run`. Refs outside `refs/heads` and `refs/tags` are refused. The branch HEAD points at cannot be deleted. Shallow or partial clones, push options and signed pushes are refused. Fetch now writes only objects and leaves ref updates to git, so it no longer overwrites local branches. The helper exits non-zero on error and no longer announces on the swarm unless a blind peer is configured. A download that has no peers for 20s now fails instead of hanging. Pushes and fetches now stream objects. `GIP_BOOTSTRAP` sets custom DHT bootstrap nodes. `GipLocalDB` accepts `bootstrap` and `timeout` options, and `openRemote` accepts `announce`.",
+    "why": "New conformance, chaos and differential test suites, run against a file:// remote, found protocol bugs. Streaming keeps memory use bounded on large repositories.",
+    "why_source": "commit-message",
+    "for_app_developers": "Expect pushes that are not fast-forwards to be rejected unless you force them. `git push` and `git fetch` no longer keep a repo reachable, so run `gip seed` or configure a blind peer. Requires gip-remote ^2.3.0."
+  }
+}

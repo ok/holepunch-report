@@ -1,0 +1,23 @@
+{
+  "repo": "libnormalize",
+  "sha": "f4271d79aa8179cb78352dea1b96269cb458024d",
+  "date": "2026-11-17T13:37:30+01:00",
+  "subject": "Update `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libnormalize/commit/f4271d79aa8179cb78352dea1b96269cb458024d",
+  "release": null,
+  "files": 2,
+  "additions": 3,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update cmake-test and simplify test linking",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps `cmake-test` to ^0.1.6. Tests now link `normalize::<TYPE>` instead of choosing between shared and static by hand.",
+    "why": "The newer cmake-test supports the `<TYPE>` placeholder, which replaces the manual shared-or-static check.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

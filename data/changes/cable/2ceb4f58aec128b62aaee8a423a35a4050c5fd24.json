@@ -1,0 +1,23 @@
+{
+  "repo": "cable",
+  "sha": "2ceb4f58aec128b62aaee8a423a35a4050c5fd24",
+  "date": "2026-12-07T12:09:11+01:00",
+  "subject": "Drop \"A\"",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cable/commit/2ceb4f58aec128b62aaee8a423a35a4050c5fd24",
+  "release": "2.0.0-0",
+  "files": 1,
+  "additions": 12,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "README: shorten the 'Runs in' values in the targets table",
+    "category": "docs",
+    "impact": "none",
+    "what": "Changes 'A worklet', 'A sidecar' and 'A worker' to 'Worklet', 'Sidecar' and 'Worker' in the README targets table.",
+    "why": "Shorter wording in the table.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

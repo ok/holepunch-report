@@ -1,0 +1,23 @@
+{
+  "repo": "libqjsng",
+  "sha": "b0e1b83407b8e467d22233a82ff8b69294eea863",
+  "date": "2026-12-03T14:16:04+01:00",
+  "subject": "Add `js_on_stack_emptied()`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjsng/commit/b0e1b83407b8e467d22233a82ff8b69294eea863",
+  "release": null,
+  "files": 2,
+  "additions": 113,
+  "deletions": 57,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add js_on_stack_emptied() callback",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Registers a callback that runs when a call from C into JavaScript returns to an empty stack after its microtask checkpoint. It doesn't run while execution is terminating, and it runs after the uncaught exception handler when the call throws.",
+    "why": "Brings the libjs stack-emptied hook to this backend.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Register with js_on_stack_emptied to do work after each top-level entry into JavaScript completes."
+  }
+}

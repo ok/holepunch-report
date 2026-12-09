@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-bare",
+  "sha": "77a74896c2e18b94cf36ca80c23a5b0da89d4c2c",
+  "date": "2026-11-18T11:30:35+01:00",
+  "subject": "Record versioned modules in `BARE_MODULES` (#56)",
+  "pr": 56,
+  "url": "https://github.com/holepunchto/cmake-bare/pull/56",
+  "release": "1.18.0",
+  "files": 4,
+  "additions": 65,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "BARE_MODULES now records name@version, and EXCLUDE_FROM <target> matches versions",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`BARE_MODULES` entries now use `<name>@<version>`, with scoped names written as `scope__addon`, instead of the plain package name. `EXCLUDE_FROM <target>` skips an addon only when the same version is recorded. A different version is still linked, with a warning. These exclusions now apply to the `package.json` dependency path as well as to `FROM`. `EXCLUDE` no longer strips versions from `FROM` specifiers.",
+    "why": "Skipping by name alone could drop a different version of an addon that the receiver actually needs.",
+    "why_source": "commit-message",
+    "for_app_developers": "Code that reads `BARE_MODULES` must handle the `name@version` format. Expect warnings, and duplicate linking, when versions differ from those in the excluded library."
+  }
+}

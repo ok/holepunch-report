@@ -1,0 +1,23 @@
+{
+  "repo": "libnapi",
+  "sha": "b6860ec5934e670b7a48a0ddd678d61e978a185c",
+  "date": "2026-11-09T17:03:15+01:00",
+  "subject": "Rework for non-`inline` public API (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/libnapi/pull/11",
+  "release": null,
+  "files": 16,
+  "additions": 3236,
+  "deletions": 1970,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Public API moved out of the header, with argument validation added throughout",
+    "category": "breaking",
+    "impact": "high",
+    "what": "All Node-API functions are now compiled in `src/napi.c` instead of being `inline` in `napi.h`. `napi_set_last_error_info`, `napi_clear_last_error_info` and the conversion helpers are no longer public. Most functions now return `napi_invalid_arg` for NULL arguments. Other changes: an uncaught exception now maps to `napi_generic_failure` instead of `napi_pending_exception`; out-of-range typed array, DataView and buffer views throw a RangeError; property names are checked and return `napi_name_expected`; `napi_get_all_property_names` combines filter flags and rejects invalid enum values; DataViews count as buffers; `napi_add_finalizer` requires a callback; async work may be created without a complete callback.",
+    "why": "The commit makes the public API non-inline. The new tests show the added validation and error mapping are meant to match Node-API semantics.",
+    "why_source": "tests",
+    "for_app_developers": "Stop calling `napi_set_last_error_info` and `napi_clear_last_error_info`, link against the compiled library, and check for new `napi_invalid_arg`, `napi_name_expected` and pending RangeError statuses where inputs used to be accepted without checks."
+  }
+}

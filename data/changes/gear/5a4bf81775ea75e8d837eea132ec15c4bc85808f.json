@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "5a4bf81775ea75e8d837eea132ec15c4bc85808f",
+  "date": "2026-11-20T23:24:30+02:00",
+  "subject": "feat: restyle files, commits and refs (#10)",
+  "pr": 10,
+  "url": "https://github.com/holepunchto/gear/pull/10",
+  "release": null,
+  "files": 7,
+  "additions": 177,
+  "deletions": 225,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Restyle the file table, commits timeline, commit detail and branch/tag lists",
+    "category": "feature",
+    "impact": "low",
+    "what": "The tip-commit card is removed from the repo layout. The tip commit now heads the file table, at the repo root on desktop only. Commits become a timeline grouped by day, with author initials and short hashes. Commit-type chips become quiet tints with no ring and no uppercase. Ref lists show 7-character hashes instead of 10.",
+    "why": "Phase 5 of the redesign.",
+    "why_source": "commit-message",
+    "for_app_developers": "Visual change only. The tip commit no longer shows on phone widths or in subfolders, and recent items lose their apricot highlight in the file table and commits list."
+  }
+}

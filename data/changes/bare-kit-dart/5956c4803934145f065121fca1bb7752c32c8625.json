@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-dart",
+  "sha": "5956c4803934145f065121fca1bb7752c32c8625",
+  "date": "2026-11-24T20:25:56+01:00",
+  "subject": "Use shared `upload-artifact`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-dart/commit/5956c4803934145f065121fca1bb7752c32c8625",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Prebuild workflow uses the shared upload-artifact action",
+    "category": "internal",
+    "impact": "none",
+    "what": "Replaces the pinned `actions/upload-artifact` with `holepunchto/actions/upload-artifact@v1`.",
+    "why": "Standardises on the shared Holepunch actions.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

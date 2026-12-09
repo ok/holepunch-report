@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-test",
+  "sha": "4507407685fd92318549fe960ad2da8ee7b6de55",
+  "date": "2026-12-03T18:26:22+01:00",
+  "subject": "Use `bare-build` v2 (#22)",
+  "pr": 22,
+  "url": "https://github.com/holepunchto/bare-native-test/pull/22",
+  "release": "0.2.0",
+  "files": 17,
+  "additions": 428,
+  "deletions": 192,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move to bare-build v2 and change the run() API, CLI flags and result shape",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`bare-build` ^2 is now a peer dependency. `run()` now resolves with `{ ok, planned, count, failed }` instead of an exit code. The `cwd` option is renamed `base` and `config` is renamed `build`. The `name`, `identifier` and `androidManifest` options are removed and now go through `build`. On the CLI, `--config` is renamed `--build-config` and `--android-manifest` is removed. Paths in a build config module now resolve relative to the module. `defer` from the config is merged with `--defer`. `base`, `hosts`, `runtime`, `out` and `format` are always set by the run and can't be overridden. macOS apps are launched active, and toolkit setup is resolved from the runtime's location.",
+    "why": "The commit title gives the reason as adopting bare-build v2. The tests show the other changes fix config path resolution, keep the build format fixed, and find toolkit setup when the tests can't reach the toolkit directly.",
+    "why_source": "commit-message",
+    "for_app_developers": "Install `bare-build` v2 alongside this module. Change callers to read `result.ok`, rename `cwd`/`config` to `base`/`build`, and use `--build-config` with nested platform options such as `ios: { provisioningProfile }` or `android: { manifest }`. `--timeout` now rejects non-numeric values, and `--before`/`--after` modules must export a function."
+  }
+}

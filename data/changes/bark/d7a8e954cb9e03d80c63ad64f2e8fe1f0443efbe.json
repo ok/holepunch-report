@@ -1,0 +1,23 @@
+{
+  "repo": "bark",
+  "sha": "d7a8e954cb9e03d80c63ad64f2e8fe1f0443efbe",
+  "date": "2026-12-03T20:44:12+01:00",
+  "subject": "Give Ian a shout-out",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bark/commit/d7a8e954cb9e03d80c63ad64f2e8fe1f0443efbe",
+  "release": "0.2.0",
+  "files": 1,
+  "additions": 4,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Credit the donor of the npm package name in the README",
+    "category": "docs",
+    "impact": "none",
+    "what": "Adds a Credits section thanking Ian Jorgensen for donating the `bark` package name.",
+    "why": "Acknowledgement.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

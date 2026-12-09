@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-26",
+  "headline": "Autobee 2.16.0 rewrites fast-forward and removes several APIs, libjs code-cache and snapshot APIs now return handles, and bare-stow compresses bundles by default",
+  "overview": "Autobee 2.16.0 rewrote fast-forward and removed several APIs. Across the libjs engine backends, the snapshot and code-cache functions now return handles that you free with new release functions. The Bare bundle toolchain moved to the module types recorded in bundles. The new bare-bundle-lower lowers bundle syntax, and bare-stow now compresses bundles by default with engine-aware targets. Many native addons switched their Node builds to libnapish, so building them from source now needs CMake 4.0. Storage fixes in hypercore-storage and rocksdb-native now free disk space after deletes.",
+  "highlights": [
+    {
+      "repo": "autobee",
+      "sha": "2336e10e874789e91868eac1e3a92289c605936c",
+      "reason": "Breaking: isIndexer, legacy boot, headBarrier and maxUntrustedWriters are removed, and moveTo no longer returns {to, from}, so listen for 'move-to' instead."
+    },
+    {
+      "repo": "libjs",
+      "sha": "905a61a710ad1fad46ce54bc265a6570dd3b2d03",
+      "reason": "Breaking: snapshot and code-cache functions now return handles that you free with js_release_snapshot/js_release_code_cache, and calling free() on the data is now invalid; the same change landed in libqjs, libqjsng, libjerry and the other backends."
+    },
+    {
+      "repo": "bare-stow",
+      "sha": "a4ea0a97c74a14728edc7eb5180ec4e8bcfd6290",
+      "reason": "Bundles are now compressed and lowered by default, so their contents differ from your source; pass compress: false to keep modules unchanged."
+    },
+    {
+      "repo": "bare-bundle-compile",
+      "sha": "2ba6b0104eacecd438813577b12cc54019e2b50d",
+      "reason": "Breaking: requires bare-bundle ^1.12.0 and compiles each module with the type declared in the bundle; bare-module and bare-bundle-evaluate now load modules the same way."
+    },
+    {
+      "repo": "libjsi",
+      "sha": "7c853c84465dc98b617d92c44bfde5d9badff3e2",
+      "reason": "Breaking: the jsi_shared and jsi_static targets are gone, so link the cmake-prelude targets, compile a JSI runtime source yourself and use CMake 4.0."
+    },
+    {
+      "repo": "bare-pipe",
+      "sha": "678a7663409fe7a05de33a1214727e1c593f5d07",
+      "reason": "Calling end() on a Pipe can now emit 'error' when shutdown fails, so make sure error handlers are attached."
+    },
+    {
+      "repo": "pear",
+      "sha": "24afeb7fe07327ec1a1bc109fd966f9862b8d30e",
+      "reason": "pear install now runs inside the sidecar and needs it running, so check scripts that relied on it running standalone."
+    },
+    {
+      "repo": "hypercore-storage",
+      "sha": "79f8b88b7f181445c5bc2aaccdcdb9db7832fc2d",
+      "reason": "compact() now actually frees disk space after you clear blocks, but it may take longer and do more I/O; rocksdb-native also adds a reclaim option to compact() and compactRange()."
+    }
+  ],
+  "stats": {
+    "changes": 91,
+    "repos": 50,
+    "by_impact": {
+      "low": 37,
+      "high": 11,
+      "none": 21,
+      "medium": 22
+    },
+    "by_category": {
+      "feature": 15,
+      "breaking": 11,
+      "fix": 8,
+      "docs": 3,
+      "behaviour-change": 18,
+      "internal": 35,
+      "performance": 1
+    }
+  },
+  "model": "opus"
+}

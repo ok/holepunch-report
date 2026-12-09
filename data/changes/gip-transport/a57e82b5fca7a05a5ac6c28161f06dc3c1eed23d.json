@@ -1,0 +1,23 @@
+{
+  "repo": "gip-transport",
+  "sha": "a57e82b5fca7a05a5ac6c28161f06dc3c1eed23d",
+  "date": "2026-11-19T14:50:44+01:00",
+  "subject": "fix: find the remote url by scheme, not argv position (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/gip-transport/pull/9",
+  "release": "3.1.0",
+  "files": 4,
+  "additions": 29,
+  "deletions": 20,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix every push failing with \"Remote url required\" in standalone builds",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The remote helper now finds the URL by its `git+pear://` scheme and takes the remote name from the argument before it. It no longer relies on fixed argv positions. The parsing lives in a new `lib/args.js`.",
+    "why": "Standalone builds have no script path in `process.argv`, so the URL was not at `argv[3]` and every push failed.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pushes and fetches through the standalone `git-remote-git+pear` binary now work. Nothing changes when the helper runs under `node` or `bare`."
+  }
+}

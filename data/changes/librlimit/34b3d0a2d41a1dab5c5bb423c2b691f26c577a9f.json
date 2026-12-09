@@ -1,0 +1,23 @@
+{
+  "repo": "librlimit",
+  "sha": "34b3d0a2d41a1dab5c5bb423c2b691f26c577a9f",
+  "date": "2026-11-17T13:38:04+01:00",
+  "subject": "Update `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/librlimit/commit/34b3d0a2d41a1dab5c5bb423c2b691f26c577a9f",
+  "release": null,
+  "files": 2,
+  "additions": 2,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update the cmake-test dev dependency and simplify the test setup",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps `cmake-test` to ^0.1.6, and tests now link `rlimit::<TYPE>` instead of choosing between shared and static by hand.",
+    "why": "The newer `cmake-test` picks the library type itself.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

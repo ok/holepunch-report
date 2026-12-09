@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-host-kotlin",
+  "sha": "d9cc70293c622e8c7874ad49cbdd87ec55fb4e72",
+  "date": "2026-12-04T08:45:20+01:00",
+  "subject": "Keep exit code reported while terminating (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/bare-stow-host-kotlin/pull/14",
+  "release": "0.2.3",
+  "files": 2,
+  "additions": 31,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "terminate() now returns the worker's exit code even if its exit frame was lost",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Before this change, `exited()` was ignored once terminate had been sent. Now, if the worker exits without a signal after being asked to terminate, `exited(code)` records that code as the reported exit code. This only works if the exit is reported before the transport ends.",
+    "why": "The worker's exit frame can be lost if the transport closes before the frame is read, so the exit reported through `exited()` takes its place.",
+    "why_source": "code-comments",
+    "for_app_developers": "`ipc.terminate()` can now return the real exit code when the transport closes early, where it previously returned no code. Call `exited()` promptly so the code is recorded before the transport ends."
+  }
+}

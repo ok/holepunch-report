@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "54def6293c1c79b3b2908260d68fc2a3ec6337ba",
+  "date": "2026-11-25T19:18:39+01:00",
+  "subject": "Use persistent `HOLEPUNCH_GIT_CACHE` directory when available",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/54def6293c1c79b3b2908260d68fc2a3ec6337ba",
+  "release": null,
+  "files": 1,
+  "additions": 10,
+  "deletions": 42,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use persistent HOLEPUNCH_GIT_CACHE for gclient in CI",
+    "category": "internal",
+    "impact": "none",
+    "what": "CI points gclient's `cache_dir` at `HOLEPUNCH_GIT_CACHE` when it is set, instead of using the Actions cache.",
+    "why": "Uses a persistent git cache on the build runners.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

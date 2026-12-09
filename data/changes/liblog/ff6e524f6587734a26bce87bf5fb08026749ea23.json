@@ -1,0 +1,23 @@
+{
+  "repo": "liblog",
+  "sha": "ff6e524f6587734a26bce87bf5fb08026749ea23",
+  "date": "2026-11-12T11:01:43+01:00",
+  "subject": "Add FreeRTOS backend (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/liblog/pull/6",
+  "release": null,
+  "files": 2,
+  "additions": 78,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add a FreeRTOS backend that writes log records to stderr",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds src/freertos.c, which is used when CMAKE_SYSTEM_NAME is FreeRTOS. All levels write the formatted message plus a newline to stderr, with the stream locked, and log_fatal calls exit(1). The shared library target and position-independent code are now only enabled when the platform supports shared libraries.",
+    "why": "FreeRTOS has no system log, so records go to stderr, which the firmware routes to its console. Locking the stream stops records from different tasks interleaving.",
+    "why_source": "code-comments",
+    "for_app_developers": "liblog now builds for FreeRTOS targets, with output on stderr at every level. On platforms without shared-library support, only the static library is built and installed."
+  }
+}

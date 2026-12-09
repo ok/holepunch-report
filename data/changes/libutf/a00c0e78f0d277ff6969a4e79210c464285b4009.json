@@ -1,0 +1,23 @@
+{
+  "repo": "libutf",
+  "sha": "a00c0e78f0d277ff6969a4e79210c464285b4009",
+  "date": "2026-11-13T15:11:33+01:00",
+  "subject": "Test on FreeRTOS (#16)",
+  "pr": 16,
+  "url": "https://github.com/holepunchto/libutf/pull/16",
+  "release": null,
+  "files": 1,
+  "additions": 19,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: add FreeRTOS (QEMU), Android and iOS builds",
+    "category": "internal",
+    "impact": "none",
+    "what": "CI now builds for FreeRTOS (riscv32 and armv8m under QEMU), Android and iOS, and runs tests on all of them except Android and iOS.",
+    "why": "To check that the library works on these platforms.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "blind-push",
+  "sha": "1b49967b49a3c97fcc9db33416667f24e6c713b2",
+  "date": "2026-11-10T17:24:28+07:00",
+  "subject": "Fall back to a full upgrade when the requested length can't be proven (#26)",
+  "pr": 26,
+  "url": "https://github.com/holepunchto/blind-push/pull/26",
+  "release": "1.2.1",
+  "files": 2,
+  "additions": 26,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "createNotification falls back to a full upgrade when the requested length can't be proven",
+    "category": "fix",
+    "impact": "medium",
+    "what": "If building the proof with the requested upgradeLength throws, createNotification now retries once with a full upgrade (upgradeLength 0) instead of failing. If a full upgrade also fails, the error is still thrown.",
+    "why": "A blind peer that caught up in a single upgrade may not have the tree at the requested length, so it cannot prove a split at that length.",
+    "why_source": "code-comments",
+    "for_app_developers": "Notifications no longer fail in this case. The proof may cover the full length instead of the split you asked for, so the receiver could get a full-upgrade proof."
+  }
+}

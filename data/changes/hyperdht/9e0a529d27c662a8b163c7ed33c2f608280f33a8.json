@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht",
+  "sha": "9e0a529d27c662a8b163c7ed33c2f608280f33a8",
+  "date": "2026-12-02T13:36:33+01:00",
+  "subject": "Fix server relisten and listen after close (#322)",
+  "pr": 322,
+  "url": "https://github.com/holepunchto/hyperdht/pull/322",
+  "release": null,
+  "files": 3,
+  "additions": 98,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix relisting on a keypair while the old server closes; listen() on a closed server throws SERVER_CLOSED",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "A closing server now keeps its keypair reserved in dht.listening until it has finished unannouncing. A new listen() on that keypair now waits for the close to finish instead of throwing KEYPAIR_ALREADY_USED. Calling listen() on a closed or closing server now throws the new SERVER_CLOSED error, where before it resolved without announcing anything.",
+    "why": "The old server's unannounce could delete the new server's routes on shared relays. Listening on a closed server also left a stale entry in dht.listening.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can close a server and immediately listen on the same keypair from a new server. listen() will wait for the old server to finish unannouncing. Code that calls listen() on a server that was already closed will now get SERVER_CLOSED and should create a new server instead."
+  }
+}

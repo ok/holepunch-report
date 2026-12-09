@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "ebd270d8eb698136335429a7c99bffb39adf1b2b",
+  "date": "2026-11-16T13:18:52+01:00",
+  "subject": "Don't count dial attempts our own suspend interrupts (#87)",
+  "pr": 87,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/87",
+  "release": "1.3.2",
+  "files": 5,
+  "additions": 170,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Dials interrupted by our own suspend no longer count toward backoff",
+    "category": "fix",
+    "impact": "medium",
+    "what": "When suspend cancels or blocks a dial, the attempt counter and attempt time are rolled back (never below 0), and the peer is dialed again after resume. The dialer also skips a queued dial if no connections are wanted by the time it starts.",
+    "why": "Suspending (for example when an app goes to the background) was counted as a failed dial and inflated backoff for healthy peers.",
+    "why_source": "commit-message",
+    "for_app_developers": "After suspend/resume, peers reconnect quickly instead of facing extra backoff."
+  }
+}

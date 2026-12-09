@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-runtime",
+  "sha": "ce8e5dc2926db15387a892b707e5076aa5118a47",
+  "date": "2026-11-13T12:40:10+01:00",
+  "subject": "Support entries loaded via `require()` (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/bare-stow-runtime/pull/7",
+  "release": "0.1.2",
+  "files": 7,
+  "additions": 38,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`run()` accepts bundle entries loaded with `require()` as well as `import()`",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`run(load, arg)` now finds the start function itself instead of always calling `.default` on what `load()` returns. It uses `.default` when the result is an ES module namespace or has `__esModule` set (transpiled code). Otherwise it calls the result directly. The `load` type changed from `() => Promise<{ default: Function }>` to `() => unknown`.",
+    "why": "So that bundle entries can be loaded with `require()`, as the README example now shows, including CommonJS, transpiled and `.mjs` modules.",
+    "why_source": "tests",
+    "for_app_developers": "You can now write `ipc.run(() => require('./core.js'), ipc)`. A loader that returns a hand-built `{ default: fn }` object without `__esModule` no longer works: return the function itself or a real module instead."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "bad60284f63fac6fd8be4a8ae9b33c4a718f6b27",
+  "date": "2026-12-01T09:20:03+01:00",
+  "subject": "Add subpath exports for builtin providers (#67)",
+  "pr": 67,
+  "url": "https://github.com/holepunchto/bare-stow/pull/67",
+  "release": "0.4.0",
+  "files": 8,
+  "additions": 70,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Built-in providers are exported as bare-stow/<kind>/<name> subpaths",
+    "category": "feature",
+    "impact": "medium",
+    "what": "package.json now exports the built-in languages, targets and the bare-rpc RPC library under subpaths such as `bare-stow/target/bare-kit` and `bare-stow/rpc/bare-rpc`. Each subpath ships type declarations.",
+    "why": "Lets custom providers build on or extend a built-in one, as shown in the README example.",
+    "why_source": "commit-message",
+    "for_app_developers": "Import built-in providers from these subpaths instead of reaching into `lib/` when you wrap or extend them."
+  }
+}

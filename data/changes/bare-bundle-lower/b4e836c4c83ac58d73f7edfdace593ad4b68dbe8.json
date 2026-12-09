@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-lower",
+  "sha": "b4e836c4c83ac58d73f7edfdace593ad4b68dbe8",
+  "date": "2026-11-27T16:13:11+01:00",
+  "subject": "Add conflict detection (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/bare-bundle-lower/pull/4",
+  "release": "0.1.2",
+  "files": 5,
+  "additions": 138,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Error when a converted `import()` would resolve differently than `require()`",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "With `format: 'cjs'`, a module that keeps its `require()` calls and has an `import()` converted now fails with \"Cannot lower import of '<specifier>' as it resolves to a different module for require()\" when the bundle's resolution for that specifier differs between the `import` and `require` conditions.",
+    "why": "Once lowered, `import()` and `require()` share the same resolutions and can't be told apart, so such an import would silently load the wrong module.",
+    "why_source": "code-comments",
+    "for_app_developers": "Bundles that converted silently before can now throw. Either make the specifier resolve to the same module under both conditions, or avoid `import()` of it in CommonJS modules."
+  }
+}

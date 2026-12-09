@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "66c414146ffe76602f4d24a78abc699d1ea57352",
+  "date": "2026-11-20T23:24:41+02:00",
+  "subject": "feat: give signed releases their own colour (#45)",
+  "pr": 45,
+  "url": "https://github.com/holepunchto/gear/pull/45",
+  "release": null,
+  "files": 12,
+  "additions": 157,
+  "deletions": 74,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Signed releases shown in violet, with a stronger look for multisig keys",
+    "category": "feature",
+    "impact": "low",
+    "what": "Signed releases now use a violet \"seal\" colour everywhere they appear. Keys with 2 or more signers get a filled \"N of M signed · multisig\" badge and a glow; single-signer keys get an outline badge. Pending stays apricot and live stays mint.",
+    "why": "So signed releases, especially multisig ones, stand out visually.",
+    "why_source": "commit-message",
+    "for_app_developers": "This is a visual change only; behaviour is unchanged."
+  }
+}

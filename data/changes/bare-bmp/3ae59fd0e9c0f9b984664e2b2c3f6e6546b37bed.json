@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bmp",
+  "sha": "3ae59fd0e9c0f9b984664e2b2c3f6e6546b37bed",
+  "date": "2026-11-30T10:34:49+01:00",
+  "subject": "Handle wider `TypedArray` views (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/bare-bmp/pull/14",
+  "release": null,
+  "files": 2,
+  "additions": 37,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "encode() accepts pixel data in typed arrays wider than one byte per element",
+    "category": "fix",
+    "impact": "low",
+    "what": "encode() now multiplies the typed array's element count by its element size, so it measures `data` in bytes. Before, a view such as a Uint32Array was measured by element count. That made the buffer look too small, and encode threw 'data buffer too small'.",
+    "why": "Pixel data held in a wider TypedArray view over the same bytes should encode exactly like a Uint8Array. The new test checks that both produce the same output.",
+    "why_source": "tests",
+    "for_app_developers": "You can pass RGBA pixel data to bmp.encode as any TypedArray view, such as a Uint32Array, and it encodes the same as a Uint8Array over the same bytes. Calls that used to throw 'data buffer too small' for these views now succeed."
+  }
+}

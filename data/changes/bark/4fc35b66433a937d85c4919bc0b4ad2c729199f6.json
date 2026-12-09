@@ -1,0 +1,23 @@
+{
+  "repo": "bark",
+  "sha": "4fc35b66433a937d85c4919bc0b4ad2c729199f6",
+  "date": "2026-12-02T16:23:00+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bark/commit/4fc35b66433a937d85c4919bc0b4ad2c729199f6",
+  "release": "0.2.0",
+  "files": 43,
+  "additions": 1868,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First version of Bark: React app API, CLI commands, test helpers and templates",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the `bark` package. It re-exports the bare-native React renderer, components, `Window`, platform APIs and hooks. It also adds `bark/hot`, `bark/test` (mount, pointer, screen queries, waitFor), the `bark.config.js` loader and the CLI commands create, dev, run, build, test, devices and doctor. A template and an example app are included.",
+    "why": "Gives developers one package for building, running and testing native Bare apps with React on desktop and mobile.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Install with `npm i bark react`, start an app with `npx bark create`, and set at least `identifier` in `bark.config.js`."
+  }
+}

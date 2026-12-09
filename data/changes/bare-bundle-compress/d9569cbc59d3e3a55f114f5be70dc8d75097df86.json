@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-compress",
+  "sha": "d9569cbc59d3e3a55f114f5be70dc8d75097df86",
+  "date": "2026-11-16T09:23:22+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-bundle-compress/commit/d9569cbc59d3e3a55f114f5be70dc8d75097df86",
+  "release": "0.1.0",
+  "files": 24,
+  "additions": 3278,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First implementation: compress(bundle) minifies the modules of a Bare bundle",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds `compress(bundle, opts)`, built on oxc through a Rust/C native addon. It returns a new bundle in which script and module files are minified, JSON files have their whitespace removed, and assets and other files are left as they are. The options are `whitespace`, `comments`, `mangle`, `compress`, `keepNames` (all default true) and `defines`. Parse errors throw a SyntaxError that reports the file, line and column and carries a `diagnostics` array.",
+    "why": "Shrinks bundles at build time, after bundling and before writing a `.bundle` file or running `bare-bundle-compile`.",
+    "why_source": "commit-message",
+    "for_app_developers": "Call `compress(bundle)` at build time. Use `defines` to replace globals such as `process.env.NODE_ENV`. Set `keepNames: false` only if you don't need class and function names to show up in stack traces and inspection output."
+  }
+}

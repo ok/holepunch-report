@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module",
+  "sha": "6d95d986f45617384869c49ac8c2943c664adb2a",
+  "date": "2026-11-28T19:54:13+01:00",
+  "subject": "Add inline `Semaphore`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-module/commit/6d95d986f45617384869c49ac8c2943c664adb2a",
+  "release": "7.5.4",
+  "files": 3,
+  "additions": 25,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Replace the promaphore dependency with a built-in semaphore",
+    "category": "internal",
+    "impact": "none",
+    "what": "The loader now uses a small built-in Semaphore class, and the promaphore dependency is removed.",
+    "why": "Removes a dependency.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. There is one less transitive dependency."
+  }
+}

@@ -5,7 +5,7 @@
   "subject": "Add `.gitattributes`",
   "pr": null,
   "url": "https://github.com/holepunchto/cable/commit/efbc69b29d41e1d31021edc235d9fecb7db8f044",
-  "release": null,
+  "release": "2.0.0-0",
   "files": 1,
   "additions": 1,
   "deletions": 0,

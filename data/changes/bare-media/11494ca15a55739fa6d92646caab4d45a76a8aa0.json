@@ -1,0 +1,23 @@
+{
+  "repo": "bare-media",
+  "sha": "11494ca15a55739fa6d92646caab4d45a76a8aa0",
+  "date": "2026-11-11T10:24:54+01:00",
+  "subject": "Add audio API with initial metadata support (#103)",
+  "pr": 103,
+  "url": "https://github.com/holepunchto/bare-media/pull/103",
+  "release": "2.12.1",
+  "files": 22,
+  "additions": 451,
+  "deletions": 122,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New audio API with metadata(); audio MIME types now count as supported media",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `audio(path).metadata()` and `audio.metadata(fd)`. They return codec, duration, sampleRate, channels and bitRate for the primary audio stream, including audio inside video files. `bare-media/types` gains `supportedAudioMimetypes` and `isAudioSupported()`, and `isMediaSupported()` now also returns true for audio types. The CLI `metadata` and `types` commands handle audio. Video `metadata()` errors for files with no video stream now carry `code: 'ERR_NO_VIDEO_STREAM'`. When a stream's duration is not finite, the duration helper now returns 0 or falls back to the container duration instead of returning the raw value.",
+    "why": "Adds a first audio API, starting with metadata. The shared FFmpeg I/O helpers were moved into `src/ffmpeg.js` so the audio and video code can use them.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use `audio(path).metadata()` to read audio info. If you gate uploads with `isMediaSupported()`, audio MIME types now pass. `importFFmpeg` is still exported from codecs but is marked deprecated."
+  }
+}

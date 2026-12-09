@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "f09a3c697c73f2b0b6836cf72480b84604826dfb",
+  "date": "2026-11-20T23:24:42+02:00",
+  "subject": "feat: a release key mirrors the repo's own gip core (#48)",
+  "pr": 48,
+  "url": "https://github.com/holepunchto/gear/pull/48",
+  "release": null,
+  "files": 5,
+  "additions": 723,
+  "deletions": 626,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Release keys now mirror the repo's gip core instead of holding custom release records",
+    "category": "breaking",
+    "impact": "high",
+    "what": "A release key's blocks are now the repo core's blocks, up to the last length its signers agreed on, so the key can be cloned with git+pear://<release key>/<repo>. propose(repoKey, tag) finds the repo length where the tag first appears and requests a signature over the repo core at that length. inspect checks the tree hash, that the repo extends what the key already signed, and that new tags are added without moving signed ones. follow() and repo() return { head, tags }. Release records, staging cores, ROTATE entries, get(), proposeRotate() and rotatedTo() are removed, and the proposal envelope moves to version 2.",
+    "why": "Tools that take a git+pear:// link (git clone, npm, pear install, pear-repo-updater) can read the signed state unchanged by swapping the repo key for the release key.",
+    "why_source": "commit-message",
+    "for_app_developers": "Update callers to propose(repoKey, tag) and to read tags through repo() or follow(). Version-1 proposals and keys in the old record format can't be used with the new code, and rotation now means making a new key."
+  }
+}

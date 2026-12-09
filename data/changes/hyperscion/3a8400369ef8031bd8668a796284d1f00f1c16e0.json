@@ -1,0 +1,23 @@
+{
+  "repo": "hyperscion",
+  "sha": "3a8400369ef8031bd8668a796284d1f00f1c16e0",
+  "date": "2026-11-28T15:09:17-06:00",
+  "subject": "Feedback from basket-qvac-hyperscion  (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/hyperscion/pull/6",
+  "release": null,
+  "files": 10,
+  "additions": 398,
+  "deletions": 143,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add JSON output for task and info commands, and `hs restore --all`",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `--json` to `hs task`, `hs task list`, `hs watch --new-task` (one task object per line) and `hs info` (one object). `hs task start --json` prints one object whose `result` is lead, co-lead, aside, withdrawn, tie or closed, and holds back the human-readable lines. `hs restore --all` discards every change `hs status` lists: edits are put back and new files deleted. Ignored files are never touched, and passing both paths and `--all` is an error. Version 0.3.3.",
+    "why": "Feedback from the basket-qvac-hyperscion experiment: workers run from scripts need stable machine-readable output and a way to throw away whatever a tool changed.",
+    "why_source": "commit-message",
+    "for_app_developers": "Scripts should read `--json` output instead of the human text, and decide from `task start`'s `result` field rather than its exit code. Use `hs restore --all` to reset a worktree to main as of your last sync."
+  }
+}

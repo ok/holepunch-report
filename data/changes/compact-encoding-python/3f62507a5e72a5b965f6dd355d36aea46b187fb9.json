@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-python",
+  "sha": "3f62507a5e72a5b965f6dd355d36aea46b187fb9",
+  "date": "2026-12-07T10:20:45+01:00",
+  "subject": "Add more codecs (#34)",
+  "pr": 34,
+  "url": "https://github.com/holepunchto/compact-encoding-python/pull/34",
+  "release": "0.1.2",
+  "files": 4,
+  "additions": 36,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add uint64, int8, int16, int32 and int64 fixed-width codecs",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Exports new fixed-width little-endian codecs: `uint64`, plus `int8`, `int16`, `int32` and `int64`, each zigzag-encoded into the unsigned codec of the same width. The README now lists them and gives `uint`'s range as 0..2**64-1.",
+    "why": "To fill gaps in the set of fixed-width integer codecs. The commit message gives no further reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can now use `cenc.uint64`, `cenc.int8`, `cenc.int16`, `cenc.int32` and `cenc.int64`. Signed values are zigzag-encoded, not stored as two's complement, and out-of-range values raise ValueError."
+  }
+}

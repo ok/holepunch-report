@@ -1,0 +1,23 @@
+{
+  "repo": "libqjsng",
+  "sha": "af742ee34b3adf31e03bd583886c8466e6e98836",
+  "date": "2026-11-17T10:58:12+01:00",
+  "subject": "Update `cmake-prelude`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjsng/commit/af742ee34b3adf31e03bd583886c8466e6e98836",
+  "release": null,
+  "files": 2,
+  "additions": 8,
+  "deletions": 21,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update cmake-prelude",
+    "category": "internal",
+    "impact": "none",
+    "what": "cmake-prelude is bumped to 0.1.3 and the link declarations are simplified.",
+    "why": "Dependency update.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

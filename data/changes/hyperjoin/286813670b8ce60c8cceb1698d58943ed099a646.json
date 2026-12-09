@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "286813670b8ce60c8cceb1698d58943ed099a646",
+  "date": "2026-11-18T11:15:38-06:00",
+  "subject": "add publish.yml (#56)",
+  "pr": 56,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/56",
+  "release": "1.3.2",
+  "files": 3,
+  "additions": 56,
+  "deletions": 26,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Replace CI workflow with integrate and tag-based publish workflows",
+    "category": "internal",
+    "impact": "none",
+    "what": "CI workflows were reorganised with a security scan, tighter permissions, and npm publishing on version tags.",
+    "why": "Repository housekeeping for CI and releases.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-heif",
+  "sha": "3983341226942860fc3b06101ede56692c96b75e",
+  "date": "2026-11-19T17:25:45+01:00",
+  "subject": "chore: bump cmake-bare to 1.18.0 (#28)",
+  "pr": 28,
+  "url": "https://github.com/holepunchto/bare-heif/pull/28",
+  "release": "1.2.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to ^1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Raises the cmake-bare devDependency from ^1.10.1 to ^1.18.0.",
+    "why": "Keeps the build tooling up to date.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

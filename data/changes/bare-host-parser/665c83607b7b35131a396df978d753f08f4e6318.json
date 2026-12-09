@@ -1,0 +1,23 @@
+{
+  "repo": "bare-host-parser",
+  "sha": "665c83607b7b35131a396df978d753f08f4e6318",
+  "date": "2026-11-10T16:07:37+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-host-parser/commit/665c83607b7b35131a396df978d753f08f4e6318",
+  "release": "1.0.0",
+  "files": 14,
+  "additions": 576,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First implementation: parse, format and conditions for Bare host strings",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds parse(host), which returns { platform, arch, environment }, and format(parts), which builds a host string. Both check parts against the exported platforms, architectures and environments lists and throw HostError INVALID_HOST for unknown values. Also adds conditions(host), which returns the host's parts in order and splits unknown hosts on hyphens. Includes TypeScript types and a './errors' export.",
+    "why": "Some architectures contain a hyphen (for example arm64-32), so a host string can't be split on hyphens to find its parts.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use parse/format instead of splitting host strings on '-'. They correctly handle watchos-arm64-32 and similar hosts. parse and format are strict: they are case-sensitive and throw on unknown parts. conditions never throws on unknown string hosts."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hypertele",
+  "sha": "081fd897e0e6bc3dbff8aef3c81764683a75035f",
+  "date": "2026-11-27T12:49:36+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hypertele/commit/081fd897e0e6bc3dbff8aef3c81764683a75035f",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit adding a README with only the project title",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README.md that contains only the heading \"# hypertele\".",
+    "why": "Creates the repository.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do. There is no code to use yet."
+  }
+}

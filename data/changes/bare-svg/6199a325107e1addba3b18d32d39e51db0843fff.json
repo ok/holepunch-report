@@ -1,0 +1,23 @@
+{
+  "repo": "bare-svg",
+  "sha": "6199a325107e1addba3b18d32d39e51db0843fff",
+  "date": "2026-11-19T17:26:14+01:00",
+  "subject": "chore: bump cmake-bare to 1.18.0 (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/bare-svg/pull/15",
+  "release": "1.1.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to 1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "The cmake-bare devDependency moves from ^1.10.1 to ^1.18.0.",
+    "why": "Routine build tooling update; the commit gives no reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed. This is a build-time dependency only."
+  }
+}

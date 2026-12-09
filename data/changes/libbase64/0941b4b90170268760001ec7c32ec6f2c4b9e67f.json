@@ -1,0 +1,23 @@
+{
+  "repo": "libbase64",
+  "sha": "0941b4b90170268760001ec7c32ec6f2c4b9e67f",
+  "date": "2026-11-16T19:53:58+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libbase64/commit/0941b4b90170268760001ec7c32ec6f2c4b9e67f",
+  "release": null,
+  "files": 16,
+  "additions": 69,
+  "deletions": 128,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build moved to cmake-prelude targets; public functions marked with an export macro",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The hand-written object, shared and static targets are replaced by cmake-prelude's `add_library_targets`, and tests link through the `base64::static` / `base64::shared` aliases. The project now declares version 0.0.0 and links `utf::headers`. A `BASE64_EXPORT` macro (dllexport/dllimport on Windows, default visibility on GCC/Clang) is added to the public functions.",
+    "why": "To standardise the build and test setup on shared CMake helper packages.",
+    "why_source": "commit-message",
+    "for_app_developers": "If you consume this through CMake, link the namespaced targets such as `base64::static`. If you link the shared library on Windows, `BASE64_SHARED` controls dllimport."
+  }
+}

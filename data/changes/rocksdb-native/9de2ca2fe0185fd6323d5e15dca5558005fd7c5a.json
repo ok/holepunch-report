@@ -1,0 +1,23 @@
+{
+  "repo": "rocksdb-native",
+  "sha": "9de2ca2fe0185fd6323d5e15dca5558005fd7c5a",
+  "date": "2026-11-30T14:19:44+01:00",
+  "subject": "Expose `periodicCompactionSeconds`and `kForceOptimized` (#140)",
+  "pr": 140,
+  "url": "https://github.com/holepunchto/rocksdb-native/pull/140",
+  "release": "3.21.0",
+  "files": 6,
+  "additions": 127,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Adds `periodicCompactionSeconds` and `FORCE_OPTIMIZED`, which `reclaim` now uses",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Column families now accept a `periodicCompactionSeconds` option (default 0, meaning off). Added `constants.bottommostLevelCompaction.FORCE_OPTIMIZED`. `reclaim: true` now defaults to FORCE_OPTIMIZED instead of FORCE. The commit also bumps librocksdb.",
+    "why": "FORCE_OPTIMIZED still rewrites the bottommost level but doesn't re-compact files the same compaction just wrote. Tests show it writes fewer files than FORCE.",
+    "why_source": "tests",
+    "for_app_developers": "Set `periodicCompactionSeconds` to make RocksDB recompact old files periodically. `reclaim` compactions now write less while still collecting stranded data."
+  }
+}

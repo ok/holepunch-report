@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "c13a5677723a2ba5cf0721b87432d97c1d976f7a",
+  "date": "2026-11-26T18:58:52+01:00",
+  "subject": "Adjust formatting",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare/commit/c13a5677723a2ba5cf0721b87432d97c1d976f7a",
+  "release": "1.39.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "README formatting tweak",
+    "category": "docs",
+    "impact": "none",
+    "what": "Adds code formatting to `libjs` and `libc++` in the README.",
+    "why": "Formatting consistency.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

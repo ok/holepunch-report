@@ -1,0 +1,23 @@
+{
+  "repo": "hrpc",
+  "sha": "308e95f9cf2b03fbd7835a06a14a5d0b02271bf1",
+  "date": "2026-11-13T16:23:50-06:00",
+  "subject": "fix route id assignment for routes not registered last (#13)",
+  "pr": 13,
+  "url": "https://github.com/holepunchto/hrpc/pull/13",
+  "release": "4.3.2",
+  "files": 2,
+  "additions": 184,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Route ids no longer collide when a new route is registered before existing ones",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "The builder now moves its id counter past every id it has assigned, whether loaded from hrpc.json, given explicitly, or set with the offset option. A route already in hrpc.json keeps its stored id when registered without one. Registering a known route with a different explicit id now throws 'ID/Name mismatch', even if the new id is free.",
+    "why": "Inserting a route anywhere except the end could give it an id that an existing route already had. Moving a known route to another id would also break the append-only id scheme.",
+    "why_source": "commit-message",
+    "for_app_developers": "Rebuild your hrpc.json. New routes now get the next free id, so ids already on disk stay the same. If your build passes an explicit id for an existing route that differs from its stored id, the build now throws until you remove or correct that id."
+  }
+}

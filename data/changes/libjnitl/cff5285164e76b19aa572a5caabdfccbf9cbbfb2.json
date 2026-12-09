@@ -1,0 +1,23 @@
+{
+  "repo": "libjnitl",
+  "sha": "cff5285164e76b19aa572a5caabdfccbf9cbbfb2",
+  "date": "2026-11-24T09:02:01+01:00",
+  "subject": "Reject embedded `NULL` bytes (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/libjnitl/pull/17",
+  "release": null,
+  "files": 3,
+  "additions": 28,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Marshalling a std::string with an embedded NUL byte now throws",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Marshalling a `std::string` to a Java String now throws `std::invalid_argument` if the string contains a `\\0` byte. Previously the string was silently cut off at the first NUL. A test was added.",
+    "why": "`NewStringUTF` takes a C string, so data after an embedded NUL was silently dropped.",
+    "why_source": "commit-message",
+    "for_app_developers": "Strings with embedded NULs passed to Java methods now raise `std::invalid_argument` instead of arriving truncated. Remove NULs first, or catch the exception."
+  }
+}

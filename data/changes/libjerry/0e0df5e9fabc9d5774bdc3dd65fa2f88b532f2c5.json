@@ -1,0 +1,23 @@
+{
+  "repo": "libjerry",
+  "sha": "0e0df5e9fabc9d5774bdc3dd65fa2f88b532f2c5",
+  "date": "2026-11-19T15:23:19+01:00",
+  "subject": "Align thread-safe function abort behavior",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjerry/commit/0e0df5e9fabc9d5774bdc3dd65fa2f88b532f2c5",
+  "release": null,
+  "files": 1,
+  "additions": 5,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Stop running queued calls after a thread-safe function is aborted",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "After `js_release_threadsafe_function` is called with abort mode, queued calls are no longer run in JS. The function closes, and the remaining items are passed to the callback with a NULL env.",
+    "why": "Aligns abort behaviour with libjs.",
+    "why_source": "commit-message",
+    "for_app_developers": "After an abort, expect queued data to arrive only in the close-time callback with a NULL env, so free it there."
+  }
+}

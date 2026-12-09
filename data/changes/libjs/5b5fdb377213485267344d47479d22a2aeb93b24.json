@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "5b5fdb377213485267344d47479d22a2aeb93b24",
+  "date": "2026-11-26T15:57:07+01:00",
+  "subject": "Use macOS Intel",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/5b5fdb377213485267344d47479d22a2aeb93b24",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build darwin-x64 on an Intel macOS CI runner",
+    "category": "internal",
+    "impact": "none",
+    "what": "The darwin x64 CI job now runs on `macos-15-intel` instead of `macos-15`.",
+    "why": "Lets the x64 build run on native Intel hardware.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

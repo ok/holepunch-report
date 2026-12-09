@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-react",
+  "sha": "e798602807f19b1d67dd1c5c64ab16ec9ba3bcec",
+  "date": "2026-12-03T20:27:56+01:00",
+  "subject": "Add hooks (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/bare-native-react/pull/11",
+  "release": "0.1.3",
+  "files": 10,
+  "additions": 176,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add useColorScheme, useWindowDimensions and useKeyboard hooks, plus placeholderTextColor on text-input",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds three exported hooks built on useSyncExternalStore. useColorScheme returns the system color scheme, useWindowDimensions returns Dimensions.get('window'), and useKeyboard returns { height, visible }. Each re-renders the calling component when the underlying bare-native emitter fires 'change'. Also adds the placeholderTextColor prop to <text-input>, exports the DevTools and DevToolsOptions types from the devtools typings, and raises the bare-native requirement to ^0.3.9.",
+    "why": "The commit doesn't say why. The README suggests the hooks give components a reactive way to follow appearance, window size and keyboard changes without subscribing to the emitters by hand.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can call useColorScheme(), useWindowDimensions() or useKeyboard() instead of subscribing to Appearance, Dimensions or Keyboard by hand. If the value hasn't actually changed, the hook returns the same object as before, so it won't cause extra renders. You can now set placeholderTextColor on TextInput."
+  }
+}

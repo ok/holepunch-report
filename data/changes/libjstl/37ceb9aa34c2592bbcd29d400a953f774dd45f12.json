@@ -1,0 +1,23 @@
+{
+  "repo": "libjstl",
+  "sha": "37ceb9aa34c2592bbcd29d400a953f774dd45f12",
+  "date": "2026-11-26T19:22:07+01:00",
+  "subject": "Pass MSVC variants instead",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjstl/commit/37ceb9aa34c2592bbcd29d400a953f774dd45f12",
+  "release": null,
+  "files": 1,
+  "additions": 6,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use MSVC compiler flags for freestanding test builds",
+    "category": "internal",
+    "impact": "none",
+    "what": "The freestanding tests now use /EHs-c- /GR- on MSVC instead of the GCC/Clang flags.",
+    "why": "MSVC does not accept -fno-exceptions, -fno-rtti or -nostdlib++.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. This only changes the test build."
+  }
+}

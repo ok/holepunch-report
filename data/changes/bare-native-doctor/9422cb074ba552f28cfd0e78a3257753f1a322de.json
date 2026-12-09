@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "9422cb074ba552f28cfd0e78a3257753f1a322de",
+  "date": "2026-12-07T13:47:35+01:00",
+  "subject": "fix(bluetooth): clean up at bare exit (#109)",
+  "pr": 109,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/109",
+  "release": null,
+  "files": 1,
+  "additions": 17,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Stop Bluetooth scanning and advertising when Bare exits",
+    "category": "internal",
+    "impact": "none",
+    "what": "Registers the Bluetooth stop functions on Bare's exit event.",
+    "why": "To release BLE resources at shutdown.",
+    "why_source": "commit-message",
+    "for_app_developers": "No impact."
+  }
+}

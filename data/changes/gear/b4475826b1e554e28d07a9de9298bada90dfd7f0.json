@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "b4475826b1e554e28d07a9de9298bada90dfd7f0",
+  "date": "2026-11-20T23:24:45+02:00",
+  "subject": "feat: release a version as steps on its own page (#54)",
+  "pr": 54,
+  "url": "https://github.com/holepunchto/gear/pull/54",
+  "release": null,
+  "files": 6,
+  "additions": 728,
+  "deletions": 203,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "The proposal page becomes a step-by-step release flow",
+    "category": "feature",
+    "impact": "medium",
+    "what": "/releases/<key>/<id> now walks through the steps Version, Sign, Signatures, Publish and Done, worked out by a new flowSteps() helper. Each waiting signer gets a row showing what to send them and a box to paste their reply. The page adds respond, publish, autoPublish and withdraw actions, and shows what changed since the last release using a new proposalChanges().",
+    "why": "A release can take days while co-signers sign, so it needs one page to come back to, with one step open at a time.",
+    "why_source": "commit-message",
+    "for_app_developers": "Signing, adding signatures, publishing and withdrawing now happen on the flow page. Withdraw is in the page's menu."
+  }
+}

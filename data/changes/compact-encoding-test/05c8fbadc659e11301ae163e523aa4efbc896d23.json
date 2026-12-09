@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "05c8fbadc659e11301ae163e523aa4efbc896d23",
+  "date": "2026-11-18T15:39:37+05:30",
+  "subject": "Say that the corpus writes its hex in lowercase (#166)",
+  "pr": 166,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/166",
+  "release": "0.3.0",
+  "files": 3,
+  "additions": 15,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Spec states that fixture hex and \\u escapes use lowercase",
+    "category": "docs",
+    "impact": "low",
+    "what": "CODECS.md now says `bytes`, `hex` and `bits` are lowercase hex and that `\\uXXXX` escapes use lowercase digits. A test enforces this across the fixtures.",
+    "why": "Readers had to guess the case from the examples, and a port that formats hex in uppercase would mismatch.",
+    "why_source": "commit-message",
+    "for_app_developers": "Compare or emit hex in lowercase when checking answers against the corpus."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "rocksdb-native",
+  "sha": "767c38055fa329785d6b2836bc0917a602394969",
+  "date": "2026-11-13T10:20:50+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/rocksdb-native/commit/767c38055fa329785d6b2836bc0917a602394969",
+  "release": "3.19.4",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI prebuilds now run on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now build darwin and iOS targets on macos-15 instead of macos-14.",
+    "why": "To use newer CI runners.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

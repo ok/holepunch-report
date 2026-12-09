@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "a1a3a02aa49ec372dc24b1a51cafa5381ffafdca",
+  "date": "2026-12-09T18:38:00+01:00",
+  "subject": "fix: accept apple distribution for macos (#120)",
+  "pr": 120,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/120",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Accept Apple Distribution certificates for macOS signing",
+    "category": "fix",
+    "impact": "low",
+    "what": "The macOS identity search now also matches 'Apple Distribution' certificates.",
+    "why": "The commit title says macOS signing should also accept Apple Distribution identities.",
+    "why_source": "commit-message",
+    "for_app_developers": "An Apple Distribution certificate can now sign macOS builds. The first matching identity in the keychain is used."
+  }
+}

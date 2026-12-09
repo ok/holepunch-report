@@ -1,0 +1,23 @@
+{
+  "repo": "bare-structured-clone",
+  "sha": "5003e30eabf73fe673f4359e2cf123c004bc34ac",
+  "date": "2026-11-30T08:07:12+01:00",
+  "subject": "Use `bare-thread`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-structured-clone/commit/5003e30eabf73fe673f4359e2cf123c004bc34ac",
+  "release": null,
+  "files": 6,
+  "additions": 32,
+  "deletions": 32,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Tests use bare-thread and a fixture file; URL and Buffer checks now go through the module objects",
+    "category": "internal",
+    "impact": "none",
+    "what": "The thread test now starts its worker with `bare-thread` from a fixture file, replacing inline source passed to `Bare.Thread`. `bare-thread` is added as a dev dependency. `index.js` now calls `URL.isURL` and `Buffer.isBuffer` on the imported modules instead of destructuring them, and the tests use these helpers instead of `instanceof` checks.",
+    "why": "Not stated. It appears to make the tests use Bare modules directly and keep the worker code in its own file.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to change. Runtime behaviour is the same."
+  }
+}

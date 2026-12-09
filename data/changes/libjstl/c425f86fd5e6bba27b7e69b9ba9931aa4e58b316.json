@@ -1,0 +1,23 @@
+{
+  "repo": "libjstl",
+  "sha": "c425f86fd5e6bba27b7e69b9ba9931aa4e58b316",
+  "date": "2026-12-09T11:31:59+01:00",
+  "subject": "Add `latin1` string functions",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjstl/commit/c425f86fd5e6bba27b7e69b9ba9931aa4e58b316",
+  "release": null,
+  "files": 5,
+  "additions": 118,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add Latin-1 string create and read wrappers for js_string_t",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds js_create_string_latin1() that outputs a js_string_t, and js_get_value_string_latin1() that takes a js_string_t and a size_t& result.",
+    "why": "Gives Latin-1 strings the same typed-handle API that UTF-8 strings already have.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use these wrappers to create or read Latin-1 text with js_string_t handles. To get the required length first, pass nullptr and 0."
+  }
+}

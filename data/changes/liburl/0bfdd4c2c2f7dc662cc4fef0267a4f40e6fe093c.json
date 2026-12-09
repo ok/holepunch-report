@@ -1,0 +1,23 @@
+{
+  "repo": "liburl",
+  "sha": "0bfdd4c2c2f7dc662cc4fef0267a4f40e6fe093c",
+  "date": "2026-11-16T14:11:04+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#13)",
+  "pr": 13,
+  "url": "https://github.com/holepunchto/liburl/pull/13",
+  "release": null,
+  "files": 137,
+  "additions": 324,
+  "deletions": 387,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build moved to cmake-prelude: namespaced targets, export macros and new build dependencies",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The hand-written CMake targets are replaced by `add_library_targets` from cmake-prelude, and in-repo code now links `url::static` / `url::shared`. liburl now links `utf::<TYPE>` and `idna::<TYPE>`. `url.h` gains a `URL_EXPORT` macro (dllexport/dllimport on Windows, default visibility on GCC/Clang), applied to the inline API functions. The project gets version 0.0.0, and `cmake-prelude` and `cmake-test` become required build packages.",
+    "why": "Moves to the shared Holepunch CMake helpers for library targets, tests and fuzzers instead of keeping per-repo boilerplate.",
+    "why_source": "commit-message",
+    "for_app_developers": "Link `url::static` or `url::shared` rather than `url_static`. The diff doesn't show whether the old name still works. Use versions of libutf and libidna that provide `utf::*` / `idna::*` targets, and install `cmake-prelude` and `cmake-test` in node_modules. When using the DLL on Windows, `URL_SHARED` must be defined; the diff doesn't show whether the target sets it for you."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-linux",
+  "sha": "53f43430b5dbe1c3a00f20083a834806805c26e7",
+  "date": "2026-12-04T15:38:59+01:00",
+  "subject": "fix: handle D-Bus connection failures (#81)",
+  "pr": 81,
+  "url": "https://github.com/holepunchto/bare-bluetooth-linux/pull/81",
+  "release": null,
+  "files": 4,
+  "additions": 58,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Adapter constructor throws instead of aborting when the D-Bus system bus is unavailable",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The native adapter init now opens both system bus connections before allocating the adapter. If either connection fails, it throws a JS error with the D-Bus error message. Previously a failed connection hit an assert.",
+    "why": "Previously, if the system bus was unreachable, D-Bus connection errors hit an assert instead of being reported to JS, so the app could not handle the failure. This replaces two TODOs in the binding.",
+    "why_source": "code-comments",
+    "for_app_developers": "`new Adapter()` can now throw a catchable error when no system bus is reachable, for example in containers. Wrap the constructor in try/catch if you need to handle that case."
+  }
+}

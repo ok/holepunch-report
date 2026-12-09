@@ -1,0 +1,23 @@
+{
+  "repo": "bare-wasm-abi",
+  "sha": "4b58501f6b7d50731126e0967ae5cb103b74f9da",
+  "date": "2026-11-09T19:36:01+01:00",
+  "subject": "Add notes on avoiding traps (#10)",
+  "pr": 10,
+  "url": "https://github.com/holepunchto/bare-wasm-abi/pull/10",
+  "release": null,
+  "files": 1,
+  "additions": 13,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "README: add guidance on avoiding traps in WebAssembly addons",
+    "category": "docs",
+    "impact": "low",
+    "what": "Adds an \"Avoiding traps\" section to the README. It says that a trap poisons the addon permanently and lists practices to prevent traps: throw JS errors instead of calling abort/assert, check malloc for NULL, guard against division by zero, build with -mnontrapping-fptoint, call functions through pointers of their exact signature, and bound recursion and stack size.",
+    "why": "A trap leaves the addon unusable for good, so addon authors need to handle errors without trapping.",
+    "why_source": "commit-message",
+    "for_app_developers": "Addon authors should follow these practices and also test their addons natively with sanitizers, because most memory bugs do not trap under WebAssembly."
+  }
+}

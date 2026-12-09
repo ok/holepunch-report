@@ -1,0 +1,23 @@
+{
+  "repo": "sqlite3-native",
+  "sha": "28baddbbef3c410a2ca4d9757a84aa1f2f75bc6b",
+  "date": "2026-11-26T12:11:00+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/sqlite3-native/commit/28baddbbef3c410a2ca4d9757a84aa1f2f75bc6b",
+  "release": null,
+  "files": 2,
+  "additions": 5,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build Node addon with libnapish and require CMake 4.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "The Node build now links the libnapish static library instead of bare-compat-napi headers and drops the cmake-npm dev dependency. It also bumps cmake-napi to ^1.5.0 and raises the minimum CMake version from 3.25 to 4.0.",
+    "why": "Not stated; the build moves from the bare-compat-napi headers to the libnapish library.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Prebuilt users are unaffected. Building from source now needs CMake 4.0 or newer."
+  }
+}

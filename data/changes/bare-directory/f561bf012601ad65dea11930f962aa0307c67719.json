@@ -1,0 +1,23 @@
+{
+  "repo": "bare-directory",
+  "sha": "f561bf012601ad65dea11930f962aa0307c67719",
+  "date": "2026-11-18T15:37:54+01:00",
+  "subject": "Publish privacy manifest",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-directory/commit/f561bf012601ad65dea11930f962aa0307c67719",
+  "release": "0.1.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Include the privacy manifest in the published npm package",
+    "category": "fix",
+    "impact": "low",
+    "what": "Added PrivacyInfo.xcprivacy to the package.json files list, so it now ships in the npm package.",
+    "why": "Without it, the CMakeLists.txt reference to the manifest would fail or be missing when building from the published package.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Apps that install the package from npm and build it from source now get the privacy manifest."
+  }
+}

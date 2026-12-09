@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ui-kit",
+  "sha": "9391faa44891c1f4d33033483cabd2c8cdda7be7",
+  "date": "2026-12-02T20:26:55+01:00",
+  "subject": "Add `attributedPlaceholder` (#23)",
+  "pr": 23,
+  "url": "https://github.com/holepunchto/bare-ui-kit/pull/23",
+  "release": "0.3.4",
+  "files": 5,
+  "additions": 69,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `attributedPlaceholder` to TextField",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`TextField` has a new `attributedPlaceholder` property backed by `UITextField.attributedPlaceholder`. Getting it returns an `AttributedString` or null. Setting it accepts an attributed string wrapper or null. TypeScript types are included.",
+    "why": "It lets apps style placeholder text, for example its colour, which a plain `placeholder` string cannot do. A new test sets a red `foregroundColor` on a placeholder.",
+    "why_source": "tests",
+    "for_app_developers": "To style a placeholder, assign an `AttributedString` to `field.attributedPlaceholder`."
+  }
+}

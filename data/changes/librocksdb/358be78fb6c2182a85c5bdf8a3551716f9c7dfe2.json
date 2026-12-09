@@ -1,0 +1,23 @@
+{
+  "repo": "librocksdb",
+  "sha": "358be78fb6c2182a85c5bdf8a3551716f9c7dfe2",
+  "date": "2026-11-13T07:24:09+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/librocksdb/commit/358be78fb6c2182a85c5bdf8a3551716f9c7dfe2",
+  "release": null,
+  "files": 1,
+  "additions": 5,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Run macOS and iOS CI jobs on macOS 15",
+    "category": "internal",
+    "impact": "none",
+    "what": "The CI matrix now uses macos-15 runners instead of macos-14.",
+    "why": "Keeps CI on a current runner image.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

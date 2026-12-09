@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "943030d0df1bd1933caab3e253f6cd8693d21f81",
+  "date": "2026-11-20T07:47:25+01:00",
+  "subject": "Add `DEPENDENCIES` (#23)",
+  "pr": 23,
+  "url": "https://github.com/holepunchto/cmake-prelude/pull/23",
+  "release": "0.1.12",
+  "files": 2,
+  "additions": 41,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add DEPENDENCIES to declare extra packages in the installed config",
+    "category": "feature",
+    "impact": "low",
+    "what": "add_library_targets() accepts `DEPENDENCIES <package> [<version>]...`. Each entry becomes a find_dependency() call in the generated config file.",
+    "why": "Linked targets that don't follow the `<package>::` convention, such as uv_a from libuv, still need their package found.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass for example `DEPENDENCIES libuv 1` when linking non-namespaced targets from another package. A version must follow a package name."
+  }
+}

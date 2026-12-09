@@ -1,0 +1,23 @@
+{
+  "repo": "bare-refresh-build",
+  "sha": "5b42b2d27bfbbb6fbb1ca40dc7c1b0bde7935bdf",
+  "date": "2026-12-04T18:33:20+01:00",
+  "subject": "Add `preload` (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/bare-refresh-build/pull/11",
+  "release": "0.1.4",
+  "files": 8,
+  "additions": 170,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add preload modules, custom module reading and aliases to pack()",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`pack()` accepts `preload`, a list of modules that are packed into the application and run before the entry, so they share its modules. It also accepts `readModule`, `listPrefix`, `resolveModule` and `aliases`, and returns a `sources` map from each bundle key to the file it was read from. `build()` accepts `preload` so that the addons the preloaded modules reach are linked. Aliased files now appear in `files` under their original path.",
+    "why": "Some tools, such as a refresh runtime, must run inside the host's module graph before the app and see the same dependencies, for example the same React.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass the same `preload` list to both `pack()` and `build()`. Use `sources` to map bundle keys back to files on disk, for example when modules are aliased."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libjsc",
+  "sha": "1ef8bf365c3744cc762f0edf2d81adae32f2931e",
+  "date": "2026-12-03T14:15:23+01:00",
+  "subject": "Add `js_on_stack_emptied()`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjsc/commit/1ef8bf365c3744cc762f0edf2d81adae32f2931e",
+  "release": null,
+  "files": 2,
+  "additions": 65,
+  "deletions": 22,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add js_on_stack_emptied callback",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `js_on_stack_emptied`. It registers a callback that runs when the outermost API call into JavaScript returns, whether or not that call threw, but not after termination. Property, element, coercion and instanceof operations now also trigger it.",
+    "why": "To match libjs, which provides a hook for when the JavaScript stack becomes empty.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Register a callback to run work each time control returns to native code with an empty JavaScript stack."
+  }
+}

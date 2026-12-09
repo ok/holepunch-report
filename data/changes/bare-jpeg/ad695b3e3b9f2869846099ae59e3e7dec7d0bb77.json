@@ -1,0 +1,23 @@
+{
+  "repo": "bare-jpeg",
+  "sha": "ad695b3e3b9f2869846099ae59e3e7dec7d0bb77",
+  "date": "2026-11-19T17:26:02+01:00",
+  "subject": "chore: bump cmake-bare to 1.18.0 (#23)",
+  "pr": 23,
+  "url": "https://github.com/holepunchto/bare-jpeg/pull/23",
+  "release": "1.2.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to ^1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "The cmake-bare dev dependency now requires ^1.18.0 instead of ^1.10.1.",
+    "why": "Routine build tooling update.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-docker",
+  "sha": "0b65f28e7cea1ed5e05ccf15c5a9e4df4f6c5f4b",
+  "date": "2026-11-26T16:39:34+07:00",
+  "subject": "blind-peer-cli 1.16.4 (#3)",
+  "pr": 3,
+  "url": "https://github.com/holepunchto/blind-peer-docker/pull/3",
+  "release": "1.16.4-r1",
+  "files": 3,
+  "additions": 247,
+  "deletions": 233,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump blind-peer-cli to 1.16.4, Bare runtime to 1.38.0, and refresh base images",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The blind-peer-cli dependency moves from ^1.15.1 to ^1.16.4. The Bare runtime moves from 1.34.1 to 1.38.0. The Node build image moves from 24.20.0-slim to 24.22.3-slim, and the debian:bookworm-slim base image gets a new digest.",
+    "why": "The commit message gives no reason beyond the version bump. The diff shows it updates the bundled CLI, the runtime and the pinned images.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Images built from this commit run blind-peer-cli 1.16.x on Bare 1.38.0. Check the blind-peer-cli changes between 1.15 and 1.16.4 before you upgrade deployed containers."
+  }
+}

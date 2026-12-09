@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht-cache",
+  "sha": "957efeeaf86d65c9a8d86ceace7a9311e4ab2fe6",
+  "date": "2026-12-02T20:36:30+01:00",
+  "subject": "Exit flush early when all writes are deduped",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hyperdht-cache/commit/957efeeaf86d65c9a8d86ceace7a9311e4ab2fe6",
+  "release": "1.0.0",
+  "files": 1,
+  "additions": 14,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "flush() skips the transaction setup when every pending entry is unchanged",
+    "category": "performance",
+    "impact": "low",
+    "what": "_flush now returns as soon as deduplication leaves nothing to write, and only marks the batch as being written when there is something to write. Before, it went through the write path with an empty list.",
+    "why": "Avoids extra work when every pending entry is unchanged.",
+    "why_source": "commit-message",
+    "for_app_developers": "No API change. Flushes that only contain unchanged entries finish sooner."
+  }
+}

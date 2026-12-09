@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "4a8d61097ae4826a36c09e31a366399b55f5b994",
+  "date": "2026-11-20T23:24:30+02:00",
+  "subject": "feat: live sync visuals on the repo page (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/gear/pull/9",
+  "release": null,
+  "files": 9,
+  "additions": 391,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Live replication panel and activity feed; repo stats gain contiguousLength",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a replication panel to the repo page: a 64-cell strip of the newest blocks, a sync status line and a peer constellation. A Live activity sidebar lists this session's appends and peer joins/leaves, kept in client memory only. RepoStats, the layout load and the per-repo SSE now include contiguousLength, recalculated on append, peer changes and download (at most every 500ms).",
+    "why": "Phase 4 of the redesign. The strip needs to know which blocks are actually held locally.",
+    "why_source": "commit-message",
+    "for_app_developers": "Clients of /api/events/<repo> get a new contiguousLength field and may receive more frequent repo updates while a replica catches up."
+  }
+}

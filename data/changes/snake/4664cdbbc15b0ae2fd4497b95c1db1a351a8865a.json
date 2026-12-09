@@ -1,0 +1,23 @@
+{
+  "repo": "snake",
+  "sha": "4664cdbbc15b0ae2fd4497b95c1db1a351a8865a",
+  "date": "2026-11-11T01:10:56+08:00",
+  "subject": "CI improvements (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/snake/pull/8",
+  "release": null,
+  "files": 4,
+  "additions": 109,
+  "deletions": 29,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Brand the Windows MSIX manifest as Snake and add an AppImage make script",
+    "category": "internal",
+    "impact": "low",
+    "what": "The AppxManifest now uses Snake's name, the Holepunch publisher, a description and Snake.exe in place of the Hello Pear template values. The preMake hook now rewrites the MSIX version only on Windows, and a new `make:linux:appimage` npm script builds an AppImage.",
+    "why": "The commit title says these are CI improvements. The diff also hardcodes the Windows publisher so signed MSIX builds match the certificate.",
+    "why_source": "commit-message",
+    "for_app_developers": "Windows builds now install as \"Snake\" published by Holepunch Inc. To build an AppImage on Linux, run `npm run make:linux:appimage`."
+  }
+}

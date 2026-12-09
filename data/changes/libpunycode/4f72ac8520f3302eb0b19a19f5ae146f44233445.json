@@ -1,0 +1,23 @@
+{
+  "repo": "libpunycode",
+  "sha": "4f72ac8520f3302eb0b19a19f5ae146f44233445",
+  "date": "2026-11-13T15:39:48+01:00",
+  "subject": "Test on FreeRTOS",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libpunycode/commit/4f72ac8520f3302eb0b19a19f5ae146f44233445",
+  "release": null,
+  "files": 2,
+  "additions": 25,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add FreeRTOS, Android and iOS to CI; benchmarks now need -D BENCH=ON",
+    "category": "internal",
+    "impact": "none",
+    "what": "CI now builds for Android, iOS and FreeRTOS (riscv32 and armv8m under QEMU), and runs tests on FreeRTOS. Benchmarks are only built when the new `BENCH` option is on, and it defaults to off.",
+    "why": "To test the library on FreeRTOS and mobile targets.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do unless you build benchmarks; for those, pass `-D BENCH=ON`."
+  }
+}

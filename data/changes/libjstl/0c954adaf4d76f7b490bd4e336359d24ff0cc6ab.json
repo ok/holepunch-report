@@ -1,0 +1,23 @@
+{
+  "repo": "libjstl",
+  "sha": "0c954adaf4d76f7b490bd4e336359d24ff0cc6ab",
+  "date": "2026-11-26T19:15:04+01:00",
+  "subject": "Fix Windows macro collision",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjstl/commit/0c954adaf4d76f7b490bd4e336359d24ff0cc6ab",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix Windows min/max macro collision in std::chrono Date marshalling",
+    "category": "fix",
+    "impact": "low",
+    "what": "`D::min()` and `D::max()` in the `time_point` unmarshaller are now written as `(D::min)()` and `(D::max)()`.",
+    "why": "The Windows `min`/`max` macros broke compilation of `<jstl/std.h>`.",
+    "why_source": "commit-message",
+    "for_app_developers": "`<jstl/std.h>` now compiles on Windows even when the `min`/`max` macros are defined."
+  }
+}

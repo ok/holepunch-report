@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-host-kotlin",
+  "sha": "9b47e1f9493386711a3513e23e4877b1b205870d",
+  "date": "2026-12-07T16:08:23+01:00",
+  "subject": "Add `ipc.reloads` (#16)",
+  "pr": 16,
+  "url": "https://github.com/holepunchto/bare-stow-host-kotlin/pull/16",
+  "release": "0.2.4",
+  "files": 5,
+  "additions": 62,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `ipc.reloads` flow that emits each time the worker reloads its bundle in place",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a new public `reloads: Flow<Unit>` to `Ipc`. It emits each time the worker sends a `reload` message, but not on the first start. It can be collected only once and completes without an error when the transport ends, including when the worker fails.",
+    "why": "Lets the app set up again the state it kept in the bundle after the worker restarts the bundle in place, for example after a change during development.",
+    "why_source": "commit-message",
+    "for_app_developers": "Collect `ipc.reloads` once to re-run your setup after each in-place reload. Nothing changes if you don't use it."
+  }
+}

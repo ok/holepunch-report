@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "dfea3ad755b0d0e4926d270f6043ff007f5e49b8",
+  "date": "2026-11-30T12:54:01+01:00",
+  "subject": "Simplify and align the API across provider types (#66)",
+  "pr": 66,
+  "url": "https://github.com/holepunchto/bare-stow/pull/66",
+  "release": "0.4.0",
+  "files": 45,
+  "additions": 774,
+  "deletions": 950,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "API overhaul: start() takes { ipc }, provider resolvers removed, target profile and contexts renamed",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Entry modules now get `start({ ipc }, ready)` instead of `start(ipc, ready)`, and with a server they get `{ ipc, rpc }`. The `resolveTarget`, `resolveRPC`, `resolveLanguage` and `resolveTransform` options are gone: you pass a built-in name or a provider object, and transforms must be objects. Targets are now a static profile plus an optional `resolve()`. `linked` is now `false | 'package' | 'app'`, `linking`, `encoding`, `extension` and `Resolvable` are removed, and `format` sets the extension. Provider contexts were renamed: the provider's own options are now `options`, the language's are `languageOptions`, and `resources` is now `assets`. `Language.sibling()` was replaced by `layout().client`. Artifacts now carry a `type`. Entry, `out` and `base` accept plain paths. `link()` requires a non-empty array.",
+    "why": "The commit simplifies the API and makes it consistent across provider types, with option and context names that line up.",
+    "why_source": "commit-message",
+    "for_app_developers": "Change entry modules to destructure `{ ipc }`. Replace any `resolve*` options or transform name strings with provider objects. Custom targets, languages, RPC libraries and transforms need updating to the new profile shape and context field names."
+  }
+}

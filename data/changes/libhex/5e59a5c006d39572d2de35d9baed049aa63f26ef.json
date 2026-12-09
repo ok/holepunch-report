@@ -1,0 +1,23 @@
+{
+  "repo": "libhex",
+  "sha": "5e59a5c006d39572d2de35d9baed049aa63f26ef",
+  "date": "2026-11-30T08:38:53+01:00",
+  "subject": "Switch back to C linker only",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libhex/commit/5e59a5c006d39572d2de35d9baed049aa63f26ef",
+  "release": null,
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Revert the C++ test to the C linker",
+    "category": "internal",
+    "impact": "none",
+    "what": "Reverts the previous commit so the `cxx` test target uses the C linker again.",
+    "why": "The commit title says it switches back to the C linker only.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native",
+  "sha": "990c0718e9b8b9199310cde1eb3f540c0a05fcf7",
+  "date": "2026-12-04T18:37:41+01:00",
+  "subject": "Export native view reference under known symbol (#41)",
+  "pr": 41,
+  "url": "https://github.com/holepunchto/bare-native/pull/41",
+  "release": "0.3.10",
+  "files": 3,
+  "additions": 10,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Nodes expose their platform view under Symbol.for('bare.native.view')",
+    "category": "feature",
+    "impact": "low",
+    "what": "NativeNode now has a getter keyed by `Symbol.for('bare.native.view')` that returns the same platform view as `.native`. The bare-pointer dev dependency is bumped to ^0.2.3, and the test helper now passes nodes to bare-pointer directly.",
+    "why": "A code comment says it lets modules that take a platform view, such as bare-pointer, find it without depending on bare-native.",
+    "why_source": "code-comments",
+    "for_app_developers": "You can pass bare-native nodes directly to modules that read this symbol, such as bare-pointer. Existing `.native` access still works."
+  }
+}

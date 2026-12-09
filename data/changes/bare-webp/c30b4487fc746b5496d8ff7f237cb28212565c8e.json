@@ -1,0 +1,23 @@
+{
+  "repo": "bare-webp",
+  "sha": "c30b4487fc746b5496d8ff7f237cb28212565c8e",
+  "date": "2026-11-30T10:34:45+01:00",
+  "subject": "Handle wider `TypedArray` views (#18)",
+  "pr": 18,
+  "url": "https://github.com/holepunchto/bare-webp/pull/18",
+  "release": null,
+  "files": 2,
+  "additions": 98,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Validate pixel data length and dimensions on encode; accept wider TypedArray views",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "encode and encodeAnimated frames now check the width and height before encoding. They throw \"Invalid image\" or \"Invalid frame\" when a dimension is zero, negative or above WEBP_MAX_DIMENSION. They also throw \"Image data is shorter than its dimensions\" when the data's byte length is less than width*height*4. The length check counts bytes, so wider views such as Uint32Array are accepted and encode the same as the equivalent Uint8Array.",
+    "why": "Before this change the native code read pixel data without checking its length, so a short buffer could be read past its end. Wider typed arrays are now explicitly supported by the byte-based check.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Calls with pixel buffers smaller than width*height*4 bytes, or with out-of-range dimensions, now throw instead of encoding. Make sure your data is full RGBA for the given size. Any TypedArray view of the bytes can be passed."
+  }
+}

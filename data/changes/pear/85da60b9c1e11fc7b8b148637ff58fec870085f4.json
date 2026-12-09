@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "85da60b9c1e11fc7b8b148637ff58fec870085f4",
+  "date": "2026-11-27T15:36:28+01:00",
+  "subject": "fix dump directory validator (#1276)",
+  "pr": 1276,
+  "url": "https://github.com/holepunchto/pear/pull/1276",
+  "release": null,
+  "files": 2,
+  "additions": 2,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`pear dump --list` works without a <dir> argument",
+    "category": "fix",
+    "impact": "low",
+    "what": "The validator now accepts `--list` with no `<dir>`. Setting dir to `-` for list mode moved into the command handler.",
+    "why": "`pear dump --list` without `<dir>` wrongly failed with \"<dir> is required\".",
+    "why_source": "commit-message",
+    "for_app_developers": "You can now run `pear dump --list <link>` without passing a directory."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libjstl",
+  "sha": "27cb68769ffc69ec4c16a2fd882acf78a820a92a",
+  "date": "2026-11-09T08:44:42+01:00",
+  "subject": "Rely on V8's handle scope in untyped callbacks (#21)",
+  "pr": 21,
+  "url": "https://github.com/holepunchto/libjstl/pull/21",
+  "release": null,
+  "files": 1,
+  "additions": 10,
+  "deletions": 93,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Untyped native callbacks no longer open their own handle scope",
+    "category": "performance",
+    "impact": "low",
+    "what": "The untyped entry point no longer opens and closes its own (escapable) handle scope, whatever the `scoped` option is set to. It relies on the scope V8 opens around every native call. The `scoped` option now only affects the typed entry point.",
+    "why": "V8 already opens a handle scope around every native call on this path and releases its handles on return, so the extra scope was redundant overhead.",
+    "why_source": "code-comments",
+    "for_app_developers": "Nothing to change. Untyped calls do slightly less work, and `scoped = false` no longer has any effect on the untyped path."
+  }
+}

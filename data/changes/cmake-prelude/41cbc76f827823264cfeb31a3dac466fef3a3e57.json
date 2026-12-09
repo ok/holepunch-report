@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "41cbc76f827823264cfeb31a3dac466fef3a3e57",
+  "date": "2026-11-17T13:59:02+01:00",
+  "subject": "Set `ARCHIVE_OUTPUT_DIRECTORY`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-prelude/commit/41cbc76f827823264cfeb31a3dac466fef3a3e57",
+  "release": "0.1.5",
+  "files": 2,
+  "additions": 5,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "OUTPUT_DIRECTORY also moves an executable's import library",
+    "category": "fix",
+    "impact": "low",
+    "what": "Sets ARCHIVE_OUTPUT_DIRECTORY along with RUNTIME_OUTPUT_DIRECTORY when OUTPUT_DIRECTORY is given.",
+    "why": "The import library of an executable with exports is an archive and could collide with a library of the same name.",
+    "why_source": "code-comments",
+    "for_app_developers": "No action needed. Executables with exports on Windows no longer clash with a same-named library's import library."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hello-pear-bare-tui",
+  "sha": "bc3fe747d073e58df32efeb1d7fef7f93c9327c5",
+  "date": "2026-11-25T14:22:11-03:00",
+  "subject": "Fresh codebase (forked from hello-pear-bare) (#3)",
+  "pr": 3,
+  "url": "https://github.com/holepunchto/hello-pear-bare-tui/pull/3",
+  "release": null,
+  "files": 16,
+  "additions": 4247,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial terminal UI boilerplate forked from hello-pear-bare, built with bare-tui",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the first full codebase. It reuses the entrypoint, App updater resource and inlined hello-pear-worker from hello-pear-bare. A new tui.js runs a full-screen bare-tui front end with a spinner header, a feed of log and worker IPC lines, Enter to send `ping` to the worker, and q or Ctrl+C to quit. The commit also adds a `--message` flag, a standalone build script with signing and notarization, CI and build workflows for six platforms, and brittle-bare tests for the UI model.",
+    "why": "The commit message says this is a fresh codebase forked from hello-pear-bare. The README describes the template as hello-pear-bare with a terminal UI front end and peer-to-peer OTA updates.",
+    "why_source": "commit-message",
+    "for_app_developers": "Run `pear touch` and put the resulting link in the `upgrade` field of package.json. Then run `npm start` and edit tui.js to build your own UI. The UI only starts when stdin and stdout are terminals and the upgrade link is valid; otherwise the app prints plain output. The worker must report over IPC and never write to the console, or it will garble the screen."
+  }
+}

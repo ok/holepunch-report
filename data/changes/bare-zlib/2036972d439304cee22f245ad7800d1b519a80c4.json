@@ -1,0 +1,23 @@
+{
+  "repo": "bare-zlib",
+  "sha": "2036972d439304cee22f245ad7800d1b519a80c4",
+  "date": "2026-11-20T09:16:06+01:00",
+  "subject": "Update `cmake-bare`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-zlib/commit/2036972d439304cee22f245ad7800d1b519a80c4",
+  "release": "1.4.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to ^1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Raises the cmake-bare devDependency from ^1.1.7 to ^1.18.0.",
+    "why": "Keeps the build tooling up to date; the commit gives no reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do; this only changes a build-time dependency."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "kademlia-routing-table",
+  "sha": "2701e73572ee59d6de5791e942f9f70d6e957f7e",
+  "date": "2026-12-01T15:32:54+01:00",
+  "subject": "bump licence (#16)",
+  "pr": 16,
+  "url": "https://github.com/holepunchto/kademlia-routing-table/pull/16",
+  "release": "1.0.7",
+  "files": 3,
+  "additions": 216,
+  "deletions": 23,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Licence changed from MIT to Apache-2.0",
+    "category": "docs",
+    "impact": "low",
+    "what": "LICENSE is replaced with Apache 2.0, a NOTICE file is added, and package.json now lists license Apache-2.0 with author Holepunch Inc.",
+    "why": "The commit message says only 'bump licence'. The diff moves ownership and licensing to Holepunch Inc under Apache-2.0.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Code is unchanged. Releases from this point are Apache-2.0, so check your licence compliance and keep the NOTICE file when you redistribute."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-cli",
+  "sha": "906761787798845b2a27719ad2ae4b2fd4feef7d",
+  "date": "2026-11-13T11:42:05+07:00",
+  "subject": "Ignore ETIMEDOUT in non-debug mode (#62)",
+  "pr": 62,
+  "url": "https://github.com/holepunchto/blind-peer-cli/pull/62",
+  "release": "1.16.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Log ETIMEDOUT connection errors at debug level instead of as errors",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Swarm connection errors with code ETIMEDOUT are now logged at debug level, the same way ECONNRESET already was, so they no longer appear outside debug mode.",
+    "why": "Timeouts are routine on peer connections and cluttered the normal logs.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Alerts or dashboards that count ETIMEDOUT connection errors in non-debug logs will stop seeing them."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-swift",
+  "sha": "1f06d961dbc0df17211db538969f77bf61098079",
+  "date": "2026-11-25T16:41:14+01:00",
+  "subject": "Put the Bare Kit version in the framework",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-swift/commit/1f06d961dbc0df17211db538969f77bf61098079",
+  "release": "2.5.0",
+  "files": 1,
+  "additions": 5,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Framework bundle version now reports the bundled Bare Kit version",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "CFBundleVersion and CFBundleShortVersionString now come from the fetched Bare Kit's version instead of a fixed version on this project.",
+    "why": "So the framework's version identifies the Bare Kit release it contains.",
+    "why_source": "commit-message",
+    "for_app_developers": "Code or tooling that reads the BareKit framework's bundle version now gets the Bare Kit version (for example 3.x) instead of the Swift package version."
+  }
+}

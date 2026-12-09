@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "3500f463ec36a60d1da9c23259157e191445a06a",
+  "date": "2026-12-09T04:32:06+01:00",
+  "subject": "Add `Context.getFilesDir` and `File.getAbsolutePath` (#40)",
+  "pr": 40,
+  "url": "https://github.com/holepunchto/bare-ndk/pull/40",
+  "release": "0.4.4",
+  "files": 14,
+  "additions": 138,
+  "deletions": 46,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add Context with getFilesDir() and File.getAbsolutePath()",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `Context` and `File` exports. `getResources()`, `getTheme()` and `setTheme()` move from Activity to Context, and Context adds `getFilesDir()`. Activity now extends Context, and `File` offers `getAbsolutePath()`.",
+    "why": "To give apps access to the app's private files directory, as the new test that writes and reads a file there shows.",
+    "why_source": "tests",
+    "for_app_developers": "Use `Activity.getFilesDir().getAbsolutePath()` to get a writable directory for use with bare-fs. The existing Activity methods keep working."
+  }
+}

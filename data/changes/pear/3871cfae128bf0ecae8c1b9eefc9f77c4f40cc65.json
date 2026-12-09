@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "3871cfae128bf0ecae8c1b9eefc9f77c4f40cc65",
+  "date": "2026-11-12T12:10:08+01:00",
+  "subject": "bump deps (#1267)",
+  "pr": 1267,
+  "url": "https://github.com/holepunchto/pear/pull/1267",
+  "release": null,
+  "files": 2,
+  "additions": 357,
+  "deletions": 294,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Sidecar no longer crashes when it cannot set its process title",
+    "category": "fix",
+    "impact": "low",
+    "what": "Wraps `os.setProcessTitle('pear-sidecar')` in try/catch.",
+    "why": "The call throws when the sidecar runs as a Windows daemon.",
+    "why_source": "code-comments",
+    "for_app_developers": "The sidecar can now start as a Windows daemon. Nothing to do."
+  }
+}

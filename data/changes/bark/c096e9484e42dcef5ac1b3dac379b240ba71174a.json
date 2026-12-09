@@ -1,0 +1,23 @@
+{
+  "repo": "bark",
+  "sha": "c096e9484e42dcef5ac1b3dac379b240ba71174a",
+  "date": "2026-12-04T09:53:45+01:00",
+  "subject": "Update `bare-build`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bark/commit/c096e9484e42dcef5ac1b3dac379b240ba71174a",
+  "release": "0.2.2",
+  "files": 2,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bare-build to 2.1 and its signing-identity import",
+    "category": "internal",
+    "impact": "low",
+    "what": "Raises bare-build to ^2.1.0. `bark doctor` now imports `bare-build/apple/identities`.",
+    "why": "bare-build moved its Apple identities API.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. The signing check in `bark doctor` keeps working."
+  }
+}

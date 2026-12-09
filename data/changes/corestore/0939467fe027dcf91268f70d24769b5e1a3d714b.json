@@ -1,0 +1,23 @@
+{
+  "repo": "corestore",
+  "sha": "0939467fe027dcf91268f70d24769b5e1a3d714b",
+  "date": "2026-11-09T10:44:12-06:00",
+  "subject": "Fix allow latest test (#191)",
+  "pr": 191,
+  "url": "https://github.com/holepunchto/corestore/pull/191",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix allowLatestBlock test to pass options correctly and assert the block is absent",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test now passes allowLatestBlock: false inside the options object together with key, and it asserts that block 2 is absent.",
+    "why": "The test was passing the option the wrong way and checking for the wrong result.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. Only a test changed."
+  }
+}

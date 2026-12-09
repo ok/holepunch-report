@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-host-swift",
+  "sha": "79e7421ba0af0b76125ec54626f4dfd581d3ec6a",
+  "date": "2026-12-01T10:18:12+01:00",
+  "subject": "Terminate write loop when the handle closes (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/bare-stow-host-swift/pull/6",
+  "release": null,
+  "files": 2,
+  "additions": 49,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "IPC write loop stops when the handle closes; late writes fail with WORKER_CLOSED",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "When the IPC handle closes, it now finishes its write queue and drops its references to the transport and the `kill` closure. Calling `write` after that throws a `WorkerError` with code `WORKER_CLOSED`. Pending kill timers also do nothing once the handle has closed.",
+    "why": "Before this change, the write loop kept running after close and the handle kept the transport and `kill` alive. The new test checks that both are released and that late writes fail.",
+    "why_source": "tests",
+    "for_app_developers": "Writes made after the worker has exited or the handle has closed now fail with `WORKER_CLOSED`, so handle that error. Objects captured by your `kill` closure are now released once the handle closes."
+  }
+}

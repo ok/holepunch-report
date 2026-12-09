@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "79b4117311117f22406f67e4dcd09791340bbc82",
+  "date": "2026-11-20T20:06:01+05:30",
+  "subject": "Let a fixed width be unreachable (#222)",
+  "pr": 222,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/222",
+  "release": null,
+  "files": 5,
+  "additions": 6,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "fixed-refuses-wrong-size now accepts an `unrepresentable` answer",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Adds `fixed-refuses-wrong-size` to fixtures/unrepresentable.json and marks the rule (unrepresentable) in CODECS.md and CLAIMS.md.",
+    "why": "A port whose fixed codec takes a fixed-size array cannot be given a wrong-sized buffer, the same situation as uint8 refusing 256.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "A port with fixed-size array types can now answer `unrepresentable` for fixed-32-wrong-size and fixed-64-wrong-size. A port that can refuse is still held to the committed refusal."
+  }
+}

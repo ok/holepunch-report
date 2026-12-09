@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-golang",
+  "sha": "8fea8667efe4136f7163d25615f65ba4f1a81a0a",
+  "date": "2026-11-25T12:30:41+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-golang/commit/8fea8667efe4136f7163d25615f65ba4f1a81a0a",
+  "release": "0.1.0",
+  "files": 35,
+  "additions": 2426,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First implementation: start Bare sidecars from Go with an IPC connection, plus a prebuild downloader",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the `sidecar` package. `Start(cmd)` launches a Bare executable with `Bare.IPC` connected to the Go process over a Unix socketpair, or a named pipe on Windows. The returned `Sidecar` provides Read, Write, Close, Wait and Terminate. Also adds `Versions()`, the `prebuild` package (`Download`, `Target`, `Executable`), which fetches release executables, checks their SHA-256 and caches them, and the `bare-sidecar-prebuild` command-line tool. Includes the custom Bare embedder in C/JS, CI workflows and tests.",
+    "why": "Lets Go applications run Bare as a sidecar process and talk to it over IPC.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The command must run the embedder's Bare executable, for example one from `prebuild.Download`. Wait on the process with `s.Wait()`, not `cmd.Wait()`. Reading to `io.EOF` and calling `Close()` also wait for the process, and `Close()` terminates it first."
+  }
+}

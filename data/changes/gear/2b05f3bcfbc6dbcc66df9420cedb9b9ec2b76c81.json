@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "2b05f3bcfbc6dbcc66df9420cedb9b9ec2b76c81",
+  "date": "2026-11-20T23:24:38+02:00",
+  "subject": "feat: archive a release key (#38)",
+  "pr": 38,
+  "url": "https://github.com/holepunchto/gear/pull/38",
+  "release": null,
+  "files": 11,
+  "additions": 339,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Archive a release key on this device to hide it, and unarchive it later",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `archive()`/`unarchive()` and `activeKeys()` to the release service and store. The archived flag is kept as its own `archived/<key>` store entry. Archived keys are left out of the repo's Releases tab, the badges and Your releases, and Gear refuses to propose from them. They stay open and seeded. Creating a key that matches an archived one unarchives it.",
+    "why": "So users can stop releasing from a key locally without affecting co-signers or followers. Keeping the flag separate means writing back an older key record can't undo it.",
+    "why_source": "commit-message",
+    "for_app_developers": "`byRepo()` and the home page now only include non-archived keys. Use `listKeys()` if you need every key. Proposing on an archived key throws a ReleaseError."
+  }
+}

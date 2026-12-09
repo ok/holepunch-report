@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-apple",
+  "sha": "076b58ff5700665747bdaf148002c42cc856f1f5",
+  "date": "2026-12-01T15:04:09+01:00",
+  "subject": "test(central): use .all for native error (#106)",
+  "pr": 106,
+  "url": "https://github.com/holepunchto/bare-bluetooth-apple/pull/106",
+  "release": "0.8.4",
+  "files": 1,
+  "additions": 4,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Test: check the new UUID validation error in retrievePeripherals",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test now uses t.exception.all and asserts the UUID validation message.",
+    "why": "The malformed-id error is now a TypeError thrown by the new argument check, so t.exception.all is needed to catch it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

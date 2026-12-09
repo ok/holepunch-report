@@ -1,0 +1,23 @@
+{
+  "repo": "libjerry",
+  "sha": "628c80b3e4431726e7ed86c42e1f292f0eec85ea",
+  "date": "2026-11-13T16:49:02+01:00",
+  "subject": "Use shared actions",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjerry/commit/628c80b3e4431726e7ed86c42e1f292f0eec85ea",
+  "release": null,
+  "files": 1,
+  "additions": 7,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use shared Holepunch CI actions",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test workflow was renamed to Integrate and now uses the holepunchto/actions build steps.",
+    "why": "CI maintenance.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

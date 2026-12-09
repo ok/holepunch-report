@@ -1,0 +1,23 @@
+{
+  "repo": "librlimit",
+  "sha": "dc988631fd168eeb609177fa0204ff2de940feda",
+  "date": "2026-11-13T15:35:56+01:00",
+  "subject": "Fix Android warning",
+  "pr": null,
+  "url": "https://github.com/holepunchto/librlimit/commit/dc988631fd168eeb609177fa0204ff2de940feda",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix a printf format warning in a test on Android",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test now prints the int64 limit with `PRId64` instead of `%lld`.",
+    "why": "This removes a format warning on Android.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

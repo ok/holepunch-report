@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-bare",
+  "sha": "bea0a6cc556188267428b37385876b43fded71cb",
+  "date": "2026-11-17T14:54:46+01:00",
+  "subject": "Add `SOURCES`, `LINK`, more install types, and library receivers (#48)",
+  "pr": 48,
+  "url": "https://github.com/holepunchto/cmake-bare/pull/48",
+  "release": "1.15.0",
+  "files": 19,
+  "additions": 414,
+  "deletions": 28,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add SOURCES, LINK, FILE/DIR/PRIVACY_MANIFEST installs, alias receivers and link_bare_modules FROM",
+    "category": "feature",
+    "impact": "high",
+    "what": "New `add_bare_module` options:\n- `SOURCES` adds source files.\n- `LINK` links libraries. A `pkg::<TYPE>` entry links `pkg::static`.\n- `INSTALL` accepts `FILE`, `DIR` and `PRIVACY_MANIFEST`. The privacy manifest is installed only for Apple targets. WebAssembly addons accept `FILE` and `DIR`.\n\n`link_bare_module` now accepts aliases and `<name>::<TYPE>` receivers. It links a static library receiver to the object library directly, so the addon objects are not linked twice. `link_bare_modules` gains `FROM <json>`, which links the addons selected by conditions in a builtins list.\n\nThe commit also changes existing behaviour:\n- An unknown `INSTALL` type or a type with no value is now a fatal error.\n- When not cross-compiling, `bare_arch` now uses `CMAKE_OSX_ARCHITECTURES` or `CMAKE_SYSTEM_PROCESSOR` before falling back to the host processor.",
+    "why": "These options let addons and embedders declare sources, dependencies, extra install files and builtin addon lists directly, including for static and shared library variants created by `cmake-prelude`.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Check your `INSTALL` arguments: malformed lists used to be ignored silently and now stop configuration. On native builds that set `CMAKE_OSX_ARCHITECTURES` or `CMAKE_SYSTEM_PROCESSOR`, `bare_arch` may now return a different value than before."
+  }
+}

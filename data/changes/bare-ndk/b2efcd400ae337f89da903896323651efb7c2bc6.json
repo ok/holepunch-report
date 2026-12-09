@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "b2efcd400ae337f89da903896323651efb7c2bc6",
+  "date": "2026-12-03T12:13:02+01:00",
+  "subject": "Align with Android APIs and write down conventions (#33)",
+  "pr": 33,
+  "url": "https://github.com/holepunchto/bare-ndk/pull/33",
+  "release": "0.4.0",
+  "files": 179,
+  "additions": 4349,
+  "deletions": 6328,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Rewrite the JS API to mirror Android names, methods and events",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The JS API now follows Android's names and signatures:\n- Properties are replaced by getter and setter methods: `text` → `setText()`/`getText()`, `Activity.contentView()` → `setContentView()`, `resources` → `getResources()`, `Bitmap.width` → `getWidth()`.\n- `Dialog` is replaced by `AlertDialog` with `AlertDialog.Builder`, `EditField` by `EditText`, and `Toggle` by `Switch`. The `text` export and `Activity.themeColor` are removed.\n- New exports include `Gravity`, `InputType`, `Theme`, `TypedValue`, `Window`, `Configuration` and `DialogInterface`.\n- Events are renamed after the Android callback and pass its arguments, for example `checkedChanged(checked)` and `scrollChanged(x, y, oldX, oldY)`. `AbsoluteSizeSpan` now takes positional arguments.\n- The runtime no longer exports `bare_native_wake`.",
+    "why": "The goal is for each API to map to one Android API under the same name, following the conventions written down in the new `docs/conventions.md`.",
+    "why_source": "commit-message",
+    "for_app_developers": "Existing apps must be ported. Rename classes, switch property access to get/set methods, update event names and handler arguments, and follow `docs/conventions.md` and the updated README example."
+  }
+}

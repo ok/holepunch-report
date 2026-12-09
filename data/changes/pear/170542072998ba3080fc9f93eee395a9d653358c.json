@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "170542072998ba3080fc9f93eee395a9d653358c",
+  "date": "2026-11-16T14:37:55+01:00",
+  "subject": "make command create by-arch/host/app directory (#1268)",
+  "pr": 1268,
+  "url": "https://github.com/holepunchto/pear/pull/1268",
+  "release": null,
+  "files": 1,
+  "additions": 8,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`pear make` writes output under <path>/by-arch/<host>/app",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The `--path` passed to pear-make is now `<path>/by-arch/<host or platform-arch>/app` instead of `<path>`.",
+    "why": "To lay out build output per architecture.",
+    "why_source": "commit-message",
+    "for_app_developers": "Built binaries no longer land directly in `--path` (or the current directory). Update scripts to look under `by-arch/<host>/app`."
+  }
+}

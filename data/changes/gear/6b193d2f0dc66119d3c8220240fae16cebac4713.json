@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "6b193d2f0dc66119d3c8220240fae16cebac4713",
+  "date": "2026-11-20T23:24:35+02:00",
+  "subject": "feat: your releases on the library (#26)",
+  "pr": 26,
+  "url": "https://github.com/holepunchto/gear/pull/26",
+  "release": null,
+  "files": 3,
+  "additions": 106,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Show your release keys and pending signatures on the library page",
+    "category": "feature",
+    "impact": "low",
+    "what": "The library page now shows a 'Your releases' strip with each release key, its latest version, its threshold and what it is waiting on. Keys waiting on your signature link straight to the sign page.",
+    "why": "To surface releases that need the user's attention from the home screen.",
+    "why_source": "commit-message",
+    "for_app_developers": "The library page load now also returns `releases` and reloads when a `release` event arrives."
+  }
+}

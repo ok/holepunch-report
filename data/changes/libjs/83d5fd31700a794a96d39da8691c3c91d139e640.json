@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "83d5fd31700a794a96d39da8691c3c91d139e640",
+  "date": "2026-11-10T12:21:10+01:00",
+  "subject": "Track idle time during I/O polling (#87)",
+  "pr": 87,
+  "url": "https://github.com/holepunchto/libjs/pull/87",
+  "release": null,
+  "files": 3,
+  "additions": 259,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CPU profiles now record time spent waiting on the event loop as idle",
+    "category": "feature",
+    "impact": "low",
+    "what": "A per-loop idle window enters every isolate on the loop and marks it idle while libuv polls for I/O, then marks it busy and exits afterwards. New environments start out marked busy.",
+    "why": "V8 only samples an isolate while it is entered, so time spent waiting on the loop did not show up in profiles.",
+    "why_source": "code-comments",
+    "for_app_developers": "Inspector CPU profiles now include an `(idle)` node for time the loop spends waiting. No API change."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "5059f635b80b22472d0befb65333be8b90966fe0",
+  "date": "2026-11-11T18:50:39+05:30",
+  "subject": "Ask a stated answer for its evidence (#150)",
+  "pr": 150,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/150",
+  "release": "0.3.0",
+  "files": 4,
+  "additions": 49,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Answers the reference can't produce must now be backed by a mutant",
+    "category": "internal",
+    "impact": "none",
+    "what": "A new test requires every stated or divergent answer to be contradicted by some mutant, and four mutants were added for the ceiling cases.",
+    "why": "Stated answers had nothing checking them, because the reference refuses those values.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do. Committed answers are unchanged."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libjstl",
+  "sha": "d38e6bbb736463d1441ddb55facec6589153e12c",
+  "date": "2026-12-03T11:31:25+01:00",
+  "subject": "Add RAII wrappers for handle scopes (#24)",
+  "pr": 24,
+  "url": "https://github.com/holepunchto/libjstl/pull/24",
+  "release": null,
+  "files": 5,
+  "additions": 305,
+  "deletions": 34,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add RAII handle scopes and accept plain C callbacks in js_create_function",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds js_scope_t and js_escapable_scope_t, which open a handle scope when constructed and close it when destroyed, and a js_escape_handle overload for typed handles. js_create_function and js_set_property now also accept a raw js_value_t *(js_env_t *, js_callback_info_t *) callback, with an optional data pointer of any type. Internal callbacks now use the new scope types.",
+    "why": "Gives scope handling that is safe if an exception is thrown, and lets existing raw libjs callbacks be used through the jstl helpers.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can use js_scope_t or js_escapable_scope_t in place of manual open/close calls. Raw C callbacks can now be passed to js_set_property<fn>(env, obj, name, &data), but they must read their own arguments and handle their own errors."
+  }
+}

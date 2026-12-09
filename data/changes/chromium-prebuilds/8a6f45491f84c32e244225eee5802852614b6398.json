@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "8a6f45491f84c32e244225eee5802852614b6398",
+  "date": "2026-11-19T19:17:41+01:00",
+  "subject": "Update Chromium to 159.0.8154.28",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/8a6f45491f84c32e244225eee5802852614b6398",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update Chromium to 159.0.8154.28",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Changes the pinned Chromium version in DEPS from 158.0.8127.37 to 159.0.8154.28, which brings in a newer V8.",
+    "why": "Routine update to a newer Chromium release.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Expect the V8 API and behaviour of Chromium 159. The CMake packages only accept this exact version, so update any `find_package` version you pass."
+  }
+}

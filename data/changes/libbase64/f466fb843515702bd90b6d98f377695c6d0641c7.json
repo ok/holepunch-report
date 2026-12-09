@@ -1,0 +1,23 @@
+{
+  "repo": "libbase64",
+  "sha": "f466fb843515702bd90b6d98f377695c6d0641c7",
+  "date": "2026-11-13T08:05:49+01:00",
+  "subject": "Only build shared library when supported",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libbase64/commit/f466fb843515702bd90b6d98f377695c6d0641c7",
+  "release": null,
+  "files": 1,
+  "additions": 25,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build the shared library only on platforms that support it; minimum CMake raised to 4.0",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The build now checks whether the platform supports shared libraries. It only creates and installs `base64_shared` when it does, and turns on position-independent code only in that case. The static library is always built. `cmake_minimum_required` went from 3.22 to 4.0.",
+    "why": "Lets the library build on targets without shared library support, such as embedded or RTOS toolchains.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Builds now need CMake 4.0 or newer. On platforms without shared library support, `base64_shared` will not exist, so link the static library instead."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-posix",
+  "sha": "e427ba5ed5784fb586d4e58054fd5b795344209a",
+  "date": "2026-11-24T09:09:38+01:00",
+  "subject": "Reject embedded `NULL` bytes (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/bare-posix/pull/11",
+  "release": "1.0.2",
+  "files": 3,
+  "additions": 41,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "getgrnam and getpwnam now throw TypeError for names that contain NUL bytes",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "getgrnam() and getpwnam() now throw a TypeError if the name contains a null byte. The check runs in the JS wrapper and again in the native binding. Before this change, the name was cut off at the first NUL, so 'root\\0x' was looked up as 'root'.",
+    "why": "A code comment says the name is passed to C as a string, so an embedded NUL would cut it short. That could return the wrong user or group.",
+    "why_source": "code-comments",
+    "for_app_developers": "If you pass names from untrusted input to getgrnam or getpwnam, be ready for a TypeError when the name contains a NUL. These calls no longer silently match a shorter name."
+  }
+}

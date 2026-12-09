@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "209d880bdf015770f56de64bdd9e5e446d3dc44a",
+  "date": "2026-11-25T12:23:31+01:00",
+  "subject": "Disable `v8_generate_external_defines_header`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/209d880bdf015770f56de64bdd9e5e446d3dc44a",
+  "release": null,
+  "files": 5,
+  "additions": 128,
+  "deletions": 37,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Generate v8-gn.h separately instead of enabling v8_generate_external_defines_header",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "V8 is again built with its defines passed on the command line. A new `tools/gen_v8_gn.py` produces the packaged `v8-gn.h` by querying a temporary GN output directory. The cppgc patch is removed and `copy_headers.py` moves to `tools/`.",
+    "why": "The commit message gives no reason. Building V8 with the external defines header enabled needed a patch to cppgc, which this approach makes unnecessary.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The package still ships `v8-gn.h`, and `V8_GN_HEADER` is still defined for consumers, so no change should be needed."
+  }
+}

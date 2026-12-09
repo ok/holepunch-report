@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit",
+  "sha": "770ac62a2c42ecda0593f7e272b683b39363e73b",
+  "date": "2026-12-07T10:01:41+01:00",
+  "subject": "Wake a blocked writer once a quarter of the ring is free (#156)",
+  "pr": 156,
+  "url": "https://github.com/holepunchto/bare-kit/pull/156",
+  "release": null,
+  "files": 3,
+  "additions": 88,
+  "deletions": 21,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "IPC: wake a blocked writer only once a quarter of the ring is free",
+    "category": "performance",
+    "impact": "low",
+    "what": "When a producer has filled the IPC ring, it is now woken once, after the ring drops to three quarters full (BARE_QUEUE_RESUME). Before, it was woken as soon as a single slot was freed. Hosts that poll for writability are woken under the same rule.",
+    "why": "Waking the writer as soon as one slot frees lets it write a single message and block again, costing the consumer a wakeup per message.",
+    "why_source": "code-comments",
+    "for_app_developers": "After the ring fills, a writable poll event now arrives only once about a quarter of the ring (256 slots) has drained, rather than as soon as one slot frees. This means fewer wakeups under backpressure."
+  }
+}

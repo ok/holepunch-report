@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-test",
+  "sha": "194497d380ad845bdc5ba2557d42d976090e74c5",
+  "date": "2026-11-17T12:00:42+01:00",
+  "subject": "Drop unparsed argument errors",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-test/commit/194497d380ad845bdc5ba2557d42d976090e74c5",
+  "release": "0.1.5",
+  "files": 1,
+  "additions": 0,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "add_test_script no longer errors on unknown arguments",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Removes the FATAL_ERROR that add_test_script raised for unparsed arguments. Unknown arguments are now silently ignored.",
+    "why": "Not stated. The commit only removes the error.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Typos or unsupported keywords passed to add_test_script are no longer caught at configure time, so check your calls."
+  }
+}

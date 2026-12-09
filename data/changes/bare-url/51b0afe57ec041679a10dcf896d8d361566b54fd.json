@@ -1,0 +1,23 @@
+{
+  "repo": "bare-url",
+  "sha": "51b0afe57ec041679a10dcf896d8d361566b54fd",
+  "date": "2026-12-02T09:02:33+01:00",
+  "subject": "Add `domainToASCII()` and `domainToUnicode()` (#52)",
+  "pr": 52,
+  "url": "https://github.com/holepunchto/bare-url/pull/52",
+  "release": "2.6.0",
+  "files": 6,
+  "additions": 144,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add domainToASCII() and domainToUnicode(), matching Node.js",
+    "category": "feature",
+    "impact": "medium",
+    "what": "New exports `domainToASCII(domain)` and `domainToUnicode(domain)` convert between Unicode and Punycode domain forms. Both return '' for an invalid domain, including inputs with a port, credentials, spaces or leading/trailing whitespace. They also normalise hosts (for example, '0x7f.1' becomes '127.0.0.1') and cut the input at '/', '?' or '\\'. If IDNA rejects a Punycode domain, `domainToUnicode` returns it in ASCII form. The hostname setter logic was moved into a shared helper without changing its behaviour.",
+    "why": "To match Node.js `url.domainToASCII()` and `url.domainToUnicode()`. Like Node, the code sets the domain as the hostname of a ws: URL.",
+    "why_source": "code-comments",
+    "for_app_developers": "You can now call `domainToASCII` and `domainToUnicode` from bare-url as you would from Node's `url` module. Check for an empty string to detect an invalid domain."
+  }
+}

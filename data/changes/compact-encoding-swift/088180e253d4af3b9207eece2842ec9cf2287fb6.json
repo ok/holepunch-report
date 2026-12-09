@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-swift",
+  "sha": "088180e253d4af3b9207eece2842ec9cf2287fb6",
+  "date": "2026-11-21T12:18:57+05:30",
+  "subject": "record the conformance findings against this package (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/compact-encoding-swift/pull/25",
+  "release": null,
+  "files": 1,
+  "additions": 4,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Record conformance findings in TODO.md",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a TODO.md listing missing codecs and the open question about record key ordering.",
+    "why": "To track follow-up work found by the conformance run.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing changes for apps."
+  }
+}

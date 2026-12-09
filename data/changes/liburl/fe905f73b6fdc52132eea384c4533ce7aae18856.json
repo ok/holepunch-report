@@ -1,0 +1,23 @@
+{
+  "repo": "liburl",
+  "sha": "fe905f73b6fdc52132eea384c4533ce7aae18856",
+  "date": "2026-11-13T08:05:23+01:00",
+  "subject": "Only build shared library when supported",
+  "pr": null,
+  "url": "https://github.com/holepunchto/liburl/commit/fe905f73b6fdc52132eea384c4533ce7aae18856",
+  "release": null,
+  "files": 1,
+  "additions": 26,
+  "deletions": 18,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Shared library is only built and installed on platforms that support it",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "CMake now checks TARGET_SUPPORTS_SHARED_LIBS. If shared libraries aren't supported, the `url_shared` target is not created or installed, and position-independent code is turned off for the object library. The static library is always built and installed.",
+    "why": "Lets liburl build on platforms without shared library support, such as the embedded/FreeRTOS targets added in the next commit.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "On platforms without shared library support, only `url_static` exists, so don't depend on `url_shared` there. Other platforms build as before."
+  }
+}

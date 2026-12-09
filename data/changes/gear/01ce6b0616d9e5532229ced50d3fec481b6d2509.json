@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "01ce6b0616d9e5532229ced50d3fec481b6d2509",
+  "date": "2026-11-20T23:24:37+02:00",
+  "subject": "feat: share a release key and follow one (#34)",
+  "pr": 34,
+  "url": "https://github.com/holepunchto/gear/pull/34",
+  "release": null,
+  "files": 13,
+  "additions": 348,
+  "deletions": 28,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Share a release key as a release+pear:// link and follow other people's keys read-only",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds Copy key and Copy share link (`release+pear://<key>/<name>`) wherever a release key is shown, and a \"Follow a release key\" form. `ReleaseKey` can now be opened with `{ key }` alone. `follow()` reads the signers and quorum from the core's manifest and refuses cores that aren't release keys or that no peer serves in time. Followed keys get a 'follower' role and are read-only. `KeySummary` gains `role` and `share`. `forRepo()` now also matches keys by the repo named in their latest release.",
+    "why": "A release key is public, so anyone can follow and verify its releases without holding a seat.",
+    "why_source": "commit-message",
+    "for_app_developers": "Build `ReleaseKey` with `{ key }` and call `follow()` to read someone else's release log. A repo's release list can now include followed keys, which cannot propose."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libbase64",
+  "sha": "5c336e03df8c6d57620031854450a1d7d0721e39",
+  "date": "2026-11-30T08:35:55+01:00",
+  "subject": "Link without C++ runtime",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libbase64/commit/5c336e03df8c6d57620031854450a1d7d0721e39",
+  "release": null,
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "The C++ header test now links with `-nostdlib++` instead",
+    "category": "internal",
+    "impact": "none",
+    "what": "Replaced the C linker setting on the `cxx` test with `-nostdlib++` for GNU-style compilers.",
+    "why": "Another way to link the test without the C++ runtime.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

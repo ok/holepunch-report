@@ -1,0 +1,23 @@
+{
+  "repo": "msix-manager",
+  "sha": "7e8d41d02fbe33ef170e51576a523ae071885a35",
+  "date": "2026-11-26T12:13:45+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/msix-manager/commit/7e8d41d02fbe33ef170e51576a523ae071885a35",
+  "release": null,
+  "files": 2,
+  "additions": 7,
+  "deletions": 18,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Node addon build switches to libnapish instead of bare-compat-napi",
+    "category": "internal",
+    "impact": "low",
+    "what": "The Node build now fetches holepunchto/libnapish with cmake-fetch and links it statically. It replaces the bare-compat-napi headers, the cmake-npm dependency and the NAPI_VERSION=9 define. cmake-napi is bumped to ^1.5.0.",
+    "why": "The commit message only says to use libnapish. The reason for replacing the N-API compatibility layer is not stated.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The JavaScript API does not change. Building from source now downloads libnapish from GitHub through cmake-fetch."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libjsc",
+  "sha": "6ec4a233a1e4bf8bdc245367a5add5ebd498d33d",
+  "date": "2026-11-26T18:56:10+01:00",
+  "subject": "Align with `libjs`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjsc/commit/6ec4a233a1e4bf8bdc245367a5add5ebd498d33d",
+  "release": null,
+  "files": 1,
+  "additions": 14,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Code cache and snapshot functions take const data plus a release handle",
+    "category": "breaking",
+    "impact": "low",
+    "what": "`js_take_snapshot` and the `js_create_*_code_cache` functions now take `const void **data` and an extra output handle (`js_snapshot_t **` or `js_code_cache_t **`). `js_release_snapshot` and `js_release_code_cache` were added. All of them remain unsupported on JavaScriptCore.",
+    "why": "To match the updated libjs API.",
+    "why_source": "commit-message",
+    "for_app_developers": "Update call sites to the new signatures so they compile. On this backend the functions still fail as unsupported."
+  }
+}

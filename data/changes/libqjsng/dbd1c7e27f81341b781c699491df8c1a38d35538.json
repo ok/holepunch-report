@@ -1,0 +1,23 @@
+{
+  "repo": "libqjsng",
+  "sha": "dbd1c7e27f81341b781c699491df8c1a38d35538",
+  "date": "2026-11-13T08:14:40+01:00",
+  "subject": "Skip code cache checksums (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/libqjsng/pull/2",
+  "release": null,
+  "files": 2,
+  "additions": 36,
+  "deletions": 102,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Code caches no longer check the source and no longer include function source",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "The magic number and source-hash header were removed from code caches, and the bytecode is written with JS_WRITE_OBJ_STRIP_SOURCE. A cache is no longer checked against the source it is used with, and functions loaded from a cache print as native code. The tests for rejected caches are now skipped.",
+    "why": "Code comments say the source is left out so it isn't loaded into memory again along with the bytecode.",
+    "why_source": "code-comments",
+    "for_app_developers": "Only pass a cache built from the exact same source, name and offset, because a mismatched cache is now undefined behaviour instead of being rejected. Don't rely on Function.prototype.toString for cached code."
+  }
+}

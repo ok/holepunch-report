@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "2e576e67181e1155353fff5b6889a89da34d2360",
+  "date": "2026-11-19T14:39:22+01:00",
+  "subject": "Add missing error assertions",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/2e576e67181e1155353fff5b6889a89da34d2360",
+  "release": null,
+  "files": 12,
+  "additions": 42,
+  "deletions": 21,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add missing return-value assertions in tests",
+    "category": "internal",
+    "impact": "none",
+    "what": "Tests now check the return values of `uv_run`, `uv_thread_join` and several js_* calls that were previously ignored.",
+    "why": "Makes test failures surface instead of going unnoticed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

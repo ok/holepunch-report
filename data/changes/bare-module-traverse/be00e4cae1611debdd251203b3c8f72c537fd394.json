@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module-traverse",
+  "sha": "be00e4cae1611debdd251203b3c8f72c537fd394",
+  "date": "2026-11-11T12:29:18+01:00",
+  "subject": "Add watchOS support (#76)",
+  "pr": 76,
+  "url": "https://github.com/holepunchto/bare-module-traverse/pull/76",
+  "release": "2.7.5",
+  "files": 4,
+  "additions": 49,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Support watchOS hosts with hyphenated architectures such as watchos-arm64-32",
+    "category": "feature",
+    "impact": "low",
+    "what": "Host strings are now split into conditions with `bare-host-parser` instead of `host.split('-')`. This applies to addon host attributes, host coverage checks and per-host condition sets. `bare-addon-resolve` now needs ^1.12.0, and `bare-host-parser` is a new dependency.",
+    "why": "Splitting on '-' breaks hosts whose architecture contains a hyphen, such as `watchos-arm64-32`. The new test covers this case.",
+    "why_source": "tests",
+    "for_app_developers": "You can now list watchOS hosts like `watchos-arm64-32` in `hosts`. A missing addon for one of them correctly fails with `ADDON_NOT_FOUND`."
+  }
+}

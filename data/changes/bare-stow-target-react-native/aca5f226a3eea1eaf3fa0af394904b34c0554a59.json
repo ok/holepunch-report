@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-target-react-native",
+  "sha": "aca5f226a3eea1eaf3fa0af394904b34c0554a59",
+  "date": "2026-12-01T14:52:11+01:00",
+  "subject": "Update `bare-stow`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow-target-react-native/commit/aca5f226a3eea1eaf3fa0af394904b34c0554a59",
+  "release": "0.4.0",
+  "files": 5,
+  "additions": 37,
+  "deletions": 38,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Require bare-stow 0.4 and switch to its new target interface",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The bare-stow peer dependency moves to ^0.4.0. The target now uses the 0.4 interface: `linked: 'app'` replaces `linked`/`linking`/`offload`, and a single `resolve({ options })` returns `{ syntax, modules }` in place of the separate `syntax` and `modules` exports. In the javascript language, `options` is renamed `languageOptions`, and the generate context takes `assets` instead of `resources`. The `encoding` and `extension` fields are removed.",
+    "why": "Updates the target to match the reworked target API in bare-stow 0.4.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Upgrade to bare-stow 0.4 together with this version, because it will not work with 0.3. Code that read `target.syntax`, `target.modules`, `target.linking` or `languages.javascript.options` must switch to `resolve()`, `linked` and `languageOptions`."
+  }
+}

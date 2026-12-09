@@ -1,0 +1,23 @@
+{
+  "repo": "bare-crypto",
+  "sha": "804d9246075469d432d8a2adb2572ffd289e08bf",
+  "date": "2026-11-17T15:49:32+01:00",
+  "subject": "Add privacy manifest (#53)",
+  "pr": 53,
+  "url": "https://github.com/holepunchto/bare-crypto/pull/53",
+  "release": "1.16.0",
+  "files": 3,
+  "additions": 16,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Ship an Apple privacy manifest with the native module",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a PrivacyInfo.xcprivacy file that declares no tracking, no collected data and no accessed required-reason APIs. The CMake build now installs it through add_bare_module, and the cmake-bare dev dependency goes up to ^1.15.0.",
+    "why": "Inferred: Apple requires privacy manifests for third-party SDKs bundled into iOS and macOS apps.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "iOS and macOS apps that bundle bare-crypto get a privacy manifest for this module without doing anything. No API changes."
+  }
+}

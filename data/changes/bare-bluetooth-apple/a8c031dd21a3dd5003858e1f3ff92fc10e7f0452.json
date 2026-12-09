@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-apple",
+  "sha": "a8c031dd21a3dd5003858e1f3ff92fc10e7f0452",
+  "date": "2026-11-18T14:40:34+01:00",
+  "subject": "fix(peripheral): emit disconnect, guard calls (#101)",
+  "pr": 101,
+  "url": "https://github.com/holepunchto/bare-bluetooth-apple/pull/101",
+  "release": "0.8.2",
+  "files": 7,
+  "additions": 132,
+  "deletions": 45,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Peripheral emits 'disconnect' and its methods throw NOT_CONNECTED after the link drops",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "When the link drops, the Peripheral is destroyed and then emits a new 'disconnect' event. A new `connected` getter reports whether the link is still up. discoverServices, discoverCharacteristics, read, write, subscribe, unsubscribe and openL2CAPChannel now throw a BluetoothError with code NOT_CONNECTED once the peripheral is disconnected or destroyed. Native calls on a destroyed wrapper now return early instead of reaching the delegate assertion.",
+    "why": "Calls on a peripheral that had already disconnected could reach native code with a destroyed wrapper. Apps also had no peripheral-level signal that the link had dropped.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Listen for 'disconnect' on the Peripheral, and check `peripheral.connected` before calling its methods. Calls that used to fail silently after a disconnect now throw NOT_CONNECTED. The disconnect reason is still reported on the central's 'error' event."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "vscode-lunte",
+  "sha": "e34a5d23a09700c30ff0e5c98df4e43a2411a8d7",
+  "date": "2026-12-03T10:34:31+01:00",
+  "subject": "add npm publishing (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/vscode-lunte/pull/2",
+  "release": null,
+  "files": 1,
+  "additions": 17,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add GitHub Actions workflow to publish to npm on version tags",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a workflow that publishes the package to npm whenever a v* tag is pushed, using the shared holepunchto actions.",
+    "why": "Automates npm releases, as the commit title says.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed. This only changes how releases are published."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ico",
+  "sha": "a86fbc72031d5e9d5a2f09fd8991577dbc2bc25d",
+  "date": "2026-11-19T17:25:51+01:00",
+  "subject": "chore: bump cmake-bare to 1.18.0 (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/bare-ico/pull/14",
+  "release": "1.1.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to 1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Raises the cmake-bare devDependency from ^1.10.1 to ^1.18.0.",
+    "why": "Keeps the build tooling up to date. The commit doesn't give a reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. Only the build tooling changed."
+  }
+}

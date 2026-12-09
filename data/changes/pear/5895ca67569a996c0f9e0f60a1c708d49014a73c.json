@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "5895ca67569a996c0f9e0f60a1c708d49014a73c",
+  "date": "2026-11-18T18:48:44+01:00",
+  "subject": "use windows local storage for new users (#1270)",
+  "pr": 1270,
+  "url": "https://github.com/holepunchto/pear/pull/1270",
+  "release": null,
+  "files": 1,
+  "additions": 12,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New Windows users get platform data in %LOCALAPPDATA%\\pear",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "On Windows, the platform directory is still `AppData\\Roaming\\pear` if that folder already exists. Otherwise it is now `%LOCALAPPDATA%\\pear`, falling back to `AppData\\Local\\pear`. The result is also cached.",
+    "why": "To use Windows local storage for new installs.",
+    "why_source": "commit-message",
+    "for_app_developers": "Existing installs keep their location. On fresh Windows installs Pear data lives in Local AppData, so update any tooling that assumes the Roaming path."
+  }
+}

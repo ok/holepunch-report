@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peering",
+  "sha": "8e0efb0b205e8140578f4094d9931d0225546e38",
+  "date": "2026-11-20T17:15:18+01:00",
+  "subject": "Fix: improve the request and response api for push notifications (#122)",
+  "pr": 122,
+  "url": "https://github.com/holepunchto/blind-peering/pull/122",
+  "release": "2.15.0",
+  "files": 3,
+  "additions": 16,
+  "deletions": 11,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "sendNotification returns { length } and takes `upgrade` in place of `upgradeLength`",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`sendNotification` now resolves to `{ length }`, the blind peer's core length when the proof was generated, or `{ length: 0 }` when the call returns early because the core is closing or peering is closed. The `upgradeLength` option is replaced by `upgrade` (for example `{ start: 0, length }`), which is now sent inside the request's `block`. blind-peer-muxer is bumped to ^1.9.0.",
+    "why": "So apps can track the receiver's expected core length and request a proof that starts from it, instead of always getting a full upgrade.",
+    "why_source": "commit-message",
+    "for_app_developers": "Replace `upgradeLength` with `upgrade: { start: 0, length }`; the old option is now ignored. Save the returned `length` and pass it as `upgrade.length` on the next notification. Leaving out `upgrade` requests a full upgrade, and a returned length of 0 means no usable length is available."
+  }
+}

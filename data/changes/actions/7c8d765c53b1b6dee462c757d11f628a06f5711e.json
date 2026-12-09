@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "7c8d765c53b1b6dee462c757d11f628a06f5711e",
+  "date": "2026-11-24T14:44:01+01:00",
+  "subject": "Add the missing Dart problem matcher (#152)",
+  "pr": 152,
+  "url": "https://github.com/holepunchto/actions/pull/152",
+  "release": null,
+  "files": 1,
+  "additions": 32,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add the missing Dart analyzer problem matcher file",
+    "category": "fix",
+    "impact": "low",
+    "what": "Adds setup-dart/dart-analyzer.json. It matches analyzer output lines separated by either bullet (•) or dash.",
+    "why": "The previous commit referenced this file without adding it.",
+    "why_source": "commit-message",
+    "for_app_developers": "Dart analyzer findings now appear as annotations on GitHub."
+  }
+}

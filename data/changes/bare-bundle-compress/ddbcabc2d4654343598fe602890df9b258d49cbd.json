@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-compress",
+  "sha": "ddbcabc2d4654343598fe602890df9b258d49cbd",
+  "date": "2026-11-16T10:53:14+01:00",
+  "subject": "Update `bare-bundle`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-bundle-compress/commit/ddbcabc2d4654343598fe602890df9b258d49cbd",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Require bare-bundle ^1.12.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "Raises the minimum `bare-bundle` dependency from ^1.11.0 to ^1.12.0.",
+    "why": "The commit doesn't say. It presumably relies on a newer bare-bundle feature.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Your install will resolve bare-bundle 1.12 or later."
+  }
+}

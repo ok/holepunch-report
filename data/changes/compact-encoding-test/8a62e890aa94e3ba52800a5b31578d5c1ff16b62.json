@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "8a62e890aa94e3ba52800a5b31578d5c1ff16b62",
+  "date": "2026-11-18T19:15:49+05:30",
+  "subject": "Point at the table rather than restating it (#180)",
+  "pr": 180,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/180",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 1,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "utf8 section says a port needs the well-formed byte-sequence table from the standards",
+    "category": "docs",
+    "impact": "low",
+    "what": "CODECS.md now says the UTF-8 family cannot be built from the document alone. A port needs Unicode Table 3-7 or the RFC 3629 grammar to know which bytes each lead byte allows.",
+    "why": "A decoder that treats any continuation byte as continuing any lead gets `ed a0 80` wrong.",
+    "why_source": "commit-message",
+    "for_app_developers": "Implement UTF-8 lead-byte ranges from Table 3-7 or the RFC 3629 grammar."
+  }
+}

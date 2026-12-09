@@ -1,0 +1,23 @@
+{
+  "repo": "bare-signals",
+  "sha": "1dfc12eced00f50e8ccef3a478c033b1f830f4bd",
+  "date": "2026-11-24T13:19:12+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-signals/commit/1dfc12eced00f50e8ccef3a478c033b1f830f4bd",
+  "release": "5.0.1",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build darwin and iOS prebuilds on macOS 15 CI runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "Prebuild and publish workflows now use macos-15 runners instead of macos-14.",
+    "why": "Not stated; the CI runner image was updated.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

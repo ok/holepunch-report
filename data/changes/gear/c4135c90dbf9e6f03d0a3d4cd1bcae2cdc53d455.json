@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "c4135c90dbf9e6f03d0a3d4cd1bcae2cdc53d455",
+  "date": "2026-11-20T23:24:48+02:00",
+  "subject": "feat: release a new version from a page of its own (#64)",
+  "pr": 64,
+  "url": "https://github.com/holepunchto/gear/pull/64",
+  "release": null,
+  "files": 11,
+  "additions": 169,
+  "deletions": 68,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Starting a release moves to its own page, and a failed signature keeps the proposal",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Picking the tag for a new release moved to a new page, /releases/<key>/new. The Releases tab and the key page now link to it. `propose()` now returns `{ id, error }` and no longer throws when signing your own proposal fails. If signing fails, you land on the flow page's Sign step with the error passed in `?error=`. The propose and proposeNew actions were removed from /releases/<key>.",
+    "why": "A wrong pear password or a Gear seat that couldn't sign used to fail the form. The proposal was still created, so the retry was then refused as already in progress.",
+    "why_source": "commit-message",
+    "for_app_developers": "Code that calls `Releases.propose` or `proposeNewTag` must read `.id` from the result and check `.error`. Forms that posted to /releases/<key>?/propose must post to /releases/<key>/new instead."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-05",
+  "headline": "bare-win-ui 0.4.1 makes Bare.exit() close WinUI apps; bare-device 0.1.15 speeds up GTK app startup on Linux without a display",
+  "overview": "There were two small releases in the Bare desktop tooling. In bare-win-ui 0.4.1, calling Bare.exit() now closes the WinUI application and the runtime shuts down cleanly. bare-device 0.1.15 turns off GTK desktop portals when Linux apps run under Xvfb, so on headless machines like CI runners they no longer wait through long portal timeouts at startup.",
+  "highlights": [
+    {
+      "repo": "bare-win-ui",
+      "sha": "544b82550bae56630de0d0624e1a043a71ff286c",
+      "reason": "Calling Bare.exit() now closes the WinUI app and the runtime shuts down cleanly afterwards. Windows apps that use it to quit should upgrade."
+    },
+    {
+      "repo": "bare-device",
+      "sha": "0a2b4b41ab19669cbc5abfa0921cc0b699cb4863",
+      "reason": "GTK apps started on Linux machines with no display, such as CI runners, no longer wait through long desktop portal timeouts."
+    }
+  ],
+  "stats": {
+    "changes": 2,
+    "repos": 2,
+    "by_impact": {
+      "low": 1,
+      "medium": 1
+    },
+    "by_category": {
+      "performance": 1,
+      "fix": 1
+    }
+  },
+  "model": "opus"
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-bare",
+  "sha": "367bb907476d2271fc91ee7bda1af00db0774ea5",
+  "date": "2026-11-18T10:26:02+01:00",
+  "subject": "Add `EXCLUDE_FROM <target>` (#54)",
+  "pr": 54,
+  "url": "https://github.com/holepunchto/cmake-bare/pull/54",
+  "release": "1.17.0",
+  "files": 4,
+  "additions": 51,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Record linked addons in BARE_MODULES and allow EXCLUDE_FROM <target>",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`link_bare_module` appends each linked addon to the `BARE_MODULES` property of its receivers. `EXCLUDE_FROM` now also accepts a target, an alias, or a `<name>::<TYPE>` receiver and skips the addons recorded on it. With `FROM`, versioned specifiers such as `bare-fs@4` are now also skipped when the package name `bare-fs` is excluded.",
+    "why": "This lets a consumer skip addons already linked into a library it links, without keeping a separate list.",
+    "why_source": "code-comments",
+    "for_app_developers": "Pass the library you link to `link_bare_modules(... EXCLUDE_FROM <target>)` to avoid linking its addons twice."
+  }
+}

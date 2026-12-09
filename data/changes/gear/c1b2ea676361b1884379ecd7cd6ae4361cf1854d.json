@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "c1b2ea676361b1884379ecd7cd6ae4361cf1854d",
+  "date": "2026-11-20T23:24:48+02:00",
+  "subject": "fix: one share link per view and copy buttons that keep their size (#63)",
+  "pr": 63,
+  "url": "https://github.com/holepunchto/gear/pull/63",
+  "release": null,
+  "files": 12,
+  "additions": 79,
+  "deletions": 136,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "One share link per view, and copy buttons that keep their size",
+    "category": "fix",
+    "impact": "low",
+    "what": "A new CopyButton component replaces each component's own copy logic and is as wide as the wider of its label and \"Copied\". The Clone menu now has the repo view's only share link. The Releases tab, the /releases cards and the tag page no longer show one. RepoRelease gains a `share` field.",
+    "why": "To stop duplicate share links and buttons that shift the layout when clicked.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use CopyButton for copy actions. The share link is available as RepoRelease.share."
+  }
+}

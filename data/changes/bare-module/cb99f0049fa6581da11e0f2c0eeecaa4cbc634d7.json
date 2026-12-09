@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module",
+  "sha": "cb99f0049fa6581da11e0f2c0eeecaa4cbc634d7",
+  "date": "2026-11-26T13:00:46+01:00",
+  "subject": "Use declared types of bundle modules (#117)",
+  "pr": 117,
+  "url": "https://github.com/holepunchto/bare-module/pull/117",
+  "release": "7.5.3",
+  "files": 4,
+  "additions": 33,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundles and patches now use the module types recorded in them",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The loader now passes a `typeFor` callback to bare-module-traverse. It looks up the type a bundle or patch recorded for each module (for example `type: 'script'`) and uses it instead of guessing from the file extension. bare-bundle is raised to ^1.12.0 and bare-module-traverse to ^2.8.0.",
+    "why": "So modules inside bundles and patches are loaded with the type they were packed with, even when that differs from the extension. Tests cover a `.mjs` file loaded as a script.",
+    "why_source": "tests",
+    "for_app_developers": "Modules inside a bundle or patch that have a recorded type are now loaded as that type. For example, a `.mjs` marked `script` loads as CommonJS. Check bundles that record types that don't match their extensions."
+  }
+}

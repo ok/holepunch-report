@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-cargo",
+  "sha": "912d02452406c63add88d9feac1e716af96e8f38",
+  "date": "2026-12-07T17:27:10+01:00",
+  "subject": "Add `HEADERS` and `ENVIRONMENT` (#13)",
+  "pr": 13,
+  "url": "https://github.com/holepunchto/cmake-cargo/pull/13",
+  "release": "0.1.4",
+  "files": 16,
+  "additions": 270,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "add_crate gains ENVIRONMENT and HEADERS options, including bindgen support",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`ENVIRONMENT NAME=VALUE ...` passes environment variables to the Cargo build through `--config env.*`; entries not in NAME=VALUE form are a fatal error. `HEADERS <targets>` collects those CMake targets' interface include directories and compile definitions. add_crate now always sets `BINDGEN_EXTRA_CLANG_ARGS_<triple>` to the C target, the sysroot (resolved through xcrun on Apple) and those header flags.",
+    "why": "Lets build scripts such as bindgen parse C headers the way the C compiler sees them, and lets CMake pass values into crates (fixtures use `env!` and bindgen).",
+    "why_source": "code-comments",
+    "for_app_developers": "Use `add_crate(HEADERS mylib)` to give a bindgen build.rs your library's include paths and definitions, and `ENVIRONMENT KEY=VALUE` to set build-time env vars. The bindgen fixture requires CMake 3.27."
+  }
+}

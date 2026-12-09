@@ -1,0 +1,23 @@
+{
+  "repo": "bare-fs",
+  "sha": "1a156e8f736f62350ae278e2dfb39ea096d2e583",
+  "date": "2026-11-23T13:07:41+01:00",
+  "subject": "Reject `NULL` characters in paths (#62)",
+  "pr": 62,
+  "url": "https://github.com/holepunchto/bare-fs/pull/62",
+  "release": "4.8.6",
+  "files": 3,
+  "additions": 230,
+  "deletions": 81,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Paths containing null bytes now throw TypeError instead of being silently truncated",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "All path-taking functions, including symlink targets and fs.watch, now reject paths containing '\\0' with a TypeError, in both JS and the native binding. The native binding also throws a TypeError for non-string paths, and the fixed 4096-byte path buffer is gone: longer paths are heap-allocated instead of being cut short.",
+    "why": "Before, the C layer read the path up to the first null byte, so 'file\\0.png' acted on 'file'. Untrusted input could use this to reach unintended files.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Calls that passed paths with embedded null bytes, as strings or Buffers, now throw a TypeError synchronously or reject. Validate or catch these if your paths come from user input. Paths over 4096 bytes are now passed through in full."
+  }
+}

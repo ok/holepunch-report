@@ -1,0 +1,23 @@
+{
+  "repo": "libidna",
+  "sha": "5d240eb038d6a208a59b8f3e3976f9cc4bda722a",
+  "date": "2026-11-16T12:58:09+01:00",
+  "subject": "Siwtch to `cmake-prelude` and `cmake-test` (#5)",
+  "pr": 5,
+  "url": "https://github.com/holepunchto/libidna/pull/5",
+  "release": null,
+  "files": 6,
+  "additions": 58,
+  "deletions": 135,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Switch the build to cmake-prelude, renaming link targets to idna::static and idna::shared",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "Targets are now defined with `add_library_targets`, so consumers link `idna::static` or `idna::shared` instead of `idna_static` and `idna_shared`. Dependencies are linked as `utf`, `punycode` and `normalize` targets of the matching type. The generated tables header is now a private source and the explicit install rule for it at include/idna was removed. `idna.h` gains an `IDNA_EXPORT` macro for symbol visibility and Windows dllexport/dllimport. The project now declares version 0.0.0.",
+    "why": "The commit title says the build is moving to the shared `cmake-prelude` and `cmake-test` helpers. This replaces the hand-written library, install and test setup.",
+    "why_source": "commit-message",
+    "for_app_developers": "Change any CMake `target_link_libraries` that uses `idna_static` or `idna_shared` to `idna::static` or `idna::shared`. If you included the installed `idna/` tables header, check that it is still installed."
+  }
+}

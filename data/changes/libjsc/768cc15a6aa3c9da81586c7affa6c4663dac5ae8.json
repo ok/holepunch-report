@@ -1,0 +1,23 @@
+{
+  "repo": "libjsc",
+  "sha": "768cc15a6aa3c9da81586c7affa6c4663dac5ae8",
+  "date": "2026-11-17T11:17:01+01:00",
+  "subject": "Fix string leaks",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjsc/commit/768cc15a6aa3c9da81586c7affa6c4663dac5ae8",
+  "release": null,
+  "files": 1,
+  "additions": 10,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix memory leaks when creating UTF-8 and Latin-1 strings",
+    "category": "fix",
+    "impact": "low",
+    "what": "`js_create_string_utf8` and `js_create_string_latin1` now copy the converted UTF-16 buffer and free it, instead of handing over a no-copy buffer that was never freed. Backing-store reference counting and cleanup on failed ArrayBuffer creation were also adjusted to avoid a double free.",
+    "why": "The temporary UTF-16 buffers leaked (closes #36).",
+    "why_source": "commit-message",
+    "for_app_developers": "Upgrade to stop memory growing in apps that create many strings."
+  }
+}

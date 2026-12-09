@@ -1,0 +1,23 @@
+{
+  "repo": "pear-install",
+  "sha": "16acef9e3fdbc8da1c94433ca086dc6269761295",
+  "date": "2026-11-22T11:32:08+01:00",
+  "subject": "pear.sh / pear.ps1: succeed when pear is already installed (#47)",
+  "pr": 47,
+  "url": "https://github.com/holepunchto/pear-install/pull/47",
+  "release": "2.1.0",
+  "files": 2,
+  "additions": 5,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "pear.sh and pear.ps1 now succeed when Pear is already installed",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "If the target binary already exists, `pear.sh` now prints a message to stdout and exits with code 0. Before, it printed an error and exited with code 1. `pear.ps1` now prints a message and returns instead of throwing. Neither script overwrites the existing binary.",
+    "why": "Running the bootstrap scripts again shouldn't fail when Pear is already there.",
+    "why_source": "commit-message",
+    "for_app_developers": "Scripts that treated a non-zero exit as \"already installed\" won't see one any more. To reinstall, delete the existing binary first."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "speedtest-p2p",
+  "sha": "2f848ec9ce22a8db3e195324b9f3c0f17b343fd9",
+  "date": "2026-11-26T17:34:10+01:00",
+  "subject": "`npm run make` align with make-pear-app (based on `pear-make` repo) (#3)",
+  "pr": 3,
+  "url": "https://github.com/holepunchto/speedtest-p2p/pull/3",
+  "release": null,
+  "files": 7,
+  "additions": 50,
+  "deletions": 49,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build script now runs on Node, adds release channels and writes to out/make/",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "`npm run make` now runs scripts/make.js with Node instead of Bare. It builds from `targets/bin.<channel>.mjs`, and the new `make:stage` and `make:dev` scripts select the channel. The per-platform `make:<platform>-<arch>` scripts were removed; use the HOST env var to cross-build instead. Output moved from `out/<platform>-<arch>/` to `out/make/`.",
+    "why": "To make `npm run make` match make-pear-app, which is based on the pear-make repo.",
+    "why_source": "commit-message",
+    "for_app_developers": "Update any scripts or pm2 configs that point at `out/<platform>-<arch>/speedtest-p2p` to use `out/make/speedtest-p2p`. Replace `npm run make:<host>` with `HOST=<host> npm run make`. Building now requires Node."
+  }
+}

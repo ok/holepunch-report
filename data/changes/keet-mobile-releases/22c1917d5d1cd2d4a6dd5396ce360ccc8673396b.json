@@ -1,0 +1,23 @@
+{
+  "repo": "keet-mobile-releases",
+  "sha": "22c1917d5d1cd2d4a6dd5396ce360ccc8673396b",
+  "date": "2026-12-04T06:14:01+07:00",
+  "subject": "Update CHANGELOG for version 4.27.1",
+  "pr": null,
+  "url": "https://github.com/holepunchto/keet-mobile-releases/commit/22c1917d5d1cd2d4a6dd5396ce360ccc8673396b",
+  "release": null,
+  "files": 1,
+  "additions": 6,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Changelog adds 4.27.1 notes: fix for leaving disabled rooms, updated translations",
+    "category": "docs",
+    "impact": "none",
+    "what": "Adds a 4.27.1 section to CHANGELOG.md. It notes a fix for users who could not leave disabled rooms, plus updated translations.",
+    "why": "To record a patch release.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do. This only documents the end-user app."
+  }
+}

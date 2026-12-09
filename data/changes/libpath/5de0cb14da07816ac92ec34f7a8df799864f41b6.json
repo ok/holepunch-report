@@ -1,0 +1,23 @@
+{
+  "repo": "libpath",
+  "sha": "5de0cb14da07816ac92ec34f7a8df799864f41b6",
+  "date": "2026-11-16T15:11:23+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/libpath/pull/2",
+  "release": null,
+  "files": 27,
+  "additions": 178,
+  "deletions": 176,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build moved to cmake-prelude/cmake-test; CMake 4.0 now required and library targets redefined",
+    "category": "breaking",
+    "impact": "high",
+    "what": "CMakeLists.txt now requires CMake 4.0 and loads `cmake-prelude` and `cmake-test` from `node_modules`. The hand-written `path`, `path_shared` and `path_static` targets and install rules are replaced by `add_library_targets`, and tests link against `path::shared` or `path::static`. Public functions in `include/path.h` are now marked with a new `PATH_EXPORT` macro (dllexport/dllimport on Windows via `PATH_BUILDING`/`PATH_SHARED`, default visibility on GCC/Clang). The old build relied on `WINDOWS_EXPORT_ALL_SYMBOLS`. The rest is formatting, a new package.json with Prettier linting, and wider CI (Android, iOS, FreeRTOS).",
+    "why": "The commit title gives the reason: move the project onto the shared `cmake-prelude` and `cmake-test` build tooling.",
+    "why_source": "commit-message",
+    "for_app_developers": "Run `npm install` before configuring so the CMake packages are in `node_modules`, and use CMake 4.0 or later. Check every build that referenced `path_shared`, `path_static` or the `path` OBJECT target and move it to the new `path::` targets. On Windows, make sure `PATH_SHARED` is defined when you link the DLL; the diff does not show whether the new targets define it for you. The C API itself is unchanged."
+  }
+}

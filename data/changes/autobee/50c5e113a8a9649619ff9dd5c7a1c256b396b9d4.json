@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "50c5e113a8a9649619ff9dd5c7a1c256b396b9d4",
+  "date": "2026-11-13T18:21:49Z",
+  "subject": "skip remap if no recovery peers are set (#389)",
+  "pr": 389,
+  "url": "https://github.com/holepunchto/autobee/pull/389",
+  "release": "2.13.6",
+  "files": 4,
+  "additions": 91,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remap is skipped with a warning when no recovery peers are configured",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "If Hypercore has no recovery peers configured, the remap is not started. A 'No recovery peers configured' warning is emitted once, and the store stays on the old generation while fast-forwards continue. Each later landing tries the remap again and warns again if peers are still missing.",
+    "why": "The commit title says the remap is skipped when no recovery peers are set. A code comment adds that without recovery peers, nothing the remap reads can be trusted.",
+    "why_source": "code-comments",
+    "for_app_developers": "Call `Hypercore.setRecoveryPeers` before opening the store if you want v2 stores to remap. Otherwise expect a 'No recovery peers configured' warning event, and the store will not migrate."
+  }
+}

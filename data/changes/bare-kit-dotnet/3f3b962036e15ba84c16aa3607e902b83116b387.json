@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-dotnet",
+  "sha": "3f3b962036e15ba84c16aa3607e902b83116b387",
+  "date": "2026-11-24T14:38:42+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-dotnet/commit/3f3b962036e15ba84c16aa3607e902b83116b387",
+  "release": null,
+  "files": 26,
+  "additions": 1360,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release of Holepunch.BareKit: .NET bindings to run Bare worklets with an IPC stream",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the Holepunch.BareKit NuGet package for net10.0. It includes `Library.Open()`/`Open(path)`, `Library.Start(filename, WorkletOptions)` and `Worklet`, which is a `Stream` over `Bare.IPC`. `Worklet` also provides `CompleteWrites`, `WaitForExitAsync`, `Suspend`, `Resume`, `Wakeup` and `Terminate`, and `Library` provides `OptimizeForMemory` and `Teardown`. The package ships prebuilt Bare Kit 3.2.1 shared libraries for Linux, macOS and Windows on x64 and arm64.",
+    "why": "To give .NET applications a thin binding over Bare Kit so they can run Bare in a worklet thread and talk to it over IPC.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Install with `dotnet add package Holepunch.BareKit`, load the library with `Library.Open()`, start a bundle and read or write the returned worklet stream. Keep the worklet undisposed for as long as it should run, and report errors over `Bare.IPC`, because an uncaught error in the worklet aborts the whole process."
+  }
+}

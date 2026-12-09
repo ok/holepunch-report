@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "129bae4a8c8c6a72232ef70bfab153656be29511",
+  "date": "2026-11-17T17:02:20+01:00",
+  "subject": "Fix Windows library symbol stripping",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-prelude/commit/129bae4a8c8c6a72232ef70bfab153656be29511",
+  "release": "0.1.7",
+  "files": 1,
+  "additions": 16,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix ::exports targets not applying to Windows executables",
+    "category": "fix",
+    "impact": "low",
+    "what": "On Windows, executables linking a `::exports` target now get `/EXPORT:` linker options instead of a .def source.",
+    "why": "CMake only applies module definition files to executables that have ENABLE_EXPORTS.",
+    "why_source": "code-comments",
+    "for_app_developers": "Windows executables that link `<name>::exports` now export the listed symbols."
+  }
+}

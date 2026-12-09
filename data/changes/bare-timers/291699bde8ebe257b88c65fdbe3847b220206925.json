@@ -1,0 +1,23 @@
+{
+  "repo": "bare-timers",
+  "sha": "291699bde8ebe257b88c65fdbe3847b220206925",
+  "date": "2026-12-03T10:31:00+01:00",
+  "subject": "Call `uv_update_time()` before scheduling timeouts (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/bare-timers/pull/25",
+  "release": "3.2.5",
+  "files": 1,
+  "additions": 3,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Refresh the event loop clock before scheduling a timer",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The native timeout binding now calls uv_update_time() on the loop before uv_timer_start(), so delays are measured from the current time rather than the loop's cached time.",
+    "why": "According to the code comment, the cached loop time goes stale when JavaScript runs outside the event loop. A timer started then could be measured from that stale time and fire earlier than its requested delay.",
+    "why_source": "code-comments",
+    "for_app_developers": "Timers created from JavaScript that runs outside the loop, or after long synchronous work, should now wait the full requested delay. You don't need to change any code."
+  }
+}

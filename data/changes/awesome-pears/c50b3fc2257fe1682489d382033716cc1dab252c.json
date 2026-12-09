@@ -1,0 +1,23 @@
+{
+  "repo": "awesome-pears",
+  "sha": "c50b3fc2257fe1682489d382033716cc1dab252c",
+  "date": "2026-11-27T16:21:46+01:00",
+  "subject": "add speedtest-p2p (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/awesome-pears/pull/14",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add speedtest-p2p to the reference applications list",
+    "category": "docs",
+    "impact": "low",
+    "what": "Adds speedtest-p2p, a peer-to-peer internet speed test TUI app, to the reference applications list.",
+    "why": "To list a new Holepunch reference app.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can use speedtest-p2p as a reference for building peer-to-peer TUI apps. No code changes are needed."
+  }
+}

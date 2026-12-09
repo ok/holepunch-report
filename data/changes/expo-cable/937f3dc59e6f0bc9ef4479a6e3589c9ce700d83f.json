@@ -5,7 +5,7 @@
   "subject": "Use new Cable APIs",
   "pr": null,
   "url": "https://github.com/holepunchto/expo-cable/commit/937f3dc59e6f0bc9ef4479a6e3589c9ce700d83f",
-  "release": null,
+  "release": "0.1.0",
   "files": 2,
   "additions": 16,
   "deletions": 9,

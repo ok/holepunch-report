@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-cli",
+  "sha": "67349f3cf31d5319ac66fa133f72149c1d3ea2e5",
+  "date": "2026-12-03T09:06:59+01:00",
+  "subject": "Expose blob-gc-force-threshold (#68)",
+  "pr": 68,
+  "url": "https://github.com/holepunchto/blind-peer-cli/pull/68",
+  "release": "1.17.0",
+  "files": 1,
+  "additions": 17,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add --rocksdb-blob-gc-force-threshold flag and set RocksDB blob storage defaults",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds the advanced flag `--rocksdb-blob-gc-force-threshold` (default 0.35). The CLI now always passes `storageOpts` with that threshold and a fixed 64 MiB blob file size to the blind peer, and logs these options at startup.",
+    "why": "To let operators tune when RocksDB forces cleanup of garbage in the oldest blob files.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Existing deployments now run with the 0.35 GC threshold and 64 MiB blob files even if they don't set the flag, which can change disk usage and compaction behaviour. Invalid values make RocksDB fail at startup."
+  }
+}

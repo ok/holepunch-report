@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-host-rust",
+  "sha": "68bb25a6c27c43a49f5f1cd698552917c0fa0d25",
+  "date": "2026-11-24T14:55:56+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow-host-rust/commit/68bb25a6c27c43a49f5f1cd698552917c0fa0d25",
+  "release": "0.1.0",
+  "files": 14,
+  "additions": 2105,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First implementation of the bare-stow-host crate: Rust host side of the bare-stow lifecycle",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the `bare-stow-host` crate (version 0.0.0). `wrap()` and `Ipc::builder()` take a transport (any `T` where `&T` is Read + Write) plus a kill callback and return an `Ipc` handle. The handle provides `ready()`, `wait()`, `exit_code()`, `terminate()`, `close()`, `exited()` and Read/Write for user data. It reports faults as `WorkerError` codes: WORKER_ERROR, WORKER_EXITED, WORKER_KILLED, WORKER_CLOSED, WORKER_TIMEOUT and TRANSPORT_ERROR. A public `frame` module handles length-prefixed control and user frames that match the JavaScript bare-stow-protocol byte for byte. The commit also adds CI and crates.io publish workflows.",
+    "why": "It gives Rust hosts, for example ones using bare-kit-rust Worklets, a counterpart to the JavaScript bare-stow-host.",
+    "why_source": "commit-message",
+    "for_app_developers": "Wrap your worker transport, then call `ready()` before you exchange data. You must call `Ipc::exited()` when the worker exits, because a crashed worker's end is held back until then. Use the builder to set `timeout` (no limit by default) and `grace` (5 s by default)."
+  }
+}

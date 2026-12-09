@@ -1,0 +1,23 @@
+{
+  "repo": "pear-runtime",
+  "sha": "9b6cc3865cfb158de3f852ea5c6d4f2caedc0cbb",
+  "date": "2026-11-18T14:45:51+01:00",
+  "subject": "add clearUpgradeDrive (#37)",
+  "pr": 37,
+  "url": "https://github.com/holepunchto/pear-runtime/pull/37",
+  "release": "1.4.0",
+  "files": 3,
+  "additions": 41,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add pear.clearUpgradeDrive() to free disk space used by cached upgrade content",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a new async method, `clearUpgradeDrive()`. It waits for the runtime to be ready and then calls `clearAll()` on the updater's drive. This removes cached file content but keeps file metadata. The README documents the method, and a test is included.",
+    "why": "Cached upgrade content builds up over successive updates. This method lets apps reclaim that disk space.",
+    "why_source": "code-comments",
+    "for_app_developers": "Call `await pear.clearUpgradeDrive()` only when the updater is idle. It frees disk space, but the next update will be downloaded in full instead of as a diff."
+  }
+}

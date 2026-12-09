@@ -1,0 +1,23 @@
+{
+  "repo": "libjerry",
+  "sha": "a6874f745f3187b3890ef0ec27eddc601c2f8d1d",
+  "date": "2026-11-11T19:50:11+01:00",
+  "subject": "Align with `libjs`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjerry/commit/a6874f745f3187b3890ef0ec27eddc601c2f8d1d",
+  "release": null,
+  "files": 2,
+  "additions": 223,
+  "deletions": 171,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Align exception, microtask, error-code and teardown handling with libjs",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Several APIs now fail when an exception is already pending: creating dates and promises, resolving or rejecting deferreds, and queueing microtasks. Adding the same teardown callback twice, or adding one after teardown has drained, now throws, and so does removing one that was never registered. Error `code` is now defined as an own property instead of set, so setters on the prototype chain no longer run. Exceptions thrown inside microtask callbacks are reported as uncaught. Terminating execution skips the microtask checkpoint. `js_fatal_exception` does nothing when no uncaught-exception handler is registered. The commit also adds `js_is_detachable_arraybuffer` and fixes the unhandled-rejection callback, which was receiving the uncaught-exception callback's data.",
+    "why": "Brings libjerry's behaviour in line with libjs, as the commit title says.",
+    "why_source": "commit-message",
+    "for_app_developers": "Check pending exceptions before calling the promise, date and microtask APIs. Expect errors from duplicate teardown registration and from removing a callback that was never registered. Unhandled-rejection handlers now receive their own data pointer."
+  }
+}

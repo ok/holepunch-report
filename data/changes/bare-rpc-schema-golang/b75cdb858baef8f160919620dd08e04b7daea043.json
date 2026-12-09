@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-golang",
+  "sha": "b75cdb858baef8f160919620dd08e04b7daea043",
+  "date": "2026-12-07T10:48:56+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-golang/commit/b75cdb858baef8f160919620dd08e04b7daea043",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README for the repository",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README that names the project and says it is a Go code generator for bare-rpc-schema.",
+    "why": "Starts the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do yet. This commit has no code."
+  }
+}

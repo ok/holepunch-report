@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-test",
+  "sha": "ebd503eb3bb7eb026cdced60159b3c4da2afbba1",
+  "date": "2026-11-16T12:05:11+01:00",
+  "subject": "Add `ARGS` option (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/cmake-test/pull/2",
+  "release": "0.1.1",
+  "files": 2,
+  "additions": 5,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add ARGS option to pass command-line arguments to test executables",
+    "category": "feature",
+    "impact": "low",
+    "what": "add_test_executable and add_test_executables accept `ARGS <arguments>...`, which are appended to the test command.",
+    "why": "Lets a test receive command-line arguments.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use `ARGS` to pass arguments to a test binary when it runs."
+  }
+}

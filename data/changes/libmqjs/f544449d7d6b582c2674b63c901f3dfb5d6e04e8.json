@@ -1,0 +1,23 @@
+{
+  "repo": "libmqjs",
+  "sha": "f544449d7d6b582c2674b63c901f3dfb5d6e04e8",
+  "date": "2026-11-13T16:48:21+01:00",
+  "subject": "Use shared actions",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libmqjs/commit/f544449d7d6b582c2674b63c901f3dfb5d6e04e8",
+  "release": null,
+  "files": 1,
+  "additions": 7,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: switch to the shared holepunchto actions",
+    "category": "internal",
+    "impact": "none",
+    "what": "The workflow is renamed to Integrate and now uses `holepunchto/actions` for setup and prebuilds.",
+    "why": "Reuses the shared CI actions instead of a custom workflow.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

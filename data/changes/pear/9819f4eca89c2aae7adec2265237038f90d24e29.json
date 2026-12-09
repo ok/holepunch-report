@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "9819f4eca89c2aae7adec2265237038f90d24e29",
+  "date": "2026-11-25T17:27:50+01:00",
+  "subject": "bumped pear-install",
+  "pr": null,
+  "url": "https://github.com/holepunchto/pear/commit/9819f4eca89c2aae7adec2265237038f90d24e29",
+  "release": null,
+  "files": 2,
+  "additions": 5,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump pear-install to ^2.0.0 (reverted in the next commit)",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps the pear-install dependency to ^2.0.0.",
+    "why": "Dependency update.",
+    "why_source": "commit-message",
+    "for_app_developers": "No effect; reverted right after."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-rust",
+  "sha": "cb065bc984919fc7d9cf447f14fe57142aa80218",
+  "date": "2026-11-24T15:56:42+01:00",
+  "subject": "Use Ubuntu 22.04",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-rust/commit/cb065bc984919fc7d9cf447f14fe57142aa80218",
+  "release": "0.1.0",
+  "files": 2,
+  "additions": 8,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Revert CI runners to Ubuntu 22.04 (Linux) and 24.04 (Android)",
+    "category": "internal",
+    "impact": "none",
+    "what": "Restores the original runner images: Ubuntu 22.04 for Linux and 24.04 for Android.",
+    "why": "Not stated; undoes the two earlier runner changes.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

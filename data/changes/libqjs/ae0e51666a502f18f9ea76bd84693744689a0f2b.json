@@ -1,0 +1,23 @@
+{
+  "repo": "libqjs",
+  "sha": "ae0e51666a502f18f9ea76bd84693744689a0f2b",
+  "date": "2026-11-19T14:50:50+01:00",
+  "subject": "Align with `libjs` (#40)",
+  "pr": 40,
+  "url": "https://github.com/holepunchto/libqjs/pull/40",
+  "release": null,
+  "files": 2,
+  "additions": 330,
+  "deletions": 107,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rework threadsafe functions with queue limits and new status codes, add unsupported snapshot stubs",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "Threadsafe functions now enforce `queue_limit`: blocking calls wait, and nonblocking calls return `js_queue_full`. Calls or acquires after closing return `js_closing`, and releasing with no threads held returns `js_invalid_state`. Items still queued at close are passed to the callback with NULL env and function. Environment disposal waits for threadsafe function handles to close, and creating one during teardown throws. Snapshot, external-reference and rebind APIs return `js_unsupported`. `js_take_snapshot`, `js_get_script_by_id` and `js_get_module_by_id` throw 'Unsupported operation'.",
+    "why": "To match the libjs API and its threadsafe-function semantics.",
+    "why_source": "commit-message",
+    "for_app_developers": "Handle the new `js_queue_full`, `js_closing` and `js_invalid_state` return codes instead of `-1`. Make your threadsafe callback accept NULL env and function for items dropped at close. Do not rely on snapshots with this engine."
+  }
+}

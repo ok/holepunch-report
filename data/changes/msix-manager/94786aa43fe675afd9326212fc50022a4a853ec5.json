@@ -1,0 +1,23 @@
+{
+  "repo": "msix-manager",
+  "sha": "94786aa43fe675afd9326212fc50022a4a853ec5",
+  "date": "2026-11-19T14:29:39+01:00",
+  "subject": "Handle errors from thread-safe function calls (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/msix-manager/pull/7",
+  "release": "0.2.6",
+  "files": 1,
+  "additions": 32,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Progress and completion callbacks no longer crash when the JS environment is gone",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The native binding now acquires the thread-safe function before sending progress and completion updates. If the acquire or call fails, it frees the status and skips the update instead of asserting. The status handler also returns early when the JS environment is null.",
+    "why": "Background updates from AddPackageByUriAsync could arrive after the thread-safe function was released or the environment shut down, and the old assert(err == 0) would abort the process.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Exiting or tearing down the environment while a package install is running should no longer crash the process. Progress and completion events that arrive after teardown are dropped."
+  }
+}

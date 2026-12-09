@@ -1,0 +1,23 @@
+{
+  "repo": "bare-exif",
+  "sha": "58bd927bd7d8a8cf41ac00125c288e4b55c16824",
+  "date": "2026-11-19T17:25:27+01:00",
+  "subject": "chore: bump cmake-bare to 1.18.0 (#22)",
+  "pr": 22,
+  "url": "https://github.com/holepunchto/bare-exif/pull/22",
+  "release": "1.2.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to 1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Raised the cmake-bare devDependency from ^1.10.1 to ^1.18.0.",
+    "why": "Keeps the build tooling up to date.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

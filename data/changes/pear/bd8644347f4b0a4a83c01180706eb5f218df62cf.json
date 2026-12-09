@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "bd8644347f4b0a4a83c01180706eb5f218df62cf",
+  "date": "2026-12-02T12:57:38+01:00",
+  "subject": "Exit pear seed when its announcement stops (#1272)",
+  "pr": 1272,
+  "url": "https://github.com/holepunchto/pear/pull/1272",
+  "release": null,
+  "files": 5,
+  "additions": 71,
+  "deletions": 28,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`pear seed` exits with status 1 when its swarm announcement stops",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The seed op checks the announcement every 500ms. If the swarm is destroyed or the announcement stops, it fails with ERR_OPERATION_FAILED. The `announced` event is now sent only after the announcement is confirmed. Stats are not emitted while not announcing. The terminal UI is cleaned up when the command exits.",
+    "why": "Before, seed could keep running silently after it had stopped announcing.",
+    "why_source": "commit-message",
+    "for_app_developers": "Supervisors of `pear seed` should expect exit code 1 when the announcement is lost, and restart the process."
+  }
+}

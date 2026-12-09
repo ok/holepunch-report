@@ -1,0 +1,23 @@
+{
+  "repo": "libqjs",
+  "sha": "25d8965e1301ed516341448fa9cd4a098823c40c",
+  "date": "2026-11-12T08:46:52+01:00",
+  "subject": "Add continuation frame APIs (#38)",
+  "pr": 38,
+  "url": "https://github.com/holepunchto/libqjs/pull/38",
+  "release": null,
+  "files": 2,
+  "additions": 230,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add continuation snapshot and continuation variable APIs",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `js_get_continuation_snapshot`, `js_open_continuation_scope`, `js_close_continuation_scope`, `js_get_continuation_variable` and `js_open_continuation_variable_scope`. These manage symbol-keyed values stored in scoped snapshots. The unhandled-rejection callback now runs with the snapshot that was active when the promise was rejected. Finalizers run with no snapshot.",
+    "why": "Brings libqjs in line with the libjs continuation frame API. Values do not yet carry over into promise reactions; that test is skipped as not supported.",
+    "why_source": "tests",
+    "for_app_developers": "You can use continuation variables for async-context-style data on QuickJS. They are not propagated into promise reaction callbacks, so do not rely on that."
+  }
+}

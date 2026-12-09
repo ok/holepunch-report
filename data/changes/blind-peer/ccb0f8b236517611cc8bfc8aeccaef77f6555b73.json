@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer",
+  "sha": "ccb0f8b236517611cc8bfc8aeccaef77f6555b73",
+  "date": "2026-11-12T09:13:37+01:00",
+  "subject": "test autobee bumps (#248)",
+  "pr": 248,
+  "url": "https://github.com/holepunchto/blind-peer/pull/248",
+  "release": "3.18.2",
+  "files": 2,
+  "additions": 59,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add test for coalesced Autobee bumps and bump blind-peering dev dependency",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a test that checks bump coalescing before and after a peer becomes trusted, and bumps the blind-peering dev dependency to ^2.14.0.",
+    "why": "Adds test coverage against newer blind-peering behaviour.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

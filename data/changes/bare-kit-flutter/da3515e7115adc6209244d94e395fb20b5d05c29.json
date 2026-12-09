@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-flutter",
+  "sha": "da3515e7115adc6209244d94e395fb20b5d05c29",
+  "date": "2026-11-24T20:29:55+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-flutter/commit/da3515e7115adc6209244d94e395fb20b5d05c29",
+  "release": "0.1.0",
+  "files": 13,
+  "additions": 429,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release of the bare_kit_flutter plugin, for running Bare worklets in Flutter apps",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the bare_kit_flutter Flutter plugin for Android, iOS, Linux, macOS and Windows. It re-exports the bare_kit API and registers a resolver so relative worklet filenames load as Flutter asset keys. On Android it also passes the JVM and application context to Bare Kit. The commit also adds the README, the Apache-2.0 license, and CI and pub.dev publish workflows.",
+    "why": "Gives bare_kit what it needs from Flutter (asset paths, Android context) so Flutter apps can run Bare worklets.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Run `flutter pub add bare_kit_flutter` and start bundles listed as assets with `Worklet.start('assets/app.bundle')`. Call `DartPluginRegistrant.ensureInitialized()` first in background isolates, and on Android list runtime resources such as addons in a `<name>.assets` file."
+  }
+}

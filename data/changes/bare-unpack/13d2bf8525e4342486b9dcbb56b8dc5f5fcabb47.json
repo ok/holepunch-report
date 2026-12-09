@@ -1,0 +1,23 @@
+{
+  "repo": "bare-unpack",
+  "sha": "13d2bf8525e4342486b9dcbb56b8dc5f5fcabb47",
+  "date": "2026-11-28T19:55:13+01:00",
+  "subject": "Add inline `Semaphore`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-unpack/commit/13d2bf8525e4342486b9dcbb56b8dc5f5fcabb47",
+  "release": "1.2.2",
+  "files": 3,
+  "additions": 27,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Replace the `promaphore` dependency with a built-in semaphore",
+    "category": "internal",
+    "impact": "none",
+    "what": "Replaced the `promaphore` dependency with a small built-in `lib/semaphore.js`, which is now included in the published files.",
+    "why": "Removes an external dependency. Inferred from the diff.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed. There is one fewer transitive dependency."
+  }
+}

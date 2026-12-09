@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "03a54910e16279d2f1fedb8cdfe62065e5501032",
+  "date": "2026-11-26T11:53:16+01:00",
+  "subject": "Add exports",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/03a54910e16279d2f1fedb8cdfe62065e5501032",
+  "release": null,
+  "files": 2,
+  "additions": 300,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Shared library now exports only the listed public js_* symbols",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Adds `src/exports.json`, which lists the public js_* functions, and passes it to the library targets through `EXPORTS_FROM`.",
+    "why": "Declares the exported symbol set of the library explicitly.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Code using the public API is unaffected. Anything that linked against unlisted symbols may stop resolving."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libhermes",
+  "sha": "1f43c3dca9e32e033bbf4a1fc5443f9127b11a2f",
+  "date": "2026-11-19T15:23:26+01:00",
+  "subject": "Align thread-safe function abort behavior",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libhermes/commit/1f43c3dca9e32e033bbf4a1fc5443f9127b11a2f",
+  "release": null,
+  "files": 1,
+  "additions": 5,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Aborting a thread-safe function now discards queued calls",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Once a function is released with js_threadsafe_function_abort, queued items are no longer sent to JavaScript. The function closes, and the remaining data goes to cb with a NULL env.",
+    "why": "To match libjs abort behaviour.",
+    "why_source": "commit-message",
+    "for_app_developers": "After an abort, don't expect queued calls to reach JavaScript. Free their data in the cb when env is NULL."
+  }
+}

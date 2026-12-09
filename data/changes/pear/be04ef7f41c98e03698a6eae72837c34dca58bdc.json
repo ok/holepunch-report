@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "be04ef7f41c98e03698a6eae72837c34dca58bdc",
+  "date": "2026-11-11T14:59:27+01:00",
+  "subject": "Implement pear make (#1259)",
+  "pr": 1259,
+  "url": "https://github.com/holepunchto/pear/pull/1259",
+  "release": "3.8.0-rc.0",
+  "files": 10,
+  "additions": 258,
+  "deletions": 23,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `pear make` command builds Pear CLI apps using the pear-make tool",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `pear make [entry]` with `--host`, `--path`, `--name`, `--no-install`, `--version` and `--json`. The sidecar runs the external `pear-make` binary and streams its output back. If `pear-make` is missing, the command asks you to type INSTALL and then installs it from a fixed pear link. In JSON or non-TTY mode it errors with ERR_NOT_FOUND instead of asking.",
+    "why": "To package CLI apps that update from a Pear link, the same way `pear build` does for desktop apps.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Run `pear make` in a project whose package.json has a `bin` field, or pass an entry file. In CI, pass `--install` to install pear-make without a prompt, or install it beforehand."
+  }
+}

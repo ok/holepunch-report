@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-dotnet",
+  "sha": "11038ced22009eed05069a4fd068600b7d56ccf3",
+  "date": "2026-11-25T12:26:23+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-dotnet/commit/11038ced22009eed05069a4fd068600b7d56ccf3",
+  "release": null,
+  "files": 34,
+  "additions": 2064,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release of Holepunch.BareSidecar for running Bare sidecar processes from .NET",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the Holepunch.BareSidecar NuGet package. `Sidecar.Start(ProcessStartInfo)` starts a Bare process and returns a `Stream` connected to `Bare.IPC` inside it. The package also adds `Sidecar.Executable`, which is the path of the bundled Bare build for the current platform, `Sidecar.Versions`, `Sidecar.Process` and `Terminate()`. The package ships prebuilt executables for Linux, macOS and Windows on arm64 and x64, built against Bare 1.38.0. The IPC connection is passed to the child through the `BARE_SIDECAR_IPC` environment variable. It uses a socketpair on Unix and a named pipe on Windows.",
+    "why": "Lets .NET applications run Bare code alongside the app and talk to it over IPC.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Start a sidecar with `Sidecar.Start(new ProcessStartInfo(Sidecar.Executable, [\"app.js\"]))` and read and write it like a stream. You own `sidecar.Process` and must dispose it. A read returns 0 only after the process has ended `Bare.IPC` and exited."
+  }
+}

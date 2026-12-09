@@ -1,0 +1,23 @@
+{
+  "repo": "bare-refresh-build",
+  "sha": "2afec2bef9946d546849d0a966c14f5f0690a28b",
+  "date": "2026-12-09T10:47:48+01:00",
+  "subject": "Forward `assets` to `boot()` (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/bare-refresh-build/pull/14",
+  "release": "0.1.6",
+  "files": 5,
+  "additions": 50,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Write app assets to the app cache so import.meta.asset() returns real files",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The staged entry now passes an `assets` directory to `boot()`. The directory is `<ephemeral storage>/<identifier>/refresh-assets`. `stage()` takes a new `identifier` option, which defaults to the staged package name, and `build()` passes its `identifier` through. The commit adds dependencies on `bare-storage` and `bare-refresh` ^0.1.6.",
+    "why": "So that assets in a development host are files, as they are in a production build.",
+    "why_source": "commit-message",
+    "for_app_developers": "In development builds, `import.meta.asset()` and `require.asset()` now return file paths under the app's cache. Set `identifier` when calling `stage()` directly so these files land in the right place."
+  }
+}

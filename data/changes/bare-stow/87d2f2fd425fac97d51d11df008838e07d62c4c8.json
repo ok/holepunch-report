@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "87d2f2fd425fac97d51d11df008838e07d62c4c8",
+  "date": "2026-11-26T15:55:38+01:00",
+  "subject": "Add `modules` (#60)",
+  "pr": 60,
+  "url": "https://github.com/holepunchto/bare-stow/pull/60",
+  "release": "0.3.11",
+  "files": 8,
+  "additions": 46,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `modules` target property; non-V8 bare-kit engines now lowered to ES2021/ES2024 instead of ES5",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Targets gain `modules` (`'esm'` by default, or `'cjs'`), which converts ES modules to CommonJS and `import()` to `require()`. bare-kit now lowers to ES2021 for JavaScriptCore and ES2024 for QuickJS (previously ES5), with CommonJS modules for both. Lowering now runs before compression, and compression respects the target's syntax. `syntax` now ranges from `'es2015'` to `'esnext'`.",
+    "why": "Separates module-format conversion from syntax lowering so engines get the newest syntax they support. A code comment notes JavaScriptCore lacks class static blocks on the minimum OS versions Bare Kit supports.",
+    "why_source": "code-comments",
+    "for_app_developers": "Bundles for JavaScriptCore and QuickJS keep more modern syntax than before. Custom targets for engines without ES module support should set `modules: 'cjs'`."
+  }
+}

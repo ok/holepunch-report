@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "dcd2ca2935969b3b06134e9777a41d3670a7f49e",
+  "date": "2026-11-10T14:35:43+01:00",
+  "subject": "Add cancellation support (#51)",
+  "pr": 51,
+  "url": "https://github.com/holepunchto/bare-stow/pull/51",
+  "release": "0.3.6",
+  "files": 8,
+  "additions": 58,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Generated bare-rpc modules support request cancellation and need bare-rpc 2 plus bare-abort-controller",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Generated bare-rpc client and server modules now import `bare-abort-controller` and pass it to `new RPC(ipc, router, { AbortController })`. Handlers get a `req.signal` that aborts when the peer cancels. The declared JS dependencies are now `bare-rpc` ^2.0.0 and `bare-abort-controller` ^1.1.2. Kotlin, Swift and Python RPC pins move to bare-rpc-kotlin v0.6.0, bare-rpc-swift 3.0.0 and bare-rpc ~=0.3.0.",
+    "why": "Adds support for cancelling RPC requests, with the cancel passed through to the handler.",
+    "why_source": "commit-message",
+    "for_app_developers": "The package containing your bundle entry must now depend on `bare-rpc` ^2 and `bare-abort-controller`. Handlers can listen to `req.signal` to react when the peer cancels a request."
+  }
+}

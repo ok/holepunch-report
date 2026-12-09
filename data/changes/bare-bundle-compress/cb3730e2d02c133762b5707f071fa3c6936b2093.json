@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-compress",
+  "sha": "cb3730e2d02c133762b5707f071fa3c6936b2093",
+  "date": "2026-11-24T20:13:26+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-bundle-compress/commit/cb3730e2d02c133762b5707f071fa3c6936b2093",
+  "release": "0.1.1",
+  "files": 2,
+  "additions": 6,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build the Node addon with libnapish instead of bare-compat-napi",
+    "category": "internal",
+    "impact": "none",
+    "what": "The N-API build now links the `libnapish` static library, fetched with cmake-fetch, in place of the bare-compat-napi headers and compile definitions.",
+    "why": "Changes how the Node binding is built.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "kademlia-routing-table",
+  "sha": "765485b536ae8f9ac1c74b9b224b31d3b56b8ebb",
+  "date": "2026-12-01T15:25:48+01:00",
+  "subject": "fix tests (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/kademlia-routing-table/pull/14",
+  "release": "1.0.7",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Point the test script at test.js",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test script now runs test.js instead of the missing test/all.js.",
+    "why": "Tests were failing because the path was wrong.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

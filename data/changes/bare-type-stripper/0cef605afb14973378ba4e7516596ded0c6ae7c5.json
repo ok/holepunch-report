@@ -1,0 +1,23 @@
+{
+  "repo": "bare-type-stripper",
+  "sha": "0cef605afb14973378ba4e7516596ded0c6ae7c5",
+  "date": "2026-11-24T20:20:22+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-type-stripper/commit/0cef605afb14973378ba4e7516596ded0c6ae7c5",
+  "release": "0.1.8",
+  "files": 2,
+  "additions": 7,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build the native binding against libnapish instead of bare-compat-napi",
+    "category": "internal",
+    "impact": "low",
+    "what": "CMake now fetches `libnapish` with `cmake-fetch` and links `napish::static`. This replaces the `bare-compat-napi` headers and the hand-set `NAPI_VERSION=9`/`NAPI_EXPERIMENTAL` definitions. The devDependencies change to match: `cmake-npm` and `bare-compat-napi` are removed, `cmake-fetch` is added, and `cmake-napi` is bumped to ^1.5.0.",
+    "why": "The commit message gives no reason. The diff moves the N-API compatibility layer to the `libnapish` library.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing changes at runtime. If you build the addon from source, the build now needs network access to fetch `libnapish` from GitHub."
+  }
+}

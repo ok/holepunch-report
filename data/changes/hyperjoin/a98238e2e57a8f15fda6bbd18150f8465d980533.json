@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "a98238e2e57a8f15fda6bbd18150f8465d980533",
+  "date": "2026-11-18T22:26:20-06:00",
+  "subject": "Fix flake in join({ server: false }) test by flushing (#109)",
+  "pr": 109,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/109",
+  "release": "1.4.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix flaky join({ server: false }) test",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test now calls flush before its assertions.",
+    "why": "The test was flaky.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "c009427d5813bb142c803e02fafa5210aafa6e3b",
+  "date": "2026-11-11T19:10:25+05:30",
+  "subject": "Let the taxonomy carry the value kinds (#151)",
+  "pr": 151,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/151",
+  "release": "0.3.0",
+  "files": 9,
+  "additions": 181,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add fixtures/kinds.json listing which value kinds each category carries",
+    "category": "feature",
+    "impact": "low",
+    "what": "A new published file, `fixtures/kinds.json`, lists the value and decoded kinds for each category, and the build checks it against the cases. A new test also requires every case to have an answer.",
+    "why": "The prose list of kinds per category had been wrong four times because nothing checked it.",
+    "why_source": "commit-message",
+    "for_app_developers": "Harness authors can read `kinds.json` to learn what shape of value a category uses. A port can still implement the format from CODECS.md without it."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "3fa1d055b469b33a60aa6dd9a86dd9e7e3ebd284",
+  "date": "2026-11-20T23:24:51+02:00",
+  "subject": "feat: New release opens on the Releases tab, like New tag (#70)",
+  "pr": 70,
+  "url": "https://github.com/holepunchto/gear/pull/70",
+  "release": null,
+  "files": 10,
+  "additions": 276,
+  "deletions": 262,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New release now opens on the Releases tab; /releases/<key>/new is removed",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "A New release button on the Releases tab opens an inline section for choosing the tag. If the repo has no key yet, the section sets one up first (createKey action). The propose and proposeNew actions moved to /<repo>/releases and take a `key` form field. /releases/<key>/new was deleted. The key page links to /<repo>/releases?new=<key>. /releases/new no longer accepts `?repo=` or the `back` field.",
+    "why": "So that releasing a new version works the same way as creating a new tag, directly on the tab.",
+    "why_source": "commit-message",
+    "for_app_developers": "Links to /releases/<key>/new and to /releases/new?repo= no longer work. Post to /<repo>/releases?/propose with a `key` field instead."
+  }
+}

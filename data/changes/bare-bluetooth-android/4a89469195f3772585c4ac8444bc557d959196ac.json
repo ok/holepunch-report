@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-android",
+  "sha": "4a89469195f3772585c4ac8444bc557d959196ac",
+  "date": "2026-12-02T17:01:15+01:00",
+  "subject": "fix: update libjstl and migrate binding.cc (#119)",
+  "pr": 119,
+  "url": "https://github.com/holepunchto/bare-bluetooth-android/pull/119",
+  "release": "0.11.10",
+  "files": 2,
+  "additions": 129,
+  "deletions": 185,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Update libjstl and switch native callbacks to typed optional arguments",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Updates libjstl and moves the binding to typed `std::optional` callback arguments in place of untyped handles. Read and notify callbacks now always receive a typed array, which is empty for empty data, where they used to receive null.",
+    "why": "To keep up with the updated libjstl API.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "An empty characteristic read or notification may now give you an empty `Uint8Array` instead of `null`. If you check for `null`, also check for length 0."
+  }
+}

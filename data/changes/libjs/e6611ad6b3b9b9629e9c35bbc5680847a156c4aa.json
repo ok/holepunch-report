@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "e6611ad6b3b9b9629e9c35bbc5680847a156c4aa",
+  "date": "2026-11-13T08:03:09+01:00",
+  "subject": "Only build shared library when supported",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/e6611ad6b3b9b9629e9c35bbc5680847a156c4aa",
+  "release": null,
+  "files": 1,
+  "additions": 25,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build the shared library only on targets that support shared libraries",
+    "category": "fix",
+    "impact": "low",
+    "what": "CMake now builds and installs the `js_shared` target only when the target platform supports shared libraries. Position-independent code follows the same setting.",
+    "why": "So the build works on targets without shared library support.",
+    "why_source": "commit-message",
+    "for_app_developers": "On platforms without shared libraries, only `js_static` is built. Link against it there."
+  }
+}

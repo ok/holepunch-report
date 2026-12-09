@@ -1,0 +1,23 @@
+{
+  "repo": "expo-bare-kit",
+  "sha": "80e43bb3ae270c3bedd66c2d76aa46d7742d7a75",
+  "date": "2026-12-01T14:59:47+01:00",
+  "subject": "Update `bare-stow`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/expo-bare-kit/commit/80e43bb3ae270c3bedd66c2d76aa46d7742d7a75",
+  "release": "0.4.0",
+  "files": 4,
+  "additions": 13,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Worker `start()` now receives `{ ipc }` instead of the IPC stream (bare-stow 0.4)",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Updates to bare-stow 0.4 and bare-stow-target-react-native 0.4. The README now shows worker and push-worker `start()` functions taking `{ ipc }` instead of the stream directly. Internally, paths are passed to bare-stow as plain paths instead of file URLs, and the bundle is identified by `artifact.type`.",
+    "why": "The commit message only says 'Update bare-stow'. The new `start` signature follows the new bare-stow version, as the README changes show.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Change every worker, including the push worker, from `start(ipc)` to `start({ ipc })`."
+  }
+}

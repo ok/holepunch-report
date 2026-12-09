@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "8ccce7581d8879c42c649c57ede179ea99225ee3",
+  "date": "2026-11-12T11:34:56+01:00",
+  "subject": "Allow engines to skip code cache source validation",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/8ccce7581d8879c42c649c57ede179ea99225ee3",
+  "release": null,
+  "files": 1,
+  "additions": 9,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Docs: a code cache built from different source is undefined behaviour",
+    "category": "docs",
+    "impact": "low",
+    "what": "The header docs for `js_prepare_script_with_code_cache`, `js_create_module_with_code_cache` and `js_compile_function_with_code_cache` now say the cache must come from the same source and origin. Some engines don't check this, so a mismatched cache is undefined behaviour.",
+    "why": "To let engines skip validating the cache against the source.",
+    "why_source": "commit-message",
+    "for_app_developers": "Only pass a code cache produced from the exact same source and origin. Don't rely on the engine to reject a mismatched one."
+  }
+}

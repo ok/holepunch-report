@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-compile",
+  "sha": "5bb727da0b480a894ff2a4f0fc8abc4e00c0e9aa",
+  "date": "2026-11-11T13:15:56+01:00",
+  "subject": "Use `bare-host-parser` (#5)",
+  "pr": 5,
+  "url": "https://github.com/holepunchto/bare-bundle-compile/pull/5",
+  "release": "1.2.4",
+  "files": 3,
+  "additions": 75,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Addon host conditions now handle architectures and environments that contain hyphens",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Compiled bundles now split the `require.addon.host` string into conditions using the platform, architecture and environment lists from `bare-host-parser`, which are embedded in the bundle output. For example, `watchos-arm64-32` now gives `['watchos', 'arm64-32']` instead of `['watchos', 'arm64', '32']`. Hosts that don't match the known lists are still split on every hyphen. `bare-host-parser` is now a runtime dependency.",
+    "why": "Splitting on every hyphen broke host names like `arm64-32`, so addon `imports` conditions keyed on those names never matched. The compiled bundle runs before any module system exists, so it carries its own copy of the matching logic.",
+    "why_source": "code-comments",
+    "for_app_developers": "Addon `imports` conditions keyed on hyphenated architectures (such as `arm64-32`) now resolve correctly. Check any condition maps that relied on the old split pieces (such as `arm64` plus `32`), because those keys no longer match on these hosts."
+  }
+}

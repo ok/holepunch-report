@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "7a15feae064ca6d62fb631ce1f8eed2335aee078",
+  "date": "2026-11-19T11:54:19+01:00",
+  "subject": "chore: bump cmake-bare to 1.18.0 (#274)",
+  "pr": 274,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/274",
+  "release": "1.7.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to 1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Updates the cmake-bare devDependency from ^1.1.2 to ^1.18.0.",
+    "why": "Keeps the build tooling up to date.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

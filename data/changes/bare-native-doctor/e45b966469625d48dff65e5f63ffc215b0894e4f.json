@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "e45b966469625d48dff65e5f63ffc215b0894e4f",
+  "date": "2026-11-26T18:08:59+01:00",
+  "subject": "feat(bluetooth): open an L2CAP channel (#100)",
+  "pr": 100,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/100",
+  "release": null,
+  "files": 2,
+  "additions": 82,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Connect to a tapped peer and open an L2CAP channel",
+    "category": "internal",
+    "impact": "none",
+    "what": "Tapping a peer connects to it, reads the PSM characteristic and opens an L2CAP channel. Both sides then exchange a greeting.",
+    "why": "To test L2CAP channels between devices. A code comment notes that Android reports an empty read as null.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No impact."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libhermes",
+  "sha": "59ed93dc33cbc3b9d01cdea8e4d2cb2f025e7349",
+  "date": "2026-11-26T18:56:56+01:00",
+  "subject": "Align with `libjs`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libhermes/commit/59ed93dc33cbc3b9d01cdea8e4d2cb2f025e7349",
+  "release": null,
+  "files": 1,
+  "additions": 14,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Snapshot and code-cache functions now take const data and return a releasable handle",
+    "category": "breaking",
+    "impact": "low",
+    "what": "js_take_snapshot and the js_create_*_code_cache functions now take `const void **data` plus a result handle. js_release_snapshot and js_release_code_cache were added. On Hermes they all still return unsupported or -1.",
+    "why": "To match the updated libjs signatures.",
+    "why_source": "commit-message",
+    "for_app_developers": "Update any calls to the new signatures so they compile. These features still don't work on Hermes."
+  }
+}

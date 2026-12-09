@@ -1,0 +1,23 @@
+{
+  "repo": "libcompact",
+  "sha": "b3ecf446958fa087a885f546bd1868e597d0885d",
+  "date": "2026-11-21T12:22:50+05:30",
+  "subject": "stop the win32 build warning about fopen and sscanf (#12)",
+  "pr": 12,
+  "url": "https://github.com/holepunchto/libcompact/pull/12",
+  "release": null,
+  "files": 2,
+  "additions": 21,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix the conformance test's build warnings on Windows",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test now parses hex digits by hand instead of with sscanf, and turns off the fopen deprecation warning on Windows.",
+    "why": "The test was the only file causing warnings on the win32 runner.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hyperlogger",
+  "sha": "2ba68b000045766615ca47997420cdf40bde7efa",
+  "date": "2026-11-11T09:33:02+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hyperlogger/commit/2ba68b000045766615ca47997420cdf40bde7efa",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README holding the project name and description",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README.md with the repository name and a one-line description.",
+    "why": "Sets up the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. This commit contains no code."
+  }
+}

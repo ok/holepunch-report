@@ -1,0 +1,23 @@
+{
+  "repo": "libjson",
+  "sha": "585e842a4635ecd588d8f18eaa68ec3214e8a24e",
+  "date": "2026-11-20T19:51:46+05:30",
+  "subject": "decode \\u escapes (#1)",
+  "pr": 1,
+  "url": "https://github.com/holepunchto/libjson/pull/1",
+  "release": null,
+  "files": 3,
+  "additions": 98,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "UTF-8 decoder now handles \\uXXXX escapes, including surrogate pairs",
+    "category": "fix",
+    "impact": "medium",
+    "what": "json_decode_utf8 now parses \\uXXXX escapes in strings, combines a high surrogate with the low surrogate that follows it, and writes the result as UTF-8. An unpaired surrogate becomes U+FFFD. Invalid hex digits still fail the decode.",
+    "why": "Before this change, any string containing a \\u escape made the decoder return -1.",
+    "why_source": "commit-message",
+    "for_app_developers": "JSON with \\u escapes now decodes instead of failing. Lone surrogates come out as U+FFFD (EF BF BD) in the UTF-8 result."
+  }
+}

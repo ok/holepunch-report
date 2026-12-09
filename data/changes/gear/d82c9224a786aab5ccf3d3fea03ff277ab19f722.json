@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "d82c9224a786aab5ccf3d3fea03ff277ab19f722",
+  "date": "2026-11-20T23:24:46+02:00",
+  "subject": "feat: the Clone button is purple when the repo has a signed release (#58)",
+  "pr": 58,
+  "url": "https://github.com/holepunchto/gear/pull/58",
+  "release": null,
+  "files": 1,
+  "additions": 6,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "The repo's Clone button turns purple when the repo has a signed release",
+    "category": "feature",
+    "impact": "low",
+    "what": "The Clone button uses the seal colours when the repo has a signed release, with a stronger glow for multisig keys. The tag badge inside it now has one style.",
+    "why": "So a repo with a signed release is easy to spot.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Visual change only."
+  }
+}

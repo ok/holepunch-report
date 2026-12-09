@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-compress",
+  "sha": "9abbda05e0031865dd520a6497aa346519354bb2",
+  "date": "2026-11-16T11:13:35+01:00",
+  "subject": "Drop mobile builds for now",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-bundle-compress/commit/9abbda05e0031865dd520a6497aa346519354bb2",
+  "release": "0.1.0",
+  "files": 2,
+  "additions": 0,
+  "deletions": 64,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Stop building Android and iOS prebuilds for now",
+    "category": "internal",
+    "impact": "low",
+    "what": "Removes the Android and iOS entries from the prebuild and publish workflows. Only Linux, macOS and Windows prebuilds are produced.",
+    "why": "The commit message says mobile builds are dropped \"for now\". It gives no reason.",
+    "why_source": "commit-message",
+    "for_app_developers": "No prebuilt binaries are published for Android or iOS. The module is meant for build time, so run it on a desktop or server host."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-query",
+  "sha": "f2c8f1379eb877a34be57f5c5004ac6d60e2a5d4",
+  "date": "2026-12-02T14:05:17+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-native-query/commit/f2c8f1379eb877a34be57f5c5004ac6d60e2a5d4",
+  "release": "0.1.0",
+  "files": 12,
+  "additions": 684,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release: query bare-native trees by text, placeholder and value, modelled on Testing Library",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds within(root), which returns getBy/getAllBy/queryBy/queryAllBy/findBy/findAllBy queries for Text, PlaceholderText and DisplayValue. It also adds waitFor and waitForElementToBeRemoved, plus TypeScript types. Matchers accept an exact string, a RegExp, or { exact: false } for a case-insensitive substring match. A Text matches on its full text, including nested fragments. find* queries retry for up to 1000 ms, every 50 ms by default.",
+    "why": "Lets tests find nodes in a bare-native tree by what they show, using the same query names as React Native Testing Library.",
+    "why_source": "commit-message",
+    "for_app_developers": "Install bare-native-query as a dev dependency (it needs bare-native ^0.3.8 as a peer) and call within(root) to query nodes in tests. Pass a function as the root if React or something else replaces the tree. waitForElementToBeRemoved resolves straight away if the element is already gone, which differs from React Native Testing Library."
+  }
+}

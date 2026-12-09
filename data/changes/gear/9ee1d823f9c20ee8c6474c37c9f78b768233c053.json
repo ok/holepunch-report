@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "9ee1d823f9c20ee8c6474c37c9f78b768233c053",
+  "date": "2026-11-20T23:24:49+02:00",
+  "subject": "fix: keys you follow say Following on home, not Signer (#65)",
+  "pr": 65,
+  "url": "https://github.com/holepunchto/gear/pull/65",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Keys you follow show 'Following' on the home page, not 'Signer'",
+    "category": "fix",
+    "impact": "low",
+    "what": "The role badge in Your Releases now comes from `role`, so it shows Owner, Following or Signer.",
+    "why": "Followed keys were wrongly labelled as Signer.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to change. Followed keys now show the correct label."
+  }
+}

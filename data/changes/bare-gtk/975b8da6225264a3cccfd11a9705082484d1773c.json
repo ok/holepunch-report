@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gtk",
+  "sha": "975b8da6225264a3cccfd11a9705082484d1773c",
+  "date": "2026-12-03T17:40:13+01:00",
+  "subject": "Skip tests",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-gtk/commit/975b8da6225264a3cccfd11a9705082484d1773c",
+  "release": "0.5.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Temporarily disable tests in CI",
+    "category": "internal",
+    "impact": "none",
+    "what": "The `npm test` step in the integrate workflow is commented out.",
+    "why": "CI housekeeping. Tests were re-enabled in a later commit.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

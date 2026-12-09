@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module",
+  "sha": "52635880727fa0beada1190b76f7e7c33443d991",
+  "date": "2026-11-12T11:32:36+01:00",
+  "subject": "Make WASM addons unsupported on FreeRTOS (#115)",
+  "pr": 115,
+  "url": "https://github.com/holepunchto/bare-module/pull/115",
+  "release": "7.5.2",
+  "files": 3,
+  "additions": 12,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "WebAssembly addons now throw ADDON_HOST_INCOMPATIBLE on FreeRTOS",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Addon instantiation now goes through a `#wasm` package import. Under the `freertos` condition it resolves to a stub that throws ADDON_HOST_INCOMPATIBLE ('WebAssembly addons are not supported on this platform'). Other platforms still use bare-wasm-abi.",
+    "why": "The title says WASM addons are unsupported on FreeRTOS, so the stub keeps bare-wasm-abi out of FreeRTOS builds.",
+    "why_source": "commit-message",
+    "for_app_developers": "On FreeRTOS, loading a WebAssembly addon now fails with ADDON_HOST_INCOMPATIBLE. Use native addons on that platform instead."
+  }
+}

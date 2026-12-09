@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "46e6367d6981f991f00be6619716e6143ea7c128",
+  "date": "2026-11-20T23:24:35+02:00",
+  "subject": "feat: release screens (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/gear/pull/25",
+  "release": null,
+  "files": 12,
+  "additions": 1550,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add release screens: key list, new-key wizard, key page, sign page and a Releases tab",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds Svelte pages for the release routes: a list of release keys with a box for pasting proposals, a wizard for creating a key, a key page with the release log and signature collection, and a sign page that shows the inspect checks. The repo layout gets a Releases tab that shows the latest version, the threshold dots and a dot when a release is pending.",
+    "why": "To give the release service from the previous commit a UI that also works at phone width.",
+    "why_source": "commit-message",
+    "for_app_developers": "Users can now create release keys, propose releases and sign them from the UI. Proposals and signatures still travel by copy and paste."
+  }
+}

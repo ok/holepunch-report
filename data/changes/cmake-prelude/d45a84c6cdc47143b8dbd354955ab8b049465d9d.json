@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "d45a84c6cdc47143b8dbd354955ab8b049465d9d",
+  "date": "2026-11-16T15:24:14+01:00",
+  "subject": "Make `HEADERS` optional (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/cmake-prelude/pull/6",
+  "release": "0.1.2",
+  "files": 2,
+  "additions": 10,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "HEADERS is now optional for add_library_targets()",
+    "category": "feature",
+    "impact": "low",
+    "what": "The HEADERS file set is only added when HEADERS is given, so headers can be added after the call with target_sources().",
+    "why": "Allows headers that come from another project to be added later.",
+    "why_source": "commit-message",
+    "for_app_developers": "Leave out HEADERS and call `target_sources(<name>_headers INTERFACE FILE_SET HEADERS ...)` yourself when needed."
+  }
+}

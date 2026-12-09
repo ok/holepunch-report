@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding",
+  "sha": "58eed2720470cbcac0f9e92136234c38e88581c2",
+  "date": "2026-11-12T14:31:52Z",
+  "subject": "Add the big-endian family (#104)",
+  "pr": 104,
+  "url": "https://github.com/holepunchto/compact-encoding/pull/104",
+  "release": "3.7.0",
+  "files": 4,
+  "additions": 252,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add big-endian codecs: uint16be, int16be, int32be, int64be, uintbe, intbe",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds six big-endian codecs, with TypeScript types and README entries. uintbe uses the same 0xfd/0xfe/0xff prefixes and lengths as uint, but writes multi-byte bodies big-endian. int64be and intbe errors do not suggest another codec when a value is out of range.",
+    "why": "libcompact exports eight big-endian codecs and this library had only two, so six had no matching JS codec to check conformance against.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can now use these codecs to match libcompact's big-endian formats. uintbe and uint produce different bytes for values above 0xfc, so they cannot be swapped."
+  }
+}

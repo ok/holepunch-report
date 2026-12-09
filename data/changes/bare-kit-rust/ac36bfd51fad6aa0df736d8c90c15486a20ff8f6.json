@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-rust",
+  "sha": "ac36bfd51fad6aa0df736d8c90c15486a20ff8f6",
+  "date": "2026-11-24T14:20:58+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-rust/commit/ac36bfd51fad6aa0df736d8c90c15486a20ff8f6",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README stub",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a two-line README.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

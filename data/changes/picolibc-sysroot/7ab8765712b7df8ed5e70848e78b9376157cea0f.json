@@ -1,0 +1,23 @@
+{
+  "repo": "picolibc-sysroot",
+  "sha": "7ab8765712b7df8ed5e70848e78b9376157cea0f",
+  "date": "2026-11-09T12:43:28+01:00",
+  "subject": "Reset version",
+  "pr": null,
+  "url": "https://github.com/holepunchto/picolibc-sysroot/commit/7ab8765712b7df8ed5e70848e78b9376157cea0f",
+  "release": "0.1.0",
+  "files": 2,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reset per-target package versions to 0.0.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Sets the version of both per-target sysroot packages from 0.1.0 to 0.0.0.",
+    "why": "To match the root package's version and its optionalDependencies pins.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

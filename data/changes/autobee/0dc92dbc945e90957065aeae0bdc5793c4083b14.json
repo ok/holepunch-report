@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "0dc92dbc945e90957065aeae0bdc5793c4083b14",
+  "date": "2026-11-10T11:28:17Z",
+  "subject": "add timeout and recursive options to cores (#380)",
+  "pr": 380,
+  "url": "https://github.com/holepunchto/autobee/pull/380",
+  "release": "2.13.4",
+  "files": 1,
+  "additions": 4,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "cores() accepts timeout and recursive options",
+    "category": "feature",
+    "impact": "low",
+    "what": "`cores()` now takes `timeout` and `recursive` options. `timeout` is passed to the oplog hint lookup and to the view and system bee `cores()` calls. `recursive` is passed to the bee `cores()` calls only.",
+    "why": "Inferred: mirrors can now bound how long collecting cores takes and can ask the bees to collect cores recursively.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Mirrors that call `cores({ all: true })` can pass `timeout` to bound network waits and `recursive` to forward that flag to the bee core lookups. Defaults are unchanged."
+  }
+}

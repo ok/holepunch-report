@@ -1,0 +1,23 @@
+{
+  "repo": "hyper-multisig-cli",
+  "sha": "1ff59d6ab00c77f97f0d60e53aab782e45dbe397",
+  "date": "2026-11-26T09:13:25+01:00",
+  "subject": "Support legacy config (#41)",
+  "pr": 41,
+  "url": "https://github.com/holepunchto/hyper-multisig-cli/pull/41",
+  "release": "1.7.0",
+  "files": 1,
+  "additions": 8,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `legacy` config option controls whether requests use the hypercore-sign v3 compatible format",
+    "category": "feature",
+    "impact": "low",
+    "what": "The config file now accepts a `legacy` field, which defaults to true. Its value is passed to the multisig request call. Before this change, `legacy: true` was hardcoded.",
+    "why": "Lets users turn off legacy request compatibility with hypercore-sign v3 when they don't need it. The commit title only says \"Support legacy config\", so this reason is inferred from the diff.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Existing configs work as before because `legacy` defaults to true. To create non-legacy requests, set `\"legacy\": false` in the config JSON."
+  }
+}

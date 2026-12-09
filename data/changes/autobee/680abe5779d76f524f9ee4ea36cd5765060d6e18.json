@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "680abe5779d76f524f9ee4ea36cd5765060d6e18",
+  "date": "2026-11-19T15:42:33Z",
+  "subject": "Only run apply batch once backlog buffered and sorted (#392)",
+  "pr": 392,
+  "url": "https://github.com/holepunchto/autobee/pull/392",
+  "release": "2.14.0",
+  "files": 6,
+  "additions": 531,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Experimental headBarrier option gates bulk catch-up until hinted data is local",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds the opt-in options `headBarrier`, `headBarrierStallMs` (default 10s) and `headBarrierMaxHoldMs` (default 6× the stall time). When enabled, the apply loop holds while known writers' hinted data is still downloading, then applies it in one pass. A stall or the hold cap releases the hold. The gate is rebuilt after each fast-forward.",
+    "why": "When a peer is far behind, applying from partial data causes repeated undos and re-applies. In the commit's benchmark this fell from about 12 applies per node to about 0.8, with zero undos.",
+    "why_source": "commit-message",
+    "for_app_developers": "Peers that catch up on large concurrent backlogs can try `headBarrier: true` to cut undos and apply calls. The option is experimental and off by default."
+  }
+}

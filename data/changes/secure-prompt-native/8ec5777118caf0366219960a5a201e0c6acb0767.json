@@ -1,0 +1,23 @@
+{
+  "repo": "secure-prompt-native",
+  "sha": "8ec5777118caf0366219960a5a201e0c6acb0767",
+  "date": "2026-11-25T12:29:05Z",
+  "subject": "bump mprotect-native",
+  "pr": null,
+  "url": "https://github.com/holepunchto/secure-prompt-native/commit/8ec5777118caf0366219960a5a201e0c6acb0767",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump mprotect-native dependency from ^0.0.0 to ^1.0.1",
+    "category": "internal",
+    "impact": "low",
+    "what": "The mprotect-native dependency range changes from ^0.0.0 to ^1.0.1. This moves the module onto the 1.x major line of that library.",
+    "why": "The commit message only says \"bump mprotect-native\" and gives no reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Installs will now pull mprotect-native 1.x instead of 0.0.x. No API change shows up in this package, but check your lockfile if you also depend on mprotect-native directly."
+  }
+}

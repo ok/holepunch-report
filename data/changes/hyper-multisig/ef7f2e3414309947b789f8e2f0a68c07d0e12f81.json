@@ -1,0 +1,23 @@
+{
+  "repo": "hyper-multisig",
+  "sha": "ef7f2e3414309947b789f8e2f0a68c07d0e12f81",
+  "date": "2026-12-03T12:20:34+01:00",
+  "subject": "Fix eternal wait on first commit if not specified (#42)",
+  "pr": 42,
+  "url": "https://github.com/holepunchto/hyper-multisig/pull/42",
+  "release": "2.5.1",
+  "files": 4,
+  "additions": 87,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First-commit peer wait now times out with an error instead of hanging forever",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "When no start length is given and target checks are on, core and drive operations used to wait with no time limit for a peer and an update on the target core (and the blobs core for drives). They now give up after `peerUpdateTimeout` (default 5000 ms) and throw `TARGET_CORE_INSUFFICIENT_PEERS`. The message reads \"no peers for the target core. Skip this check if it is the first commit.\" and is prefixed with `db` or `blobs` for drives. `MultisigError.TARGET_CORE_INSUFFICIENT_PEERS` also takes an optional `message`. The commit adds a dependency on `resolve-reject-promise`.",
+    "why": "On a true first commit no peer serves the target core yet, so the old code waited forever.",
+    "why_source": "commit-message",
+    "for_app_developers": "Calls that used to hang when the target core had no peers now reject with `TARGET_CORE_INSUFFICIENT_PEERS`. For a first commit, pass `force` or `skipTargetChecks`, or give an explicit start length. Use `peerUpdateTimeout` to change how long the call waits."
+  }
+}

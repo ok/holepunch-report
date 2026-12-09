@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht-cache",
+  "sha": "5f9d3e32a787f748b97423dd65ac0e813d2bf225",
+  "date": "2026-12-02T20:41:00+01:00",
+  "subject": "add workflows",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hyperdht-cache/commit/5f9d3e32a787f748b97423dd65ac0e813d2bf225",
+  "release": "1.0.1",
+  "files": 2,
+  "additions": 0,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move workflow files into .github/workflows",
+    "category": "internal",
+    "impact": "none",
+    "what": "Moves integrate.yml and publish.yml into .github/workflows.",
+    "why": "GitHub Actions only runs workflows from that directory.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hyperbeam",
+  "sha": "ab6e23d0596f7c792bf9d4bc8574e5242cb96f8d",
+  "date": "2026-11-27T11:10:15+01:00",
+  "subject": "Fix repo config + move to apache license (#30)",
+  "pr": 30,
+  "url": "https://github.com/holepunchto/hyperbeam/pull/30",
+  "release": "4.0.1",
+  "files": 4,
+  "additions": 222,
+  "deletions": 27,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "License changes from MIT to Apache-2.0; repo metadata now points to holepunchto",
+    "category": "docs",
+    "impact": "medium",
+    "what": "The license changes from MIT to Apache-2.0, and a NOTICE file is added. The package.json author, repository, bugs and homepage fields now point to Holepunch and the holepunchto repo. The README notes that versions before v4 were MIT-licensed.",
+    "why": "The commit fixes the repository config and moves the project to the Apache license. It does not say why the license changed.",
+    "why_source": "commit-message",
+    "for_app_developers": "Starting with v4, hyperbeam is distributed under Apache-2.0, so check that this works with your project's license policy. The code does not change."
+  }
+}

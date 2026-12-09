@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-transform-obfuscate",
+  "sha": "96cdb0da5f5159bb3434a764909a59c398e356bd",
+  "date": "2026-12-01T14:50:21+01:00",
+  "subject": "Update `bare-stow`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow-transform-obfuscate/commit/96cdb0da5f5159bb3434a764909a59c398e356bd",
+  "release": "0.1.1",
+  "files": 3,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Require bare-stow 0.4 and read options from context.options",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The bare-stow peer dependency moves from ^0.3.12 to ^0.4.0. The transform now reads its options from `context.options` instead of `context.transformOptions`.",
+    "why": "Follows the transform context API change in bare-stow 0.4.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Upgrade to bare-stow ^0.4.0. With bare-stow 0.3, options are no longer picked up. If you call `transform()` directly, pass `{ options }` instead of `{ transformOptions }`."
+  }
+}

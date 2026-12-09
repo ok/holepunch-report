@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-compress",
+  "sha": "9244bd89f69640e6212153fedb263b54ecde2f4b",
+  "date": "2026-11-16T11:16:15+01:00",
+  "subject": "Drop unused tags",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-bundle-compress/commit/9244bd89f69640e6212153fedb263b54ecde2f4b",
+  "release": "0.1.0",
+  "files": 2,
+  "additions": 2,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove unused tags from the CI workflows",
+    "category": "internal",
+    "impact": "none",
+    "what": "Drops the `tags` matrix value from the job names and prebuild steps.",
+    "why": "The tags were only used by the iOS simulator builds, which were removed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

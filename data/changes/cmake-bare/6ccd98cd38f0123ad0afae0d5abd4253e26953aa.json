@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-bare",
+  "sha": "6ccd98cd38f0123ad0afae0d5abd4253e26953aa",
+  "date": "2026-11-17T20:16:08+01:00",
+  "subject": "Link directly against `bare::shared` (#52)",
+  "pr": 52,
+  "url": "https://github.com/holepunchto/cmake-bare/pull/52",
+  "release": "1.16.1",
+  "files": 2,
+  "additions": 10,
+  "deletions": 20,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Windows addons link bare::shared instead of bare::import_library",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "Windows addons now link a `bare::shared` target. If none exists, it is created as a global imported target from the downloaded Bare runtime. The `bare::import_library` hook is no longer used.",
+    "why": "Linking directly against the shared library target of Bare is simpler than a separate import library target.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Embedders that build their own Bare and defined `bare::import_library` must now provide `bare::shared`. Otherwise addons will link against a downloaded Bare instead."
+  }
+}

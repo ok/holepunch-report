@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "2f0593462ea68f718886c1250528990a2a7baa03",
+  "date": "2026-11-20T23:24:43+02:00",
+  "subject": "fix: reuse the name of an archived, revoked or old release key (#51)",
+  "pr": 51,
+  "url": "https://github.com/holepunchto/gear/pull/51",
+  "release": null,
+  "files": 4,
+  "additions": 46,
+  "deletions": 20,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reusing the name of an archived, revoked or old release key now creates a new key",
+    "category": "fix",
+    "impact": "low",
+    "what": "When the name matches an archived, revoked or old-format key with the same signers and quorum, creating a key now uses the next free namespace (name@2, name@3, …) and still displays the plain name. A live key with the same name, signers and quorum is still reused. Before this change, Gear refused the name or unarchived the old key.",
+    "why": "A key is derived from its signers, quorum and namespace, so the same name with the same signers gave back the old key or refused.",
+    "why_source": "commit-message",
+    "for_app_developers": "New keys may have namespaces like gear/releases/<name>@2, and nameOf() strips that suffix for display."
+  }
+}

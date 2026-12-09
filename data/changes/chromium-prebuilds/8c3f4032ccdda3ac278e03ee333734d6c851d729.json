@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "8c3f4032ccdda3ac278e03ee333734d6c851d729",
+  "date": "2026-11-20T10:41:21+01:00",
+  "subject": "Disable WebUI code cache",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/8c3f4032ccdda3ac278e03ee333734d6c851d729",
+  "release": null,
+  "files": 1,
+  "additions": 4,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Disable WebUI code cache generation",
+    "category": "fix",
+    "impact": "low",
+    "what": "Sets `enable_webui_generate_code_cache = false` in `common.gni`.",
+    "why": "Generating the code cache needs external startup data when the host and target CPUs differ, for example macOS x64 built on an arm64 host.",
+    "why_source": "code-comments",
+    "for_app_developers": "No action needed. Cross-CPU builds such as darwin-x64 on arm64 now work."
+  }
+}

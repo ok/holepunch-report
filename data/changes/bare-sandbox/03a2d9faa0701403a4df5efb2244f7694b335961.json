@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sandbox",
+  "sha": "03a2d9faa0701403a4df5efb2244f7694b335961",
+  "date": "2026-11-23T09:13:32+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sandbox/commit/03a2d9faa0701403a4df5efb2244f7694b335961",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README containing the module name and a one-line description.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "41f3fe976a4c169e1ef342c67259b47e0f099373",
+  "date": "2026-11-12T13:59:28+01:00",
+  "subject": "Confine uncaught errors and unhandled rejections from foreign realms (#279)",
+  "pr": 279,
+  "url": "https://github.com/holepunchto/bare/pull/279",
+  "release": "1.38.0",
+  "files": 6,
+  "additions": 118,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Hide foreign-realm errors and promises from `uncaughtException`/`unhandledRejection`",
+    "category": "security",
+    "impact": "medium",
+    "what": "If an uncaught error or rejection reason is an object from another realm, listeners now get a placeholder `Error` instead (\"Uncaught exception in another realm\" or \"Unhandled rejection in another realm\"). A promise from another realm is passed as `undefined`. The threat model docs are updated to match.",
+    "why": "Reading properties of an object from an untrusted realm can run its code with arguments from the host realm. That lets it escape, for example to reach `Bare` and call `exit`.",
+    "why_source": "code-comments",
+    "for_app_developers": "Handlers no longer see the original error, stack or promise when the value comes from another realm, such as one created with `bare-realm`. Catch and report errors inside that realm if you need the details."
+  }
+}

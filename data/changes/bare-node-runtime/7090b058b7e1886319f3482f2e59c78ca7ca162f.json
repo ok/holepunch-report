@@ -1,0 +1,23 @@
+{
+  "repo": "bare-node-runtime",
+  "sha": "7090b058b7e1886319f3482f2e59c78ca7ca162f",
+  "date": "2026-11-27T14:45:09+01:00",
+  "subject": "Update `bare-punycode`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-node-runtime/commit/7090b058b7e1886319f3482f2e59c78ca7ca162f",
+  "release": "1.5.6",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump bare-punycode from ^0.1.0 to ^0.2.0",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The bare-punycode dependency range moved from ^0.1.0 to ^0.2.0. This version is what the punycode builtin uses.",
+    "why": "The commit message doesn't give a reason. The diff only shows the move to the newer 0.x release line, and a 0.x minor bump can include breaking changes under semver.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The punycode builtin now uses bare-punycode 0.2.x. If your code relies on punycode, read that release's changes and check that it still behaves as expected."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "e954b94456895fc44bbe421689c497f6b0905ec6",
+  "date": "2026-11-20T23:24:47+02:00",
+  "subject": "fix: a release in progress reads the same everywhere (#61)",
+  "pr": 61,
+  "url": "https://github.com/holepunchto/gear/pull/61",
+  "release": null,
+  "files": 12,
+  "additions": 159,
+  "deletions": 219,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "A release in progress is described the same way on every page",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Every page now uses releaseProgress() (moved to release-flow.js) and progressLine() to describe a release in progress, and links to its flow page. releaseWaiting is removed, and RepoRelease.pending swaps `missing` for `progress`. ReleaseLog no longer takes a `current` prop. The propose error now says the release is \"still in progress\".",
+    "why": "So the wording is consistent, a co-signer's line no longer waits on a proposer who already signed, and the line says how many more signatures are needed.",
+    "why_source": "commit-message",
+    "for_app_developers": "Update any code that reads `pending.missing` or calls releaseWaiting to use `pending.progress` or releaseProgress."
+  }
+}

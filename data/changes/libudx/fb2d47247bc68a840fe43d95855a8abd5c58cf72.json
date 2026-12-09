@@ -1,0 +1,23 @@
+{
+  "repo": "libudx",
+  "sha": "fb2d47247bc68a840fe43d95855a8abd5c58cf72",
+  "date": "2026-11-18T13:06:37-05:00",
+  "subject": "speed up bbr-state test: make event driven by checking for state change in uv_check hook. (#336)",
+  "pr": 336,
+  "url": "https://github.com/holepunchto/libudx/pull/336",
+  "release": null,
+  "files": 1,
+  "additions": 177,
+  "deletions": 96,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Speed up the BBR state test by checking for state changes in a uv_check hook",
+    "category": "internal",
+    "impact": "none",
+    "what": "The stream-bbr-state test now reacts to BBR state changes instead of running fixed timed phases, and binds to ephemeral ports.",
+    "why": "To make the test faster.",
+    "why_source": "commit-message",
+    "for_app_developers": "No effect; test-only change."
+  }
+}

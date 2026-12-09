@@ -1,0 +1,23 @@
+{
+  "repo": "bare-media",
+  "sha": "3b599ca2f242a5cb1bb5d5a0a427e06e518104e2",
+  "date": "2026-11-11T13:41:48+01:00",
+  "subject": "fix: drain delayed resampler samples at end of input (#81)",
+  "pr": 81,
+  "url": "https://github.com/holepunchto/bare-media/pull/81",
+  "release": "2.13.0",
+  "files": 2,
+  "additions": 95,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Transcoding no longer drops the last resampled audio samples",
+    "category": "fix",
+    "impact": "medium",
+    "what": "At end of input, the audio flush now drains samples still held in the resampler. It then encodes the remaining FIFO contents in full encoder-sized frames, with one final partial frame.",
+    "why": "When the sample rate was converted (for example 44.1 kHz to 48 kHz), the delayed samples were lost, so the output audio was slightly short. The new test checks that the output contains every resampled sample.",
+    "why_source": "tests",
+    "for_app_developers": "Transcoded output with sample-rate conversion now has the full audio length, so it may be a few samples longer than before. No API changes."
+  }
+}

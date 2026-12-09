@@ -1,0 +1,23 @@
+{
+  "repo": "libnapish",
+  "sha": "fef2af30e475a15c435a3830bab9c853eacf3c77",
+  "date": "2026-11-24T14:35:01+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libnapish/commit/fef2af30e475a15c435a3830bab9c853eacf3c77",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with the project name and a one-line description.",
+    "why": "Repository bootstrap.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

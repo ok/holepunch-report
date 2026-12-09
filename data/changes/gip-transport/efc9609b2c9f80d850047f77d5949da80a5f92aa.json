@@ -1,0 +1,23 @@
+{
+  "repo": "gip-transport",
+  "sha": "efc9609b2c9f80d850047f77d5949da80a5f92aa",
+  "date": "2026-11-25T16:45:15+01:00",
+  "subject": "release script (#5)",
+  "pr": 5,
+  "url": "https://github.com/holepunchto/gip-transport/pull/5",
+  "release": "3.2.1",
+  "files": 0,
+  "additions": 0,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Empty commit with no message or changes",
+    "category": "internal",
+    "impact": "none",
+    "what": "This commit contains no file changes.",
+    "why": "No reason is given; the commit is empty.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

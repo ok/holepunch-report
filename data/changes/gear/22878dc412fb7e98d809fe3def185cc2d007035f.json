@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "22878dc412fb7e98d809fe3def185cc2d007035f",
+  "date": "2026-11-20T23:24:46+02:00",
+  "subject": "fix: show long copy fields as two lines with Show all (#57)",
+  "pr": 57,
+  "url": "https://github.com/holepunchto/gear/pull/57",
+  "release": null,
+  "files": 1,
+  "additions": 26,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Long copy fields show two lines with a Show all toggle",
+    "category": "fix",
+    "impact": "low",
+    "what": "CopyField cuts values longer than 120 characters to two lines and adds a Show all / Show less toggle.",
+    "why": "Proposals run to several hundred characters, and they are copied rather than read.",
+    "why_source": "code-comments",
+    "for_app_developers": "Visual change only."
+  }
+}

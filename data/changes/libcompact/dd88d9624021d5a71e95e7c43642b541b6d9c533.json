@@ -1,0 +1,23 @@
+{
+  "repo": "libcompact",
+  "sha": "dd88d9624021d5a71e95e7c43642b541b6d9c533",
+  "date": "2026-11-23T18:32:12+05:30",
+  "subject": "drop the two divergences libutf no longer produces (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/libcompact/pull/14",
+  "release": null,
+  "files": 2,
+  "additions": 0,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove two unpaired-surrogate cases from the known list after a libutf fix",
+    "category": "internal",
+    "impact": "none",
+    "what": "Removes two unpaired-surrogate cases from the test's known-differences list and the matching TODO entry.",
+    "why": "libutf#18 now replaces unpaired surrogates with U+FFFD, so both cases match the reference.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

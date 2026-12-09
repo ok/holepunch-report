@@ -1,0 +1,23 @@
+{
+  "repo": "bare-tls",
+  "sha": "f4973c4f5d507e0ccc954ee0c7d5cfe7f0ecd023",
+  "date": "2026-11-25T19:57:13+01:00",
+  "subject": "Offer the X25519MLKEM768 hybrid key exchange first, and expose the negotiated group (#58)",
+  "pr": 58,
+  "url": "https://github.com/holepunchto/bare-tls/pull/58",
+  "release": "4.2.0",
+  "files": 4,
+  "additions": 107,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Prefer post-quantum hybrid X25519MLKEM768 key exchange and add socket.negotiatedGroup",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Both sides now offer the key exchange groups X25519MLKEM768, X25519, P-256 and P-384, in that order. Previously BoringSSL's default list had no hybrid group. A new negotiatedGroup getter returns the agreed group name, or null.",
+    "why": "BoringSSL's default list is classical only, so without this no handshake used the hybrid post-quantum key exchange.",
+    "why_source": "code-comments",
+    "for_app_developers": "Handshakes between peers that both support it now use X25519MLKEM768. Check socket.negotiatedGroup to see which group was agreed."
+  }
+}

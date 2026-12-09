@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-toolchains",
+  "sha": "0d7a681c05151529e42ad08590089aa195501f64",
+  "date": "2026-11-13T11:00:42+01:00",
+  "subject": "Add FreeRTOS kernel harness (#61)",
+  "pr": 61,
+  "url": "https://github.com/holepunchto/cmake-toolchains/pull/61",
+  "release": "2.4.0",
+  "files": 12,
+  "additions": 402,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Run QEMU test executables on the FreeRTOS kernel, with `main()` as a task",
+    "category": "feature",
+    "impact": "medium",
+    "what": "In `FREERTOS_QEMU` mode, configuring now downloads FreeRTOS-Kernel V11.3.3 and provides the `freertos_kernel` target. Each executable's `main()` runs as a task with a 64 KiB stack. picolibc's locks map to FreeRTOS mutexes, and each task gets its own `_Thread_local` storage. Before this change, QEMU tests ran bare-metal without the kernel.",
+    "why": "So tests can use kernel features such as tasks, delays and semaphores under QEMU instead of only code that doesn't need the kernel.",
+    "why_source": "code-comments",
+    "for_app_developers": "Under `FREERTOS_QEMU`, tests can call the FreeRTOS APIs directly. Configuring needs network access to fetch the kernel. `main()` is wrapped with `--wrap=main`."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "5c197b72658093a87faf492d115b1401d97f9c66",
+  "date": "2026-11-18T18:44:58+05:30",
+  "subject": "Say that no case checks what a decoder hands back (#178)",
+  "pr": 178,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/178",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 1,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Spec notes that no case checks the type a buffer decoder returns",
+    "category": "docs",
+    "impact": "low",
+    "what": "The Buffers section now says `buffer` and `uint8array` decode answers are both hex, so the corpus cannot tell which type a decoder returns.",
+    "why": "Readers were not told that this difference is invisible to the corpus.",
+    "why_source": "commit-message",
+    "for_app_developers": "Check your decoder's return type with your own tests. The corpus will not catch a mistake there."
+  }
+}

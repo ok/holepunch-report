@@ -1,0 +1,23 @@
+{
+  "repo": "lunte",
+  "sha": "c8d15a6fee7946f45efb7c0adca43d9a32bb27eb",
+  "date": "2026-12-03T21:08:01+01:00",
+  "subject": "split packages into their own modules (#48)",
+  "pr": 48,
+  "url": "https://github.com/holepunchto/lunte/pull/48",
+  "release": null,
+  "files": 354,
+  "additions": 424,
+  "deletions": 1390,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Repo is now just the lunte package; lunte-lsp and vscode-lunte moved to their own repos",
+    "category": "internal",
+    "impact": "low",
+    "what": "The monorepo layout is gone. The `lunte` package moved from `packages/lunte/` to the repo root with the same name, version (1.8.6), source, dependencies and `imports` map. The `lunte-lsp` server, the `vscode-lunte` extension and the LSP server tests were removed from this repo. `package.json` now has a `files` list (bin, src, vendor, test, the vendor scripts, `.lunteignore`, CHANGELOG). Publishing no longer uses workspaces, and a new CI job tests the packed npm artifact.",
+    "why": "The commit title says the packages were split into their own modules. The README and docs now point to the separate holepunchto/lunte-lsp and holepunchto/vscode-lunte repositories.",
+    "why_source": "commit-message",
+    "for_app_developers": "Using `lunte` from npm should work as before, since the source files and their paths did not change. For editor integration, install `lunte-lsp` with `npm install --save-dev lunte-lsp` or clone vscode-lunte from their new repositories, as the updated docs describe."
+  }
+}

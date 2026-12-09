@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "1f1da46dc1ccfed43a37cd2a14e8bca0c34bf9ff",
+  "date": "2026-12-07T10:59:38+01:00",
+  "subject": "refactor: adopt bark for the native app (#104)",
+  "pr": 104,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/104",
+  "release": null,
+  "files": 34,
+  "additions": 452,
+  "deletions": 520,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move the native app to bark with React/JSX components",
+    "category": "internal",
+    "impact": "none",
+    "what": "Replaces the imperative bare-native UI with bark React components and moves build config into bark.config.js. Build, dev and run scripts and CI now use the bark CLI. Test modules now return { stop, ui } instead of a bare stop function.",
+    "why": "To use the bark framework for the native app.",
+    "why_source": "commit-message",
+    "for_app_developers": "No impact."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module-lexer",
+  "sha": "5d6a95dced308e7f84d592ea1831987c414f908f",
+  "date": "2026-11-30T15:49:25+01:00",
+  "subject": "Handle comma separated statements (#47)",
+  "pr": 47,
+  "url": "https://github.com/holepunchto/bare-module-lexer/pull/47",
+  "release": "1.7.1",
+  "files": 2,
+  "additions": 14,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix `exports.name` detection in comma-separated statements",
+    "category": "fix",
+    "impact": "medium",
+    "what": "After `exports.`, the lexer now reads only identifier characters as the export name and skips the match when there are none. Before, it read up to the next whitespace or `=`, so input like `exports.foo(a,b)},exports.bar=c` was scanned wrongly.",
+    "why": "Exports in comma-joined statements, as minified code often has, were missed or misread. The new test covers `exports.bar=c,exports.baz=d` after a call.",
+    "why_source": "tests",
+    "for_app_developers": "Minified or comma-joined CommonJS code may now report exports that were missed before, with correct names and positions."
+  }
+}

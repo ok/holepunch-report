@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "d80f3f39e82d6f4306ed10b880ba0f60c8c5f816",
+  "date": "2026-11-10T14:04:57+01:00",
+  "subject": "Fix unused parameter in JIT-less build",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/d80f3f39e82d6f4306ed10b880ba0f60c8c5f816",
+  "release": null,
+  "files": 1,
+  "additions": 32,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Patch V8 builtins to avoid an unused label in JIT-less builds",
+    "category": "fix",
+    "impact": "low",
+    "what": "Adds a patch to the arm64 and x64 builtins that declares the `is_code` label only when `V8_JITLESS_BOOL` is false.",
+    "why": "JIT-less builds otherwise failed on the unused label.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed. JIT-less builds, such as those for iOS, now compile."
+  }
+}

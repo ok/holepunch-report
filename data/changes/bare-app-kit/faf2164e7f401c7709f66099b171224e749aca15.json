@@ -1,0 +1,23 @@
+{
+  "repo": "bare-app-kit",
+  "sha": "faf2164e7f401c7709f66099b171224e749aca15",
+  "date": "2026-12-03T17:39:58+01:00",
+  "subject": "Skip tests",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-app-kit/commit/faf2164e7f401c7709f66099b171224e749aca15",
+  "release": "0.4.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Temporarily disable tests in CI",
+    "category": "internal",
+    "impact": "none",
+    "what": "The `npm test` step in the CI workflow is commented out.",
+    "why": "Not stated in the commit; most likely a temporary measure while the test dependencies were being fixed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

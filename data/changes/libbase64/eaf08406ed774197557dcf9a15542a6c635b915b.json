@@ -1,0 +1,23 @@
+{
+  "repo": "libbase64",
+  "sha": "eaf08406ed774197557dcf9a15542a6c635b915b",
+  "date": "2026-11-30T08:30:20+01:00",
+  "subject": "Rework as header-only library",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libbase64/commit/eaf08406ed774197557dcf9a15542a6c635b915b",
+  "release": null,
+  "files": 8,
+  "additions": 107,
+  "deletions": 55,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Now a header-only library, and decoding rejects misplaced or invalid padding",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`src/base64.c` is removed and all public functions are now `static inline` in `base64.h`. No compiled library is built, consumers link `base64::headers`, and the code now requires C11 instead of C99. `BASE64_EXPORT` is gone. Decoding now rejects an `=` anywhere except trailing padding, and rejects padding when the input length is not a multiple of 4 (for example `YQ=`, `==`, `YW=j`, `Y===`). This applies to both the UTF-8 and UTF-16LE decoders, including length-only calls that pass a NULL buffer.",
+    "why": "Being header-only means there is no compiled library to build and link, and the stricter validation stops malformed padding from being accepted. Tests were added for both, plus a C++ test that only checks the header compiles.",
+    "why_source": "tests",
+    "for_app_developers": "Stop linking `base64_static` / `base64_shared` and link `base64::headers`, or just include the header. Compile with C11 or later. Input with misplaced or wrong-length padding that decoded before now returns an error."
+  }
+}

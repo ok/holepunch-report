@@ -1,0 +1,23 @@
+{
+  "repo": "bare-win-ui",
+  "sha": "6cbac04c84bbb5df60021d6f0531f4bdbab5824d",
+  "date": "2026-11-24T09:11:16+01:00",
+  "subject": "Reject embedded `NULL` bytes (#36)",
+  "pr": 36,
+  "url": "https://github.com/holepunchto/bare-win-ui/pull/36",
+  "release": "0.3.11",
+  "files": 6,
+  "additions": 43,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reject URIs and HTML containing NUL bytes",
+    "category": "security",
+    "impact": "medium",
+    "what": "Strings containing `\\0` now throw a `TypeError` when passed to `BitmapImage.uriSource`, `PackageManager.addPackage()`, `WebView2.source`, `WebView2.navigate()` and `WebView2.navigateToString()`. The two `WebView2` navigate methods are async, so they return a rejected promise instead of throwing.",
+    "why": "These strings are passed to Windows APIs that take C strings. A NUL byte would cut the string short, so it could point to a different target, for example a different host.",
+    "why_source": "code-comments",
+    "for_app_developers": "Strings with embedded NUL bytes now cause an error instead of being silently truncated. If you pass untrusted input to these APIs, be ready to catch the `TypeError` or handle the rejected promise."
+  }
+}

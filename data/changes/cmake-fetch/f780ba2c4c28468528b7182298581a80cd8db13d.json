@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-fetch",
+  "sha": "f780ba2c4c28468528b7182298581a80cd8db13d",
+  "date": "2026-11-16T08:41:14+01:00",
+  "subject": "Improve patch application (#12)",
+  "pr": 12,
+  "url": "https://github.com/holepunchto/cmake-fetch/pull/12",
+  "release": "1.5.4",
+  "files": 1,
+  "additions": 101,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Patches are tracked and re-applied exactly; a patch that no longer applies now fails configuration",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "patch.cmake now records applied patches and the base commit under `<git-dir>/cmake-fetch/patches`. On reconfigure it compares the record with the requested `PATCHES` list. It reverts patches that changed, in reverse order, and applies the rest. Before, any patch that failed `git apply --check` was assumed to be applied already and was skipped without an error.",
+    "why": "Guessing from whether a patch still applies silently skipped patches that no longer matched the source. Comparing against a record shows exactly which patches to revert and which to apply.",
+    "why_source": "code-comments",
+    "for_app_developers": "Stale or broken patches now stop configuration with a FATAL_ERROR instead of being skipped. If a previously applied patch can't be reverted, configuration also fails. Fix or regenerate any patches that were being skipped silently."
+  }
+}

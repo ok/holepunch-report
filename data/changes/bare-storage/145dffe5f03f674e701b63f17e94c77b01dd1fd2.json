@@ -1,0 +1,23 @@
+{
+  "repo": "bare-storage",
+  "sha": "145dffe5f03f674e701b63f17e94c77b01dd1fd2",
+  "date": "2026-11-24T20:20:06+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-storage/commit/145dffe5f03f674e701b63f17e94c77b01dd1fd2",
+  "release": null,
+  "files": 2,
+  "additions": 5,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build native addon against libnapish instead of bare-compat-napi",
+    "category": "internal",
+    "impact": "low",
+    "what": "The native build now fetches libnapish and links it statically (napish::static). It no longer uses the bare-compat-napi headers or the NAPI_VERSION=9 define. The bare-compat-napi runtime dependency and the cmake-npm dev dependency are removed, and cmake-napi is bumped to ^1.5.0.",
+    "why": "The commit message gives no reason beyond the title. The diff swaps the N-API compatibility layer for libnapish.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The JavaScript API stays the same, and installing no longer pulls in bare-compat-napi. If you build the addon from source, the build now fetches libnapish from GitHub and needs cmake-napi ^1.5.0."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-run",
+  "sha": "bc186fc2ffb36229fc620e1fb7ea5cc1013ae8d3",
+  "date": "2026-11-11T13:09:43+01:00",
+  "subject": "Use `bare-host-parser` (#21)",
+  "pr": 21,
+  "url": "https://github.com/holepunchto/bare-run/pull/21",
+  "release": null,
+  "files": 2,
+  "additions": 3,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Parse the host string with bare-host-parser instead of splitting on '-'",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "`run()` now gets the platform from the first entry of `bare-host-parser`'s `conditions(host)`. It no longer takes the text before the first '-' in the `host` option. `bare-host-parser` ^1.0.0 is now a runtime dependency.",
+    "why": "The commit message gives no reason. The diff suggests the goal is to use a shared parser for host strings instead of splitting them by hand.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Standard host strings such as `android-arm64` or `ios-arm64` should resolve to the same platform as before. If you pass a custom or non-standard `host` value, test that `run()` still picks the platform you expect."
+  }
+}

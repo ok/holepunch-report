@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "298a88d6efd02e837b9d54b153289f69a0a2231f",
+  "date": "2026-11-17T20:21:37+01:00",
+  "subject": "Compress bootstrap and CLI bundles (#284)",
+  "pr": 284,
+  "url": "https://github.com/holepunchto/bare/pull/284",
+  "release": "1.39.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Compress the embedded bootstrap and CLI bundles",
+    "category": "performance",
+    "impact": "low",
+    "what": "The `src/bare.js` and `bin/bare.js` bundles are now built with `COMPRESSED`.",
+    "why": "Reduces binary size.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Binaries should be smaller. No API change."
+  }
+}

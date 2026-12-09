@@ -1,0 +1,23 @@
+{
+  "repo": "bare-tiff",
+  "sha": "448fe682a03aba46bb398c12f0675e27d561b3c9",
+  "date": "2026-11-19T17:41:04+01:00",
+  "subject": "ci: bump macOS runner to 15 (#18)",
+  "pr": 18,
+  "url": "https://github.com/holepunchto/bare-tiff/pull/18",
+  "release": "1.1.1",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: build macOS and iOS prebuilds on macos-15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now use macos-15 runners instead of macos-14.",
+    "why": "Moves CI to a newer macOS runner image.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-node-runtime",
+  "sha": "34804f6bbb1f6e46c928d0ea3a37c11b48c0d54e",
+  "date": "2026-11-13T15:04:25+01:00",
+  "subject": "Update dependencies",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-node-runtime/commit/34804f6bbb1f6e46c928d0ea3a37c11b48c0d54e",
+  "release": "1.5.5",
+  "files": 1,
+  "additions": 4,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump bare-https and bare-tls to new major versions and raise bare-fetch and bare-ws minimums",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Dependency ranges changed: bare-https ^3.0.0 to ^4.0.0, bare-tls ^3.1.13 to ^4.0.0, bare-fetch ^3.0.0 to ^3.5.0 and bare-ws ^3.0.0 to ^3.3.0.",
+    "why": "The commit message only says \"Update dependencies\" and gives no reason. The diff shows it moves to the latest bare-https and bare-tls majors and raises the minimum fetch and ws versions.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Code that uses the https and tls builtins, or fetch and WebSocket built on them, now runs on new major versions of bare-https and bare-tls. Those major versions may include breaking changes, so read their changelogs and retest your TLS and HTTPS code."
+  }
+}

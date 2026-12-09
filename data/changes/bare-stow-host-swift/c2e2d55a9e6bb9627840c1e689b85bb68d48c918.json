@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-host-swift",
+  "sha": "c2e2d55a9e6bb9627840c1e689b85bb68d48c918",
+  "date": "2026-12-07T16:10:20+01:00",
+  "subject": "Add `ipc.reloads` (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/bare-stow-host-swift/pull/7",
+  "release": null,
+  "files": 3,
+  "additions": 48,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `ipc.reloads` stream that yields when the worker restarts its bundle in place",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a public `reloads: AsyncStream<Void>` to `IPC`. It yields each time the worker sends a `reload` control frame and finishes when the handle closes or fails. It does not yield for the first start.",
+    "why": "Lets the host learn when the worker's bundle was started again in place, such as after a change during development, so the app can set up again any state it kept in the bundle.",
+    "why_source": "commit-message",
+    "for_app_developers": "Iterate `ipc.reloads` in a task to set up bundle-side state again after each in-place reload. The loop ends when the handle closes."
+  }
+}

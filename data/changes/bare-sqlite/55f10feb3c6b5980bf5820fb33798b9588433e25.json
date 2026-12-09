@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sqlite",
+  "sha": "55f10feb3c6b5980bf5820fb33798b9588433e25",
+  "date": "2026-11-18T15:38:22+01:00",
+  "subject": "Publish privacy manifest",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sqlite/commit/55f10feb3c6b5980bf5820fb33798b9588433e25",
+  "release": "0.1.7",
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Include the privacy manifest in the published npm package",
+    "category": "fix",
+    "impact": "low",
+    "what": "Adds PrivacyInfo.xcprivacy to the package.json files list, so it ships in the npm tarball.",
+    "why": "CMakeLists.txt now references the manifest, so it has to ship in the package for builds from the published package to pick it up.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use a release that includes this commit if you build bare-sqlite from source or need the manifest bundled into your Apple app."
+  }
+}

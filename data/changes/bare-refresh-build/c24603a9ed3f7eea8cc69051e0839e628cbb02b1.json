@@ -1,0 +1,23 @@
+{
+  "repo": "bare-refresh-build",
+  "sha": "c24603a9ed3f7eea8cc69051e0839e628cbb02b1",
+  "date": "2026-12-03T18:02:53+01:00",
+  "subject": "Use `bare-build` v2 (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/bare-refresh-build/pull/9",
+  "release": "0.1.3",
+  "files": 9,
+  "additions": 183,
+  "deletions": 48,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move to bare-build v2: build() returns the app path, and attach entries can take options",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`build()` now always builds with `format: 'app'` and returns the path of the app instead of the output directory. It also accepts a `build` object of extra `bare-build` options, and `runtime` can be a module object. `client` and `attach` can be absolute paths, and an `attach` entry can be a `[specifier, options]` pair. The staged entry now loads `bare-refresh/boot` from this module's own dependency. `pack()` gains a `transforms` option and follows symlinked dependencies to their real path.",
+    "why": "The module moves to `bare-build` v2 and `bare-pack` v3. The commit also lets tools pass their own modules and options without the application having to resolve them.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you used the value `build()` resolves with as the output directory, change that code: it is now the path of the app. Your application no longer needs to resolve `bare-refresh/boot` itself. Pass signing and other `bare-build` options through `build`."
+  }
+}

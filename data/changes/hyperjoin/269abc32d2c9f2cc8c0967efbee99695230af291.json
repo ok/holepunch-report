@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "269abc32d2c9f2cc8c0967efbee99695230af291",
+  "date": "2026-11-26T00:46:33+01:00",
+  "subject": "Peers discovered through scans bypass  connection limits (#118)",
+  "pr": 118,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/118",
+  "release": "1.5.0",
+  "files": 5,
+  "additions": 129,
+  "deletions": 27,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "The first peer found by a discovering session is dialed past connection limits",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "For each discovering session, the first peer it discovers is dialed immediately, ignoring the minConnections/maxConnections budget. This does not happen while suspended or tearing down. `dialer.seen()` takes a new optional `prioritized` argument.",
+    "why": "So joining a topic with discovery gets a connection even when the node is already at its caps.",
+    "why_source": "commit-message",
+    "for_app_developers": "New discovering joins can push the connection count above `maxConnections`, and GC later trims it back."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "9b315bb5110bd3bb8037d1b4b804db62e420b221",
+  "date": "2026-11-26T15:30:50+01:00",
+  "subject": "Fix flaky test",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/9b315bb5110bd3bb8037d1b4b804db62e420b221",
+  "release": null,
+  "files": 1,
+  "additions": 8,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix flaky inspector idle-profile test",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test now sums idle time from the profile's sample time deltas instead of counting hits, and requires at least 50% idle time.",
+    "why": "Under load, samples are taken less often than requested, which made hit counting unreliable.",
+    "why_source": "code-comments",
+    "for_app_developers": "No action needed; this only changes a test."
+  }
+}

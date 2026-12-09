@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "ae9547e284b443bd03d572082c0ef80e378af3f9",
+  "date": "2026-11-17T20:15:29+01:00",
+  "subject": "Always enable exports for shared libraries",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-prelude/commit/ae9547e284b443bd03d572082c0ef80e378af3f9",
+  "release": "0.1.8",
+  "files": 2,
+  "additions": 2,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Shared libraries always have ENABLE_EXPORTS on",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Sets ENABLE_EXPORTS ON on `<name>_shared`.",
+    "why": "Makes Apple platforms also generate a .tbd text stub to link against.",
+    "why_source": "code-comments",
+    "for_app_developers": "Expect .tbd stubs to be built and installed alongside shared libraries on Apple platforms."
+  }
+}

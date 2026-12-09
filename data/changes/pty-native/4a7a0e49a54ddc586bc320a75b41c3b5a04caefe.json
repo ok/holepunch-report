@@ -1,0 +1,23 @@
+{
+  "repo": "pty-native",
+  "sha": "4a7a0e49a54ddc586bc320a75b41c3b5a04caefe",
+  "date": "2026-11-19T13:44:42Z",
+  "subject": "initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/pty-native/commit/4a7a0e49a54ddc586bc320a75b41c3b5a04caefe",
+  "release": null,
+  "files": 17,
+  "additions": 1313,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release of pty-native: run a child process on a pseudo-terminal under Bare and Node.js",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds a native addon and a JS wrapper. `pty.spawn(file, args, { cwd })` starts the child through forkpty as session leader of a new 80x24 terminal and returns a Pty object. The object has `output` (a readable stream), `write()`, `wait()` (resolves to `{ code, signal }`), `kill()`, `close()`, `attributes()` (termios flags), `cooked`, `pid` and `fd`, plus termios and signal values in `pty.constants`. Works on Linux and macOS only; on Windows `spawn()` throws `ENOTSUP`.",
+    "why": "Lets tests drive interactive programs that need a real controlling terminal, for example reading from /dev/tty, switching to raw mode or checking isatty().",
+    "why_source": "commit-message",
+    "for_app_developers": "`write()` throws `ETIMEDOUT` if the child leaves the terminal buffer full for 5 seconds. `wait()` polls for the exit instead of blocking. A program that cannot be run exits with code 127. `kill()` throws once the child has been reaped. Terminal settings can still be read after the child exits, until you call `close()`."
+  }
+}

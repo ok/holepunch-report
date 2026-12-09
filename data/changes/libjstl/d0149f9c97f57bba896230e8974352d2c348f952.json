@@ -1,0 +1,23 @@
+{
+  "repo": "libjstl",
+  "sha": "d0149f9c97f57bba896230e8974352d2c348f952",
+  "date": "2026-12-09T11:17:13+01:00",
+  "subject": "Add output parameter for `js_arraybuffer_t`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjstl/commit/d0149f9c97f57bba896230e8974352d2c348f952",
+  "release": null,
+  "files": 4,
+  "additions": 98,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "js_get_typedarray_info can also return the backing ArrayBuffer and byte offset",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds js_get_typedarray_info overloads for typed and untyped js_typedarray_t that also output the backing js_arraybuffer_t and the byte offset.",
+    "why": "Lets callers reach the underlying ArrayBuffer of a TypedArray through the typed API.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Pass extra js_arraybuffer_t and size_t offset arguments to get the buffer and offset. Existing overloads are unchanged."
+  }
+}

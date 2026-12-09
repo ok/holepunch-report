@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sandbox",
+  "sha": "6011c1b0760fdf4c15280bdc8e3033d935b7c36f",
+  "date": "2026-11-23T11:07:07+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sandbox/commit/6011c1b0760fdf4c15280bdc8e3033d935b7c36f",
+  "release": "0.1.0",
+  "files": 33,
+  "additions": 5114,
+  "deletions": 1,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "First release of bare-sandbox: spawn processes under an OS-enforced filesystem and network policy",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds `spawn(file, args, opts)`, which returns a `Sandbox` event emitter with `pid`, `stdio`, `exitCode`, `signalCode`, `kill()`, `ref()` and `unref()`. The process runs under a `filesystem` (read/write/deny) and `network` (egress/ingress/loopback/proxy) policy. macOS enforces it with Seatbelt, Linux with Landlock ABI 6+ and seccomp, and Windows with BaseContainer. The commit also adds typed errors and a threat model document.",
+    "why": "Lets code you don't trust run in a process that reaches only what its policy grants, and ensures every process it starts ends when the workload or the caller exits.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The README says version 0 must not be relied on for security yet. Read docs/threat-model.md, and expect `UNSUPPORTED_POLICY` errors for policies a platform can't enforce as written. On Linux, for example, a proxy is rejected and egress and loopback must be granted together."
+  }
+}

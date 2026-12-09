@@ -1,0 +1,23 @@
+{
+  "repo": "expo-bare-kit",
+  "sha": "58306ea82c583ed677030811ee8f98a07c65c8db",
+  "date": "2026-11-26T18:19:22+01:00",
+  "subject": "Pass target options to `bare-stow-target-react-native` (#12)",
+  "pr": 12,
+  "url": "https://github.com/holepunchto/expo-bare-kit/pull/12",
+  "release": "0.3.2",
+  "files": 3,
+  "additions": 40,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Metro bundles workers for the configured iOS and Android engines",
+    "category": "fix",
+    "impact": "medium",
+    "what": "`withBareKit()` in `expo-bare-kit/metro` now passes the engine of each platform to `bare-stow-target-react-native` when it packs workers. For example, ES modules are converted to CommonJS when JavaScriptCore is selected. It also bumps bare-bundle, bare-stow and the react-native target.",
+    "why": "A worker bundle runs on both platforms, so it must suit both engines. Before this change, the engine option only affected native linking.",
+    "why_source": "code-comments",
+    "for_app_developers": "If you set a non-V8 engine, your worker bundles may now be built in a different module format (CommonJS instead of ESM). You don't need to change any code."
+  }
+}

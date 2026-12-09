@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gif",
+  "sha": "b989af18931273344da314ff26e47086c9f42c57",
+  "date": "2026-11-30T10:34:41+01:00",
+  "subject": "Handle wider `TypedArray` views (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/bare-gif/pull/19",
+  "release": null,
+  "files": 2,
+  "additions": 82,
+  "deletions": 35,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Decoders read the full byte length of any TypedArray and throw if the input shrinks mid-decode",
+    "category": "fix",
+    "impact": "medium",
+    "what": "`decode()` and `decodeAnimated()` now work out input size in bytes rather than in elements, so a GIF passed as a Uint32Array or another wider view is read in full. Before each frame, `decodeAnimated()` re-reads the input's address and length. It throws \"GIF data shrank during decoding\" if the buffer was detached or resized below the current read offset.",
+    "why": "The old code used the element count as a byte length. It also reused a stale length across frames, so a resized or detached buffer was not detected.",
+    "why_source": "tests",
+    "for_app_developers": "You can pass a GIF in any TypedArray view. Do not detach or shrink the input buffer while iterating `decodeAnimated()` frames, or the next `frames.next()` will throw."
+  }
+}

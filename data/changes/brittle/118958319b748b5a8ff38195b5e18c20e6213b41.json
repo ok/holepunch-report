@@ -1,0 +1,23 @@
+{
+  "repo": "brittle",
+  "sha": "118958319b748b5a8ff38195b5e18c20e6213b41",
+  "date": "2026-11-27T19:49:29+08:00",
+  "subject": "Add --expose-gc (#138)",
+  "pr": 138,
+  "url": "https://github.com/holepunchto/brittle/pull/138",
+  "release": "4.6.1",
+  "files": 8,
+  "additions": 260,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New --expose-gc flag makes global gc() available in tests",
+    "category": "feature",
+    "impact": "medium",
+    "what": "New `--expose-gc` flag, also accepted through the BRITTLE env var. On Node it enables gc in-process through v8 flags. On Bare, brittle restarts itself with `--expose-gc` and forwards SIGINT/SIGTERM to the child. The flag is also passed to --mine subprocesses and on the Node-to-Bare fallback. That fallback now exits with code 1 instead of null when bare has no exit status.",
+    "why": "Lets tests call gc() without launching the runtime with extra flags by hand.",
+    "why_source": "commit-message",
+    "for_app_developers": "Run `brittle --expose-gc` or set `BRITTLE=--expose-gc` to call `gc()` in tests. This also works with --jobs worker threads and --mine. Any `--expose-gc` after `--` is not read as a brittle flag."
+  }
+}

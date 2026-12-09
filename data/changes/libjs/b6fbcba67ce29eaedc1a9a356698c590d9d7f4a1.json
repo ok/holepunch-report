@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "b6fbcba67ce29eaedc1a9a356698c590d9d7f4a1",
+  "date": "2026-11-26T11:20:28+01:00",
+  "subject": "Fix warnings",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/b6fbcba67ce29eaedc1a9a356698c590d9d7f4a1",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix compiler warnings",
+    "category": "internal",
+    "impact": "none",
+    "what": "Removes unused const `js_to_local` overloads and switches from `Buffer()` to `GetBuffer()`.",
+    "why": "Silences warnings against the newer V8.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "78f885744ee7819ff1185e0a629170ba140a7072",
+  "date": "2026-11-26T12:07:33+01:00",
+  "subject": "Drop `Security.framework`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/78f885744ee7819ff1185e0a629170ba140a7072",
+  "release": null,
+  "files": 1,
+  "additions": 0,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Stop linking Security.framework on macOS",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Removes `Security.framework` from the macOS link dependencies of the V8 package. It had been added in an earlier commit in this range.",
+    "why": "Not stated. It appears V8 does not need it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed. If you relied on V8 to link Security.framework for you, link it yourself."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-device",
+  "sha": "cb9c713507defd6eda2ba0c6265809b60db8fd60",
+  "date": "2026-12-07T14:28:57+01:00",
+  "subject": "Forward `args` as `to.holepunch.bare.extra.ARGS` on Android (#39)",
+  "pr": 39,
+  "url": "https://github.com/holepunchto/bare-device/pull/39",
+  "release": "0.1.16",
+  "files": 2,
+  "additions": 8,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Android launch() forwards args via the to.holepunch.bare.extra.ARGS intent extra",
+    "category": "feature",
+    "impact": "low",
+    "what": "`launch(app, { args })` on Android no longer throws when `args` is non-empty. It sends the arguments as a JSON array in the string extra `to.holepunch.bare.extra.ARGS` of the intent that starts the app.",
+    "why": "The bare-ndk runtime reads this extra and passes the arguments on to Bare, so passing arguments to Android apps is now possible.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can pass `args` when launching on Android. The app must use bare-ndk's runtime, or read the `to.holepunch.bare.extra.ARGS` extra itself."
+  }
+}

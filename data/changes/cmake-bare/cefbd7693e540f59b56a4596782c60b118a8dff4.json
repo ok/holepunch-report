@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-bare",
+  "sha": "cefbd7693e540f59b56a4596782c60b118a8dff4",
+  "date": "2026-11-24T14:23:25+01:00",
+  "subject": "Add `CXX_RUNTIME` (#59)",
+  "pr": 59,
+  "url": "https://github.com/holepunchto/cmake-bare/pull/59",
+  "release": "1.19.0",
+  "files": 7,
+  "additions": 110,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add CXX_RUNTIME option, off by default on FreeRTOS",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`CXX_RUNTIME OFF` compiles C++ sources without the standard library headers, exceptions, RTTI or thread-safe statics. Only the addon's shared library is linked without the C++ runtime; the object library is unaffected. The option defaults to OFF for FreeRTOS targets and ON for all others.",
+    "why": "This supports addons linked into Bare itself and platforms without a C++ runtime. The code notes that FreeRTOS targets often lack one.",
+    "why_source": "code-comments",
+    "for_app_developers": "FreeRTOS C++ addons now build without the C++ runtime by default. Pass `CXX_RUNTIME ON` if they need `std`, exceptions or RTTI."
+  }
+}

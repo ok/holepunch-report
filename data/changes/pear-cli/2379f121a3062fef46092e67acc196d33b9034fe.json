@@ -1,0 +1,23 @@
+{
+  "repo": "pear-cli",
+  "sha": "2379f121a3062fef46092e67acc196d33b9034fe",
+  "date": "2026-11-25T14:49:31+01:00",
+  "subject": "Pear install align (#37)",
+  "pr": 37,
+  "url": "https://github.com/holepunchto/pear-cli/pull/37",
+  "release": null,
+  "files": 2,
+  "additions": 30,
+  "deletions": 31,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bootstrap install now uses pear-install v2 with its own temporary corestore and swarm; libatomic check removed",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The first-run installer now builds its own Corestore in a random temp directory and a client-only Hyperswarm that joins the drive's discovery key from pear-link, then passes both to pear-install v2. On exit it closes everything in order and deletes the temp directory. Install failures now set exit code 1. The Linux libatomic pre-check and the rocksdb-native dependency were removed.",
+    "why": "The diff points to pear-install v2 expecting the caller to supply the corestore and swarm. With rocksdb-native gone, the libatomic check that depended on it was dropped too. The commit message only says \"Pear install align\".",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "A failed bootstrap install now exits with a non-zero code, so scripts and CI can detect it. On Linux, a missing libatomic is no longer reported with install instructions before the install starts."
+  }
+}

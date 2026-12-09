@@ -1,0 +1,23 @@
+{
+  "repo": "libhc",
+  "sha": "eaea991852904bcea6fab845f98d804bb5a8ed30",
+  "date": "2026-12-07T14:37:07+01:00",
+  "subject": "Add first bits of Rust and switch to `cmake-prelude` and `cmake-test` (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/libhc/pull/15",
+  "release": null,
+  "files": 50,
+  "additions": 1081,
+  "deletions": 801,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Build overhaul: cmake-prelude targets, CMake 4.0, Rust crate, restricted shared-library exports",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The build now uses cmake-prelude, cmake-ports, cmake-cargo and cmake-test. It requires CMake 4.0 and a Rust toolchain, and provides `hc::headers`, `hc::static` and `hc::shared` in place of `hc_shared`/`hc_static`. The shared library now exports only the functions marked `HC_EXPORT` and listed in `src/exports.json`. The namespace hashes are now built in Rust on first use, and `hc__hashes_init` has been removed. DB reads now release values with `rocksdb_slice_destroy` instead of `free`, and the old install rules are gone.",
+    "why": "The commit starts moving parts of the code to Rust and switches to the shared cmake tooling. A comment says values allocated by librocksdb may use their own heap on Windows, so librocksdb must free them.",
+    "why_source": "commit-message",
+    "for_app_developers": "Install Rust and CMake 4.0 and link `hc::static` or `hc::shared` instead of the old targets. Only the exported functions are available from the shared library. `hc_hashes()` no longer depends on `hc_init()`."
+  }
+}

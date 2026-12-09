@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-python",
+  "sha": "3fd63863c9df88b932c9dae32b2cd85cd52c8641",
+  "date": "2026-11-25T12:25:38+01:00",
+  "subject": "Update Bare and switch to `cmake-prelude`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-python/commit/3fd63863c9df88b932c9dae32b2cd85cd52c8641",
+  "release": null,
+  "files": 7,
+  "additions": 141,
+  "deletions": 98,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundle Bare 1.38.0, add bare-buffer and bare-sleep builtins, and move the build to cmake-prelude",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The bundled Bare runtime goes from 1.36.2 to 1.38.0, so `versions[\"bare\"]` now reports \"1.38.0\". `bare-buffer` and `bare-sleep` are added to the sidecar's builtins. The build now uses `cmake-prelude` and links the native addons from `lib/builtins.json` instead of a hand-written list. A test now checks that cancelling `spawn()` at any point leaves no stray process running.",
+    "why": "The commit message gives no reason beyond updating Bare and switching to `cmake-prelude`. Reading the list from `builtins.json` keeps the native addons that get linked in step with the declared builtins.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Sidecar scripts now run on Bare 1.38.0 and can use `bare-buffer` and `bare-sleep` as builtins. If your code checks `versions[\"bare\"]`, expect the new value."
+  }
+}

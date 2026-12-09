@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-id",
+  "sha": "73973c39545d3f280d37f60ce8c57c8b5f322a9a",
+  "date": "2026-11-30T08:08:55+01:00",
+  "subject": "Use `node:crypto` and `bare-crypto` (#5)",
+  "pr": 5,
+  "url": "https://github.com/holepunchto/bare-bundle-id/pull/5",
+  "release": "2.0.0",
+  "files": 5,
+  "additions": 23,
+  "deletions": 30,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundle IDs now use SHA-256 instead of BLAKE2b, and the optional `out` buffer argument is gone",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`id(bundle)` now hashes with SHA-256 through `node:crypto`, or `bare-crypto` when running on Bare, instead of BLAKE2b from `sodium-native`. The `out` parameter was removed, so the function always returns a new 32-byte buffer. The `sodium-native` dependency was replaced with `bare-crypto`.",
+    "why": "The commit title says only that the module now uses `node:crypto` and `bare-crypto`. Dropping `sodium-native` for the platform crypto module also avoids that native dependency (inferred from the diff).",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Every bundle ID changes for the same contents, so recompute any stored or compared IDs and invalidate caches keyed on them. Callers that passed an `out` buffer must use the return value instead."
+  }
+}

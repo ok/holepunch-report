@@ -1,0 +1,23 @@
+{
+  "repo": "librlimit",
+  "sha": "a19e5d05a3372c0820a878f8fd9d7cb669063bff",
+  "date": "2026-11-16T12:59:30+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#1)",
+  "pr": 1,
+  "url": "https://github.com/holepunchto/librlimit/pull/1",
+  "release": null,
+  "files": 5,
+  "additions": 40,
+  "deletions": 92,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build with cmake-prelude and add explicit symbol export macros to the header",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "CMakeLists.txt now requires the `cmake-prelude` and `cmake-test` packages from `node_modules` and defines the library targets with `add_library_targets`. That replaces the hand-written OBJECT, shared and static targets and their install rules. The project now declares version 0.0.0. `rlimit.h` adds an `RLIMIT_EXPORT` macro on `rlimit_get` and `rlimit_set`: dllexport or dllimport on Windows depending on `RLIMIT_BUILDING` and `RLIMIT_SHARED`, and default visibility on GCC-compatible compilers. Tests now link through the `rlimit::shared` or `rlimit::static` aliases.",
+    "why": "The commit title says it switches the build to the shared `cmake-prelude` and `cmake-test` helpers. The export macros take the place of the removed WINDOWS_EXPORT_ALL_SYMBOLS setting.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "`cmake-prelude` and `cmake-test` must now be installed under `node_modules`, or configuring fails. If your project uses librlimit's CMake targets, check that it still builds and links. On Windows, if you link the DLL without the provided CMake targets, define `RLIMIT_SHARED` so the functions are imported correctly."
+  }
+}

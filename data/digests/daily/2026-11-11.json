@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-11",
+  "headline": "Holepunch actions rename inputs to support multiple files, libjs and its engine ports refuse API calls while an exception is pending, gip 3.0 drops git-pear, and watchOS support arrives across Bare",
+  "overview": "libjs and its engine ports (Hermes, JerryScript, JSC, QuickJS variants) were aligned on how they handle exceptions, microtasks and teardown callbacks. Several calls now fail when an exception is pending, and removing a teardown callback that was never registered is now an error. Shared actions renamed inputs to accept multiple files. gip-transport 3.0 removed the git-pear bin. Across the Bare toolchain, watchOS support landed and host strings are now parsed with bare-host-parser, which changes the resolution conditions for hyphenated architectures such as arm64-32. Bare Kit 3.1.0 (on Bare 1.37.1) shipped to the Kotlin, Swift and Python bindings, and Pear gained a `pear make` command.",
+  "highlights": [
+    {
+      "repo": "actions",
+      "sha": "2af378e4102f6972671d42c43aebaa0e58e2ccf6",
+      "reason": "Callers must rename `path:` to `paths:` and `asset:` to `assets:`, otherwise they silently lose the archive and checksum check."
+    },
+    {
+      "repo": "libjs",
+      "sha": "8997e91cd9775828b8d579cdddfa11d1c79438b8",
+      "reason": "Creating promises or dates, settling deferreds and queueing microtasks now fail while an exception is pending, so native addons must clear exceptions and check return codes."
+    },
+    {
+      "repo": "gip-transport",
+      "sha": "73cf78f9b2f2a6aa7d9ae6dcaa1d5c7d381ba078",
+      "reason": "The git-pear bin is gone and replaced by `gip`, and npm installs of gip-seeded repos now use a git+pear wrapper set up in .npmrc."
+    },
+    {
+      "repo": "cmake-toolchains",
+      "sha": "dedc6f7a01766997bca441d90dc4dced15a34bf6",
+      "reason": "Binaries built with `watchos-arm64` now require watchOS 26, so older devices need the `watchos-arm64-32` toolchain."
+    },
+    {
+      "repo": "bare-bundle-compile",
+      "sha": "5bb727da0b480a894ff2a4f0fc8abc4e00c0e9aa",
+      "reason": "Addon condition maps keyed on hyphenated architectures such as arm64-32 now resolve differently, so keys that relied on the old split pieces no longer match."
+    },
+    {
+      "repo": "hyperbee2",
+      "sha": "280919c9e2fc975aaea6ae578b9acc4977bd86ce",
+      "reason": "download() now skips subtrees it has already fully fetched, so changing the bee's cores from outside, for example by clearing blocks, can corrupt the local instance."
+    },
+    {
+      "repo": "cmake-bare",
+      "sha": "24bd2c2c06a6f887e34643d032a30fd596b2689a",
+      "reason": "Node-API addons built with add_bare_module now load on Linux, Android and other ELF platforms."
+    },
+    {
+      "repo": "bare-media",
+      "sha": "54e653ba778a491374d803494fd1d3bd2f161f8f",
+      "reason": "transcode() no longer drops packets or frames under codec backpressure, and in rare stuck cases it now throws instead of producing incomplete output."
+    }
+  ],
+  "stats": {
+    "changes": 63,
+    "repos": 37,
+    "by_impact": {
+      "high": 10,
+      "low": 20,
+      "medium": 15,
+      "none": 18
+    },
+    "by_category": {
+      "breaking": 6,
+      "fix": 6,
+      "feature": 19,
+      "behaviour-change": 12,
+      "internal": 18,
+      "docs": 2
+    }
+  },
+  "model": "opus"
+}

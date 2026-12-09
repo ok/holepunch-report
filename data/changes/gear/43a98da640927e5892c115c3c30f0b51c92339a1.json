@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "43a98da640927e5892c115c3c30f0b51c92339a1",
+  "date": "2026-11-20T23:24:31+02:00",
+  "subject": "feat: phone pass and settings restyle (#12)",
+  "pr": 12,
+  "url": "https://github.com/holepunchto/gear/pull/12",
+  "release": null,
+  "files": 7,
+  "additions": 76,
+  "deletions": 55,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Mobile layout pass: 44px tap targets and restyled Settings",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a `tap-44` CSS utility that gives small controls at least a 44px hit area without changing their layout, and applies it across the app. Repo tabs and the Fork/Clone buttons are 44px tall on phones, and no page scrolls sideways at 390px. Settings moves to the new surfaces and type styles.",
+    "why": "To make the app usable on phones. Settings behaviour is unchanged.",
+    "why_source": "commit-message",
+    "for_app_developers": "Only visual changes. Use `tap-44` on small controls; it uses ::after, so it doesn't clash with stretched links that use ::before."
+  }
+}

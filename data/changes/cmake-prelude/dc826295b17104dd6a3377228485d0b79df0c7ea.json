@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "dc826295b17104dd6a3377228485d0b79df0c7ea",
+  "date": "2026-11-16T09:18:03+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-prelude/commit/dc826295b17104dd6a3377228485d0b79df0c7ea",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with the project name and description.",
+    "why": "Starts the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

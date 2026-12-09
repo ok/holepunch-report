@@ -1,0 +1,23 @@
+{
+  "repo": "blind-push",
+  "sha": "b73fe0e1401a8d0182014af8482677c38fd834d7",
+  "date": "2026-11-20T14:18:05+01:00",
+  "subject": "Fix: improve the request and response api for push notifications (#31)",
+  "pr": 31,
+  "url": "https://github.com/holepunchto/blind-push/pull/31",
+  "release": "1.3.0",
+  "files": 9,
+  "additions": 353,
+  "deletions": 207,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove upgradeLength option, return proof length, add BlindPeerResponse, allow non-zero upgrade starts",
+    "category": "breaking",
+    "impact": "high",
+    "what": "createNotification no longer reads `upgradeLength`, so passing it now gives a full upgrade. It returns `length`, the core length the proof upgrades the receiver to. It fetches the upgrade boundary blocks before building the proof and falls back to a full upgrade if that fails. Upgrades with a non-zero start are now accepted when start >= 0, length > 0 and start+length <= core.length. A new `encodings.BlindPeerResponse` ({ length }) decodes empty responses as { length: 0 }. Schema version is now 4, hypercore ^11.40.4 is required, and flat-tree is a new dependency.",
+    "why": "Clients can track the receiver's expected core length from the returned `length` and send it as the next request's upgrade split.",
+    "why_source": "commit-message",
+    "for_app_developers": "Replace `upgradeLength` with `upgrade: { start: 0, length }` and pass the previous notification's returned `length`. Avoid non-zero `start`: tests show readNotification rejects those proofs."
+  }
+}

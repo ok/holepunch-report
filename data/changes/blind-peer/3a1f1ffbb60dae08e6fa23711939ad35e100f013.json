@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer",
+  "sha": "3a1f1ffbb60dae08e6fa23711939ad35e100f013",
+  "date": "2026-11-16T10:03:34+01:00",
+  "subject": "Alllow UNKNOWN_CORES to be repaired (#251)",
+  "pr": 251,
+  "url": "https://github.com/holepunchto/blind-peer/pull/251",
+  "release": "3.18.3",
+  "files": 5,
+  "additions": 88,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Cores in the corestore but missing from the db are re-added after UNKNOWN_CORE",
+    "category": "fix",
+    "impact": "medium",
+    "what": "When a notification request fails with UNKNOWN_CORE, the core key is now remembered, up to 1000 keys. If a later add-cores request names that core, the blind peer re-inserts its db record using the core's current length and byteLength, emits `unknown-core-readded` with the record and stream, and increments the new `blind_peer_unknown_cores_readded` metric. New db inserts now also count `length`/`bytesAllocated` when given, so digest `bytesAllocated` stays correct.",
+    "why": "So a core whose db record was lost while its data stayed in the corestore can be repaired instead of failing with UNKNOWN_CORE forever.",
+    "why_source": "tests",
+    "for_app_developers": "Clients don't need to change anything: sending add-cores again for an affected core repairs it. Operators can watch the new event and gauge."
+  }
+}

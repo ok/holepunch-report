@@ -1,0 +1,23 @@
+{
+  "repo": "hyperschema-swift",
+  "sha": "7a021111c8c82412a0079589a1e8eec940e3ef3c",
+  "date": "2026-11-09T18:46:55+01:00",
+  "subject": "Update targets",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hyperschema-swift/commit/7a021111c8c82412a0079589a1e8eec940e3ef3c",
+  "release": "1.0.1",
+  "files": 2,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Generated Package.swift now needs macOS 13 and iOS 15 or later",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The Package.swift emitted by the generator now declares platforms macOS v13 and iOS v15. Before this change it declared macOS v11 and iOS v14. The test package was updated to match.",
+    "why": "The commit message only says \"Update targets\" and gives no reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you regenerate the schema package, apps that depend on it must have a deployment target of at least macOS 13 or iOS 15. Builds for older targets will fail."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "speedtest-p2p",
+  "sha": "f8ec7b1968a97e69cadab499c17db1c354545abf",
+  "date": "2026-11-26T17:50:55+01:00",
+  "subject": "add pear.json (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/speedtest-p2p/pull/4",
+  "release": null,
+  "files": 1,
+  "additions": 13,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add pear.json with multisig release config",
+    "category": "internal",
+    "impact": "none",
+    "what": "Added pear.json with five multisig public keys, a quorum of 3 and the namespace holepunchto/speedtest-p2p.",
+    "why": "Sets up multisig signing for releases.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

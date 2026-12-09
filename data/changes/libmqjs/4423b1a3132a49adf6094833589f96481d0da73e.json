@@ -1,0 +1,23 @@
+{
+  "repo": "libmqjs",
+  "sha": "4423b1a3132a49adf6094833589f96481d0da73e",
+  "date": "2026-11-11T19:50:49+01:00",
+  "subject": "Align with `libjs`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libmqjs/commit/4423b1a3132a49adf6094833589f96481d0da73e",
+  "release": null,
+  "files": 4,
+  "additions": 208,
+  "deletions": 31,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Error codes, teardown callback checks and other error handling now match libjs",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "The `js_throw_*_error` functions now set a `code` property on the thrown error. They define it directly instead of assigning it, so a `code` setter does not run; `js__create_error` also defines `code` this way. Adding a teardown callback twice, adding one after the queue has drained, or removing one that was never registered now throws instead of being accepted silently. Also: `js_create_date` fails if an exception is already pending, `js_coerce_to_string` reports exceptions thrown from the outermost call as uncaught, `js_fatal_exception` does nothing when no uncaught-exception handler is set, and a new `js_is_detachable_arraybuffer` always returns false.",
+    "why": "The commit title says the goal is to match libjs behaviour. Defining `code` directly needed a new patch to mquickjs (`JS_DefinePropertyValueStr`).",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If your code registers or removes teardown callbacks more than once, check the return values, because those calls now fail with a thrown error. Error codes passed to the throw functions now show up on the error's `code` property."
+  }
+}

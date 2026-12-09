@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdb",
+  "sha": "a6b88fe016c22cfbb076b63ea2aacd8646b3b6c6",
+  "date": "2026-12-01T12:43:25-08:00",
+  "subject": "drop bee1, replace changes with batches (#117)",
+  "pr": 117,
+  "url": "https://github.com/holepunchto/hyperdb/pull/117",
+  "release": "7.0.0",
+  "files": 12,
+  "additions": 229,
+  "deletions": 426,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Drop the Hyperbee v1 engine; HyperDB.bee needs Hyperbee2; db.changes() replaced by db.batches()",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The Hyperbee v1 engine and the hyperbee dependency are gone. HyperDB.bee() now takes a Hyperbee2 instance and throws 'Only Hyperbee2 is supported' for anything else; HyperDB.bee2() remains as an alias. db.changes() is removed. The new db.batches({ head, prefetch }) streams batches newest first as { head, tail, inserts }, and the inserts leave out deletes.",
+    "why": "The commit message gives the goals: remove the bee1 engine and the hyperbee dependency, and replace changes() with a stream built on the Hyperbee2 changes stream.",
+    "why_source": "commit-message",
+    "for_app_developers": "Move any HyperDB.bee(hypercore, ...) calls to a Hyperbee2 instance; v1 data and seq-based checkouts are no longer supported. Replace db.changes() with db.batches(), and use db.diff() if you need deletes. To read only new batches, stop the stream when you reach a batch whose tail equals your known head."
+  }
+}

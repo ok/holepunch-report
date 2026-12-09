@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-cargo",
+  "sha": "ea04691a3a0072a5305a25d2144f41ea03fc8c2d",
+  "date": "2026-11-16T11:34:55+01:00",
+  "subject": "Read required static libraries from `rustc` (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/cmake-cargo/pull/8",
+  "release": "0.1.2",
+  "files": 1,
+  "additions": 65,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Native libraries a crate needs are now read from rustc, not hardcoded",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "At configure time, add_crate compiles an empty staticlib with `rustc --print native-static-libs` and adds the reported libraries and frameworks to the crate target's INTERFACE link libraries. This applies on all platforms. It replaces the fixed Windows list (ntdll, userenv, ws2_32). `/defaultlib` entries are skipped, and libSystem is dropped on Apple.",
+    "why": "Rust only reports the native libraries a static library needs when it builds one. The probe finds the standard library's real dependencies for each target.",
+    "why_source": "code-comments",
+    "for_app_developers": "`rustc` must now be on PATH during CMake configure, and configure fails if the probe fails. Linux and macOS consumers now get system libraries such as pthread, dl and frameworks linked automatically."
+  }
+}

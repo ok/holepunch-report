@@ -1,0 +1,23 @@
+{
+  "repo": "bare-events",
+  "sha": "71be63eb6d6adeeb6930b12a5284412bc0845d7a",
+  "date": "2026-11-30T10:36:49+01:00",
+  "subject": "Export the type inference symbol",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-events/commit/71be63eb6d6adeeb6930b12a5284412bc0845d7a",
+  "release": "2.10.3",
+  "files": 2,
+  "additions": 7,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Export the `eventMap` symbol (reverted in the next commit)",
+    "category": "feature",
+    "impact": "none",
+    "what": "Exported `eventMap` as `Symbol.for('bare.events.map')` at runtime and in the type namespace, and used it as the key of the type-only property. The next commit (4961578) reverted this.",
+    "why": "The commit title says it exported the type inference symbol, presumably so other code could reference the key.",
+    "why_source": "commit-message",
+    "for_app_developers": "No net effect, because this was reverted. `eventMap` is not exported."
+  }
+}

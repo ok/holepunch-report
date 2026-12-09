@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "cf292ccfc6ebaa5cb027749ae20b5fc109d28404",
+  "date": "2026-11-17T14:55:53+05:30",
+  "subject": "Record the buffers finish test (#160)",
+  "pr": 160,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/160",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 34,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Record the buffers finish-test run",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds the buffers finish-test write-up and new TODO entries and sub-items.",
+    "why": "To record gaps in the spec that the buffers run found.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

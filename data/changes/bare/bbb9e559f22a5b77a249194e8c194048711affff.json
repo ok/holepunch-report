@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "bbb9e559f22a5b77a249194e8c194048711affff",
+  "date": "2026-11-17T16:06:55+01:00",
+  "subject": "Update dependencies",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare/commit/bbb9e559f22a5b77a249194e8c194048711affff",
+  "release": "1.38.0",
+  "files": 1,
+  "additions": 22,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Commit with no message or diff",
+    "category": "internal",
+    "impact": "none",
+    "what": "The input has no message or diff for this commit.",
+    "why": "Not stated.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

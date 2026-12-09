@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "d9288e3f8dc6313c555df25727ad500d02519d28",
+  "date": "2026-11-10T11:40:45+01:00",
+  "subject": "Add `watchos` for `Bare.platform` and `arm64-32` for `Bare.arch` (#273)",
+  "pr": 273,
+  "url": "https://github.com/holepunchto/bare/pull/273",
+  "release": "1.37.1",
+  "files": 2,
+  "additions": 18,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `watchos` platform and `arm64-32` architecture identifiers",
+    "category": "feature",
+    "impact": "low",
+    "what": "Builds for watchOS now report `Bare.platform` as `watchos` instead of falling through to `darwin`. The arm64_32 ABI now reports `Bare.arch` as `arm64-32`. Matching `BARE_PLATFORM_WATCHOS` and `BARE_ARCH_ARM64_32` macros and the TypeScript types are added.",
+    "why": "Adds support for building Bare for Apple Watch targets.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you target watchOS, branch on `watchos` and `arm64-32`. Code that expected `darwin` or `arm64` on those builds will now see the new values."
+  }
+}

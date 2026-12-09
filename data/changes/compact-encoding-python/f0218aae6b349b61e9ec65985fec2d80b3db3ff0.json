@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-python",
+  "sha": "f0218aae6b349b61e9ec65985fec2d80b3db3ff0",
+  "date": "2026-11-25T18:51:33+05:30",
+  "subject": "Track agent work in TODO.md (#32)",
+  "pr": 32,
+  "url": "https://github.com/holepunchto/compact-encoding-python/pull/32",
+  "release": "0.1.2",
+  "files": 1,
+  "additions": 11,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add TODO.md for tracking agent tasks",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a TODO.md that defines how agent tasks are tracked in the repo.",
+    "why": "Matches the task-tracking setup in the sibling repos.",
+    "why_source": "commit-message",
+    "for_app_developers": "No library change."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "gip-remote",
+  "sha": "905626778d7da78363ea8cac6650a2ae896206fd",
+  "date": "2026-11-17T18:28:48+01:00",
+  "subject": "Align (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/gip-remote/pull/6",
+  "release": "2.3.0",
+  "files": 9,
+  "additions": 346,
+  "deletions": 79,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Track which commit last touched each file; writes are now transactional (2.2.0)",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a @gip/file-commits collection (schema v5), keyed by branch and path and holding commitOid. It is written next to each @gip/files row, filled in on idempotent re-pushes, and deleted with the branch or tag. push, deleteBranch, deleteTag and setHead now run inside a single db transaction.",
+    "why": "The files struct is compact and can't gain fields, so commit attribution lives in a separate collection. Transactions mean readers never see a half-applied push.",
+    "why_source": "commit-message",
+    "for_app_developers": "Read @gip/file-commits by { branch, path } to get the commit oid that last changed a file. Writes now become visible all at once when they finish, never partially."
+  }
+}

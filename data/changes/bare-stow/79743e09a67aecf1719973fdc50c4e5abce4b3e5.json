@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "79743e09a67aecf1719973fdc50c4e5abce4b3e5",
+  "date": "2026-11-13T12:52:58+01:00",
+  "subject": "Load the app entry using `require()` (#57)",
+  "pr": 57,
+  "url": "https://github.com/holepunchto/bare-stow/pull/57",
+  "release": "0.3.9",
+  "files": 5,
+  "additions": 8,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Entry shim loads the app entry with `require()` instead of `import()`",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The generated bundle shim now calls `ipc.run(() => require(entry), ...)` instead of `import(entry)`. The README's dev example is updated to match.",
+    "why": "Lets the shim run on engines without ES module support.",
+    "why_source": "code-comments",
+    "for_app_developers": "Your entry is now loaded through `require()`. Hand-written dev shims should follow the new README example. The dev dependency moves to bare-stow-runtime ^0.1.2."
+  }
+}

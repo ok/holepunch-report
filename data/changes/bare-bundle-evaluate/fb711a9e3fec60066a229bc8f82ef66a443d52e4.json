@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-evaluate",
+  "sha": "fb711a9e3fec60066a229bc8f82ef66a443d52e4",
+  "date": "2026-11-11T13:35:19+01:00",
+  "subject": "Use `bare-host-parser` (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/bare-bundle-evaluate/pull/6",
+  "release": "2.0.2",
+  "files": 3,
+  "additions": 7,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Get runtime platform conditions from bare-host-parser",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The Bare and Node runtime adapters used to build their resolution conditions by splitting the host string on `-`. They now call `bare-host-parser`'s `conditions(host)`, which is a new dependency.",
+    "why": "Hands host-to-condition parsing to the shared parser instead of a plain string split.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The conditions used to resolve package `exports`/`imports` may now differ from the old split-by-dash list. Packages with platform-specific conditional exports can resolve differently, so check them on the hosts you target."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "385bc386b07faaa3aaee5890452e357279e5c29f",
+  "date": "2026-11-26T18:12:54+01:00",
+  "subject": "Handle CRT selection in debug builds",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/385bc386b07faaa3aaee5890452e357279e5c29f",
+  "release": null,
+  "files": 2,
+  "additions": 28,
+  "deletions": 24,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Let consumers choose the Windows CRT for libc++, including debug builds",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The c++ package no longer forces `/MT` or `/MTd`. It reads the consumer's `MSVC_RUNTIME_LIBRARY` to link the matching `libcpmt`/`libcpmtd` and excludes the other `libcmt` variant.",
+    "why": "Every object in a program must use the same C runtime, so the linked C++ runtime must match the one the consumer selects.",
+    "why_source": "code-comments",
+    "for_app_developers": "On Windows, set `MSVC_RUNTIME_LIBRARY` to a static runtime (`MultiThreaded` or `MultiThreadedDebug`). The package no longer sets `/MT` for you."
+  }
+}

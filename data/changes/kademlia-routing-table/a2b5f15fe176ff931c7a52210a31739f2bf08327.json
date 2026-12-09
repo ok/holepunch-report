@@ -1,0 +1,23 @@
+{
+  "repo": "kademlia-routing-table",
+  "sha": "a2b5f15fe176ff931c7a52210a31739f2bf08327",
+  "date": "2026-12-01T15:31:18+01:00",
+  "subject": "Fix repo names + fix CI (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/kademlia-routing-table/pull/15",
+  "release": "1.0.7",
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update repository URLs to holepunchto",
+    "category": "internal",
+    "impact": "none",
+    "what": "The repository, bugs and homepage URLs in package.json now point to holepunchto.",
+    "why": "The repo moved from mafintosh to holepunchto.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

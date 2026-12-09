@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "6dc3e09876429de7578a121cef1c2ed1eea7a9b3",
+  "date": "2026-12-03T08:48:20+01:00",
+  "subject": "Add `--jitless` (#291)",
+  "pr": 291,
+  "url": "https://github.com/holepunchto/bare/pull/291",
+  "release": "1.40.0",
+  "files": 2,
+  "additions": 3,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `--jitless` flag to the CLI",
+    "category": "feature",
+    "impact": "low",
+    "what": "`bare --jitless` sets the platform option `disable_optimizing_compiler`.",
+    "why": "Lets users run without the optimizing compiler.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass `--jitless` to the `bare` CLI to disable the optimizing compiler."
+  }
+}

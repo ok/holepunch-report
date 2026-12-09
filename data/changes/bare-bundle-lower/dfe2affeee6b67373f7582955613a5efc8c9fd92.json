@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-lower",
+  "sha": "dfe2affeee6b67373f7582955613a5efc8c9fd92",
+  "date": "2026-12-02T18:23:34+01:00",
+  "subject": "Support JSX (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/bare-bundle-lower/pull/8",
+  "release": "0.1.4",
+  "files": 10,
+  "additions": 469,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Support lowering JSX with the React automatic runtime, configurable via `jsx.importSource`",
+    "category": "feature",
+    "impact": "high",
+    "what": "JSX is now parsed and lowered to `jsx()`/`jsxs()` calls imported from `${importSource}/jsx-runtime` (default `react`; a module can override it with `@jsxImportSource`). Without a recorded type, `.jsx` files are now treated as modules. The runtime import is resolved by copying the resolution that other modules in the bundle use, and it is an error if no other module resolves it or they resolve it differently. With `esnext` and `esm`, modules that contain no JSX are now returned exactly as written instead of being reprinted.",
+    "why": "Lets bundles that contain JSX run without a separate JSX transform.",
+    "why_source": "commit-message",
+    "for_app_developers": "Make sure another module, such as the entry point, imports the JSX runtime so the bundle has a resolution for it. An empty `jsx.importSource` throws a TypeError."
+  }
+}

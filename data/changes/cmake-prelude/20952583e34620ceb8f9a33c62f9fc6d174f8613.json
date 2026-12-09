@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "20952583e34620ceb8f9a33c62f9fc6d174f8613",
+  "date": "2026-11-16T14:26:30+01:00",
+  "subject": "Add `EXPORT` (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/cmake-prelude/pull/4",
+  "release": "0.1.1",
+  "files": 2,
+  "additions": 41,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add EXPORT option to install targets without adding them to a package",
+    "category": "feature",
+    "impact": "low",
+    "what": "Both functions accept `EXPORT <bool>`, which defaults to ON. When it is off, the targets are still installed but are not added to the `<name>` package.",
+    "why": "Targets that depend on imported targets with no package of their own can't be exported.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass `EXPORT OFF` when a target links non-exportable imported targets and package generation would otherwise fail."
+  }
+}

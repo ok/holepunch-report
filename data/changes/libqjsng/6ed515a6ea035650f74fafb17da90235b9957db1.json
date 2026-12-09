@@ -1,0 +1,23 @@
+{
+  "repo": "libqjsng",
+  "sha": "6ed515a6ea035650f74fafb17da90235b9957db1",
+  "date": "2026-11-12T08:46:44+01:00",
+  "subject": "Add continuation frame APIs (#1)",
+  "pr": 1,
+  "url": "https://github.com/holepunchto/libqjsng/pull/1",
+  "release": null,
+  "files": 2,
+  "additions": 242,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add continuation snapshot, scope and variable APIs",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds js_get_continuation_snapshot, js_open_continuation_scope, js_close_continuation_scope, js_get_continuation_variable and js_open_continuation_variable_scope. The unhandled rejection callback runs with the snapshot captured when the promise was rejected. Finalizers run with an empty snapshot.",
+    "why": "Brings the continuation-frame API from libjs to the QuickJS-NG backend.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can now set and read async-context-style variables through the C API. Carrying them across promise reactions is not supported on this backend; its test is skipped."
+  }
+}

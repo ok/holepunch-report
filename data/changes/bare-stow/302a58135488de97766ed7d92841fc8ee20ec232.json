@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "302a58135488de97766ed7d92841fc8ee20ec232",
+  "date": "2026-12-04T16:01:11+01:00",
+  "subject": "Bump minimum `bare-kit-swift`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow/commit/302a58135488de97766ed7d92841fc8ee20ec232",
+  "release": "0.4.2",
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "bare-kit Swift harnesses now require bare-kit-swift 2.6.0 or later",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The generated Swift package dependency on bare-kit-swift now starts at 2.6.0 instead of 2.5.0, for both the V8 and JavaScriptCore engines.",
+    "why": "Not stated in the commit; it raises the minimum supported bare-kit-swift version.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "iOS and macOS apps using the bare-kit target will resolve bare-kit-swift 2.6.0 or later."
+  }
+}

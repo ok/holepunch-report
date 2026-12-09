@@ -1,0 +1,23 @@
+{
+  "repo": "bare-firebase-messaging",
+  "sha": "a120578d5bad9729ba5ecb8443aa3a9b0219d9b6",
+  "date": "2026-12-09T09:43:41+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-firebase-messaging/commit/a120578d5bad9729ba5ecb8443aa3a9b0219d9b6",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README containing the module name and a one-line description.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do yet. The repository has no code."
+  }
+}

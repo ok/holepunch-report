@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "d747173963b8362c522b54d7a6038ef1c93f1e2b",
+  "date": "2026-11-30T14:22:20+01:00",
+  "subject": "Update `bare-sidecar`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow/commit/d747173963b8362c522b54d7a6038ef1c93f1e2b",
+  "release": "0.4.0",
+  "files": 6,
+  "additions": 11,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "bare-sidecar harness now targets bare-sidecar ^1.0.0 and no longer sets stdio: 'inherit'",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Generated sidecar harnesses now declare `bare-sidecar` `^1.0.0` and spawn with `new Sidecar(bundle, opts)`. The default `{ stdio: 'inherit' }` is no longer set. The README now says a sidecar exits as soon as its IPC closes if the host goes away without terminating it.",
+    "why": "Update to bare-sidecar 1.0.",
+    "why_source": "commit-message",
+    "for_app_developers": "Sidecar output is no longer inherited by default. Pass `stdio: 'inherit'` to `start()` if you relied on it, and make sure your host uses bare-sidecar 1.x."
+  }
+}

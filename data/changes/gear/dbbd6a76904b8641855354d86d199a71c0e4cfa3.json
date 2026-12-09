@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "dbbd6a76904b8641855354d86d199a71c0e4cfa3",
+  "date": "2026-11-20T23:24:35+02:00",
+  "subject": "feat: create tags from the UI (#28)",
+  "pr": 28,
+  "url": "https://github.com/holepunchto/gear/pull/28",
+  "release": null,
+  "files": 7,
+  "additions": 335,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Create lightweight tags from the Tags tab or a commit page",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `createTag` and `tagNameError` in tags.js, which create a lightweight tag on a branch head or a full commit id by pushing the tag ref. Tag names are checked against git's naming rules. The Tags tab gets a 'New tag' form and commit pages get 'Tag this commit'; both appear only on repos this device can write to. Tests are included.",
+    "why": "A lightweight tag needs no new objects, so tagging from the UI is a single push of the tag ref.",
+    "why_source": "commit-message",
+    "for_app_developers": "Owners can tag from the UI. Existing tags, invalid names and unknown targets are refused with a TagError, which the form shows as a 400 error."
+  }
+}

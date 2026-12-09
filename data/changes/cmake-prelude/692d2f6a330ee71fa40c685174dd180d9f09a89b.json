@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "692d2f6a330ee71fa40c685174dd180d9f09a89b",
+  "date": "2026-11-16T12:56:04+01:00",
+  "subject": "Add `SOURCES NONE` for header-only libraries (#3)",
+  "pr": 3,
+  "url": "https://github.com/holepunchto/cmake-prelude/pull/3",
+  "release": "0.1.1",
+  "files": 2,
+  "additions": 38,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add SOURCES NONE for header-only libraries",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`SOURCES NONE` creates only `<name>_headers` and makes `<name>` an alias of it. STATIC_LINK, SHARED_LINK, SHARED and `::<TYPE>` entries are rejected with it. LINK entries of the form `<package>::static` and `<package>::shared` now also become package dependencies.",
+    "why": "Supports header-only libraries.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass `SOURCES NONE` for header-only libraries. Linking `<package>::static` or `<package>::shared` directly now also adds that package to the installed config."
+  }
+}

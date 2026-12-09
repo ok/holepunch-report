@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-swift",
+  "sha": "f5d5ef5029c536eebd2963b604bccb81592d5433",
+  "date": "2026-11-25T15:13:26+01:00",
+  "subject": "Add missing project version",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-swift/commit/f5d5ef5029c536eebd2963b604bccb81592d5433",
+  "release": "2.4.3",
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Set a project version so the framework's bundle version is filled in",
+    "category": "fix",
+    "impact": "low",
+    "what": "The CMake project now declares version 2.4.2. Before this, the framework's bundle version and short version strings were built from an undefined PROJECT_VERSION.",
+    "why": "The project version was missing, so the framework's Info.plist had no version.",
+    "why_source": "commit-message",
+    "for_app_developers": "The BareKit framework's Info.plist now has a version. A later commit in this batch changes it to the Bare Kit version."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "f32ff6721e7d771a5c0cd19da038fd7d77271dd6",
+  "date": "2026-12-04T18:03:34+01:00",
+  "subject": "Fast suspend (#125)",
+  "pr": 125,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/125",
+  "release": null,
+  "files": 3,
+  "additions": 57,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Suspend stops new dials right away and releases pending flushes",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Suspend now stops the dialer first, so queued dials stop after waiting for a slot or jitter instead of starting. While suspended, `flush()` only waits for dials already in flight, and pending flush requests are released on suspend. Dials cancelled this way are retried after resume.",
+    "why": "To make suspend faster and avoid starting dials during teardown.",
+    "why_source": "commit-message",
+    "for_app_developers": "`suspend()` finishes faster, and `flush()` called during suspension returns without waiting for new dials."
+  }
+}

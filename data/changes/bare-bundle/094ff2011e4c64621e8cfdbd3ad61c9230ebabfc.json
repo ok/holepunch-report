@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle",
+  "sha": "094ff2011e4c64621e8cfdbd3ad61c9230ebabfc",
+  "date": "2026-11-16T10:47:12+01:00",
+  "subject": "Add optional `type` property (#12)",
+  "pr": 12,
+  "url": "https://github.com/holepunchto/bare-bundle/pull/12",
+  "release": "1.12.0",
+  "files": 4,
+  "additions": 70,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Files in a bundle can now record an optional module type",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`bundle.write()` takes a new `type` option (such as 'script', 'module', 'json', 'text', 'binary', 'addon' or 'bundle'), and a new `bundle.type(key)` method returns it. The type is written to the header only when it is set, survives `toBuffer()`/`Bundle.from()` and mounting, and defaults to `null`. If `type` is anything other than a string or `null`, `write()` throws a TypeError.",
+    "why": "So a bundle can record how each file should be loaded. Files without a type still have their type inferred at load time, the same as files outside a bundle.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass `{ type: 'module' }` (or another type name) to `write()` to fix how a file loads, and read it back with `bundle.type(key)`. Bundles without types serialise the same as before."
+  }
+}

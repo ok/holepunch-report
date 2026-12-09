@@ -1,0 +1,23 @@
+{
+  "repo": "fs-native-extensions",
+  "sha": "1e4de6eb9300dbd508f7940f05f4690854544751",
+  "date": "2026-11-26T12:09:20+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/fs-native-extensions/commit/1e4de6eb9300dbd508f7940f05f4690854544751",
+  "release": "1.6.0",
+  "files": 2,
+  "additions": 4,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build the Node addon with libnapish; source builds now need CMake 4.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "The N-API build now links libnapish instead of using bare-compat-napi headers with NAPI_VERSION=9. The minimum CMake version rises from 3.25 to 4.0, cmake-npm is dropped, and cmake-napi is bumped to ^1.5.0.",
+    "why": "Not stated. The diff shows the switch to the libnapish library in place of the compat headers.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Prebuilt users are unaffected. Building from source now requires CMake 4.0 or newer."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "52fa5c90aabf6eda6e0713997a7e268da987e253",
+  "date": "2026-11-16T15:18:16+01:00",
+  "subject": "Remove conditionals",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/52fa5c90aabf6eda6e0713997a7e268da987e253",
+  "release": null,
+  "files": 2,
+  "additions": 9,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Custom V8 and libc++ targets are no longer supported; prebuilds are always used",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The `if(NOT TARGET v8)` and `if(NOT TARGET c++)` guards were removed, so the build always creates both targets from the GN prebuilds. The README no longer says you can supply your own V8.",
+    "why": "Not stated. The commit simplifies the build to a single supported V8 source.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Projects that defined their own `v8` or `c++` target must switch to the chromium-prebuilds V8 and set `GN_DIR` and `GN_OUT_DIR`."
+  }
+}

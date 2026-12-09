@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-dotnet",
+  "sha": "9819285bdc7d9706c10c21624135a12180536fe4",
+  "date": "2026-12-07T10:54:33+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/compact-encoding-dotnet/commit/9819285bdc7d9706c10c21624135a12180536fe4",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit adding a README for the repository",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README naming the project and describing it as a .NET port of compact-encoding with the same ABI.",
+    "why": "Sets up the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do yet because this commit contains no code."
+  }
+}

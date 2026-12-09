@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-bare-bundle",
+  "sha": "4b9a39d6c175158559b663c4cfc43c572ab6be6c",
+  "date": "2026-11-16T12:50:18+01:00",
+  "subject": "Add `COMPRESSED` (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/cmake-bare-bundle/pull/8",
+  "release": "3.2.0",
+  "files": 5,
+  "additions": 13,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `COMPRESSED` option to `add_bare_bundle` to minify bundled modules",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`add_bare_bundle` now accepts a `COMPRESSED` flag. With it set, the bundle's modules are minified with `bare-bundle-compress` before the bundle is written. The minimum `bare-bundle` version is now ^1.12.0, and the internal script argument order changed so `HOST` comes before `LINKED`.",
+    "why": "Lets builds produce smaller bundles. The commit and README do not state a further reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Add `COMPRESSED` to `add_bare_bundle(...)` to get minified bundles. Existing CMake calls don't need changes. Only code that invokes `bundle.js` or `dependencies.js` directly must use the new argument order."
+  }
+}

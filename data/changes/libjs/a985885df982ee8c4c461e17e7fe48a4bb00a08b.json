@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "a985885df982ee8c4c461e17e7fe48a4bb00a08b",
+  "date": "2026-11-17T12:16:36+01:00",
+  "subject": "Add back the plug-in block",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/a985885df982ee8c4c461e17e7fe48a4bb00a08b",
+  "release": null,
+  "files": 1,
+  "additions": 21,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Restore the plug-in path for a predefined `js_headers` target",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The early-return check now looks for `js_headers` instead of `js`. When `js_headers` already exists, the build adds `js.h` as a header file set, the libuv include directories and `utf::headers` to it, then returns.",
+    "why": "This brings back the plug-in block that let an embedding project supply the implementation while still getting libjs headers.",
+    "why_source": "commit-message",
+    "for_app_developers": "Embedders that plug in their own implementation should predefine `js_headers` instead of `js`, and they will get the headers and dependencies configured."
+  }
+}

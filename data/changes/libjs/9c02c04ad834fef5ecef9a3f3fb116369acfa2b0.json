@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "9c02c04ad834fef5ecef9a3f3fb116369acfa2b0",
+  "date": "2026-11-11T22:19:23+01:00",
+  "subject": "Add continuation frame APIs (#88)",
+  "pr": 88,
+  "url": "https://github.com/holepunchto/libjs/pull/88",
+  "release": null,
+  "files": 10,
+  "additions": 1229,
+  "deletions": 29,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add continuation snapshot and continuation variable APIs",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `js_get_continuation_snapshot`, `js_open_continuation_scope`, `js_open_continuation_variable_scope`, `js_close_continuation_scope` and `js_get_continuation_variable`. They let symbol-keyed variables follow async execution through promise reactions, and scopes nest as a stack. Finalizers now run with an empty snapshot. Unhandled rejection handlers run with the snapshot that was current when the promise was rejected.",
+    "why": "Gives embedders a way to carry async context (such as AsyncLocalStorage-style data) across promise reactions and native I/O callbacks.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use these to carry context across async boundaries. Capture a snapshot and restore it with `js_open_continuation_scope` before calling into JavaScript from I/O callbacks, and close scopes in reverse order. Don't expect finalizers to see continuation variables."
+  }
+}

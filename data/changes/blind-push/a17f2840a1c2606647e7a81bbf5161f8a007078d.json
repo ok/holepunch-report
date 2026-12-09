@@ -1,0 +1,23 @@
+{
+  "repo": "blind-push",
+  "sha": "a17f2840a1c2606647e7a81bbf5161f8a007078d",
+  "date": "2026-11-17T20:02:26+07:00",
+  "subject": "Refactor/match notification api to hypercore (#30)",
+  "pr": 30,
+  "url": "https://github.com/holepunchto/blind-push/pull/30",
+  "release": "1.3.0",
+  "files": 6,
+  "additions": 340,
+  "deletions": 22,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `upgrade: { start, length }` option and wire field, matching hypercore; deprecate upgradeLength",
+    "category": "feature",
+    "impact": "medium",
+    "what": "createNotification accepts `upgrade: { start, length }`, which takes priority over the deprecated `upgradeLength`. Only upgrades with start 0 and 0 < length < core.length are used; anything else falls back to a full upgrade. BlindPeerRequest's block gets an optional `upgrade` field (schema version 3), and the wire field `upgradeLength` is kept.",
+    "why": "To match hypercore's upgrade shape. The old wire field name stays because renaming it would drop the value for old clients unless blind-peer was updated at the same time.",
+    "why_source": "commit-message",
+    "for_app_developers": "Prefer `upgrade: { start: 0, length }` over `upgradeLength`. If you pass both, `upgrade` wins. An unusable `upgrade` gives a full upgrade, not the `upgradeLength` value."
+  }
+}

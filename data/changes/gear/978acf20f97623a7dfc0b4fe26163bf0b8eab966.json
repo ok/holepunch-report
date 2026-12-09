@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "978acf20f97623a7dfc0b4fe26163bf0b8eab966",
+  "date": "2026-11-20T23:24:41+02:00",
+  "subject": "fix: an unnamed record and an empty release line on Library cards (#44)",
+  "pr": 44,
+  "url": "https://github.com/holepunchto/gear/pull/44",
+  "release": null,
+  "files": 2,
+  "additions": 30,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Library shows and deletes unnamed repo records, and hides empty release lines",
+    "category": "fix",
+    "impact": "low",
+    "what": "A repo record with an empty name, left by cloning a git+pear:// link with no /<name>, now shows as \"Unnamed · <short key>\" and can be deleted; the delete action no longer rejects an empty name. The release line on a card now appears only when there is a release or one pending.",
+    "why": "Such records showed as blank cards that couldn't be deleted, and keys with no release showed a meaningless \"no release yet\" line.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can now remove stray unnamed records from the Library. Include the repo name when sharing clone links."
+  }
+}

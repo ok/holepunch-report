@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore-storage",
+  "sha": "79f8b88b7f181445c5bc2aaccdcdb9db7832fc2d",
+  "date": "2026-11-26T13:58:38Z",
+  "subject": "compact for whole range (#138)",
+  "pr": 138,
+  "url": "https://github.com/holepunchto/hypercore-storage/pull/138",
+  "release": null,
+  "files": 2,
+  "additions": 37,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "compact() now covers the core's full key range and frees space from cleared blocks",
+    "category": "fix",
+    "impact": "medium",
+    "what": "HypercoreStorage.compact() used to pass the same key as both the start and end of compactRange, so it compacted an empty range. It now compacts from the core's pointer up to pointer + 1, covering all of that core's core and data keys. A new test checks that space taken by cleared blocks drops to zero after compact.",
+    "why": "Compaction did nothing before, so space from deleted or cleared blocks was never reclaimed. The new test confirms that clearing blocks alone does not free disk space, but compact() now does.",
+    "why_source": "tests",
+    "for_app_developers": "Calling compact() on a core now actually frees disk space after you clear or delete blocks. It may take noticeably longer and do more I/O than before, because it now compacts real data."
+  }
+}

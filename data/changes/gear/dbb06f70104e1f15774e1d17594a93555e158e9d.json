@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "dbb06f70104e1f15774e1d17594a93555e158e9d",
+  "date": "2026-11-20T23:24:47+02:00",
+  "subject": "fix: release installs as command rows, not buttons that change size (#59)",
+  "pr": 59,
+  "url": "https://github.com/holepunchto/gear/pull/59",
+  "release": null,
+  "files": 5,
+  "additions": 53,
+  "deletions": 82,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Install commands show as rows with fixed-width copy buttons",
+    "category": "fix",
+    "impact": "low",
+    "what": "CopyInstall now shows each install command as a row with its own copy button, plus the .npmrc lines npm needs, and takes a `multi` prop. ReleaseInstall now reuses CopyInstall instead of its own copy logic.",
+    "why": "Buttons that changed label also changed size and moved the layout.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass `multi` to CopyInstall for multisig keys to get solid buttons."
+  }
+}

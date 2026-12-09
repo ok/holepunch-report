@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module-traverse",
+  "sha": "fb3e5c34b98bbe0aabfb613e81fa7d96908e56f9",
+  "date": "2026-11-26T12:30:37+01:00",
+  "subject": "Add `typeFor()` (#80)",
+  "pr": 80,
+  "url": "https://github.com/holepunchto/bare-module-traverse/pull/80",
+  "release": "2.8.0",
+  "files": 3,
+  "additions": 61,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `typeFor` option to override a module's type, for example from a bundle",
+    "category": "feature",
+    "impact": "low",
+    "what": "New `typeFor(url)` option. If it returns a nonzero type, that type is used instead of the one implied by the file extension. A `type` import attribute still takes precedence. Returning `undefined` or `0` falls back to the extension.",
+    "why": "To let a recorded type, such as one stored in a bundle, decide a module's type. This comes from the type docs.",
+    "why_source": "code-comments",
+    "for_app_developers": "Pass `typeFor` to apply module types recorded elsewhere, such as in a bundle, during traversal."
+  }
+}

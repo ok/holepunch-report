@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "6827737822d8048b6658079524ee05a1cbe1431e",
+  "date": "2026-11-17T15:30:08+05:30",
+  "subject": "Rewrite the floats and strings records from the cold runs (#163)",
+  "pr": 163,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/163",
+  "release": "0.3.0",
+  "files": 3,
+  "additions": 64,
+  "deletions": 25,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rewrite the floats and strings records from unsteered re-runs",
+    "category": "internal",
+    "impact": "none",
+    "what": "Replaces the floats and strings write-ups with results from re-runs that had no steering in the prompt, and adds TODO entries.",
+    "why": "The first runs relied on runtime primitives or prompt hints, which made the results weaker evidence.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

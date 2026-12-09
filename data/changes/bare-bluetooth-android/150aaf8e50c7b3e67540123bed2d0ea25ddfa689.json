@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-android",
+  "sha": "150aaf8e50c7b3e67540123bed2d0ea25ddfa689",
+  "date": "2026-12-02T11:19:00+01:00",
+  "subject": "feat: add argument validation and destroy guards (#118)",
+  "pr": 118,
+  "url": "https://github.com/holepunchto/bare-bluetooth-android/pull/118",
+  "release": "0.11.10",
+  "files": 17,
+  "additions": 541,
+  "deletions": 40,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Validate arguments, require full 128-bit UUIDs and throw DESTROYED after destroy",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Constructors and methods on Central, Server, Peripheral, Service and Characteristic now validate arguments and throw `TypeError`/`RangeError` for bad input. Examples: UUIDs must be full 128-bit strings, data must be a `Uint8Array`, mtu must be between 23 and 517 and psm between 0 and 0xffff. After `destroy()`, methods on Central and Server and the `psm`/`peer` getters on L2CAPChannel throw a `DESTROYED` error. `destroy()` can now be called more than once safely.",
+    "why": "To fail early in JavaScript with clear messages instead of hitting Java exceptions in the binding, and to stop use after destroy.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Replace short UUIDs like `'feaf'` or `'180D'` with the full 128-bit form. Pass `Uint8Array` data and boolean flags. Don't call methods after `destroy()`. Error messages for bad UUIDs no longer mention `IllegalArgumentException`."
+  }
+}

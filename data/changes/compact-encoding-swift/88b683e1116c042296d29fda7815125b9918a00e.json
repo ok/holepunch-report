@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-swift",
+  "sha": "88b683e1116c042296d29fda7815125b9918a00e",
+  "date": "2026-11-20T20:17:38+05:30",
+  "subject": "add conformance harness for the compact-encoding corpus (#23)",
+  "pr": 23,
+  "url": "https://github.com/holepunchto/compact-encoding-swift/pull/23",
+  "release": null,
+  "files": 9,
+  "additions": 679,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add a test harness that checks the package against the shared compact-encoding-test corpus",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a test harness that runs the shared compact-encoding-test corpus (an npm dev dependency), updates CI to match and explains it in the README.",
+    "why": "To check that the Swift port produces the same bytes as the other compact-encoding implementations.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing changes for apps. Contributors need to run `npm install` before `swift test`."
+  }
+}

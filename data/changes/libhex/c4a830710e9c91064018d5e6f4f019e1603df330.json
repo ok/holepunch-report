@@ -1,0 +1,23 @@
+{
+  "repo": "libhex",
+  "sha": "c4a830710e9c91064018d5e6f4f019e1603df330",
+  "date": "2026-11-13T15:48:01+01:00",
+  "subject": "Test on FreeRTOS",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libhex/commit/c4a830710e9c91064018d5e6f4f019e1603df330",
+  "release": null,
+  "files": 1,
+  "additions": 19,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: add FreeRTOS, Android and iOS build jobs",
+    "category": "internal",
+    "impact": "none",
+    "what": "CI now builds for Android, iOS and FreeRTOS (riscv32 and armv8m, under QEMU), and runs tests on FreeRTOS.",
+    "why": "To cover more target platforms in CI.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

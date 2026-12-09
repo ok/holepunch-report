@@ -1,0 +1,23 @@
+{
+  "repo": "cable",
+  "sha": "93aa93d9cfbcbfe25b230e3a304d3a15280ab540",
+  "date": "2026-12-07T16:24:26+01:00",
+  "subject": "Add Expo target",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cable/commit/93aa93d9cfbcbfe25b230e3a304d3a15280ab540",
+  "release": "2.0.0-0",
+  "files": 15,
+  "additions": 364,
+  "deletions": 136,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add an Expo target and a JS API, and rename the Kotlin `package` option to `identifier`",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Adds an `expo` target. `cable init` picks it when `expo` is in the dependencies. The cores are wired as for react-native, and `expo-cable` is added to the plugins in app.json. The target option `package` for android, jvm and react-native is renamed to `identifier`, and the old name is no longer accepted. `require('cable')` now exports `build()` and `target(base, name)`.",
+    "why": "Supports Expo apps, whose native projects prebuild generates, and lets other tools such as expo-cable call Cable from code. The option is renamed because the same app identifier now also comes from Expo's `android.package`.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "In `cable.config.js`, rename `options.package` to `options.identifier` for android, jvm and react-native targets. For Expo apps, also install `expo-cable` with `npm i -D expo-cable`."
+  }
+}

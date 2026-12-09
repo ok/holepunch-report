@@ -1,0 +1,23 @@
+{
+  "repo": "fs-native-extensions",
+  "sha": "22ca9765db7db166fe0d4f070b21f112c2b7439d",
+  "date": "2026-11-18T14:45:26+01:00",
+  "subject": "Add privacy manifest (#26)",
+  "pr": 26,
+  "url": "https://github.com/holepunchto/fs-native-extensions/pull/26",
+  "release": "1.5.4",
+  "files": 3,
+  "additions": 25,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add an Apple privacy manifest to the Bare addon",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds PrivacyInfo.xcprivacy, which declares file timestamp API access with reason 0A2A.1 and no tracking or data collection. The Bare module now installs it through add_bare_module. cmake-bare is bumped to ^1.15.0.",
+    "why": "Apple requires apps and their bundled native modules to declare why they use certain APIs, such as file timestamps. The commit message does not say this; it is inferred from the manifest's contents.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "iOS and macOS apps that bundle this module through Bare get the module's privacy manifest, so you don't need to declare the file timestamp API for it yourself."
+  }
+}

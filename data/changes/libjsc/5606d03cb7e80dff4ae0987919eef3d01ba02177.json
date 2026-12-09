@@ -1,0 +1,23 @@
+{
+  "repo": "libjsc",
+  "sha": "5606d03cb7e80dff4ae0987919eef3d01ba02177",
+  "date": "2026-11-17T12:04:53+01:00",
+  "subject": "Protect promise handles until completion",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjsc/commit/5606d03cb7e80dff4ae0987919eef3d01ba02177",
+  "release": null,
+  "files": 1,
+  "additions": 15,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Keep promises and their resolvers alive until the deferred is settled",
+    "category": "fix",
+    "impact": "medium",
+    "what": "`js_create_promise` now protects the promise and its resolve and reject functions from garbage collection. The protection is released in `js_resolve_deferred` or `js_reject_deferred`.",
+    "why": "The deferred's handles could be garbage-collected before the promise was settled.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Holding a deferred across async work is now safe. Always settle a deferred, otherwise its promise stays alive."
+  }
+}

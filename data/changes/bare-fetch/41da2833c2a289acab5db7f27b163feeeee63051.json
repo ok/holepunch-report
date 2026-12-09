@@ -1,0 +1,23 @@
+{
+  "repo": "bare-fetch",
+  "sha": "41da2833c2a289acab5db7f27b163feeeee63051",
+  "date": "2026-11-13T14:46:25+01:00",
+  "subject": "Update `bare-https` to v4 (#66)",
+  "pr": 66,
+  "url": "https://github.com/holepunchto/bare-fetch/pull/66",
+  "release": "3.5.0",
+  "files": 2,
+  "additions": 15,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bare-https dependency from v3 to v4",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The `bare-https` dependency moves from ^3.0.0 to ^4.0.0, a major version bump. A new test checks that `fetch` on an `https://` URL rejects with NETWORK_ERROR when the server closes the connection during the TLS handshake. `bare-tcp` is added as a dev dependency for that test.",
+    "why": "The commit message gives no reason. The new test suggests the goal is to make sure a TLS handshake failure surfaces as a normal fetch network error under the new `bare-https` major version.",
+    "why_source": "tests",
+    "for_app_developers": "HTTPS requests now go through `bare-https` v4, so check its changelog for any behaviour you rely on. If a server hangs up during the TLS handshake, expect `fetch` to reject with NETWORK_ERROR."
+  }
+}

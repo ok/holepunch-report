@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-type-strip",
+  "sha": "f18dad900f2c22a812f7446c8b3e386645604d31",
+  "date": "2026-12-02T14:21:56+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-bundle-type-strip/commit/f18dad900f2c22a812f7446c8b3e386645604d31",
+  "release": "0.1.0",
+  "files": 12,
+  "additions": 536,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First implementation: strip TypeScript types from Bare bundle modules",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds typeStrip(bundle), which accepts a Bundle or a buffer and strips types from .ts, .cts, .mts and .tsx modules using bare-type-stripper. Each stripped module is renamed to .js, .cjs, .mjs or .jsx, and the main module, imports map and resolutions are updated to the new keys. JSX, assets and non-module files are left untouched, and a bundle with no TypeScript modules is returned as the same object.",
+    "why": "Lets you strip types at build time so modules don't need stripping when they load. Renaming them stops Bare from stripping them a second time.",
+    "why_source": "commit-message",
+    "for_app_developers": "Run typeStrip after bundling and before writing the bundle or compiling it with bare-bundle-compile. It throws a SyntaxError on syntax it can't erase, such as `enum`, and throws if a renamed key would collide with an existing file (for example main.ts next to main.js)."
+  }
+}

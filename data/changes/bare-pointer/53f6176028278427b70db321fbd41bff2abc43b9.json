@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pointer",
+  "sha": "53f6176028278427b70db321fbd41bff2abc43b9",
+  "date": "2026-12-02T20:24:18+01:00",
+  "subject": "Use view coordinates on all platforms (#22)",
+  "pr": 22,
+  "url": "https://github.com/holepunchto/bare-pointer/pull/22",
+  "release": "0.2.0",
+  "files": 4,
+  "additions": 30,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Android pointer coordinates are now in dp, not pixels",
+    "category": "breaking",
+    "impact": "high",
+    "what": "On Android, the points passed to the pointer and the view size it reports are now in dp. They are converted to pixels using the display density. The README now says which units each platform uses: points on macOS and iOS, logical pixels on Linux, dp on Android and effective pixels on Windows. It also notes that on macOS the app must be launched in the foreground to receive presses.",
+    "why": "So that points use view coordinates in the platform's layout units on every platform, as the other backends already did.",
+    "why_source": "commit-message",
+    "for_app_developers": "On Android, pass coordinates in dp rather than pixels. Tests that use pixel offsets will now press the wrong spot unless the density is 1."
+  }
+}

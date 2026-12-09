@@ -1,0 +1,23 @@
+{
+  "repo": "bare-refresh-transport-tcp",
+  "sha": "32821471fa5350cc2700087fa0a7e697bbbc1a24",
+  "date": "2026-12-02T20:24:38+01:00",
+  "subject": "Export fully resolved `client` (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/bare-refresh-transport-tcp/pull/4",
+  "release": "0.1.1",
+  "files": 2,
+  "additions": 4,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`client` export is now an absolute resolved path to connect(), not a package specifier",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "`exports.client` used to be the string 'bare-refresh-transport-tcp/connect'. It is now `require.resolve('./lib/connect')`, which is a fully resolved file path. The TypeScript type changes from that string literal to `string`.",
+    "why": "A path means the generated entry of a development build can require connect() without resolving this module.",
+    "why_source": "code-comments",
+    "for_app_developers": "If your code compares `client` to the old specifier string or relies on its literal type, update it to accept an absolute path. Generated entries that just require `client` keep working and no longer need this package to be resolvable."
+  }
+}

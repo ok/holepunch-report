@@ -1,0 +1,23 @@
+{
+  "repo": "libhc",
+  "sha": "6adb7ecfcd1422dab7411135c7dce6a16e4516e4",
+  "date": "2026-12-07T16:45:13+01:00",
+  "subject": "Convert `merkle_tree.c` to Rust (#18)",
+  "pr": 18,
+  "url": "https://github.com/holepunchto/libhc/pull/18",
+  "release": null,
+  "files": 37,
+  "additions": 1515,
+  "deletions": 1305,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Store and core become opaque handles; merkle tree moved to Rust and internal headers made private",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`hc_store_t` and `hc_core_t` are now opaque types. `hc_store_init`, `hc_store_create` and `hc_store_get` return pointers through an out-parameter (`hc_store_t **`, `hc_core_t **`), and the destroy functions free them. New getters were added: `hc_core_key`, `hc_core_discovery_key`, `hc_core_length`, `hc_core_byte_length` and `hc_core_tree_hash`. These were removed from the public API: the headers `hc/db.h`, `hc/head.h`, `hc/merkle_tree.h` and `hc/array.h`; `hc_small_key_array_t`; and the exports `hc_core_init`, `hc_core_load`, `hc_core_upgrade_*`, `hc_core_commit` and `hc_merkle_tree_append`. The merkle tree append and the DB batching were rewritten in Rust.",
+    "why": "The merkle tree code was converted from C to Rust, which meant hiding the C struct layouts and internal DB helpers behind opaque handles.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Hold `hc_store_t *` and `hc_core_t *` pointers, create cores with `hc_store_create` or `hc_store_get` instead of `hc_core_init`, and read core state through the new getters instead of struct fields. Code that included `hc/db.h` or used the upgrade/commit API must be rewritten."
+  }
+}

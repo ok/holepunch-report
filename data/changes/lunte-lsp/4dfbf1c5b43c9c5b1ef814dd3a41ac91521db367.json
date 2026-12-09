@@ -1,0 +1,23 @@
+{
+  "repo": "lunte-lsp",
+  "sha": "4dfbf1c5b43c9c5b1ef814dd3a41ac91521db367",
+  "date": "2026-12-03T10:35:11+01:00",
+  "subject": "Review/lsp pr chain (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/lunte-lsp/pull/2",
+  "release": null,
+  "files": 4,
+  "additions": 179,
+  "deletions": 48,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Diagnostic ranges now underline the whole reported token on every line, counted in UTF-16 units",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Diagnostic ranges are now built from the document split on LF, CRLF and CR. Each range covers the identifier at the reported column, or one code point if there is no identifier, and is clamped to the end of the line. The old line-length helper is gone, along with the no-op `initialized` handler. The commit also adds Helix setup docs to the README and a CI job that tests the packaged npm artifact.",
+    "why": "The old helper measured lines after the first one wrongly, so diagnostics past line 1 got zero-width or wrong ranges. Positions also needed to match LSP's UTF-16 columns. The new tests cover these cases, including CR and CRLF line endings, non-ASCII text and errors at the end of a line.",
+    "why_source": "tests",
+    "for_app_developers": "In your editor, lint diagnostics now underline the full identifier, such as an unused variable name, on any line and with any line ending, including lines with emoji or accented characters. To use the server in Helix, follow the new README section."
+  }
+}

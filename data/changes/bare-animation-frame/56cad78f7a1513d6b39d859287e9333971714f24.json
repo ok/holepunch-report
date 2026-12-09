@@ -1,0 +1,23 @@
+{
+  "repo": "bare-animation-frame",
+  "sha": "56cad78f7a1513d6b39d859287e9333971714f24",
+  "date": "2026-12-03T12:40:52+01:00",
+  "subject": "Update `bare-ndk` (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/bare-animation-frame/pull/7",
+  "release": "0.1.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump bare-ndk dependency from ^0.3.1 to ^0.4.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "Changes the runtime dependency on bare-ndk, used by the Android backend, from ^0.3.1 to ^0.4.0.",
+    "why": "The commit message gives no reason. It appears to be a routine update to the latest bare-ndk release.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If your Android app also depends on bare-ndk directly, move it to ^0.4.0 as well so you don't end up with two copies installed. No API change in this module."
+  }
+}

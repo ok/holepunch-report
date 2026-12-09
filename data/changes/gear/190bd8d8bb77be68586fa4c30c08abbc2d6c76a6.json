@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "190bd8d8bb77be68586fa4c30c08abbc2d6c76a6",
+  "date": "2026-11-20T23:24:44+02:00",
+  "subject": "feat: say a release key was made on the repo Releases tab (#52)",
+  "pr": 52,
+  "url": "https://github.com/holepunchto/gear/pull/52",
+  "release": null,
+  "files": 1,
+  "additions": 34,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Repo Releases tab confirms a newly created release key",
+    "category": "feature",
+    "impact": "low",
+    "what": "After a key is created, the repo's Releases tab shows a dismissible notice with next steps, which differ for single-signer and multi-signer keys.",
+    "why": "To guide users through proposing their first release after creating a key.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "This is a UI-only change, so nothing needs to be done."
+  }
+}

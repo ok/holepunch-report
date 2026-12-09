@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-swift",
+  "sha": "b808b0a31816aa782b574a9a999bc96dc8f51174",
+  "date": "2026-12-07T10:51:26+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-swift/commit/b808b0a31816aa782b574a9a999bc96dc8f51174",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README describing the project",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README naming the repo as a Swift code generator for bare-rpc-schema.",
+    "why": "Sets up the new repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to use yet because the repo has no code."
+  }
+}

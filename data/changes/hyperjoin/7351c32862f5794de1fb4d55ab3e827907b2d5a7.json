@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "7351c32862f5794de1fb4d55ab3e827907b2d5a7",
+  "date": "2026-11-20T16:02:54+01:00",
+  "subject": "rename package to `hyperjoin` (#114)",
+  "pr": 114,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/114",
+  "release": "1.4.0",
+  "files": 3,
+  "additions": 6,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Package renamed from @holepunchto/replicator to hyperjoin",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The npm package name is now `hyperjoin`, and the repository URLs and type declaration were updated to match.",
+    "why": "Rename of the module.",
+    "why_source": "commit-message",
+    "for_app_developers": "Install `hyperjoin` and change imports to `require('hyperjoin')`."
+  }
+}

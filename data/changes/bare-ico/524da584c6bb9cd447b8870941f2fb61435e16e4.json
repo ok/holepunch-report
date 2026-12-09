@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ico",
+  "sha": "524da584c6bb9cd447b8870941f2fb61435e16e4",
+  "date": "2026-11-19T17:39:03+01:00",
+  "subject": "ci: bump macOS runner to 15 (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/bare-ico/pull/15",
+  "release": "1.1.1",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: build darwin and iOS prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now use macos-15 runners instead of macos-14.",
+    "why": "Moves CI to a newer macOS runner image. The commit doesn't give a reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. Only CI changed."
+  }
+}

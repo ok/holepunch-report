@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-swift",
+  "sha": "10c176c0a5c8d780e0a0f3aabb633c2cf943a633",
+  "date": "2026-11-10T14:22:56+01:00",
+  "subject": "Add cancellation support (#38)",
+  "pr": 38,
+  "url": "https://github.com/holepunchto/bare-rpc-swift/pull/38",
+  "release": null,
+  "files": 11,
+  "additions": 1102,
+  "deletions": 72,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Add request cancellation, request timeouts, and a new cancel wire message",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Cancelling the task that waits for `request`, `requestWithResponseStream`, `createBidirectionalStream`, or the `streamRequest` response closure now throws `CancellationError` and sends a cancel frame (message type 4) to the peer. Cancelling a task that is reading a reply stream that has not ended does the same. `request` gains a `timeout:` parameter that throws the new `RPCError.timeout`. On the answering side, a cancel from the peer cancels the handler's task, sets the new `IncomingRequest.cancellationError`, ends the request's streams, and drops any answer. When the session ends, running request and event handler tasks are now cancelled too.",
+    "why": "The commit adds cancellation that is ABI-compatible with librpc. The wire format matches librpc's cancel frame, and the code is `CANCELLED` or `TIMEOUT` as in bare-rpc.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you `switch` over `RPCError` without a `default` case, add `.timeout`. A cancelled task now sends a cancel frame, and a peer that doesn't support cancel will fail the session with `unknownMessage`. Handlers may also now see `CancellationError` from `Task.sleep` and similar calls when the peer cancels or the session closes, so check `cancellationError` or `Task.isCancelled` where that matters."
+  }
+}

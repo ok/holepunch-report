@@ -1,0 +1,23 @@
+{
+  "repo": "dht-rpc",
+  "sha": "4566f49c6d627974b392972e4d52d877d258fc53",
+  "date": "2026-11-19T16:39:59+01:00",
+  "subject": "Look up our own id when turning persistent and periodically (#141)",
+  "pr": 141,
+  "url": "https://github.com/holepunchto/dht-rpc/pull/141",
+  "release": "6.30.0",
+  "files": 2,
+  "additions": 113,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Persistent nodes look up their own id on turning persistent and every ~5 minutes",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "A node now runs a background lookup of its own id when it turns persistent (or its id changes) after bootstrap. Persistent nodes also repeat this lookup about every 5 minutes, busy or not. This lookup does not push back the regular refresh timer. It replaces the earlier refresh() call that ran only when the id changed.",
+    "why": "So a node keeps in touch with the nodes closest to its own id. Once persistent, it also gets added to their routing tables.",
+    "why_source": "code-comments",
+    "for_app_developers": "Persistent nodes send a little more background FIND_NODE traffic and should be found more reliably by their closest neighbours. No API changes."
+  }
+}

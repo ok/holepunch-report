@@ -1,0 +1,23 @@
+{
+  "repo": "libhermes",
+  "sha": "66f5304e4ba93d680d07b640f9f03d6614164724",
+  "date": "2026-11-17T12:49:13+01:00",
+  "subject": "Update `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libhermes/commit/66f5304e4ba93d680d07b640f9f03d6614164724",
+  "release": null,
+  "files": 3,
+  "additions": 557,
+  "deletions": 583,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Update cmake-test and simplify test and header setup",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps cmake-test to ^0.1.5, rewrites the test list using add_test_executables, and removes the manual js_headers configuration.",
+    "why": "To use the newer cmake-test API.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

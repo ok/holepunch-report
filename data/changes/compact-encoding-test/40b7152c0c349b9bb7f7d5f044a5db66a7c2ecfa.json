@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "40b7152c0c349b9bb7f7d5f044a5db66a7c2ecfa",
+  "date": "2026-11-17T13:35:49+05:30",
+  "subject": "Record the floats finish test (#158)",
+  "pr": 158,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/158",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 26,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Record the floats finish-test run",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds the floats finish-test write-up and four TODO entries for gaps in the spec.",
+    "why": "To record where the spec left the agent guessing on floats.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

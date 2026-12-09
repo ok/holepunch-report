@@ -1,0 +1,23 @@
+{
+  "repo": "protomux",
+  "sha": "d7628376ab893fffcd2c458a5a9d59a8e2355ca0",
+  "date": "2026-11-09T21:11:14+01:00",
+  "subject": "Reject nested batches (#41)",
+  "pr": 41,
+  "url": "https://github.com/holepunchto/protomux/pull/41",
+  "release": "3.13.1",
+  "files": 2,
+  "additions": 28,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reject batch frames nested inside other batch frames",
+    "category": "security",
+    "impact": "low",
+    "what": "When a batch message on the control session contains another batch message, decoding now throws 'Invalid nested batch' and the stream is destroyed. A `batched` flag is now passed through `_decode` and `_oncontrolsession` so the decoder can tell when it is already inside a batch.",
+    "why": "Nested batches were never valid, and a crafted frame could chain batches inside one another. The test sends exactly that kind of frame, so the change hardens the decoder against malformed remote input.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Normal Protomux senders never produce nested batches, so most apps need no changes. A peer that sends nested batches now has its stream destroyed with 'Invalid nested batch' instead of having the frame processed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "2336e10e874789e91868eac1e3a92289c605936c",
+  "date": "2026-11-26T20:03:18+01:00",
+  "subject": "Move to stateful FF and many other tweaks (#399)",
+  "pr": 399,
+  "url": "https://github.com/holepunchto/autobee/pull/399",
+  "release": "2.16.0",
+  "files": 28,
+  "additions": 2010,
+  "deletions": 2439,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Fast-forward rewritten to stateful per-writer candidates; isIndexer, legacy boot, moveTo timeout and headBarrier removed",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Writers and fast-forward are rewritten: each writer head is a candidate that keeps running, and the best one that is ready is landed on. Removed: `db.isIndexer`, `fastForward.boot.legacy` (and the bare `{key,length}` form), the experimental `headBarrier` gate and its options, and the configurable `maxUntrustedWriters` (now fixed at 128). `db.moveTo(head)` now returns straight away with no result and no `timeout` option, and emits `'move-to'` with `(to, from)` once it lands. `fastForward.boot.head` is now only a trusted hint and is landed on only if it is far enough ahead. Keys passed through boot or moveTo are trusted for good. Fast-forward reads, including those in `warmup` and `mostRecentTrusted`, no longer time out: they fail when the candidate is abandoned or the db closes. The `autobee-wakeup` dependency is replaced by an internal module.",
+    "why": "No reason is given in the commit message. The diff moves from one-shot, timeout-bound fast-forward searches to long-lived candidates per writer that are ranked and cancelled as newer heads arrive.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Remove any use of `isIndexer`, `boot.legacy`, `headBarrier*` and `maxUntrustedWriters`. Stop awaiting a `{to, from}` result from `moveTo` and listen for `'move-to'` instead. Do not rely on boot to land on a head: use `moveTo` if you need that. Add your own timeouts to anything in warmup or trust hooks that reads outside the provided view."
+  }
+}

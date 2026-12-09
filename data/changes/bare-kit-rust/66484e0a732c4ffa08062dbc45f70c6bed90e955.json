@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-rust",
+  "sha": "66484e0a732c4ffa08062dbc45f70c6bed90e955",
+  "date": "2026-11-27T12:35:07+01:00",
+  "subject": "Update Bare Kit to v3.4.0",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-rust/commit/66484e0a732c4ffa08062dbc45f70c6bed90e955",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled Bare Kit from 3.2.1 to 3.4.0",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Prebuilds are now built against Bare Kit 3.4.0 instead of 3.2.1.",
+    "why": "Not stated; it is a dependency update.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Worklets will run on Bare Kit 3.4.0 once new prebuilds are released. The commit does not list the runtime changes between 3.2.1 and 3.4.0."
+  }
+}

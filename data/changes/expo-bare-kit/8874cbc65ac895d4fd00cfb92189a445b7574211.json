@@ -1,0 +1,23 @@
+{
+  "repo": "expo-bare-kit",
+  "sha": "8874cbc65ac895d4fd00cfb92189a445b7574211",
+  "date": "2026-12-07T08:20:20+01:00",
+  "subject": "Don't watch virtual `bare-stow` modules (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/expo-bare-kit/pull/15",
+  "release": "0.4.1",
+  "files": 1,
+  "additions": 11,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Metro no longer watches virtual modules bundled by bare-stow",
+    "category": "fix",
+    "impact": "low",
+    "what": "When Metro collects a worker's source files to watch for changes, it now skips modules under `/node_modules/.bare-stow/`.",
+    "why": "Modules that bare-stow brings along appear in the bundle under a directory that doesn't exist on disk.",
+    "why_source": "code-comments",
+    "for_app_developers": "Metro now only watches worker files that actually exist on disk. You don't need to do anything."
+  }
+}

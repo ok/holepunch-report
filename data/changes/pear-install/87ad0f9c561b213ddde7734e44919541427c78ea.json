@@ -1,0 +1,23 @@
+{
+  "repo": "pear-install",
+  "sha": "87ad0f9c561b213ddde7734e44919541427c78ea",
+  "date": "2026-11-10T17:14:13+05:30",
+  "subject": "Support disabling path modification (#41)",
+  "pr": 41,
+  "url": "https://github.com/holepunchto/pear-install/pull/41",
+  "release": "1.5.0",
+  "files": 2,
+  "additions": 8,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New PEAR_INSTALL_NO_PATH=1 env var stops the installer from changing PATH",
+    "category": "feature",
+    "impact": "low",
+    "what": "Setting `PEAR_INSTALL_NO_PATH=1` turns off PATH changes. On Windows the install directory is no longer added to the User PATH. On other platforms `~/.local/bin` is no longer added to the shell config file.",
+    "why": "Lets users and tooling install without the installer changing their PATH setup.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Set `PEAR_INSTALL_NO_PATH=1` when installing in CI, sandboxes or managed environments where PATH shouldn't change. If you do, add the bin location to PATH yourself."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht-prometheus-bridge-docker",
+  "sha": "ef6b2ea85520e8e390c79236084cd727e80262c7",
+  "date": "2026-11-18T11:03:49+07:00",
+  "subject": "Bump deps and node (#21)",
+  "pr": 21,
+  "url": "https://github.com/holepunchto/hyperdht-prometheus-bridge-docker/pull/21",
+  "release": "2.1.1-r7",
+  "files": 2,
+  "additions": 157,
+  "deletions": 140,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Container base image updated to Node 24.22.3 (bookworm)",
+    "category": "internal",
+    "impact": "low",
+    "what": "The Dockerfile base image moves from node:24.22.1-bookworm to node:24.22.3-bookworm, pinned by a new digest. The diff only changes the Dockerfile, even though the title also mentions bumping dependencies.",
+    "why": "Routine update to the latest Node 24 patch release, per the commit title.",
+    "why_source": "commit-message",
+    "for_app_developers": "Images built from this commit run on Node 24.22.3. You don't need to change anything, but pull the new image to get the runtime patch."
+  }
+}

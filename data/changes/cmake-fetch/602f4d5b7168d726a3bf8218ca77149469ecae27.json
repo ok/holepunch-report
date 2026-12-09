@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-fetch",
+  "sha": "602f4d5b7168d726a3bf8218ca77149469ecae27",
+  "date": "2026-11-16T11:26:09+01:00",
+  "subject": "Remove unused dependency",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-fetch/commit/602f4d5b7168d726a3bf8218ca77149469ecae27",
+  "release": "1.5.5",
+  "files": 1,
+  "additions": 0,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove unused cmake-runtime dev dependency",
+    "category": "internal",
+    "impact": "none",
+    "what": "Drops `cmake-runtime` from devDependencies.",
+    "why": "It was no longer used after the test rewrite.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

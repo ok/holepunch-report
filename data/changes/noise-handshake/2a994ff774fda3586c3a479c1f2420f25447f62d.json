@@ -1,0 +1,23 @@
+{
+  "repo": "noise-handshake",
+  "sha": "2a994ff774fda3586c3a479c1f2420f25447f62d",
+  "date": "2026-11-09T21:01:15+01:00",
+  "subject": "Reject ciphertext shorter than the MAC (#21)",
+  "pr": 21,
+  "url": "https://github.com/holepunchto/noise-handshake/pull/21",
+  "release": "4.2.1",
+  "files": 2,
+  "additions": 14,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Decrypt now rejects ciphertext shorter than the 16-byte MAC with a clear error",
+    "category": "fix",
+    "impact": "low",
+    "what": "Decrypting now throws `ciphertext length of N is shorter than the MAC` when the input, as a Buffer or hex string, is shorter than the 16-byte ChaCha20-Poly1305 tag. Before, there was no explicit length check before the plaintext buffer was allocated and decryption ran.",
+    "why": "The commit title says this rejects ciphertext shorter than the MAC. A new test checks that every length from 0 to 15 bytes throws this error.",
+    "why_source": "commit-message",
+    "for_app_developers": "Truncated or empty ciphertexts now fail with a clear 'shorter than the MAC' error. If your code matches on error messages from `decrypt`, check those checks still work."
+  }
+}

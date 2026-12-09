@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "29370d7d7aa8af34b3e30263636afbd8a8c3ef53",
+  "date": "2026-11-16T13:31:18Z",
+  "subject": "Unapplied writers are replayed on reboot (#353)",
+  "pr": 353,
+  "url": "https://github.com/holepunchto/autobee/pull/353",
+  "release": "2.13.7",
+  "files": 3,
+  "additions": 106,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Writers not yet applied are replayed after a reboot",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The `autobee/previous-drain` checkpoint stored at boot no longer advances while any non-local, non-frozen writer has data in its core beyond the length the system has applied for it. Writers now track `systemLength`.",
+    "why": "Before this, a reboot could skip writer nodes that were blocked on a missing dependency, including nodes from unknown optimistic writers, so they were never applied.",
+    "why_source": "tests",
+    "for_app_developers": "After a restart, nodes that were blocked on a dependency are now applied once the dependency arrives. No code changes are needed."
+  }
+}

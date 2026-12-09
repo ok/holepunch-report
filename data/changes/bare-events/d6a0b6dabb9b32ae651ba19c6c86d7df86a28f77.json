@@ -1,0 +1,23 @@
+{
+  "repo": "bare-events",
+  "sha": "d6a0b6dabb9b32ae651ba19c6c86d7df86a28f77",
+  "date": "2026-11-30T16:13:54+01:00",
+  "subject": "Avoid subclass property collisions (#27)",
+  "pr": 27,
+  "url": "https://github.com/holepunchto/bare-events/pull/27",
+  "release": "2.10.3",
+  "files": 2,
+  "additions": 44,
+  "deletions": 23,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Store listeners under a private symbol instead of `_events`",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Listener storage moved from the `_events` property to a private, non-exported symbol key. Emitters no longer have an `_events` property, so subclasses can define their own `_events` field without breaking event handling.",
+    "why": "Avoids collisions with subclasses that use their own `_events` property. A test covers a subclass that sets a frozen `_events` object.",
+    "why_source": "tests",
+    "for_app_developers": "Code that read or modified `emitter._events` directly will no longer see listener data. Use `listeners()`, `eventNames()` and `listenerCount()` instead. Subclasses can now use `_events` freely."
+  }
+}

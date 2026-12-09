@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-target-react-native",
+  "sha": "fe98d89e7975b4f3a5ad899205217d93875e8442",
+  "date": "2026-11-26T17:32:27+01:00",
+  "subject": "Add `ios.engine` and `android.engine` (#13)",
+  "pr": 13,
+  "url": "https://github.com/holepunchto/bare-stow-target-react-native/pull/13",
+  "release": "0.3.1",
+  "files": 5,
+  "additions": 120,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `ios.engine` and `android.engine` target options for JavaScriptCore and QuickJS",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds the target options `ios.engine` ('v8' or 'javascriptcore') and `android.engine` ('v8' or 'quickjs'). Both default to 'v8'. If either platform uses a non-V8 engine, the bundle is converted to CommonJS and its syntax is lowered to ES2021 for JavaScriptCore or ES2024 for QuickJS. Unknown or invalid options now throw. The bare-stow peer dependency is raised to ^0.3.11.",
+    "why": "Apps that link the smaller JavaScriptCore or QuickJS engine need a bundle those engines can run. Neither engine loads ES modules, and JavaScriptCore lacks class static blocks before iOS 16.4.",
+    "why_source": "commit-message",
+    "for_app_developers": "If your app links JavaScriptCore on iOS or QuickJS on Android, set `targetOptions: { ios: { engine: 'javascriptcore' }, android: { engine: 'quickjs' } }`, and link the addons with the same engine through the bare-kit `engine` option. You need bare-stow 0.3.11 or later."
+  }
+}

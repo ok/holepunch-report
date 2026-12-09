@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-muxer",
+  "sha": "cb10961fe4d9dd9677ce7e00f448041c260d1651",
+  "date": "2026-11-17T09:46:18+01:00",
+  "subject": "Rm wip note (#20)",
+  "pr": 20,
+  "url": "https://github.com/holepunchto/blind-peer-muxer/pull/20",
+  "release": "1.9.0",
+  "files": 1,
+  "additions": 0,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove the 'WIP' note from the README",
+    "category": "docs",
+    "impact": "none",
+    "what": "Removed the 'WIP - nothing to see here' line from the README.",
+    "why": "The module is no longer marked as work in progress.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

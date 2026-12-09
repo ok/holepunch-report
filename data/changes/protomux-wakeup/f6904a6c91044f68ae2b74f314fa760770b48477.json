@@ -1,0 +1,23 @@
+{
+  "repo": "protomux-wakeup",
+  "sha": "f6904a6c91044f68ae2b74f314fa760770b48477",
+  "date": "2026-11-16T22:52:03-06:00",
+  "subject": "push tx (#18)",
+  "pr": 18,
+  "url": "https://github.com/holepunchto/protomux-wakeup/pull/18",
+  "release": "2.9.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix protomux_wakeup_wire_info_tx metric reporting received count instead of transmitted",
+    "category": "fix",
+    "impact": "low",
+    "what": "The `protomux_wakeup_wire_info_tx` Prometheus gauge now reports `stats.wireInfo.tx`. Before, it reported `stats.wireInfo.rx`. The commit also removes misplaced `eslint-disable-line` comments from `registerMetrics`.",
+    "why": "The gauge read the wrong counter and duplicated the rx value.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you use `registerMetrics`, `protomux_wakeup_wire_info_tx` now shows the real transmitted count, so its values will differ from before. Review any dashboards or alerts built on it."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "d5e3973114f85a15be79e610c1ac56c26436e35f",
+  "date": "2026-12-03T19:14:38+01:00",
+  "subject": "Update `bare-native-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-ndk/commit/d5e3973114f85a15be79e610c1ac56c26436e35f",
+  "release": "0.4.3",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bare-native-test dev dependency",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps `bare-native-test` to ^0.2.0.",
+    "why": "Test tooling update.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

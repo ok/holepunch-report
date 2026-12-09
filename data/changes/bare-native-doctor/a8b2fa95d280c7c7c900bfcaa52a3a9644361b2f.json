@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "a8b2fa95d280c7c7c900bfcaa52a3a9644361b2f",
+  "date": "2026-12-07T15:35:38+01:00",
+  "subject": "refactor: normalize the ui layout scale (#111)",
+  "pr": 111,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/111",
+  "release": null,
+  "files": 12,
+  "additions": 181,
+  "deletions": 132,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Restyle the native UI with shared spacing and type tokens",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a token-based theme with a green accent and applies it across components. The picker menu now opens in a portal, and the chat view dismisses the keyboard.",
+    "why": "To make spacing and type consistent across the UI.",
+    "why_source": "commit-message",
+    "for_app_developers": "No impact."
+  }
+}

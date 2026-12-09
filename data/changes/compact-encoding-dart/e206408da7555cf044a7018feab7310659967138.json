@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-dart",
+  "sha": "e206408da7555cf044a7018feab7310659967138",
+  "date": "2026-12-07T10:53:17+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/compact-encoding-dart/commit/e206408da7555cf044a7018feab7310659967138",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README describing the Dart port of compact-encoding",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README that names the repository and describes its purpose.",
+    "why": "Sets up the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No code yet, so there is nothing to use or change."
+  }
+}

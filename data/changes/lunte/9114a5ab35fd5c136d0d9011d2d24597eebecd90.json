@@ -1,0 +1,23 @@
+{
+  "repo": "lunte",
+  "sha": "9114a5ab35fd5c136d0d9011d2d24597eebecd90",
+  "date": "2026-12-07T15:26:30+01:00",
+  "subject": "bump v1.8.7 (#50)",
+  "pr": 50,
+  "url": "https://github.com/holepunchto/lunte/pull/50",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump version to 1.8.7",
+    "category": "internal",
+    "impact": "none",
+    "what": "Changes the package version from 1.8.6 to 1.8.7.",
+    "why": "Release version bump.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

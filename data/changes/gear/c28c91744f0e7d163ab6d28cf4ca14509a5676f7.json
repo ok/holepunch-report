@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "c28c91744f0e7d163ab6d28cf4ca14509a5676f7",
+  "date": "2026-11-20T23:24:36+02:00",
+  "subject": "feat: the repo's Releases tab is home for its releases (#29)",
+  "pr": 29,
+  "url": "https://github.com/holepunchto/gear/pull/29",
+  "release": null,
+  "files": 15,
+  "additions": 943,
+  "deletions": 469,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Repo Releases tab can set up keys and propose releases; already released tags are refused",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "You can now set up a release key on the repo's Releases tab, and the tab shows signers, the release log, a pending proposal's signatures and the propose form. A 'Tag & propose' action (`proposeNewTag`) is added for repo owners. A new page at /releases/[key]/[index] shows a single release. `propose` now refuses a tag that is already in the release log. The key page load now returns `candidates` instead of `tags`, and the form UI is split into reusable components.",
+    "why": "So that neither the Releases tab nor the key page is a dead end, and so a tag cannot be released twice.",
+    "why_source": "commit-message",
+    "for_app_developers": "Proposing an already released tag now fails with 'X is already release #N'. Code that read `tags` from the /releases/[key] load must use `candidates.tags`, where each entry is `{ name, released }`."
+  }
+}

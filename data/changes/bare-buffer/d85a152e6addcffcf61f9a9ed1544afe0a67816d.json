@@ -1,0 +1,23 @@
+{
+  "repo": "bare-buffer",
+  "sha": "d85a152e6addcffcf61f9a9ed1544afe0a67816d",
+  "date": "2026-11-30T09:27:11+01:00",
+  "subject": "Update dependencies",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-buffer/commit/d85a152e6addcffcf61f9a9ed1544afe0a67816d",
+  "release": "3.7.4",
+  "files": 1,
+  "additions": 10,
+  "deletions": 20,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump encoding libraries and use new add_bare_module SOURCES/LINK syntax",
+    "category": "internal",
+    "impact": "low",
+    "what": "Updates the pinned libutf, libbase64 and libhex commits. CMakeLists.txt now uses add_bare_module with SOURCES and LINK arguments instead of separate target_sources and target_link_libraries calls. It links utf::<TYPE> and the header-only targets for base64 and hex.",
+    "why": "Not stated. The diff suggests the build was moved to the newer cmake-bare module API and to the new target names exported by the updated libraries.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No JavaScript API change. If you build bare-buffer from source, you need a cmake-bare version that supports the SOURCES/LINK form of add_bare_module."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libnormalize",
+  "sha": "760fb27e9c8e06f9014fbe6296f17ecf4aedbdfc",
+  "date": "2026-11-13T15:42:21+01:00",
+  "subject": "Test on FreeRTOS",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libnormalize/commit/760fb27e9c8e06f9014fbe6296f17ecf4aedbdfc",
+  "release": null,
+  "files": 2,
+  "additions": 26,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add FreeRTOS, Android and iOS to CI and make benchmarks opt-in",
+    "category": "internal",
+    "impact": "none",
+    "what": "CI now builds for FreeRTOS (riscv32 and armv8m under QEMU), Android and iOS. Tests run on FreeRTOS but not on Android or iOS. When building the project on its own, benchmarks are now off unless `-D BENCH=ON` is passed.",
+    "why": "The commit message says the goal is to test on FreeRTOS.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

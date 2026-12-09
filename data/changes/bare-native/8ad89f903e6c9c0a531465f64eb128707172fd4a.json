@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native",
+  "sha": "8ad89f903e6c9c0a531465f64eb128707172fd4a",
+  "date": "2026-12-07T10:49:41+01:00",
+  "subject": "Hold GTK event loop until the first window opens (#43)",
+  "pr": 43,
+  "url": "https://github.com/holepunchto/bare-native/pull/43",
+  "release": "0.3.11",
+  "files": 5,
+  "additions": 26,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Linux apps keep running until the first window opens, then quit when the last one closes",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Loading bare-native now holds the default GTK application, and creating the first window releases that hold. Other platforms load a no-op module.",
+    "why": "A code comment says GTK quits an application as soon as nothing holds it, while on other platforms only Bare exiting does. The hold makes Linux behave like macOS, where closing the last window quits the app.",
+    "why_source": "code-comments",
+    "for_app_developers": "On Linux, async work before the first window no longer risks the app quitting early. Closing the last window quits the app."
+  }
+}

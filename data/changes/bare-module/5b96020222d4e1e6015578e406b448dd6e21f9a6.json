@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module",
+  "sha": "5b96020222d4e1e6015578e406b448dd6e21f9a6",
+  "date": "2026-11-11T12:35:55+01:00",
+  "subject": "Use `bare-host-parser` (#113)",
+  "pr": 113,
+  "url": "https://github.com/holepunchto/bare-module/pull/113",
+  "release": "7.5.1",
+  "files": 3,
+  "additions": 7,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Derive host conditions with bare-host-parser instead of splitting on '-'",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Conditions taken from host strings (both the native Bare.Addon.host and target hosts) now come from `hostParser.conditions(host)` instead of `host.split('-')`. This applies to module resolution and to picking conditions for addons.",
+    "why": "The commit message doesn't say. The diff suggests the goal is to parse host strings consistently through one shared parser rather than splitting them on dashes.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Which `imports` and `exports` conditions match for a given host may change if the parser's output differs from a plain dash split. Check conditional exports that depend on host or platform tags."
+  }
+}

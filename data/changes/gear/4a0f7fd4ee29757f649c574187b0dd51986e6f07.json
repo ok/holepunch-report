@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "4a0f7fd4ee29757f649c574187b0dd51986e6f07",
+  "date": "2026-11-20T23:24:51+02:00",
+  "subject": "feat: the Releases tab lists releases like the Tags tab (#69)",
+  "pr": 69,
+  "url": "https://github.com/holepunchto/gear/pull/69",
+  "release": null,
+  "files": 2,
+  "additions": 209,
+  "deletions": 113,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "The Releases tab lists releases like the Tags tab",
+    "category": "feature",
+    "impact": "low",
+    "what": "The Releases tab is now a list with one row per signed release, newest first, and a Latest marker on the current one. Releases in progress appear as apricot rows at the top. Above the list, one line per key links to that key's settings.",
+    "why": "To make the Releases tab look and work like the Tags tab.",
+    "why_source": "commit-message",
+    "for_app_developers": "This is a UI change only, with no API impact."
+  }
+}

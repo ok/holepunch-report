@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "50ba960f0d5890b44bb8202e14a76091f09a6467",
+  "date": "2026-11-21T12:18:20+05:30",
+  "subject": "Show the uint forms (#223)",
+  "pr": 223,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/223",
+  "release": null,
+  "files": 2,
+  "additions": 40,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CODECS.md adds a table of the four uint forms with boundary bytes",
+    "category": "docs",
+    "impact": "low",
+    "what": "Adds a table listing each uint form's value range, first byte, total length and the bytes for its lowest and highest values. A test checks each row against the reference.",
+    "why": "Gives port authors concrete boundary encodings for each form.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use the table to check uint boundaries. The last row stops at the reference's 2^53 - 1 limit, though the form reaches 2^64 - 1."
+  }
+}

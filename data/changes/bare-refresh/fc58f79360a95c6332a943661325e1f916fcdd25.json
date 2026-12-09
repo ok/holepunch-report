@@ -1,0 +1,23 @@
+{
+  "repo": "bare-refresh",
+  "sha": "fc58f79360a95c6332a943661325e1f916fcdd25",
+  "date": "2026-12-09T08:42:36+01:00",
+  "subject": "Add `assets` (#18)",
+  "pr": 18,
+  "url": "https://github.com/holepunchto/bare-refresh/pull/18",
+  "release": "0.1.6",
+  "files": 7,
+  "additions": 79,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `assets` option writes bundle assets to a directory as real files",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`Refresh` and `boot()` accept a new `assets` option, a directory path. When it is set, the bundle's assets are written to that directory every time a bundle is mounted, including on updates. The bundle then points to those `file:` URLs. Mounting is now async, and the package now depends on `bare-fs`, `bare-path`, `bare-unpack` and `bare-url`.",
+    "why": "Some code reads assets as files, such as image decoders, and can't read them from a URL inside the bundle.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass `assets: '/path/to/cache/assets'` if your app needs assets as files on disk. They are rewritten whenever they change. Without the option, `import.meta.asset()` still returns URLs inside the bundle."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-test",
+  "sha": "7e0122ddd52b2770a5b0960c7c8fb3e1cab333fd",
+  "date": "2026-11-16T09:18:28+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-test/commit/7e0122ddd52b2770a5b0960c7c8fb3e1cab333fd",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a two-line README.",
+    "why": "Repository bootstrap.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

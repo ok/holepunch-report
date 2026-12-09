@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "ca2352b1b15fab677a2078c656cae49ee7c84ead",
+  "date": "2026-11-26T11:16:29+01:00",
+  "subject": "Use published `chromium-prebuilds` builds",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/ca2352b1b15fab677a2078c656cae49ee7c84ead",
+  "release": null,
+  "files": 6,
+  "additions": 102,
+  "deletions": 11,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Download checksum-verified chromium-prebuilds by default and add CI",
+    "category": "feature",
+    "impact": "medium",
+    "what": "When `GN_DIR`/`GN_OUT_DIR` are not set, the build downloads V8 and libc++ prebuilds from chromium-prebuilds 159.0.8154.28 and checks them against `cmake/prebuilds.sha256`. Adds a CI matrix across platforms and adapts the source to the newer V8 API (`DataV2`, `kFastAPIPointerTag`).",
+    "why": "Makes it possible to build without a local Chromium checkout, pinned to a known V8 version.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Building now works out of the box with the pinned V8. Set `GN_DIR`/`GN_OUT_DIR` only if you want your own V8 build, such as a debug or sanitizer build."
+  }
+}

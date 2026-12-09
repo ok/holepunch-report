@@ -5,7 +5,7 @@
   "subject": "Add `bare-rpc-schema` support and expose commands",
   "pr": null,
   "url": "https://github.com/holepunchto/cable/commit/9d525a5da51db29fe4c2143d5636405bb9f17283",
-  "release": null,
+  "release": "2.0.0-0",
   "files": 51,
   "additions": 1982,
   "deletions": 398,

@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-bare-bundle",
+  "sha": "f3e69fcf71205bb663327de184dce27ca7fdc5f7",
+  "date": "2026-12-03T12:28:21+01:00",
+  "subject": "Follow symlinks",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-bare-bundle/commit/f3e69fcf71205bb663327de184dce27ca7fdc5f7",
+  "release": "3.2.1",
+  "files": 1,
+  "additions": 4,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundling now follows symlinked modules",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`bundle.js` now passes `resolveModule` to `bare-pack` and sets the current working directory as the pack `base`. Previously it unmounted the bundle from `.` after packing.",
+    "why": "The commit message says the change is to follow symlinks during bundling.",
+    "why_source": "commit-message",
+    "for_app_developers": "Dependencies reached through symlinks, such as linked or workspace packages, should now resolve when bundling. Rebuild and check the bundle contents if your project uses symlinked modules."
+  }
+}

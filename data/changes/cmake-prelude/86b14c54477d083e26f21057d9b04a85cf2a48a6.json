@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "86b14c54477d083e26f21057d9b04a85cf2a48a6",
+  "date": "2026-11-26T15:35:47+01:00",
+  "subject": "Fix response file expansion",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-prelude/commit/86b14c54477d083e26f21057d9b04a85cf2a48a6",
+  "release": "0.1.16",
+  "files": 1,
+  "additions": 5,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix response file for undefined symbols on ELF",
+    "category": "fix",
+    "impact": "low",
+    "what": "The response file now holds compiler options (`-u sym`) and is passed directly as `@file` rather than through LINKER:.",
+    "why": "The compiler driver expands the response file itself, so it must contain compiler options rather than linker options.",
+    "why_source": "code-comments",
+    "for_app_developers": "No action needed. This fixes link failures introduced by the previous commit."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "3b206dd15e834500d1d10268be73337bd31e8eb2",
+  "date": "2026-12-01T13:38:37+01:00",
+  "subject": "Release only the discovery sessions opened by each operation (#1273)",
+  "pr": 1273,
+  "url": "https://github.com/holepunchto/pear/pull/1273",
+  "release": null,
+  "files": 4,
+  "additions": 84,
+  "deletions": 55,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Each sidecar operation now leaves only the swarm topics it joined",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Replicator now tracks its own discovery session and destroys only that session on leave, instead of calling `swarm.leave(discoveryKey)`. Provision opens its discovery sessions through Replicator. A test checks that a seed stays discoverable after a provision closes.",
+    "why": "Closing one operation, such as provision, could remove another operation's announcement for the same drive, such as seed.",
+    "why_source": "tests",
+    "for_app_developers": "Running `pear provision` while `pear seed` is running on the same drive no longer stops peers from finding the seed."
+  }
+}

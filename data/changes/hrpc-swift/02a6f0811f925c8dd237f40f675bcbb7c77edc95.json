@@ -1,0 +1,23 @@
+{
+  "repo": "hrpc-swift",
+  "sha": "02a6f0811f925c8dd237f40f675bcbb7c77edc95",
+  "date": "2026-11-09T19:38:08+01:00",
+  "subject": "Update to latest `bare-rpc-swift` (#29)",
+  "pr": 29,
+  "url": "https://github.com/holepunchto/hrpc-swift/pull/29",
+  "release": null,
+  "files": 13,
+  "additions": 319,
+  "deletions": 359,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Generated Swift now targets bare-rpc-swift 2.0: transport-based init and macOS 13 / iOS 15 minimum",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The generated HRPC class now targets bare-rpc-swift 2.0.0. It is a `final`, `Sendable` class built with `HRPC(_ transport: some Transport)`, replacing `HRPC(delegate:)` and `receive(_:)`, and it gains `close()` and `wait()` methods. Handlers live in a lock-guarded `_HRPCDispatcher`. Instead of calling `req.reject`, the dispatcher now throws `RPCRemoteError`, using the codes NO_HANDLER, UNKNOWN_COMMAND, HANDLER_ERROR, DECODE_ERROR and PROTOCOL_ERROR. The generated Package.swift now requires macOS 13 and iOS 15.",
+    "why": "The commit updates the generator to the new major version of bare-rpc-swift, which uses a Transport/Handler model instead of RPCDelegate.",
+    "why_source": "commit-message",
+    "for_app_developers": "Replace your RPCDelegate wiring with a `Transport` (for example `AnyTransport(stream, write:, close:)`), build clients with `HRPC(transport)`, and stop calling `receive(_:)`. Raise your deployment targets to macOS 13 and iOS 15, and use `try await` on stream writes. Event payloads that fail to decode now throw into the RPC session instead of going to `didFailWith`."
+  }
+}

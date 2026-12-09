@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "0331cc15ce59f8ada2859f35a85e533c44165b66",
+  "date": "2026-11-25T18:47:37+05:30",
+  "subject": "Say where a port finding goes (#228)",
+  "pr": 228,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/228",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "TODO.md says where findings from port runs should go",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a process note: a finding goes straight to a PR when CODECS.md already decides the fix, otherwise to TODO.md as needs-triage.",
+    "why": "Sets a process for port findings.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

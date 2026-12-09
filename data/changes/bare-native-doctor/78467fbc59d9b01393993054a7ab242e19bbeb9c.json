@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "78467fbc59d9b01393993054a7ab242e19bbeb9c",
+  "date": "2026-11-26T15:35:19+01:00",
+  "subject": "feat(bluetooth): first bits (#96)",
+  "pr": 96,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/96",
+  "release": null,
+  "files": 5,
+  "additions": 52,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add a Bluetooth module to the native app that shows the adapter state",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a bare-bluetooth module that shows the Central state, plus a custom Info.plist with a Bluetooth usage description.",
+    "why": "A first step toward Bluetooth tests in the native app.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No impact."
+  }
+}

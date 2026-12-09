@@ -1,0 +1,23 @@
+{
+  "repo": "bare-png",
+  "sha": "ab2f5ccd8b76c713a3001b28fe6b1ce29f2fbe3d",
+  "date": "2026-11-30T10:34:58+01:00",
+  "subject": "Handle wider `TypedArray` views (#23)",
+  "pr": 23,
+  "url": "https://github.com/holepunchto/bare-png/pull/23",
+  "release": null,
+  "files": 2,
+  "additions": 37,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "encode() measures pixel data in bytes, so non-Uint8Array typed arrays now work",
+    "category": "fix",
+    "impact": "low",
+    "what": "The native encode binding now multiplies the typed array's element count by its element size to get the byte length. Before, it used the element count. A new test checks that a Uint32Array view gives the same output as a Uint8Array over the same buffer.",
+    "why": "With wider views such as Uint32Array, the element count understated the buffer size. The size check against width * height * 4 then rejected valid pixel data.",
+    "why_source": "tests",
+    "for_app_developers": "You can pass pixel data to png.encode() as any TypedArray view, such as a Uint32Array, without converting it to a Uint8Array first. Calls that used to fail the size check with wider views now succeed."
+  }
+}

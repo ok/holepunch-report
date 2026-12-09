@@ -1,0 +1,23 @@
+{
+  "repo": "bare-cpu-info",
+  "sha": "34e69cd4dcc9cade3e00fc653fc70c133d776240",
+  "date": "2026-11-20T10:29:23+01:00",
+  "subject": "Update `cmake-bare`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-cpu-info/commit/34e69cd4dcc9cade3e00fc653fc70c133d776240",
+  "release": "0.1.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to ^1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "The cmake-bare devDependency moves from ^1.1.6 to ^1.18.0.",
+    "why": "Not stated. It keeps the build tooling up to date.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

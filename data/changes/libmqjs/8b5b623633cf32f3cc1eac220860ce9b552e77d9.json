@@ -1,0 +1,23 @@
+{
+  "repo": "libmqjs",
+  "sha": "8b5b623633cf32f3cc1eac220860ce9b552e77d9",
+  "date": "2026-11-26T18:56:48+01:00",
+  "subject": "Align with `libjs`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libmqjs/commit/8b5b623633cf32f3cc1eac220860ce9b552e77d9",
+  "release": null,
+  "files": 1,
+  "additions": 14,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Change signatures of the snapshot and code-cache functions",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "`js_take_snapshot` and `js_create_{script,module,function}_code_cache` now take `const void **data` plus a `js_snapshot_t **` or `js_code_cache_t **` result. New `js_release_snapshot` and `js_release_code_cache` functions are added. All of these remain unsupported: the create and take functions still throw, and the release functions return -1.",
+    "why": "The commit title says this aligns the API with libjs.",
+    "why_source": "commit-message",
+    "for_app_developers": "Update callers to the new signatures so they compile. The functions are still unsupported in this engine."
+  }
+}

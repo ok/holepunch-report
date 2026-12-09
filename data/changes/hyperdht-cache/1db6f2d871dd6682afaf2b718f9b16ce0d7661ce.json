@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht-cache",
+  "sha": "1db6f2d871dd6682afaf2b718f9b16ce0d7661ce",
+  "date": "2026-12-02T20:50:27+01:00",
+  "subject": "fix ci",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hyperdht-cache/commit/1db6f2d871dd6682afaf2b718f9b16ce0d7661ce",
+  "release": null,
+  "files": 1,
+  "additions": 8,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: add a security job, read-only permissions, and run tests on Bare",
+    "category": "internal",
+    "impact": "none",
+    "what": "The integrate workflow now has read-only contents permission and a security job, and the test job uses bare-base instead of node-base.",
+    "why": "`npm test` runs brittle-bare, so the test job needs Bare installed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

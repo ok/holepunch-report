@@ -1,0 +1,23 @@
+{
+  "repo": "librocksdb",
+  "sha": "13f2a536c72f812d387cd809f93882cb0cc5bfee",
+  "date": "2026-12-01T12:26:41+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#51)",
+  "pr": 51,
+  "url": "https://github.com/holepunchto/librocksdb/pull/51",
+  "release": null,
+  "files": 35,
+  "additions": 167,
+  "deletions": 227,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Switch the build to cmake-prelude and cmake-test, which renames targets and exports symbols",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The build now uses add_library_targets from cmake-prelude, so the old rocksdb_shared and rocksdb_static targets are gone. The in-repo tests and benchmarks now link rocksdb::static or rocksdb::<TYPE>. CMake 4.0 is now required. Public functions are marked with a new ROCKSDB_EXPORT macro. Benchmarks moved to test/bench, and CI was reworked.",
+    "why": "Standardises the build and test setup on shared Holepunch CMake tooling.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "CMake consumers that linked rocksdb_static or rocksdb_shared must switch to the new targets, such as rocksdb::static, and use CMake 4.0 or later. On Windows, shared-library consumers need ROCKSDB_SHARED defined to import symbols."
+  }
+}
