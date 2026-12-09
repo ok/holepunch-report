@@ -17,7 +17,7 @@ eleventyComputed:
 <a class="btn" href="/week/{{ day.week }}/">This week</a><a class="btn" href="/feed/daily.xml">RSS</a>
 </div>
 </div>
-{% if day.headline %}<section class="card" style="margin-top:24px"><h2>{{ day.headline | inline | safe }}</h2><p>{{ day.overview | inline | safe }}</p>
+{% if day.headline %}<section class="card mt-24"><h2>{{ day.headline | inline | safe }}</h2><p>{{ day.overview | inline | safe }}</p>
 <p class="muted small">{{ day.stats.changes }} changes in {{ day.stats.repos }} repositories · {{ day.stats.high }} high impact · {{ day.stats.internal }} internal only</p></section>{% endif %}
 <section>
 <h2>What matters for app developers</h2>
