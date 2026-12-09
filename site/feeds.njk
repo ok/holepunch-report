@@ -1,0 +1,21 @@
+---
+layout: base.njk
+title: Feeds
+nav: feeds
+permalink: /feeds/
+---
+<div class="prose">
+<div class="eyebrow">Feeds</div>
+<h1>Feeds for readers and bots</h1>
+<p>Every feed is available as Atom and as JSON Feed 1.1. Items have a stable ID and permalink, a title that stands on its own, and a plain-text summary of at most 280 characters for cross-posting. Feeds are static files, send permissive CORS headers and need no key.</p>
+<div class="tablebox"><table>
+<thead><tr><th>Feed</th><th>Atom</th><th>JSON</th></tr></thead>
+<tbody>
+<tr><td>Daily digest, one item per day</td><td><a href="/feed/daily.xml">/feed/daily.xml</a></td><td><a href="/feed/daily.json">/feed/daily.json</a></td></tr>
+<tr><td>Weekly digest, one item per week</td><td><a href="/feed/weekly.xml">/feed/weekly.xml</a></td><td><a href="/feed/weekly.json">/feed/weekly.json</a></td></tr>
+<tr><td>High-impact changes, one item per change</td><td><a href="/feed/highlights.xml">/feed/highlights.xml</a></td><td><a href="/feed/highlights.json">/feed/highlights.json</a></td></tr>
+<tr><td>All changes</td><td><a href="/feed/all.xml">/feed/all.xml</a></td><td><a href="/feed/all.json">/feed/all.json</a></td></tr>
+<tr><td>One repository</td><td class="mono">/feed/repo/&lt;name&gt;.xml</td><td class="mono">/feed/repo/&lt;name&gt;.json</td></tr>
+</tbody></table></div>
+<p class="muted">JSON items carry tags for the repository, the category and the impact level, for example <code>hypercore</code>, <code>fix</code>, <code>impact-medium</code>.</p>
+</div>

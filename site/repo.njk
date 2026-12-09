@@ -1,0 +1,29 @@
+---
+layout: base.njk
+nav: repos
+pagination: { data: report.repos, size: 1, alias: repo }
+permalink: "/repo/{{ repo.name }}/"
+eleventyComputed:
+  title: "{{ repo.name }}"
+  description: "Summarised changes to holepunchto/{{ repo.name }}."
+---
+{% import "macros.njk" as m %}
+<div class="muted small"><a href="/repos/">Repositories</a> / {{ repo.area }}</div>
+<div class="head" style="margin-top:10px">
+<div><h1 class="mono">{{ repo.name }}</h1>{% if repo.description %}<p class="muted">{{ repo.description }}</p>{% endif %}</div>
+<div class="btns"><a class="btn" href="https://github.com/holepunchto/{{ repo.name }}">View on GitHub</a><a class="btn" href="/feed/repo/{{ repo.name }}.xml">RSS for this repo</a></div>
+</div>
+<div class="split" style="margin-top:28px">
+<div class="mainc">
+{% for w in repo.weeks %}
+<section{% if loop.first %} style="margin-top:0"{% endif %}>
+<h2><a href="/week/{{ w.id }}/" style="color:inherit">{{ w.label }}</a></h2>
+<div class="stack">{% for c in w.changes %}{{ m.full(c) }}{% endfor %}</div>
+</section>
+{% endfor %}
+</div>
+<aside>
+{% if repo.releases.length %}<div class="card"><h4>Recent releases</h4><div class="list">{% for r in repo.releases %}<a href="https://github.com/holepunchto/{{ repo.name }}/commit/{{ r.sha }}"><span class="mono">{{ r.version }}</span> <span class="muted small">{{ r.label }}</span></a>{% endfor %}</div></div>{% endif %}
+<div class="card"><h4>How to read this</h4><p class="muted">"Why" is labelled with its source. When the commit gives no reason, it is inferred from the diff and tests and marked as such.</p></div>
+</aside>
+</div>

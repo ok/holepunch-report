@@ -1,0 +1,14 @@
+---
+layout: base.njk
+title: Search
+nav: search
+permalink: /search/
+---
+<div class="eyebrow">Search</div>
+<h1>Search all summarised changes</h1>
+<p class="muted">Runs in your browser over a static index. Nothing you type is sent anywhere.</p>
+<p><label for="q" class="small muted">Repository, API name or keyword</label><br><input id="q" type="search" autocomplete="off" autofocus></p>
+<p id="count" class="muted small" aria-live="polite"></p>
+<div id="results" class="rows"></div>
+<noscript><p>Search needs JavaScript. The <a href="/repos/">repository list</a> and <a href="/archive/">archive</a> work without it.</p></noscript>
+<script type="module" src="/js/search.js"></script>

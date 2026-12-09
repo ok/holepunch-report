@@ -1,0 +1,27 @@
+{% import "macros.njk" as m %}
+<div class="head">
+<div><div class="eyebrow">Weekly digest</div><h1>{{ week.label }}</h1></div>
+<div class="btns"><a class="btn" href="/archive/">Earlier weeks</a><a class="btn" href="/feed/weekly.xml">RSS</a></div>
+</div>
+<div class="tiles">
+<div class="card"><div class="n">{{ week.stats.repos }}</div><div class="muted">repositories changed</div></div>
+<div class="card"><div class="n">{{ week.stats.changes }}</div><div class="muted">changes summarised</div></div>
+<div class="card"><div class="n">{{ week.stats.releases }}</div><div class="muted">version releases</div></div>
+<div class="card"><div class="n">{{ week.stats.high }}</div><div class="muted">changes rated high impact</div></div>
+</div>
+<section>
+<h2>What matters for app developers</h2>
+<p class="muted">Ranked by impact on applications built on Pear, Bare and the Hypercore stack.</p>
+<div class="stack">{% for h in week.highlights %}{{ m.highlight(h) }}{% else %}<p class="muted">No highlights for this week yet.</p>{% endfor %}</div>
+</section>
+<section>
+<h2>Day by day</h2>
+<div class="rows">
+{% for d in week.days %}<a class="row" href="/day/{{ d.date }}/"><span class="name">{{ d.short }}</span><span class="text">{{ d.headline or 'Digest pending' }}</span><span class="muted small">{{ d.stats.changes }} changes in {{ d.stats.repos }} repos</span></a>{% endfor %}
+</div>
+</section>
+<section>
+<h2>All repositories with changes</h2>
+<p class="muted">{{ week.stats.repos }} repositories, grouped by area. Each row opens the repository page with a breakdown per change.</p>
+{{ m.groups(week.groups) }}
+</section>
