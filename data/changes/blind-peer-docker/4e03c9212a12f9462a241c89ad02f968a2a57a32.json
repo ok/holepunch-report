@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-docker",
+  "sha": "4e03c9212a12f9462a241c89ad02f968a2a57a32",
+  "date": "2026-12-08T13:16:39+01:00",
+  "subject": "Deps 2026-12-08 (includes hypercore 11.41.2) (#10)",
+  "pr": 10,
+  "url": "https://github.com/holepunchto/blind-peer-docker/pull/10",
+  "release": "1.17.0-r4",
+  "files": 1,
+  "additions": 13,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Commit with no message or diff in the input",
+    "category": "internal",
+    "impact": "none",
+    "what": "The input has no commit message or diff for this commit, so what changed can't be described.",
+    "why": "No reason is stated, and there is no code to infer one from.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to act on from this input. Check the commit in the repository directly if you need the details."
+  }
+}

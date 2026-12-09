@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "ac5bfb5545ae4ba8e7833f008e94dfed88e319b9",
+  "date": "2026-12-08T11:04:19Z",
+  "subject": "emit appended and tests (#405)",
+  "pr": 405,
+  "url": "https://github.com/holepunchto/autobee/pull/405",
+  "release": "2.16.1",
+  "files": 2,
+  "additions": 21,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add 'appended' event, emitted after local nodes are written to the core",
+    "category": "feature",
+    "impact": "low",
+    "what": "The writer now emits an 'appended' event on the autobase instance once a local append has finished and the local core length has been updated. It passes the same nodes array that the existing 'appending' event received.",
+    "why": "The commit message doesn't give a reason. The new test suggests the goal is to give apps a hook that pairs with 'appending' and fires after the append has landed in the local core.",
+    "why_source": "tests",
+    "for_app_developers": "Listen to auto.on('appended', nodes => ...) to run code after your local append is in the core. The nodes object is the same one 'appending' received, so you can match the two events by reference."
+  }
+}

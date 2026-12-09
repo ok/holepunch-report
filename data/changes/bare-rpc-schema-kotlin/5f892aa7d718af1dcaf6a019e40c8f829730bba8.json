@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-kotlin",
+  "sha": "5f892aa7d718af1dcaf6a019e40c8f829730bba8",
+  "date": "2026-12-08T09:37:46+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-kotlin/commit/5f892aa7d718af1dcaf6a019e40c8f829730bba8",
+  "release": "0.1.0",
+  "files": 17,
+  "additions": 2044,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial release: Kotlin code generator for bare-rpc-schema",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds `generate(schema, { package, roles })`. It returns a Kotlin `source` file and a `dependencies` map. The source has a data class, enum class or sealed interface for each schema type, plus a role class and a `<Role>Handlers` interface for each role, built on bare-rpc-kotlin and compact-encoding-kotlin. Also adds `generate.className(role)`, TypeScript types, docs and interop tests against the JavaScript generator.",
+    "why": "It lets Kotlin apps speak bare-rpc-schema protocols with typed requests, streams and events.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Call `generate(schema, { package })` and add the returned dependencies from JitPack. Handlers you leave out reject requests with `UNKNOWN_COMMAND`. The generator throws `TypeError` for a bad package or unknown role, and throws `SchemaError` (RESERVED_NAME, DUPLICATE_NAME, INVALID_NAME) for names that can't be expressed in Kotlin."
+  }
+}

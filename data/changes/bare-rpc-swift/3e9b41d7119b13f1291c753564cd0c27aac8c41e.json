@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-swift",
+  "sha": "3e9b41d7119b13f1291c753564cd0c27aac8c41e",
+  "date": "2026-12-08T11:13:44+01:00",
+  "subject": "Fix some dropped errors (#39)",
+  "pr": 39,
+  "url": "https://github.com/holepunchto/bare-rpc-swift/pull/39",
+  "release": null,
+  "files": 8,
+  "additions": 62,
+  "deletions": 20,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "OutgoingStream.write now throws after the stream is destroyed or the peer stops reading",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Calling `OutgoingStream.write(_:)` on a stream that was closed for any reason other than `end()` now throws instead of silently dropping the data. It throws the error passed to `destroy(error:)`, the error the peer destroyed its end with, the peer's cancellation error, or the new `RPCError.streamClosed`. Writes after `end()` are still dropped without an error. A response stream created after the peer cancelled the request is now aborted with the cancellation error.",
+    "why": "The commit title says some errors were being dropped. A writer that got no error had no way to tell that it should stop writing.",
+    "why_source": "commit-message",
+    "for_app_developers": "Handle errors from `write(_:)` when the stream may be destroyed or the request cancelled, and treat them as a signal to stop writing. Any exhaustive `switch` over `RPCError` needs a case for the new `.streamClosed`."
+  }
+}

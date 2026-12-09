@@ -1,0 +1,23 @@
+{
+  "repo": "bare-user-notifications",
+  "sha": "068a198693dca697884fb6737da4ba1ae576eb8d",
+  "date": "2026-12-08T10:58:08+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-user-notifications/commit/068a198693dca697884fb6737da4ba1ae576eb8d",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit adding a README for the repository",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with the project name and a one-line description.",
+    "why": "Sets up the new repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do yet. This commit contains no code."
+  }
+}

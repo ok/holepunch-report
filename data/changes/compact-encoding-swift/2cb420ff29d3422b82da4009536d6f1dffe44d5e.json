@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-swift",
+  "sha": "2cb420ff29d3422b82da4009536d6f1dffe44d5e",
+  "date": "2026-12-08T13:32:08+05:30",
+  "subject": "Add the 24/40/48/56-bit integer codecs (#30)",
+  "pr": 30,
+  "url": "https://github.com/holepunchto/compact-encoding-swift/pull/30",
+  "release": null,
+  "files": 6,
+  "additions": 265,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add 24/40/48/56-bit unsigned and signed integer codecs",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds the fixed-width codecs `Primitive.UInt24/40/48/56` and zigzag `Primitive.Int24/40/48/56`. The 24-bit codecs use `UInt32`/`Int32` and the 40/48/56-bit codecs use `UInt64`/`Int64`. Values are written little-endian. A new `EncodingError.outOfRange` case is thrown when a value doesn't fit in the target width, including `Int64.min` for `Int56`.",
+    "why": "These widths are covered by the compact-encoding conformance corpus, but this package did not have them, so the conformance run could not execute those cases.",
+    "why_source": "code-comments",
+    "for_app_developers": "You can now encode and decode these widths so they match the JS compact-encoding format. Encoding throws `EncodingError.outOfRange` for values that don't fit. Because `EncodingError` has a new case, any exhaustive `switch` over it without a `default` will no longer compile until you handle `.outOfRange`."
+  }
+}

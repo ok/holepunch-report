@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "b1f49b8f53bf6b9c6dcf76c8768cd705dae0eb5e",
+  "date": "2026-12-08T10:33:12+01:00",
+  "subject": "feat: migrate video converter to the native app (#113)",
+  "pr": 113,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/113",
+  "release": null,
+  "files": 6,
+  "additions": 550,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add an iOS-only VideoConverter module that transcodes sample videos and streams them over local HLS",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a VideoConverter module that transcodes bundled MKV and AVI samples to fragmented MP4 with bare-media, using h264_videotoolbox and AAC. A local HTTP server on 127.0.0.1:8765 serves the output as an HLS playlist with init and media segments, and a WebView plays it. On Android the module only shows a 'not available' notice. App.jsx now hides the Options picker and the Run button for modules without run(), and shows a module's static ui when no session is running. Info.plist adds NSAllowsLocalNetworking.",
+    "why": "The video converter test is moving into the native doctor app. It is limited to iOS because it registers the h264_videotoolbox encoder.",
+    "why_source": "commit-message",
+    "for_app_developers": "The module is a working example of transcoding with bare-media and serving the result as on-demand HLS from a local bare-http1 server. Doctor modules can now provide only a static ui, with no run() function."
+  }
+}

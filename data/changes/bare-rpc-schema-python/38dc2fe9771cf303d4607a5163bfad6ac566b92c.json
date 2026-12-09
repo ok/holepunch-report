@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-python",
+  "sha": "38dc2fe9771cf303d4607a5163bfad6ac566b92c",
+  "date": "2026-12-08T11:22:32+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-python/commit/38dc2fe9771cf303d4607a5163bfad6ac566b92c",
+  "release": "0.1.0",
+  "files": 15,
+  "additions": 1818,
+  "deletions": 1,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "First release: generate Python modules with typed classes and role clients from bare-rpc-schema",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds `generate(schema[, opts])`, which returns the Python `source` and its pip `dependencies` (`bare-rpc ~=0.3.0`, `compact-encoding ~=0.1.2`). The module has data classes, enums and unions for the schema types, plus a class and a `<Role>Handlers` base for each role, covering requests, streamed requests and replies, and events. It also adds `generate.className(role)`. Names that can't be expressed in Python throw a `SchemaError` (`RESERVED_NAME`, `DUPLICATE_NAME` or `INVALID_NAME`), and unknown roles in `opts.roles` throw a `TypeError`.",
+    "why": "To let Python programs speak bare-rpc-schema protocols with JavaScript peers, built on bare-rpc-python and compact-encoding-python.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Generate a module with `generate(schema, { roles })`, write `source` to a `.py` file and install the listed dependencies on Python 3.10 or later. When the peer is JavaScript, keep 64-bit integers within the range JavaScript can represent safely."
+  }
+}

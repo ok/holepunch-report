@@ -1,0 +1,23 @@
+{
+  "repo": "libtt",
+  "sha": "fc7309904cbe168002c663a7645604e526323392",
+  "date": "2026-12-08T14:31:55+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libtt/commit/fc7309904cbe168002c663a7645604e526323392",
+  "release": null,
+  "files": 15,
+  "additions": 130,
+  "deletions": 166,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build moved to cmake-prelude/cmake-test, public API symbols explicitly exported, libuv bumped to 1.53.0",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The hand-written `tt` (object), `tt_shared` and `tt_static` CMake targets are replaced by `add_library_targets` from cmake-prelude, and tests now link against `tt::<TYPE>`. Public functions in `tt.h` are now marked `TT_EXPORT`: dllexport/dllimport on Windows (driven by `TT_BUILDING`/`TT_SHARED`), default visibility with GCC/Clang. `WINDOWS_EXPORT_ALL_SYMBOLS` is gone. The bundled libuv goes from 1.51.0 to 1.53.0, and CI now runs security and lint (prettier) jobs.",
+    "why": "The commit moves the build onto Holepunch's shared CMake helpers (cmake-prelude, cmake-test) instead of keeping custom target setup.",
+    "why_source": "commit-message",
+    "for_app_developers": "If your CMake project links `tt`, `tt_shared` or `tt_static` by name, check the target names cmake-prelude now generates and update your links. On Windows, code linking the shared DLL needs `TT_SHARED` defined so it imports symbols correctly. Also expect libuv 1.53.0."
+  }
+}

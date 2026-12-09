@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "7f393264ef778e8d5175a4c92d62b7d93f5b1ac2",
+  "date": "2026-12-08T12:20:32+01:00",
+  "subject": "Add `bare-rpc-schema` provider (#75)",
+  "pr": 75,
+  "url": "https://github.com/holepunchto/bare-stow/pull/75",
+  "release": "0.4.3",
+  "files": 32,
+  "additions": 842,
+  "deletions": 72,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add typed `bare-rpc-schema` RPC provider; stow and link now clear stale output first",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "Adds a built-in `bare-rpc-schema` RPC library, configured with new `rpcOptions` / `--rpc-option` (`schema`, `client`, `server`). It generates typed clients for JavaScript, Kotlin, Python and Swift harnesses. `stow()` and `link()` now delete the addon, asset and offloaded-file folders that earlier runs wrote before writing new ones. Generated harnesses type `rpc` as a `Client` alias and make `handlers` optional. The Python language also gains a `distribution` option.",
+    "why": "So harness and bundle can talk through typed methods and handlers generated from a schema, and so addons or assets that a bundle no longer loads aren't left in the output.",
+    "why_source": "commit-message",
+    "for_app_developers": "To use typed RPC, pass `client`/`server: 'bare-rpc-schema'` with `rpcOptions: { schema }`, and in the bundle register handlers with `rpc.handle()`. Don't keep your own files in stow/link output folders, because they are now removed. Custom RPC providers must accept `handlers` being `undefined` and add an `options()` method if they take `rpcOptions`, since any `rpcOptions` given to a provider without one are now rejected."
+  }
+}

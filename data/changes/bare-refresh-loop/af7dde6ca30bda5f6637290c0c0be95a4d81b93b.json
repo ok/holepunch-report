@@ -1,0 +1,23 @@
+{
+  "repo": "bare-refresh-loop",
+  "sha": "af7dde6ca30bda5f6637290c0c0be95a4d81b93b",
+  "date": "2026-12-08T13:52:05+01:00",
+  "subject": "Add `signal`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-refresh-loop/commit/af7dde6ca30bda5f6637290c0c0be95a4d81b93b",
+  "release": "0.1.7",
+  "files": 4,
+  "additions": 55,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `signal` option to stop the refresh loop with an AbortSignal",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`loop()` now takes an optional `signal` (an AbortSignal). Aborting it ends the loop, even while it is waiting for the next event, and runs the same cleanup as returning from the loop: watching and serving stop and the app is closed. If the signal is already aborted, the loop returns before it builds anything. `bare-abort-controller` is added as an optional peer dependency for the types.",
+    "why": "Before this change, the only way to stop the loop was to return from the generator, for example by breaking out of `for await`. You could not do that while the loop was waiting for the next event. The README example uses this to shut down on SIGINT.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Pass `signal: controller.signal` and call `controller.abort()` to shut the loop down cleanly from outside, for example on SIGINT. Code that doesn't pass `signal` works as before."
+  }
+}

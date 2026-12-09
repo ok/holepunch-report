@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding",
+  "sha": "a4fb404d5a5d401f85a2e9e785e6ef32576431fa",
+  "date": "2026-12-08T13:39:24+01:00",
+  "subject": "Handle `__proto__` in `any` and `record` (#109)",
+  "pr": 109,
+  "url": "https://github.com/holepunchto/compact-encoding/pull/109",
+  "release": null,
+  "files": 2,
+  "additions": 57,
+  "deletions": 30,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`any` and `record` decoding store `__proto__` as a normal key; records now have a standard prototype",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "When `any` decodes an object, a `__proto__` key is now stored as an ordinary property, the way `JSON.parse` does it. Before, decoding replaced the object's prototype. `record`, `orderedRecord` and `stringRecord` now decode to plain `{}` objects that inherit from `Object.prototype`, not `Object.create(null)` objects, and they handle `__proto__` keys the same way.",
+    "why": "Assigning to `__proto__` changes an object's prototype instead of adding a key. Encoded data could use this to plant inherited properties such as `isAdmin` on objects decoded by `any`.",
+    "why_source": "code-comments",
+    "for_app_developers": "Decoded records now inherit from `Object.prototype`, so lookups like `rec.toString` or `rec.constructor` return inherited values even when those keys are missing. Check membership with `Object.hasOwn` or `in` accordingly. Upgrade if you decode `any` values from untrusted peers."
+  }
+}

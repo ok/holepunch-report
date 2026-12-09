@@ -1,0 +1,23 @@
+{
+  "repo": "libtt",
+  "sha": "01c0b4ec6df8d179a4d8ce4285bb50ad197e08f3",
+  "date": "2026-12-08T14:35:28+01:00",
+  "subject": "Avoid `NULL` dereference",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libtt/commit/01c0b4ec6df8d179a4d8ce4285bb50ad197e08f3",
+  "release": null,
+  "files": 1,
+  "additions": 3,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Unix: tt_pty_spawn no longer dereferences NULL when process args is NULL",
+    "category": "fix",
+    "impact": "low",
+    "what": "On Unix, when `tt_process_options_t.args` is NULL, `tt_pty_spawn` now passes `{file, NULL}` to libuv instead of a NULL argv.",
+    "why": "Passing a NULL `args` array led to a NULL dereference.",
+    "why_source": "commit-message",
+    "for_app_developers": "On Unix you can leave `args` as NULL, and the process gets an argv containing only the file name. Before this fix, doing so could crash."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "pear-mobile",
+  "sha": "968c33053abf863a9fc9758a43d3a92bf41a6fbd",
+  "date": "2026-12-08T11:03:19+01:00",
+  "subject": "fix ota minver race (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/pear-mobile/pull/19",
+  "release": null,
+  "files": 2,
+  "additions": 4,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "OTA minimum-version check moved into pear-runtime-updater to fix a race",
+    "category": "fix",
+    "impact": "medium",
+    "what": "PearRuntime no longer reads /pear.json and compares `updates.minver` itself inside its skipUpdate hook. It now passes `checkMinVersion: true` to pear-runtime-updater (now ^3.5.0) and re-emits the updater's `minver-required` event. The user `skipUpdate` callback is passed straight through, and the bare-semver dependency is gone.",
+    "why": "The commit title says this fixes a race in the OTA minver check. Doing the check inside the updater keeps it tied to the update being applied, instead of using a separate drive read in the skip hook.",
+    "why_source": "commit-message",
+    "for_app_developers": "Keep listening for `minver-required`, but check the payload: it is now whatever the updater emits, not the old `{ minver, version }` object built in bare.js. Your `skipUpdate` callback only decides whether to skip, and the minver check no longer runs inside it."
+  }
+}

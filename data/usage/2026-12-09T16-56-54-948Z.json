@@ -1,0 +1,282 @@
+{
+  "started": "2026-12-09T16:56:54.948Z",
+  "since": "2026-12-08T00:00:00.000Z",
+  "until": "2026-12-09T00:00:00.000Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "autobee",
+      "prompt_chars": 1604,
+      "input_tokens": 2,
+      "cache_write_tokens": 2417,
+      "cache_read_tokens": 0,
+      "output_tokens": 322,
+      "list_price_usd": 0.025784,
+      "duration_ms": 3551
+    },
+    {
+      "kind": "changes",
+      "subject": "bark",
+      "prompt_chars": 427,
+      "input_tokens": 2,
+      "cache_write_tokens": 818,
+      "cache_read_tokens": 1072,
+      "output_tokens": 221,
+      "list_price_usd": 0.0111864,
+      "duration_ms": 2469
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-native-doctor",
+      "prompt_chars": 31288,
+      "input_tokens": 2,
+      "cache_write_tokens": 15689,
+      "cache_read_tokens": 0,
+      "output_tokens": 846,
+      "list_price_usd": 0.14244,
+      "duration_ms": 8270
+    },
+    {
+      "kind": "changes",
+      "subject": "expo-cable",
+      "prompt_chars": 4238,
+      "input_tokens": 2,
+      "cache_write_tokens": 2407,
+      "cache_read_tokens": 1072,
+      "output_tokens": 672,
+      "list_price_usd": 0.0329184,
+      "duration_ms": 6662
+    },
+    {
+      "kind": "changes",
+      "subject": "cable",
+      "prompt_chars": 105136,
+      "input_tokens": 2,
+      "cache_write_tokens": 44163,
+      "cache_read_tokens": 1072,
+      "output_tokens": 1089,
+      "list_price_usd": 0.3753064,
+      "duration_ms": 10826
+    },
+    {
+      "kind": "changes",
+      "subject": "pear-runtime-react-native",
+      "prompt_chars": 8996,
+      "input_tokens": 2,
+      "cache_write_tokens": 4614,
+      "cache_read_tokens": 1072,
+      "output_tokens": 608,
+      "list_price_usd": 0.0492944,
+      "duration_ms": 6268
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-stow",
+      "prompt_chars": 61940,
+      "input_tokens": 2,
+      "cache_write_tokens": 28447,
+      "cache_read_tokens": 1072,
+      "output_tokens": 1032,
+      "list_price_usd": 0.2484384,
+      "duration_ms": 10710
+    },
+    {
+      "kind": "changes",
+      "subject": "paparam",
+      "prompt_chars": 8053,
+      "input_tokens": 2,
+      "cache_write_tokens": 4247,
+      "cache_read_tokens": 1072,
+      "output_tokens": 885,
+      "list_price_usd": 0.0518984,
+      "duration_ms": 9110
+    },
+    {
+      "kind": "changes",
+      "subject": "blind-peer-docker",
+      "prompt_chars": 183,
+      "input_tokens": 2,
+      "cache_write_tokens": 693,
+      "cache_read_tokens": 1072,
+      "output_tokens": 263,
+      "list_price_usd": 0.0110264,
+      "duration_ms": 3102
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-refresh-loop",
+      "prompt_chars": 4948,
+      "input_tokens": 2,
+      "cache_write_tokens": 2740,
+      "cache_read_tokens": 1072,
+      "output_tokens": 419,
+      "list_price_usd": 0.030522399999999998,
+      "duration_ms": 4779
+    },
+    {
+      "kind": "changes",
+      "subject": "compact-encoding",
+      "prompt_chars": 5457,
+      "input_tokens": 2,
+      "cache_write_tokens": 3180,
+      "cache_read_tokens": 1072,
+      "output_tokens": 798,
+      "list_price_usd": 0.041622400000000004,
+      "duration_ms": 8043
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-rpc-schema-swift",
+      "prompt_chars": 66215,
+      "input_tokens": 2,
+      "cache_write_tokens": 28294,
+      "cache_read_tokens": 1072,
+      "output_tokens": 575,
+      "list_price_usd": 0.2380744,
+      "duration_ms": 5628
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-rpc-schema-python",
+      "prompt_chars": 66728,
+      "input_tokens": 2,
+      "cache_write_tokens": 28054,
+      "cache_read_tokens": 1072,
+      "output_tokens": 795,
+      "list_price_usd": 0.2405544,
+      "duration_ms": 7793
+    },
+    {
+      "kind": "changes",
+      "subject": "libtt",
+      "prompt_chars": 18528,
+      "input_tokens": 2,
+      "cache_write_tokens": 10637,
+      "cache_read_tokens": 1072,
+      "output_tokens": 1704,
+      "list_price_usd": 0.1193984,
+      "duration_ms": 16295
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-rpc-schema",
+      "prompt_chars": 478,
+      "input_tokens": 2,
+      "cache_write_tokens": 840,
+      "cache_read_tokens": 1072,
+      "output_tokens": 197,
+      "list_price_usd": 0.0108824,
+      "duration_ms": 2117
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-rpc-swift",
+      "prompt_chars": 11976,
+      "input_tokens": 2,
+      "cache_write_tokens": 5793,
+      "cache_read_tokens": 1072,
+      "output_tokens": 426,
+      "list_price_usd": 0.0550864,
+      "duration_ms": 4291
+    },
+    {
+      "kind": "changes",
+      "subject": "pear-mobile",
+      "prompt_chars": 2549,
+      "input_tokens": 2,
+      "cache_write_tokens": 1754,
+      "cache_read_tokens": 1072,
+      "output_tokens": 537,
+      "list_price_usd": 0.0249944,
+      "duration_ms": 5657
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-user-notifications",
+      "prompt_chars": 459,
+      "input_tokens": 2,
+      "cache_write_tokens": 820,
+      "cache_read_tokens": 1072,
+      "output_tokens": 186,
+      "list_price_usd": 0.0105024,
+      "duration_ms": 2290
+    },
+    {
+      "kind": "changes",
+      "subject": "libhc",
+      "prompt_chars": 3040,
+      "input_tokens": 2,
+      "cache_write_tokens": 2057,
+      "cache_read_tokens": 1072,
+      "output_tokens": 300,
+      "list_price_usd": 0.022678399999999998,
+      "duration_ms": 3181
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-rpc-schema-kotlin",
+      "prompt_chars": 88282,
+      "input_tokens": 2,
+      "cache_write_tokens": 38750,
+      "cache_read_tokens": 1072,
+      "output_tokens": 1543,
+      "list_price_usd": 0.3410824,
+      "duration_ms": 14235
+    },
+    {
+      "kind": "changes",
+      "subject": "cmake-cargo",
+      "prompt_chars": 3058,
+      "input_tokens": 2,
+      "cache_write_tokens": 2114,
+      "cache_read_tokens": 1072,
+      "output_tokens": 347,
+      "list_price_usd": 0.0240744,
+      "duration_ms": 4030
+    },
+    {
+      "kind": "changes",
+      "subject": "blind-relay-service",
+      "prompt_chars": 9841,
+      "input_tokens": 2,
+      "cache_write_tokens": 5283,
+      "cache_read_tokens": 1072,
+      "output_tokens": 444,
+      "list_price_usd": 0.051366400000000006,
+      "duration_ms": 4426
+    },
+    {
+      "kind": "changes",
+      "subject": "compact-encoding-swift",
+      "prompt_chars": 12001,
+      "input_tokens": 2,
+      "cache_write_tokens": 5961,
+      "cache_read_tokens": 1072,
+      "output_tokens": 669,
+      "list_price_usd": 0.0612904,
+      "duration_ms": 6188
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-08",
+      "prompt_chars": 14511,
+      "input_tokens": 2,
+      "cache_write_tokens": 7298,
+      "cache_read_tokens": 0,
+      "output_tokens": 1247,
+      "list_price_usd": 0.083332,
+      "duration_ms": 12674
+    }
+  ],
+  "finished": "2026-12-09T16:57:59.797Z",
+  "totals": {
+    "calls": 24,
+    "errors": 0,
+    "input_tokens": 48,
+    "cache_write_tokens": 247070,
+    "cache_read_tokens": 22512,
+    "output_tokens": 16125,
+    "list_price_usd": 2.3038
+  }
+}
