@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960">
+  <path fill-rule="evenodd" fill="#14181F" d="M205 32H755A112 112 0 0 1 867 144V816A112 112 0 0 1 755 928H205A112 112 0 0 1 93 816V144A112 112 0 0 1 205 32ZM301 163A76 76 0 1 0 301 315A76 76 0 1 0 301 163Z"/>
+  <path fill-rule="evenodd" fill="#fff" d="M203 80H757A62 62 0 0 1 819 142V818A62 62 0 0 1 757 880H203A62 62 0 0 1 141 818V142A62 62 0 0 1 203 80ZM301 163A76 76 0 1 0 301 315A76 76 0 1 0 301 163Z"/>
+  <circle cx="301" cy="239" r="69" fill="none" stroke="#14181F" stroke-width="14"/>
+  <rect x="205" y="392" width="360" height="64" rx="32" fill="#E07B3A"/>
+  <rect x="202" y="522" width="551" height="67" rx="33.5" fill="#1A3F9C"/>
+  <rect x="202" y="652" width="551" height="67" rx="33.5" fill="#1A3F9C"/>
+</svg>
