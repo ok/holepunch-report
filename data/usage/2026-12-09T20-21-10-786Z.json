@@ -1,0 +1,40 @@
+{
+  "started": "2026-12-09T20:21:10.786Z",
+  "since": "2026-12-09T18:19:56.577Z",
+  "until": "2026-12-09T20:21:10.786Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "bare-foundation-registry",
+      "prompt_chars": 20257,
+      "input_tokens": 2,
+      "cache_write_tokens": 10698,
+      "cache_read_tokens": 0,
+      "output_tokens": 990,
+      "list_price_usd": 0.10539199999999999,
+      "duration_ms": 8822
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-09",
+      "prompt_chars": 11927,
+      "input_tokens": 2,
+      "cache_write_tokens": 6154,
+      "cache_read_tokens": 0,
+      "output_tokens": 1067,
+      "list_price_usd": 0.07058,
+      "duration_ms": 11149
+    }
+  ],
+  "finished": "2026-12-09T20:21:35.807Z",
+  "totals": {
+    "calls": 2,
+    "errors": 0,
+    "input_tokens": 4,
+    "cache_write_tokens": 16852,
+    "cache_read_tokens": 0,
+    "output_tokens": 2057,
+    "list_price_usd": 0.176
+  }
+}

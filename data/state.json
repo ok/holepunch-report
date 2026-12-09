@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-09T18:19:56.577Z",
+  "last_run": "2026-12-09T20:21:10.786Z",
   "pending_digests": [],
   "retry": {},
   "heads": {
@@ -46,7 +46,7 @@
     "bare-ffmpeg": "40337740b3430fb0aa8e3ecf0da3dc13220056b8",
     "bare-firebase-messaging": "a120578d5bad9729ba5ecb8443aa3a9b0219d9b6",
     "bare-foundation": "147774bdc4e39815be46ce40b336b2d59a5f38e8",
-    "bare-foundation-registry": "363dd744f32294aae577071f60405d269657ba52",
+    "bare-foundation-registry": "d448f30f45d79fc1aea2a9a1beda0c791214be10",
     "bare-fs": "1d24d97c1097d1a9594a66f4bdcda418b700f76a",
     "bare-gif": "b989af18931273344da314ff26e47086c9f42c57",
     "bare-gpac": "fb03efb3254374fac5f495393af6c242266ebd76",

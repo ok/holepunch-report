@@ -1,0 +1,23 @@
+{
+  "repo": "bare-foundation-registry",
+  "sha": "41f82b399aebf07bdeb4a43dad5a755122e1296f",
+  "date": "2026-12-09T20:16:58+01:00",
+  "subject": "Add value converters (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/bare-foundation-registry/pull/8",
+  "release": null,
+  "files": 6,
+  "additions": 505,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add value converters for passing JS values to and from NSDictionary/NSArray",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `toValue`, `toDictionary` and `toNullableDictionary` to the JS module, plus a new `values.h` header (exported as `bare-foundation-registry/values.h`). JS encodes strings, numbers, booleans, null, URLs, arrays, plain objects and wrappers from any addon. Native code reads them with `bare_foundation_read_value`, `bare_foundation_read_dictionary` and `bare_foundation_read_nullable_dictionary`. `bare_foundation_from_value` and `bare_foundation_from_dictionary` convert Foundation values back to JS. CGRect, CGPoint, CGSize and NSRange come back as plain objects, and any other object is passed to a caller-supplied wrap callback.",
+    "why": "Addons need to pass values like a notification's user info into Foundation collections. This lets them do it the same way `bare-foundation` does.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Addon authors can encode values in JS with `registry.toNullableDictionary(binding, value, name)` and read them natively with `values.h`. Unsupported values, such as a `Date`, throw a `TypeError` that names the offending key. Dictionary keys that are not strings are dropped when converting back to JS."
+  }
+}

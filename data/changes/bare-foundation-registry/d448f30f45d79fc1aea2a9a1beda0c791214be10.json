@@ -1,0 +1,23 @@
+{
+  "repo": "bare-foundation-registry",
+  "sha": "d448f30f45d79fc1aea2a9a1beda0c791214be10",
+  "date": "2026-12-09T20:31:46+01:00",
+  "subject": "Make nullish check stricter",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-foundation-registry/commit/d448f30f45d79fc1aea2a9a1beda0c791214be10",
+  "release": null,
+  "files": 1,
+  "additions": 15,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "bare_foundation_read_tag now throws a TypeError for any non-number tag, such as null",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "`bare_foundation_read_tag` now checks that the value is a number before reading it. If it isn't, for example `null`, it throws a `TypeError` with the message \"Expected an object for '<name>'\". A number that isn't a known tag still throws a plain `Error`.",
+    "why": "JS always passes the tag of an object, so any non-number value means the object is missing. The function should report that clearly.",
+    "why_source": "code-comments",
+    "for_app_developers": "Passing `null` or another non-number where a tag is expected now throws a `TypeError` with the message \"Expected an object for '<name>'\". Update any code or tests that match on the old error type or message."
+  }
+}

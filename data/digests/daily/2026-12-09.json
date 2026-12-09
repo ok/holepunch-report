@@ -1,61 +1,61 @@
 {
   "date": "2026-12-09",
-  "headline": "cable 2.0.0-0 changes the call API and leaves bare packing to the app, bare-module-traverse now detects ESM in untyped packages, and bark adds programmatic commands",
-  "overview": "Most of the day's work was on the Bare build and tooling chain. cable, bark, bare-stow and bare-refresh now let the host app pack bundles itself and write assets as real files. bare-module-traverse and bare-module-lexer improve ESM/CJS detection, which changes module types in packages that declare no type. bare-crypto adds HKDF and checks its inputs more strictly, and bare-tls updates its root certificates. The rest is smaller additions in hypercore, libjstl, bare-ndk and the native doctor app.",
+  "headline": "cable 2.0.0-0 changes call data and bare-target packing, bare-module-traverse now detects ESM in untyped packages, and bare-crypto adds HKDF",
+  "overview": "The module toolchain changed a lot. bare-module-traverse and bare-module-lexer now detect ES module syntax, and preresolved traversal only follows addons for the hosts being traversed. cable 2.0.0-0, bark and bare-stow are moving to a model where the host app packs the entry itself, and bark now exports commands as async generators that yield events. bare-crypto adds HKDF and checks algorithm arguments more strictly. bare-refresh can write assets out as real files, and bare-foundation-registry gains interop helpers for addon authors.",
   "highlights": [
     {
       "repo": "cable",
       "sha": "93bb966ddce9ea5b958cd6f4c213201577e40a88",
-      "reason": "This is a breaking change: string data in the programmatic call API now goes through `args`, there are new event types to handle, and apps using the `bare` target must pack the core themselves."
+      "reason": "Breaking: programmatic `call` takes string data as `args: [string]` and emits new event types, and apps using the `bare` target must now pack the core themselves."
     },
     {
       "repo": "bare-module-traverse",
       "sha": "e1384e5b81506e861d61ca0f5f3c88fd54a90115",
-      "reason": "Files with import/export in packages that declare no type are now treated as MODULE instead of SCRIPT. Add \"type\": \"commonjs\" to keep the old behaviour."
-    },
-    {
-      "repo": "bare-native-test",
-      "sha": "4b9be871cf0c784069b3b42b05976896cba56ed2",
-      "reason": "This is a breaking change: custom runtimes now need a `harness` export, or closing the last window during a test may quit the app."
+      "reason": "Files using import/export in packages that declare no type are now classified as MODULE, not SCRIPT; add \"type\": \"commonjs\" to keep the old behaviour."
     },
     {
       "repo": "bare-crypto",
       "sha": "f732b850ff39534ea290e6476397e4c54212a5fb",
-      "reason": "Unknown numeric algorithm constants and fractional iteration counts or key lengths now throw instead of being accepted."
+      "reason": "Unknown numeric algorithm constants and non-integer iteration counts or key lengths now throw, which can break existing calls."
+    },
+    {
+      "repo": "bare-native-test",
+      "sha": "4b9be871cf0c784069b3b42b05976896cba56ed2",
+      "reason": "Breaking: harness setup now comes from the runtime's `harness` export, so custom runtimes without one may quit when the last window closes during a test."
     },
     {
       "repo": "bare-module-traverse",
       "sha": "f8cf5be4f593ab43389a5f0c812b2be1a20916e9",
-      "reason": "preresolved() now follows only the target hosts' addons, so a missing addon for another platform no longer makes traversal fail."
+      "reason": "Traversing with a resolutions map no longer fails because another platform's addon is missing, and only the target host's addons appear in artifacts."
     },
     {
       "repo": "bark",
       "sha": "02af0e5caae8d0d181129bf616c731a374dc50a2",
-      "reason": "Tools can now run bark commands as async generators that yield events, and bark/config adds typed configs and ESM config support."
-    },
-    {
-      "repo": "bark",
-      "sha": "1d0bede16d7d2a2ce14ae190dc3c7597686bc3f4",
-      "reason": "Config now always receives `hosts`. Apps made from the old template should change the platform check to hosts.includes('ios-arm64') so simulator builds stop using the provisioning profile."
+      "reason": "Commands can now be called as async generators that yield events, and bark.config.js gets type checking and ESM support."
     },
     {
       "repo": "bare-crypto",
       "sha": "64bac398d14ec4cdd1cbcebd3c6374d320428c0d",
-      "reason": "Adds HKDF key derivation through crypto.hkdf and crypto.hkdfSync. Unlike Node, the callback form runs synchronously before calling back."
+      "reason": "New hkdf() and hkdfSync() for RFC 5869 key derivation."
+    },
+    {
+      "repo": "bare-refresh-build",
+      "sha": "2afec2bef9946d546849d0a966c14f5f0690a28b",
+      "reason": "In development builds, import.meta.asset() and require.asset() now return real file paths under the app cache; set `identifier` when calling stage() directly."
     }
   ],
   "stats": {
-    "changes": 27,
+    "changes": 29,
     "repos": 18,
     "by_impact": {
-      "medium": 12,
+      "medium": 13,
       "none": 2,
-      "high": 3,
-      "low": 10
+      "low": 11,
+      "high": 3
     },
     "by_category": {
-      "feature": 15,
-      "behaviour-change": 4,
+      "feature": 16,
+      "behaviour-change": 5,
       "internal": 2,
       "fix": 3,
       "breaking": 2,
