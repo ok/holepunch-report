@@ -20,10 +20,33 @@ Each day it reads the new commits on every active repository and writes up each 
 
 Each change also gets a category (breaking, behaviour change, security, feature, fix, internal) and an impact rating. On top of that there's a daily digest with a headline and the few changes worth your coffee, and a weekly view ranked by how much each change matters to app developers.
 
+### Feeds, for people and for agents
+
+Everything on the site is also published as RSS (Atom) and JSON Feed:
+
+| Feed | Atom | JSON Feed |
+| --- | --- | --- |
+| Daily digest | `/feed/daily.xml` | `/feed/daily.json` |
+| Weekly digest | `/feed/weekly.xml` | `/feed/weekly.json` |
+| High-impact changes only | `/feed/highlights.xml` | `/feed/highlights.json` |
+| All changes | `/feed/all.xml` | `/feed/all.json` |
+| One repository | `/feed/repo/<name>.xml` | `/feed/repo/<name>.json` |
+
+They work fine in your feed reader of choice. They're also built to be read by machines: items have stable IDs, titles that make sense on their own, and the full what / why / what-it-means-for-your-app breakdown. The feeds are static files that need no key and allow requests from any origin.
+
+That means an agent can subscribe to them. Picture an automation that knows which Holepunch modules your project uses (it's all in `package.json`), follows the feeds for those repositories, and when something relevant lands, does the legwork for you:
+
+- opens a pull request that adapts your code to a breaking or behaviour change,
+- suggests an improvement when a new feature would simplify something you built by hand,
+- or files an issue saying "heads up, this changed, here's where it touches us".
+
+The report reads the upstream changes and the agent works out what they mean for your code. You review the pull request.
+
 ### Who it's for
 
 - **App developers on Pear and Bare** who'd like to know what changed before they upgrade, not after.
 - **Module authors in the ecosystem** following the primitives they build on.
+- **Agents and automations** that keep projects on the stack up to date.
 - **The curious**, who want to see how much is going on and where the work is heading.
 - **Holepunch folks themselves**, if they'd enjoy a quick look at what colleagues shipped in other corners of the org.
 
@@ -31,7 +54,7 @@ Each change also gets a category (breaking, behaviour change, security, feature,
 
 - **GitHub has the final word.** The summaries are written by an AI model, which is clever but not infallible. Every change links to its pull request or commit, and the "why" always says where it came from, so you can check.
 - **Read the code, not just the title.** Summaries are based on the actual diff, and the model is asked to point out anything that could change behaviour for existing code.
-- **Open data.** Every summary, digest and run is committed to this repository as plain JSON. Everything is also published as Atom and JSON Feed, including a feed per repository and one with only the high-impact changes, so you can follow along in a feed reader, a bot or your own tools.
+- **Open data.** Every summary, digest and run is committed to this repository as plain JSON, and published as the feeds above.
 - **Open books.** The token usage and list price of every run are published on the site.
 - **No tracking.** No analytics, cookies, accounts, or third-party scripts, fonts or images. The site lists repositories and changes, not people.
 
