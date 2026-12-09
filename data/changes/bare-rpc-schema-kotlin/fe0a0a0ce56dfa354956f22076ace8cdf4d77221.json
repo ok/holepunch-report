@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-kotlin",
+  "sha": "fe0a0a0ce56dfa354956f22076ace8cdf4d77221",
+  "date": "2026-12-08T10:20:12+01:00",
+  "subject": "Fix Windows",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-kotlin/commit/fe0a0a0ce56dfa354956f22076ace8cdf4d77221",
+  "release": "0.1.0",
+  "files": 3,
+  "additions": 136,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Make the interop tests work on Windows",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds gradlew.bat and a .gitattributes rule for CRLF in .bat files. On Windows the tests now run Gradle through a shell, and on every platform they start the fixture with `java -cp` directly.",
+    "why": "Node can only run batch files through a shell, and then cannot stop them.",
+    "why_source": "code-comments",
+    "for_app_developers": "Nothing to do."
+  }
+}

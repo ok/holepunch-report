@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema",
+  "sha": "8256070408a8e1f36620a08ee3682878ea188e97",
+  "date": "2026-12-08T11:09:15+01:00",
+  "subject": "Add `.gitattributes`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema/commit/8256070408a8e1f36620a08ee3682878ea188e97",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add .gitattributes to normalise line endings to LF",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a .gitattributes file that sets `* text=auto eol=lf`.",
+    "why": "Probably added so line endings stay the same across platforms.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

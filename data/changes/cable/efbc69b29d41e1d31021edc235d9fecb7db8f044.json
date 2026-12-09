@@ -1,0 +1,23 @@
+{
+  "repo": "cable",
+  "sha": "efbc69b29d41e1d31021edc235d9fecb7db8f044",
+  "date": "2026-12-08T11:07:34+01:00",
+  "subject": "Add `.gitattributes`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cable/commit/efbc69b29d41e1d31021edc235d9fecb7db8f044",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add .gitattributes to normalise line endings to LF",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a .gitattributes file that sets text=auto eol=lf.",
+    "why": "Keeps line endings the same across platforms.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

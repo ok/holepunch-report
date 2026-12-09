@@ -1,0 +1,17 @@
+---
+layout: base.njk
+title: Archive
+nav: archive
+permalink: /archive/
+---
+<div class="eyebrow">Archive</div>
+<h1>All weeks and days</h1>
+{% for w in report.weeks %}
+<section>
+<h2><a href="/week/{{ w.id }}/">{{ w.label }}</a></h2>
+<p class="muted small">{{ w.stats.changes }} changes in {{ w.stats.repos }} repositories · {{ w.stats.releases }} releases</p>
+<div class="rows">
+{% for d in w.days %}<a class="row" href="/day/{{ d.date }}/"><span class="name">{{ d.short }}</span><span class="text">{{ d.headline or 'Digest pending' }}</span><span class="muted small">{{ d.stats.changes }} changes</span></a>{% endfor %}
+</div>
+</section>
+{% endfor %}

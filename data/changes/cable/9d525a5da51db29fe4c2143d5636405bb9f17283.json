@@ -1,0 +1,23 @@
+{
+  "repo": "cable",
+  "sha": "9d525a5da51db29fe4c2143d5636405bb9f17283",
+  "date": "2026-12-08T13:53:09+01:00",
+  "subject": "Add `bare-rpc-schema` support and expose commands",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cable/commit/9d525a5da51db29fe4c2143d5636405bb9f17283",
+  "release": null,
+  "files": 51,
+  "additions": 1982,
+  "deletions": 398,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Add bare-rpc-schema support and expose each command as an event-yielding module",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Cores can now declare typed commands with a bare-rpc-schema schema, set as `{ entry, schema }` in `cores` or through a new top-level `core` option. `init` and `create` get a `--schema` flag, and `cable call` accepts command names and JSON data. The package root export (`require('cable')` with `build` and `target`) is removed. `target` now comes from `cable/config`, and each command is exported from `cable/commands/<name>` as an async generator that yields typed events and prints nothing.",
+    "why": "Lets the core and the app share named, typed RPC commands, and lets other tools build on the commands without parsing printed output.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Replace `require('cable').build(...)` with `for await (const e of require('cable/commands/build')(...))`, and import `target` from `cable/config`. To use a schema, add `schema` to the core in `cable.config.js`, then run `cable build` again. `cable.config.js` can now be an ES module, `cores` and `core` can't both be set, and `dev` now rejects a port outside 1–65535."
+  }
+}

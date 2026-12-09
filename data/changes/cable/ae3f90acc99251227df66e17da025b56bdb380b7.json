@@ -1,0 +1,23 @@
+{
+  "repo": "cable",
+  "sha": "ae3f90acc99251227df66e17da025b56bdb380b7",
+  "date": "2026-12-08T14:03:13+01:00",
+  "subject": "Handle Windows oddities",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cable/commit/ae3f90acc99251227df66e17da025b56bdb380b7",
+  "release": null,
+  "files": 1,
+  "additions": 48,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Make tests pass on Windows paths and signals",
+    "category": "internal",
+    "impact": "none",
+    "what": "Tests now build expected paths with path.join, stop `run` through an AbortSignal, and skip the Ctrl+C test on Windows.",
+    "why": "Windows uses different path separators, and one process can't send another a Ctrl+C signal there.",
+    "why_source": "code-comments",
+    "for_app_developers": "Nothing to do."
+  }
+}

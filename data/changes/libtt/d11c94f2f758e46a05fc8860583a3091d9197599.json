@@ -1,0 +1,23 @@
+{
+  "repo": "libtt",
+  "sha": "d11c94f2f758e46a05fc8860583a3091d9197599",
+  "date": "2026-12-08T14:55:39+01:00",
+  "subject": "add tt_pty_get_attributes() (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/libtt/pull/8",
+  "release": null,
+  "files": 6,
+  "additions": 147,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add tt_pty_get_attributes() to read terminal termios flags",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds the `tt_term_attributes_t` struct (iflag, oflag, cflag, lflag) and `tt_pty_get_attributes()`. On Unix it reads the replica's termios flags with `tcgetattr`. When the process exits, the flags are captured, so the call still works in the exit and close callbacks. If that capture failed, it returns `UV_EBADF`. On Windows it always returns `UV_ENOTSUP`. The Unix `tt_pty_t` struct gains an `attributes` field.",
+    "why": "A code comment explains that Windows is unsupported because the console mode lives inside the pseudoconsole session, and `GetConsoleMode()` won't accept an HPCON. The tests check that the values read while running, at exit and at close all match.",
+    "why_source": "tests",
+    "for_app_developers": "Call `tt_pty_get_attributes()` to inspect terminal modes such as echo or canonical mode on Unix, and handle `UV_ENOTSUP` on Windows. `tt_pty_t` is larger on Unix, so code that allocates the handle inline must be recompiled."
+  }
+}

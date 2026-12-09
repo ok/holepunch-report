@@ -1,0 +1,25 @@
+---
+layout: base.njk
+title: How this works
+permalink: /about/
+---
+<div class="prose">
+<div class="eyebrow">About</div>
+<h1>How this works</h1>
+<p>Holepunch Report follows every public repository in <a href="https://github.com/holepunchto">github.com/holepunchto</a> and explains, in plain language, what changed and what it means for developers building on Pear, Bare and the Hypercore stack. It is a community project and is not affiliated with Holepunch.</p>
+<h2>Where the summaries come from</h2>
+<ul>
+<li>Once a day a script lists the repositories that were pushed to and reads their new commits on the default branch through anonymous git access.</li>
+<li>Commits whose title is a version number mark a release. Every other commit is a change, and its diff is summarised by an AI model.</li>
+<li>Each summary states what changed, why, and what it means for your app. The "why" is labelled with its source, because most commits do not state a reason.</li>
+<li>Summaries can be wrong. Every change links to its pull request or commit on GitHub; treat that as the authority.</li>
+</ul>
+<h2>Privacy</h2>
+<ul>
+<li>No analytics, cookies, accounts, or third-party scripts, fonts or images. A content security policy blocks requests to other hosts.</li>
+<li>Search runs in your browser over a static file.</li>
+<li>The site shows repository and change information only, not contributor names.</li>
+</ul>
+<h2>Open data</h2>
+<p>Everything is available as <a href="/feeds/">feeds</a>, and the <a href="/costs/">token usage</a> of every run is published.</p>
+</div>

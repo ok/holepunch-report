@@ -1,0 +1,23 @@
+{
+  "repo": "libhc",
+  "sha": "a498297c64d7bc26e7b78ec34a7470f759ca0a3e",
+  "date": "2026-12-08T10:06:08+01:00",
+  "subject": "Update `cmake-cargo`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libhc/commit/a498297c64d7bc26e7b78ec34a7470f759ca0a3e",
+  "release": null,
+  "files": 3,
+  "additions": 3,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-cargo to ^0.1.5 and simplify the add_crate call",
+    "category": "internal",
+    "impact": "none",
+    "what": "Updates the cmake-cargo dev dependency to ^0.1.5. The CMake build now uses add_crate(HEADERS hc::headers sodium) and drops the manual add_dependencies on sodium. CLAUDE.md is updated to match.",
+    "why": "The new cmake-cargo version builds the header targets before the crate itself, so the manual dependency is no longer needed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. This only changes the build setup."
+  }
+}

@@ -1,0 +1,43 @@
+{% macro chips(c) %}<span class="chip {{ c.chip }}">{{ c.categoryLabel }}</span>{% endmacro %}
+
+{# Short card: used for highlights on week and day pages. #}
+{% macro highlight(h) %}
+<article class="card">
+<div class="meta">{{ chips(h.change) }}<a class="mono" href="/repo/{{ h.change.repo }}/"><strong>{{ h.change.repo }}</strong></a>{% if h.change.release %}<span class="mono muted">{{ h.change.release }}</span>{% endif %}<span class="muted small">{{ h.change.dayLabel }}</span></div>
+<h3><a href="{{ h.change.path }}" style="color:inherit">{{ h.change.summary.title | inline | safe }}</a></h3>
+<p>{{ h.change.summary.what | inline | safe }}</p>
+<p><strong>For your app:</strong> {{ h.change.summary.for_app_developers | inline | safe }}</p>
+</article>
+{% endmacro %}
+
+{# Full card: used on repository pages. #}
+{% macro full(c) %}
+<article class="card" id="c-{{ c.short }}">
+<div class="meta">{{ chips(c) }}{% if c.release %}<span class="ver">{{ c.release }}</span>{% else %}<span class="muted small">not in a release yet</span>{% endif %}<span class="muted small">{{ c.dayLabel }} · <a href="{{ c.url }}">{% if c.pr %}PR #{{ c.pr }}{% else %}commit {{ c.short }}{% endif %}</a> · {{ c.files }} file{% if c.files != 1 %}s{% endif %} · +{{ c.additions }} / −{{ c.deletions }}{% if c.truncated %} · large diff, summarised in part{% endif %}</span></div>
+<h3>{{ c.summary.title | inline | safe }}</h3>
+<div class="cols">
+<div><div class="lbl">What changed</div><p>{{ c.summary.what | inline | safe }}</p></div>
+<div><div class="lbl">Why <span>· {{ c.whyLabel }}</span></div><p>{{ c.summary.why | inline | safe }}</p></div>
+<div><div class="lbl">For your app</div><p>{{ c.summary.for_app_developers | inline | safe }}</p></div>
+</div>
+</article>
+{% endmacro %}
+
+{# Repository rows grouped by area. #}
+{% macro groups(list) %}
+{% for g in list %}
+<div class="group">
+<h3>{{ g.name }}</h3>
+<div class="rows">
+{% for r in g.repos %}
+<a class="row" href="{{ r.top.path }}">
+<span class="name">{{ r.name }}</span>
+<span class="text">{{ r.top.summary.title | inline | safe }}{% if r.count > 1 %} <span class="muted">+{{ r.count - 1 }} more</span>{% endif %}</span>
+{% if r.release %}<span class="mono muted">{{ r.release }}</span>{% endif %}
+{{ chips(r.top) }}
+</a>
+{% endfor %}
+</div>
+</div>
+{% endfor %}
+{% endmacro %}

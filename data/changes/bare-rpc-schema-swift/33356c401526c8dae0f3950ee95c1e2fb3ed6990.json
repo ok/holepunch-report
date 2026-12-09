@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-swift",
+  "sha": "33356c401526c8dae0f3950ee95c1e2fb3ed6990",
+  "date": "2026-12-08T11:10:15+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-swift/commit/33356c401526c8dae0f3950ee95c1e2fb3ed6990",
+  "release": "0.1.0",
+  "files": 15,
+  "additions": 2033,
+  "deletions": 1,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Initial release: Swift code generator for bare-rpc-schema",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds `generate(schema[, opts])`, which turns a bare-rpc-schema into one Swift source file. The file has a Sendable, Hashable type for each schema type, a compact-encoding codec for each, and a class plus a `<Role>Handlers` struct for each role, built on bare-rpc-swift (3.0.0 or later) and compact-encoding-swift (1.0.1 or later). The call also returns the Swift package dependencies, and `generate.className(role)` gives the class name the source uses for a role.",
+    "why": "To let Swift apps talk to a bare-rpc peer using typed code generated from a shared schema, in the same way the JavaScript generator does for JS.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Generate `Schema.swift` from your schema and add the returned `dependencies` to Package.swift. The code needs Swift 5.10 and macOS 13 or iOS 15. Use `opts.roles` to leave out roles the Swift side never plays, such as `bundle`, whose `Bundle` class would hide `Foundation.Bundle`. Schemas that use reserved names (`RESERVED_NAME`), names that clash in Swift (`DUPLICATE_NAME`) or enum values with no letters or digits (`INVALID_NAME`) make `generate()` throw a `SchemaError`."
+  }
+}

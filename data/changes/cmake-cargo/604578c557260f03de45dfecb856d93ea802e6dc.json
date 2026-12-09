@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-cargo",
+  "sha": "604578c557260f03de45dfecb856d93ea802e6dc",
+  "date": "2026-12-08T09:33:29+01:00",
+  "subject": "Add dependencies on declared headers (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/cmake-cargo/pull/15",
+  "release": "0.1.5",
+  "files": 2,
+  "additions": 20,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Crate builds now wait for the header targets passed to add_crate",
+    "category": "fix",
+    "impact": "medium",
+    "what": "add_crate now passes the targets listed in HEADERS down to each crate target. When HEADERS is not empty, each <name>_build target gets a build dependency on those targets. The bindgen test fixture now generates its header into the binary directory.",
+    "why": "The code comment says headers may be generated, for example when a port installs them. Without the dependency, Cargo could start before those headers exist.",
+    "why_source": "code-comments",
+    "for_app_developers": "If your HEADERS targets depend on generated or port-installed headers, the crate build now runs after they are ready, so you can remove any manual ordering workarounds. Every entry in HEADERS must be an existing CMake target because it is passed to add_dependencies."
+  }
+}

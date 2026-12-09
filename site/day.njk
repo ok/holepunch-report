@@ -1,0 +1,29 @@
+---
+layout: base.njk
+nav: day
+pagination: { data: report.days, size: 1, alias: day }
+permalink: "/day/{{ day.date }}/"
+eleventyComputed:
+  title: "{{ day.label }}"
+  description: "{{ day.headline }}"
+---
+{% import "macros.njk" as m %}
+<div class="head">
+<div><div class="eyebrow">Daily digest</div><h1>{{ day.label }}</h1></div>
+<div class="btns">
+{% set newer = pagination.href.previous %}{% set older = pagination.href.next %}
+{% if older %}<a class="btn" href="{{ older }}">← Previous day</a>{% endif %}
+{% if newer %}<a class="btn" href="{{ newer }}">Next day →</a>{% endif %}
+<a class="btn" href="/week/{{ day.week }}/">This week</a><a class="btn" href="/feed/daily.xml">RSS</a>
+</div>
+</div>
+{% if day.headline %}<section class="card" style="margin-top:24px"><h2>{{ day.headline | inline | safe }}</h2><p>{{ day.overview | inline | safe }}</p>
+<p class="muted small">{{ day.stats.changes }} changes in {{ day.stats.repos }} repositories · {{ day.stats.high }} high impact · {{ day.stats.internal }} internal only</p></section>{% endif %}
+<section>
+<h2>What matters for app developers</h2>
+<div class="stack">{% for h in day.highlights %}{{ m.highlight(h) }}{% else %}<p class="muted">No highlights for this day.</p>{% endfor %}</div>
+</section>
+<section>
+<h2>All repositories with changes</h2>
+{{ m.groups(day.groups) }}
+</section>

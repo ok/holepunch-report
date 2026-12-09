@@ -1,0 +1,23 @@
+{
+  "repo": "cable",
+  "sha": "05e6b83cb214d6d8fea323310a6bfd9f7385073c",
+  "date": "2026-12-08T13:58:04+01:00",
+  "subject": "Handle Windows teardown",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cable/commit/05e6b83cb214d6d8fea323310a6bfd9f7385073c",
+  "release": null,
+  "files": 1,
+  "additions": 5,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Make test temp-directory cleanup work on Windows",
+    "category": "internal",
+    "impact": "none",
+    "what": "Test teardown now retries removing the temp directory and runs after the teardowns that stop processes.",
+    "why": "Windows won't remove a directory that a running process is using as its working directory.",
+    "why_source": "code-comments",
+    "for_app_developers": "Nothing to do."
+  }
+}

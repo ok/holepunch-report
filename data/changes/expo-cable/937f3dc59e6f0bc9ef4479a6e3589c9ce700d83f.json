@@ -1,0 +1,23 @@
+{
+  "repo": "expo-cable",
+  "sha": "937f3dc59e6f0bc9ef4479a6e3589c9ce700d83f",
+  "date": "2026-12-08T13:53:29+01:00",
+  "subject": "Use new Cable APIs",
+  "pr": null,
+  "url": "https://github.com/holepunchto/expo-cable/commit/937f3dc59e6f0bc9ef4479a6e3589c9ce700d83f",
+  "release": null,
+  "files": 2,
+  "additions": 16,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Plugin moves to the new Cable module APIs and prints build steps that need manual follow-up",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The config plugin now loads `cable/config` and `cable/commands/build` instead of the root `cable` export. For non-development builds, it reads the build's event stream and logs each `step` event as a warning prefixed with `expo-cable:`, such as cores that the build added to package.json and that still need installing. In the test fixtures, the `package` option of the expo target is renamed to `identifier`.",
+    "why": "The commit message says this switches to the new Cable APIs. The code comment says the plugin reports only what is left to do by hand and stays quiet about the rest of the build.",
+    "why_source": "commit-message",
+    "for_app_developers": "You need a Cable version that provides the `cable/config` and `cable/commands/build` entry points. Prebuild may now print `expo-cable:` warnings telling you what to do next, such as installing cores. The tests suggest the expo target option in `cable.config.js` is now `identifier` instead of `package`, so check your config against the Cable version you use."
+  }
+}

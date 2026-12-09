@@ -1,0 +1,12 @@
+---
+layout: base.njk
+title: Repositories
+nav: repos
+permalink: /repos/
+---
+<div class="eyebrow">Repositories</div>
+<h1>{{ report.repos.length }} repositories with summarised changes</h1>
+<p class="muted">Repositories appear here once a change has been summarised. Sorted by name.</p>
+<div class="rows" style="margin-top:20px">
+{% for r in report.repos %}<a class="row" href="/repo/{{ r.name }}/"><span class="name">{{ r.name }}</span><span class="text">{{ r.description or r.latest.summary.title }}</span><span class="muted small">{{ r.changes.length }} change{% if r.changes.length != 1 %}s{% endif %} · latest {{ r.latest.dayLabel }}</span></a>{% endfor %}
+</div>

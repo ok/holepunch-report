@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "d7851e13aba570972b71d18777a5e1dc76fee253",
+  "date": "2026-12-08T09:57:49+01:00",
+  "subject": "feat: migrate video capture to the native app (#112)",
+  "pr": 112,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/112",
+  "release": null,
+  "files": 6,
+  "additions": 439,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add a VideoCapture module to the native doctor app with a live camera preview",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a VideoCapture diagnostic that opens the front or back camera through bare-ffmpeg, converts frames to RGBA, and shows a BMP preview about every 100 ms. You can toggle downscaling, and the module reports fps, CPU and memory stats. If no frames arrive for 2 s, it reopens the camera. The Android manifest now requests CAMERA and uses launchMode singleTask, and Info.plist adds a camera usage description.",
+    "why": "The video capture test is moving into the native doctor app so the ffmpeg camera pipeline can be tested on iOS and Android.",
+    "why_source": "commit-message",
+    "for_app_developers": "The module is a working example of camera capture on mobile with bare-ffmpeg: device options for iOS and Android, reused packets and buffers, and reopening the camera after the app returns from the background. On Android the runtime CAMERA permission must be granted, or opening the input fails with an error that doesn't name the cause."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-kotlin",
+  "sha": "00729117c719449e04052f402d5d2bb364df3c6e",
+  "date": "2026-12-08T10:15:12+01:00",
+  "subject": "Fix workflow",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-kotlin/commit/00729117c719449e04052f402d5d2bb364df3c6e",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 12,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Run CI tests on Linux, macOS and Windows",
+    "category": "internal",
+    "impact": "none",
+    "what": "The CI test job now runs on Linux, macOS and Windows and uses the setup-java action.",
+    "why": "To test on every platform and fix the Java setup step.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

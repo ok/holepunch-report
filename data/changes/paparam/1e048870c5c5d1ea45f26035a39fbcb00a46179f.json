@@ -1,0 +1,23 @@
+{
+  "repo": "paparam",
+  "sha": "1e048870c5c5d1ea45f26035a39fbcb00a46179f",
+  "date": "2026-12-08T18:12:20+01:00",
+  "subject": "Add `rest(...).interspersed()` (#59)",
+  "pr": 59,
+  "url": "https://github.com/holepunchto/paparam/pull/59",
+  "release": "1.16.0",
+  "files": 3,
+  "additions": 154,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add rest(...).interspersed() so flags can appear among rest args; optional-value flags no longer swallow flags",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "New `rest(...).interspersed()` keeps parsing the command's flags mixed in with the rest arguments. Everything after `--` is still treated as a rest argument, `cmd.indices.rest` points to the first rest argument, and `cmd.rest` becomes `[]` when no rest arguments are given. A child command is only picked if its name comes first. Separately, for all commands, a flag with an optional value (e.g. `--label [value]`) no longer consumes a following flag or `--`; that token is now parsed on its own.",
+    "why": "Lets CLIs accept flags anywhere among variadic arguments instead of treating everything after the first rest argument as rest. The optional-value change makes sure a flag or `--` that follows such a flag is still recognised.",
+    "why_source": "code-comments",
+    "for_app_developers": "To allow flags anywhere among rest arguments, call `.interspersed()` on `rest(...)`. Users still pass `--` to send values that start with `-`. Note that `--opt --other` (where `--opt` takes an optional value) now sets `--other` too, where before that token was silently dropped."
+  }
+}

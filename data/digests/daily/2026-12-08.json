@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-08",
+  "headline": "Cable restructures into per-command modules with bare-rpc-schema support, bare-rpc-swift streams now throw on closed writes, and new Kotlin, Swift and Python code generators ship",
+  "overview": "Most of today's work was on typed RPC around bare-rpc-schema. The first releases of the Kotlin, Swift and Python code generators shipped, bare-stow gained a typed RPC provider, and Cable was restructured to support schemas, which breaks its old API. bare-rpc-swift and libtt also have breaking changes, and paparam and compact-encoding changed parsing and decoding behaviour. The rest was smaller features such as autobee's 'appended' event and bare-refresh-loop's AbortSignal option, plus fixes and housekeeping.",
+  "highlights": [
+    {
+      "repo": "cable",
+      "sha": "9d525a5da51db29fe4c2143d5636405bb9f17283",
+      "reason": "Breaking: `require('cable').build()` is replaced by per-command async-iterable modules such as `cable/commands/build`, `target` moves to `cable/config`, and the config is validated more strictly."
+    },
+    {
+      "repo": "bare-rpc-swift",
+      "sha": "3e9b41d7119b13f1291c753564cd0c27aac8c41e",
+      "reason": "Breaking: `OutgoingStream.write` now throws once the stream is destroyed or the peer stops reading, and exhaustive switches over `RPCError` need a case for the new `.streamClosed`."
+    },
+    {
+      "repo": "bare-stow",
+      "sha": "7f393264ef778e8d5175a4c92d62b7d93f5b1ac2",
+      "reason": "Adds a typed bare-rpc-schema RPC provider. stow and link now delete existing output folders before writing, and custom providers that take `rpcOptions` must implement `options()`."
+    },
+    {
+      "repo": "libtt",
+      "sha": "fc7309904cbe168002c663a7645604e526323392",
+      "reason": "Breaking: the CMake build now uses cmake-prelude, so target names may change. Windows code linking the shared DLL must define `TT_SHARED`, and libuv is bumped to 1.53.0."
+    },
+    {
+      "repo": "paparam",
+      "sha": "1e048870c5c5d1ea45f26035a39fbcb00a46179f",
+      "reason": "`--opt --other`, where `--opt` takes an optional value, now also sets `--other` instead of silently dropping it, and the new `rest(...).interspersed()` lets flags appear among rest arguments."
+    },
+    {
+      "repo": "compact-encoding",
+      "sha": "a4fb404d5a5d401f85a2e9e785e6ef32576431fa",
+      "reason": "Decoding `any` and `record` values now stores `__proto__` as a normal key, and decoded records inherit from `Object.prototype`. Upgrade if you decode `any` values from untrusted peers."
+    },
+    {
+      "repo": "pear-mobile",
+      "sha": "968c33053abf863a9fc9758a43d3a92bf41a6fbd",
+      "reason": "Fixes a race in the OTA minimum-version check by moving it into pear-runtime-updater. The `minver-required` payload is now whatever the updater emits, and `skipUpdate` no longer runs the minver check."
+    },
+    {
+      "repo": "bare-rpc-schema-swift",
+      "sha": "33356c401526c8dae0f3950ee95c1e2fb3ed6990",
+      "reason": "First release of the Swift code generator for bare-rpc-schema, released alongside new Kotlin and Python generators, so native apps can call typed RPC."
+    }
+  ],
+  "stats": {
+    "changes": 35,
+    "repos": 23,
+    "by_impact": {
+      "low": 5,
+      "medium": 11,
+      "none": 13,
+      "high": 6
+    },
+    "by_category": {
+      "feature": 10,
+      "internal": 14,
+      "fix": 4,
+      "breaking": 3,
+      "behaviour-change": 4
+    }
+  },
+  "model": "opus"
+}

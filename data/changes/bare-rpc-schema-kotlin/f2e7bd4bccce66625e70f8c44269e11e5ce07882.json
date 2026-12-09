@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-kotlin",
+  "sha": "f2e7bd4bccce66625e70f8c44269e11e5ce07882",
+  "date": "2026-12-08T10:38:35+01:00",
+  "subject": "Fix dependency",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-kotlin/commit/f2e7bd4bccce66625e70f8c44269e11e5ce07882",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Generated dependencies now ask for compact-encoding-kotlin v0.3.+ instead of v0.4.+",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The `dependencies` map from `generate()` now lists compact-encoding-kotlin at `v0.3.+` instead of `v0.4.+`.",
+    "why": "Not stated in the commit. Most likely v0.4 is not published, so builds using the generated dependencies could not resolve it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you copy the returned dependencies into your Gradle build, you now get compact-encoding-kotlin 0.3.x."
+  }
+}

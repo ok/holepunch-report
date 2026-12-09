@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-kotlin",
+  "sha": "15afa5f2354c992e3949453b25e5fc78cc327fd9",
+  "date": "2026-12-08T11:11:08+01:00",
+  "subject": "Add `text=auto`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-kotlin/commit/15afa5f2354c992e3949453b25e5fc78cc327fd9",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Normalise line endings to LF in the repository",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds `* text=auto eol=lf` to .gitattributes.",
+    "why": "To keep line endings consistent across platforms.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

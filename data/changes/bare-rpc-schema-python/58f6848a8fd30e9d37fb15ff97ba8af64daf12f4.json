@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-python",
+  "sha": "58f6848a8fd30e9d37fb15ff97ba8af64daf12f4",
+  "date": "2026-12-08T11:24:44+01:00",
+  "subject": "Drop the sibling checkouts",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-python/commit/58f6848a8fd30e9d37fb15ff97ba8af64daf12f4",
+  "release": "0.1.0",
+  "files": 2,
+  "additions": 7,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Tests use installed Python packages instead of sibling checkouts",
+    "category": "internal",
+    "impact": "none",
+    "what": "The tests no longer add sibling `bare-rpc-python` and `compact-encoding-python` checkouts to PYTHONPATH, and the README no longer mentions them.",
+    "why": "The tests should run against the released Python packages.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "blind-relay-service",
+  "sha": "456938df8ac6a99ab69cd8ae86f579881d321d82",
+  "date": "2026-12-08T09:20:10+01:00",
+  "subject": "Support inspector (#18)",
+  "pr": 18,
+  "url": "https://github.com/holepunchto/blind-relay-service/pull/18",
+  "release": "2.3.0",
+  "files": 4,
+  "additions": 880,
+  "deletions": 332,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add opt-in remote inspector for trusted peers, plus --bootstrap and --trusted-peer flags",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The CLI has three new flags. --bootstrap takes a JSON array of HyperDHT bootstrap nodes. --trusted-peer/-t can be repeated and takes public keys. --dangerously-enable-inspector attaches a hyperdht-inspector RPC server to incoming relay connections, and only trusted peers can use it. Calls from other peers are rejected, and the inspector router is closed on shutdown.",
+    "why": "The commit title says it adds inspector support. The new test shows the goal: trusted peers can take CPU profiles and heap dumps from a running relay, and untrusted peers are refused.",
+    "why_source": "tests",
+    "for_app_developers": "Default behaviour does not change. To profile a running relay, pass --dangerously-enable-inspector with one or more --trusted-peer keys, then connect with hyperdht-inspector-cli. Use --bootstrap to point the relay at a custom or test DHT."
+  }
+}

@@ -1,0 +1,9 @@
+---
+layout: base.njk
+nav: archive
+pagination: { data: report.weeks, size: 1, alias: week }
+permalink: "/week/{{ week.id }}/"
+eleventyComputed:
+  title: "Week of {{ week.label }}"
+---
+{% include "week-body.njk" %}

@@ -1,0 +1,23 @@
+{
+  "repo": "bark",
+  "sha": "ddf9e88058146d01fea6752f02bf0e582b2c0b95",
+  "date": "2026-12-08T11:07:20+01:00",
+  "subject": "Add `.gitattributes`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bark/commit/ddf9e88058146d01fea6752f02bf0e582b2c0b95",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add .gitattributes to normalise line endings to LF",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a .gitattributes file that sets text=auto with LF line endings for all files.",
+    "why": "Likely to keep line endings the same across platforms; the commit message does not say.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do; this is repository housekeeping."
+  }
+}
