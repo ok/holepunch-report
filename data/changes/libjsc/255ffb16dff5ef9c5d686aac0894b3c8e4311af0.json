@@ -1,0 +1,23 @@
+{
+  "repo": "libjsc",
+  "sha": "255ffb16dff5ef9c5d686aac0894b3c8e4311af0",
+  "date": "2026-11-17T12:48:17+01:00",
+  "subject": "Update `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjsc/commit/255ffb16dff5ef9c5d686aac0894b3c8e4311af0",
+  "release": null,
+  "files": 3,
+  "additions": 561,
+  "deletions": 587,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-test and convert the test list to add_test_executables",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test registration was rewritten for cmake-test ^0.1.5, and the redundant header target setup was removed.",
+    "why": "To use the updated test tooling.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

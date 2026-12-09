@@ -1,0 +1,23 @@
+{
+  "repo": "bare-fs",
+  "sha": "1d1f16a47ba28245292f27467773a9943a02a02f",
+  "date": "2026-11-30T08:06:02+01:00",
+  "subject": "Add `Queue`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-fs/commit/1d1f16a47ba28245292f27467773a9943a02a02f",
+  "release": "4.8.8",
+  "files": 3,
+  "additions": 32,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Replace fast-fifo dependency with an internal Queue",
+    "category": "internal",
+    "impact": "low",
+    "what": "Dir now buffers entries with a small built-in Queue class, and fast-fifo has been removed from the dependencies.",
+    "why": "Removes an external dependency in favour of a minimal in-house queue.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API change. bare-fs no longer pulls in fast-fifo."
+  }
+}

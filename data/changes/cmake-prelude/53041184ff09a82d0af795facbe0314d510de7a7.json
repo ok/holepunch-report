@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "53041184ff09a82d0af795facbe0314d510de7a7",
+  "date": "2026-11-17T15:03:20+01:00",
+  "subject": "Rename to `EXPORTS_FROM`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-prelude/commit/53041184ff09a82d0af795facbe0314d510de7a7",
+  "release": "0.1.6",
+  "files": 2,
+  "additions": 12,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rename EXPORTS_FILE to EXPORTS_FROM",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The EXPORTS_FILE option of both functions is renamed to EXPORTS_FROM.",
+    "why": "Not stated. The option also accepts JSON arrays, not only plain symbol files.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Rename EXPORTS_FILE to EXPORTS_FROM. Unknown arguments are no longer rejected, so an old EXPORTS_FILE is not reported as an error: it is either ignored or, if it follows EXPORTS, read as symbol names."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "udx-native",
+  "sha": "c692d5e5889e2a1820ef1670bef85cdaab63717e",
+  "date": "2026-12-01T19:05:41+01:00",
+  "subject": "Update `libudx` (#118)",
+  "pr": 118,
+  "url": "https://github.com/holepunchto/udx-native/pull/118",
+  "release": "1.22.3",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled libudx to 8092cea",
+    "category": "internal",
+    "impact": "low",
+    "what": "The libudx native library is now fetched at commit 8092cea instead of 040a316.",
+    "why": "Not stated. It picks up newer libudx code, but the commit doesn't say what changed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API changes in this repo. Any change in behaviour would come from libudx, so check the libudx history between 040a316 and 8092cea if you need the details."
+  }
+}

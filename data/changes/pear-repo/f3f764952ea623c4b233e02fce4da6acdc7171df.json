@@ -1,0 +1,23 @@
+{
+  "repo": "pear-repo",
+  "sha": "f3f764952ea623c4b233e02fce4da6acdc7171df",
+  "date": "2026-12-07T19:52:07+01:00",
+  "subject": "ci typo fix (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/pear-repo/pull/6",
+  "release": "0.0.3",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix Windows ARM runner name in CI",
+    "category": "internal",
+    "impact": "none",
+    "what": "Corrects the CI runner name from `windows-11-iarm` to `windows-11-arm`.",
+    "why": "Fixes a typo added in an earlier commit.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

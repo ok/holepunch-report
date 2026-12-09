@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-golang",
+  "sha": "35f91edd24b784b38c9ec7cfc7ec91bd73868345",
+  "date": "2026-11-25T12:51:24+01:00",
+  "subject": "Ignore `EINVAL` on termination",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-golang/commit/35f91edd24b784b38c9ec7cfc7ec91bd73868345",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 4,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Windows: Terminate no longer errors on a process that was already waited for",
+    "category": "fix",
+    "impact": "low",
+    "what": "On Windows, `terminate` now also treats `syscall.EINVAL` from `Process.Kill` as success, as it already did for `os.ErrProcessDone`.",
+    "why": "After a Windows process has been waited for, Go releases it instead of marking it done, so killing it fails with EINVAL.",
+    "why_source": "code-comments",
+    "for_app_developers": "On Windows, calling `Terminate()` after the sidecar has exited and been waited for now returns nil instead of an EINVAL error."
+  }
+}

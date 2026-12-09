@@ -1,0 +1,23 @@
+{
+  "repo": "bare-signals",
+  "sha": "1ff44f0d3c87abe4f757eeeae6bd8c92eb7db18f",
+  "date": "2026-11-24T13:18:30+01:00",
+  "subject": "Break up import cycle (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/bare-signals/pull/11",
+  "release": "5.0.1",
+  "files": 3,
+  "additions": 72,
+  "deletions": 68,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move Signal class into lib/signal.js to remove a circular require",
+    "category": "internal",
+    "impact": "low",
+    "what": "The Signal class moved from index.js to the new lib/signal.js. lib/emitter.js now imports Signal from lib/signal.js and reads signal numbers from the binding, so it no longer requires the package root. index.js re-exports the same Signal, Emitter, constants and errors.",
+    "why": "To remove the circular require between index.js and lib/emitter.js.",
+    "why_source": "commit-message",
+    "for_app_developers": "The public API is unchanged, so no action is needed. Loading lib/emitter.js directly no longer goes through the package root."
+  }
+}

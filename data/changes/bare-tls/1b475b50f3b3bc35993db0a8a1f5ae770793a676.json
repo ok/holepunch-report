@@ -1,0 +1,23 @@
+{
+  "repo": "bare-tls",
+  "sha": "1b475b50f3b3bc35993db0a8a1f5ae770793a676",
+  "date": "2026-11-09T08:22:22+01:00",
+  "subject": "Update root certificates (#48)",
+  "pr": 48,
+  "url": "https://github.com/holepunchto/bare-tls/pull/48",
+  "release": "3.2.1",
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled root certificates to curl's 2026-11-05 CA bundle",
+    "category": "security",
+    "impact": "low",
+    "what": "The build now embeds the curl CA bundle dated 2026-11-05 instead of 2026-10-20.",
+    "why": "Keeps the trusted root certificates current.",
+    "why_source": "commit-message",
+    "for_app_developers": "Servers are verified against the updated root store after upgrading. Most apps need no action."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libjerry",
+  "sha": "20aae7597eb2a7ee971f524f725398acf23d1a83",
+  "date": "2026-11-19T14:51:03+01:00",
+  "subject": "Align with `libjs` (#24)",
+  "pr": 24,
+  "url": "https://github.com/holepunchto/libjerry/pull/24",
+  "release": null,
+  "files": 2,
+  "additions": 328,
+  "deletions": 119,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rework thread-safe functions and add unsupported snapshot APIs",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Thread-safe functions now enforce `queue_limit`. In blocking mode a call waits for space; in non-blocking mode it returns `js_queue_full`. Calls and acquires return `js_closing` or `js_invalid_state` instead of -1. Destroying the env closes all thread-safe functions, and calls still queued at close are passed to the callback with a NULL env. Creating a thread-safe function while the env is being destroyed throws. Adds the snapshot, external-reference, rebind and `js_get_script_by_id`/`js_get_module_by_id` APIs, which all return or throw unsupported.",
+    "why": "Brings libjerry in line with the libjs API and its thread-safe function semantics.",
+    "why_source": "commit-message",
+    "for_app_developers": "Handle the new return codes instead of checking for -1. Make your callback accept a NULL env for calls drained at close. Do not rely on snapshots on JerryScript."
+  }
+}

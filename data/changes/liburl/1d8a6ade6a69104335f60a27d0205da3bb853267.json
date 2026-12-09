@@ -1,0 +1,23 @@
+{
+  "repo": "liburl",
+  "sha": "1d8a6ade6a69104335f60a27d0205da3bb853267",
+  "date": "2026-11-13T15:27:11+01:00",
+  "subject": "Test on FreeRTOS",
+  "pr": null,
+  "url": "https://github.com/holepunchto/liburl/commit/1d8a6ade6a69104335f60a27d0205da3bb853267",
+  "release": null,
+  "files": 2,
+  "additions": 25,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI tests FreeRTOS, Android and iOS builds; benchmarks are now off by default",
+    "category": "internal",
+    "impact": "none",
+    "what": "CI now builds for FreeRTOS (riscv32 and armv8m, under QEMU), Android and iOS. Benchmarks are only built when the new `BENCH` option is ON.",
+    "why": "Adds embedded and mobile platforms to CI and keeps benchmarks out of default builds.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. Pass `-D BENCH=ON` if you want to build the benchmarks."
+  }
+}

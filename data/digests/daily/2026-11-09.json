@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-09",
+  "headline": "hrpc-swift moves to bare-rpc-swift 2.0 and hrpc-python makes stream destroy() synchronous, libnapi and libjs tighten native API behaviour, and sodium-native fixes AEAD error returns",
+  "overview": "The biggest changes are in RPC bindings and native APIs. The hrpc-swift, hyperschema-swift and hrpc-python code generators now produce code that breaks existing builds, and the Swift ones need macOS 13 / iOS 15 or later. libnapi now validates arguments and returns Node-API error statuses. libjs changes how microtask errors and external string finalizers behave. Fixes worth upgrading for are in sodium-native, libjstl, bare-logger and hypertracker. New pieces for bare-metal targets also shipped: picolibc-sysroot and RISC-V / Armv8-M builtins in llvm-runtime.",
+  "highlights": [
+    {
+      "repo": "hrpc-swift",
+      "sha": "02a6f0811f925c8dd237f40f675bcbb7c77edc95",
+      "reason": "Generated Swift now targets bare-rpc-swift 2.0: you build clients from a Transport instead of RPCDelegate, stream writes need try await, and the minimum is macOS 13 / iOS 15."
+    },
+    {
+      "repo": "hrpc-python",
+      "sha": "fa719f0a557b3b489c33eec54b55e4eb6b9495d2",
+      "reason": "Stream destroy() is now synchronous to match bare-rpc 0.2, so regenerate your bindings and remove await from destroy calls or you will get a TypeError."
+    },
+    {
+      "repo": "libnapi",
+      "sha": "b6860ec5934e670b7a48a0ddd678d61e978a185c",
+      "reason": "The public API moved into a compiled library with argument validation, so addons must link it, stop calling the set/clear last-error-info functions, and handle new error statuses."
+    },
+    {
+      "repo": "hyperschema-swift",
+      "sha": "7a021111c8c82412a0079589a1e8eec940e3ef3c",
+      "reason": "Regenerated schema packages need macOS 13 / iOS 15 or later, and builds for older deployment targets will fail."
+    },
+    {
+      "repo": "sodium-native",
+      "sha": "02f75c6819d458710b45ba19543ee98b9f677005",
+      "reason": "AEAD and secretstream fast paths returned errors such as failed authentication as large positive numbers, so they could be mistaken for valid lengths; upgrade to 5.2.1."
+    },
+    {
+      "repo": "libjstl",
+      "sha": "2eecf62068f022f6cc175c02547ca307995fb835",
+      "reason": "C++ exceptions thrown from native functions on optimized (typed) call sites now become JS errors instead of breaking the process."
+    },
+    {
+      "repo": "libjs",
+      "sha": "2f9b32b68aebc6d1d3b6226d7aa26b5c48368936",
+      "reason": "Errors thrown by native microtask callbacks are no longer dropped and now arrive as uncaught exceptions."
+    },
+    {
+      "repo": "bare-logger",
+      "sha": "88068813f9fd2fe80bb5a4b7dbd01f1b02fc9ab5",
+      "reason": "Records are no longer lost on full non-blocking pipes or mixed up between threads, though on POSIX a write may now block until the pipe accepts data."
+    }
+  ],
+  "stats": {
+    "changes": 39,
+    "repos": 20,
+    "by_impact": {
+      "low": 11,
+      "none": 11,
+      "medium": 10,
+      "high": 7
+    },
+    "by_category": {
+      "fix": 7,
+      "internal": 11,
+      "security": 2,
+      "docs": 2,
+      "breaking": 4,
+      "feature": 4,
+      "behaviour-change": 5,
+      "performance": 4
+    }
+  },
+  "model": "opus"
+}

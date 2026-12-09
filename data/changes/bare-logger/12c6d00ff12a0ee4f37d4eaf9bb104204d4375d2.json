@@ -1,0 +1,23 @@
+{
+  "repo": "bare-logger",
+  "sha": "12c6d00ff12a0ee4f37d4eaf9bb104204d4375d2",
+  "date": "2026-11-12T11:04:42+01:00",
+  "subject": "Write directly to the stream on FreeRTOS (#13)",
+  "pr": 13,
+  "url": "https://github.com/holepunchto/bare-logger/pull/13",
+  "release": "2.0.6",
+  "files": 1,
+  "additions": 13,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use stdio stream writes on FreeRTOS, which has no file descriptors",
+    "category": "fix",
+    "impact": "low",
+    "what": "On FreeRTOS builds, records are written with fwrite and fflush on the locked stream instead of the fd-based write loop. The poll/unistd includes and the retry helpers are left out of FreeRTOS builds.",
+    "why": "A code comment says FreeRTOS has no file descriptors, so records go through the stream, which the firmware routes to its console.",
+    "why_source": "code-comments",
+    "for_app_developers": "FreeRTOS targets can build and use bare-logger again, with output going to the firmware console. Other platforms are unchanged."
+  }
+}

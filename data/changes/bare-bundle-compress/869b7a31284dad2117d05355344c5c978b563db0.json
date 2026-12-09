@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-compress",
+  "sha": "869b7a31284dad2117d05355344c5c978b563db0",
+  "date": "2026-12-04T15:54:18+01:00",
+  "subject": "Add `/module` subpath (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/bare-bundle-compress/pull/4",
+  "release": "0.1.2",
+  "files": 11,
+  "additions": 443,
+  "deletions": 131,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `bare-bundle-compress/module` to compress a single module",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds the `/module` subpath export. `compressModule(url, source, opts)` compresses one module with the same options as `compress()`, plus an optional `type`, and returns `{ source, extension }`. JSON is stripped of whitespace, files that aren't JS or JSON come back unchanged, and syntax errors throw a SyntaxError with diagnostics.",
+    "why": "Lets modules be compressed one at a time, before a bundle exists.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use `require('bare-bundle-compress/module')` to compress individual modules in your own bundling pipeline. Pass `type` when the file extension doesn't determine how the file should be handled."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "gip-transport",
+  "sha": "9bb93e4a46a8b0577fffd36726a7ae71ed05fb9b",
+  "date": "2026-11-24T22:30:41+01:00",
+  "subject": "versioned links (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/gip-transport/pull/6",
+  "release": "3.2.0",
+  "files": 16,
+  "additions": 908,
+  "deletions": 149,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add versioned (pinned) git+pear links; helpers sharing a store now pass sessions through one process",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "A link of the form `git+pear://<fork>.<length>.<key>/<name>` now opens the repo at that exact version. It downloads nothing past that point and refuses pushes with \"remote is pinned to F.L\". It fails with \"Version not available\" if the length is beyond the log, or \"Fork mismatch\" if the fork is wrong. `gip new` and `gip list` now print unversioned links, and `list --json` adds a `verlink` field. If another helper already holds the store lock, a new helper sends its session to that process over a local socket instead of failing. Storage defaults to `~/.gip`, and pushes only move remote HEAD to a branch that the push actually updated.",
+    "why": "The commit adds versioned links. Code comments say store sharing avoids a race when two helpers try to lock the same store. The HEAD change fixes clones that got an older commit of a branch the push never touched.",
+    "why_source": "code-comments",
+    "for_app_developers": "Links shaped like `0.N.<key>`, which older `gip` versions printed, are now read-only snapshots and pushes to them fail, so switch to `git+pear://<key>/<name>` for pushing. `Gip` can now take a shared `db` plus `write`, `writeErr`, `gitDir` and `cwd` options."
+  }
+}

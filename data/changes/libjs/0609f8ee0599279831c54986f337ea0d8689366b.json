@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "0609f8ee0599279831c54986f337ea0d8689366b",
+  "date": "2026-11-17T13:36:59+01:00",
+  "subject": "Update `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/0609f8ee0599279831c54986f337ea0d8689366b",
+  "release": null,
+  "files": 2,
+  "additions": 2,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-test to ^0.1.6 and link tests with `js::<TYPE>`",
+    "category": "internal",
+    "impact": "none",
+    "what": "The tests now link `js::<TYPE>` instead of choosing between the shared and static library by hand.",
+    "why": "The newer cmake-test version handles library type selection itself.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

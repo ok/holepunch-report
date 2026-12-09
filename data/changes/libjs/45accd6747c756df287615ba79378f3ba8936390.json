@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "45accd6747c756df287615ba79378f3ba8936390",
+  "date": "2026-11-12T16:37:10+01:00",
+  "subject": "Mention QuickJS-NG and Hermes",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/45accd6747c756df287615ba79378f3ba8936390",
+  "release": null,
+  "files": 1,
+  "additions": 6,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "README lists the QuickJS-NG and Hermes backends",
+    "category": "docs",
+    "impact": "none",
+    "what": "The README now links libqjsng (QuickJS-NG) and libhermes (Hermes) as alternative engine implementations.",
+    "why": "To list the newly available backends.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "0705a1b65874888f5f149a87597cffdba6847134",
+  "date": "2026-11-17T10:46:28+01:00",
+  "subject": "Support controlling link types and visibility (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/cmake-prelude/pull/8",
+  "release": "0.1.3",
+  "files": 2,
+  "additions": 242,
+  "deletions": 57,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Replace STATIC_LINK/SHARED_LINK/SHARED with TYPE and scoped LINK keywords",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Removes the STATIC_LINK, SHARED_LINK and SHARED options. TYPE now selects which libraries are created (default STATIC SHARED), and LINK takes STATIC/SHARED and PUBLIC/PRIVATE/INTERFACE keywords for the entries that follow them. Installs now run once the calling directory has been processed, and executables get an OUTPUT_DIRECTORY option.",
+    "why": "Gives control over link types and visibility, and lets properties set after the call, such as ENABLE_EXPORTS, affect what gets installed.",
+    "why_source": "commit-message",
+    "for_app_developers": "Replace `STATIC_LINK x` with `LINK STATIC x`, `SHARED_LINK y` with `LINK SHARED y`, and `SHARED OFF` with `TYPE STATIC`. Use `OUTPUT_DIRECTORY bin` when an executable shares its name with a library to avoid Ninja target collisions."
+  }
+}

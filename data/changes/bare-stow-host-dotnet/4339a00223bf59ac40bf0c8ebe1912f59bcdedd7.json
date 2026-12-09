@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-host-dotnet",
+  "sha": "4339a00223bf59ac40bf0c8ebe1912f59bcdedd7",
+  "date": "2026-11-24T14:58:47+01:00",
+  "subject": "Fix publish user",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow-host-dotnet/commit/4339a00223bf59ac40bf0c8ebe1912f59bcdedd7",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Change NuGet publish user in CI",
+    "category": "internal",
+    "impact": "none",
+    "what": "The NuGet publish workflow now passes user `mafintosh` instead of `holepunch`.",
+    "why": "Fixes the account used to publish to NuGet.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

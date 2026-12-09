@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-flutter",
+  "sha": "1842d0c1c1789d1049fb235e7d04526ed8932588",
+  "date": "2026-11-25T14:13:35+01:00",
+  "subject": "Formatting",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-flutter/commit/1842d0c1c1789d1049fb235e7d04526ed8932588",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reformat asset path code",
+    "category": "internal",
+    "impact": "none",
+    "what": "Reformats one expression in `_resolveAsset` and does not change behaviour.",
+    "why": "Follows dart format output.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

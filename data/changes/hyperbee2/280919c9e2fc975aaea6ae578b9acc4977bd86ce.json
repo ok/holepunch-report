@@ -1,0 +1,23 @@
+{
+  "repo": "hyperbee2",
+  "sha": "280919c9e2fc975aaea6ae578b9acc4977bd86ce",
+  "date": "2026-11-11T11:01:41-06:00",
+  "subject": "Skip fully downloaded subtrees on download (#104)",
+  "pr": 104,
+  "url": "https://github.com/holepunchto/hyperbee2/pull/104",
+  "release": "2.22.0",
+  "files": 6,
+  "additions": 519,
+  "deletions": 38,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "download() remembers fully fetched subtrees and skips them on later downloads",
+    "category": "feature",
+    "impact": "medium",
+    "what": "When download() finishes fetching everything below a tree node, it writes a marker for that node to the local storage of the core that holds it. Later downloads skip any marked subtree, whichever root or checkout they start from. Subtrees that a gte/gt/lte/lt range only partly covers are walked but not marked. Markers already written are kept even if the download later fails. The hyperschema version goes up to 3 to add the marker key encoding.",
+    "why": "Tree nodes never change once written, so a subtree that is already complete locally doesn't need to be walked again. Repeat downloads and downloads of older checkouts then read far fewer blocks.",
+    "why_source": "commit-message",
+    "for_app_developers": "Repeat download() calls on the same store should be much cheaper, so you don't need to change anything. The bee now owns its cores: if you clear blocks or otherwise change them from outside, a later download() may skip subtrees it believes are complete, and the local instance can end up corrupted."
+  }
+}

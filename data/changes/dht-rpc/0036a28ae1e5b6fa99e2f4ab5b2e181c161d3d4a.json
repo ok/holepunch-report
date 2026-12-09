@@ -1,0 +1,23 @@
+{
+  "repo": "dht-rpc",
+  "sha": "0036a28ae1e5b6fa99e2f4ab5b2e181c161d3d4a",
+  "date": "2026-11-25T12:45:00-08:00",
+  "subject": "qvac is doing a minor release (#144)",
+  "pr": 144,
+  "url": "https://github.com/holepunchto/dht-rpc/pull/144",
+  "release": "6.30.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump version to 6.29.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps the package.json version from 6.28.0 to 6.29.0.",
+    "why": "Prepares a minor release.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

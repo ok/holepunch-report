@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module-traverse",
+  "sha": "7e54db8a86745de1fe428b5a02dfd83e930ccc77",
+  "date": "2026-11-26T12:48:15+01:00",
+  "subject": "Move more documentation into the types",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-module-traverse/commit/7e54db8a86745de1fe428b5a02dfd83e930ccc77",
+  "release": "2.8.0",
+  "files": 2,
+  "additions": 102,
+  "deletions": 108,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move docs for the values the traversal generators yield into the type definitions",
+    "category": "docs",
+    "impact": "low",
+    "what": "The README's descriptions of each value the generators yield were moved into named, documented interfaces in `index.d.ts`, such as `SourceModule`, `FilePrefix` and `DependencyNode`. `Traversal` is now built from these interfaces.",
+    "why": "To keep the API documentation in one place, the type definitions.",
+    "why_source": "commit-message",
+    "for_app_developers": "Look for driver protocol docs in `index.d.ts`. You can import the new named types when writing a custom driver."
+  }
+}

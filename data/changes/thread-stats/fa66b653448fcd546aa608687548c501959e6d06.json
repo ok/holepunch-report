@@ -1,0 +1,23 @@
+{
+  "repo": "thread-stats",
+  "sha": "fa66b653448fcd546aa608687548c501959e6d06",
+  "date": "2026-11-26T12:11:11+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/thread-stats/commit/fa66b653448fcd546aa608687548c501959e6d06",
+  "release": null,
+  "files": 2,
+  "additions": 8,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Node addon build now links libnapish and requires CMake 4.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "The Node.js addon is now built by statically linking libnapish, fetched at a pinned commit through cmake-fetch. Before, it used the bare-compat-napi headers with NAPI_VERSION=9. The minimum CMake version goes from 3.25 to 4.0, bare-compat-napi is removed, and cmake-napi is bumped to ^1.5.0.",
+    "why": "The commit message only says \"Use `libnapish`\". From the diff, libnapish takes over from bare-compat-napi as the N-API compatibility layer for the Node build.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The JavaScript API is unchanged. If you build this module from source, you now need CMake 4.0 or newer."
+  }
+}

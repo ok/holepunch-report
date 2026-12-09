@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "b89175c6f4d7ab464d16e39ab0a323553d575fa3",
+  "date": "2026-11-13T07:43:48+01:00",
+  "subject": "Add `engine` option for the `bare-kit` target (#52)",
+  "pr": 52,
+  "url": "https://github.com/holepunchto/bare-stow/pull/52",
+  "release": "0.3.8",
+  "files": 9,
+  "additions": 121,
+  "deletions": 23,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `engine` target option for bare-kit to choose V8, JavaScriptCore or QuickJS",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The `bare-kit` target accepts `engine`: `'v8'` (the default), `'javascriptcore'` for Swift (enables the JavaScriptCore trait, which needs swift-tools-version 6.1) or `'quickjs'` for Kotlin (uses bare-kit-kotlin-quickjs). Target `generate()` and `link()` contexts now receive `targetOptions`. bare-kit-swift now requires 2.4.0.",
+    "why": "Lets worklets run on a smaller JavaScript engine than V8.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass `targetOptions: { engine: ... }` and use the same engine for every bundle and for `link()` in an app. An engine from the other language (e.g. QuickJS in Swift) throws an error."
+  }
+}

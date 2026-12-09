@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-python",
+  "sha": "cbf16cac17a4dbcc51a3857e0e81f647d50f9ef1",
+  "date": "2026-11-20T20:30:04+05:30",
+  "subject": "Carry integers past the JavaScript safe-integer ceiling (#27)",
+  "pr": 27,
+  "url": "https://github.com/holepunchto/compact-encoding-python/pull/27",
+  "release": "0.1.2",
+  "files": 2,
+  "additions": 47,
+  "deletions": 78,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "uint and int now accept and decode values beyond 2**53, up to the 64-bit wire limit",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "`uint` now accepts 0 to 2**64-1, and `int` accepts any value whose zigzag form fits in that range (about ±2**63). Decoding `uint`, `uint56` and `int56` no longer raises ValueError for values above the JavaScript safe-integer limit. An out-of-range `int` now raises with the message 'uint must be between…' instead of 'int must be between…'.",
+    "why": "The old limit came from what a JavaScript double can hold, not from the wire format. Removing it raises conformance from 166 to 171 matched cases. Closes #20.",
+    "why_source": "commit-message",
+    "for_app_developers": "Code that relied on ValueError for values above 2**53, or that matched the 'int must be between' message, needs updating. Removed test comments note that the JS reference raises when decoding such values, so check your JS peers before sending them."
+  }
+}

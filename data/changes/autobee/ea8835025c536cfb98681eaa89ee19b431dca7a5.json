@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "ea8835025c536cfb98681eaa89ee19b431dca7a5",
+  "date": "2026-11-11T17:28:56+01:00",
+  "subject": "Remap is cancellable until it can commit (#381)",
+  "pr": 381,
+  "url": "https://github.com/holepunchto/autobee/pull/381",
+  "release": "2.13.4",
+  "files": 25,
+  "additions": 3713,
+  "deletions": 95,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Remap can be cancelled and restarted until it commits; fast-forward acceptance rules tightened",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The remap now has a cancellable prepare phase (recover, walk, download, verify) and a commit phase. A landing cancels the prepare phase and restarts it from the new head, and only the commit blocks a landing. Copies use named staging cores so an interrupted copy resumes, they copy only locally held blocks up to a verified length, and cores being remapped are tagged with `autobee/remapped` user data. Fast-forward now requires a gap of at least MIN_GAP even when not landing on a remap, and refuses an old-generation head once the store is remapped or the remap is committing (unless the move is forced or the system is genesis). A new `committing` getter is exposed.",
+    "why": "Fixes races where a landing during a remap could leave it committing a stale set of cores, or wrongly mark the store as failed because a replaced remap errored.",
+    "why_source": "commit-message",
+    "for_app_developers": "Peers upgrading from v2 should see remaps survive concurrent fast-forwards and resume interrupted copies. Fast-forwards are now skipped when the head is less than MIN_GAP ahead, and old-generation heads are refused once a remap is committing or done."
+  }
+}

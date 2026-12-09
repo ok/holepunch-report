@@ -1,0 +1,23 @@
+{
+  "repo": "libjnitl",
+  "sha": "20c865c790bd4de35615e08f6c43fefe4e96ea86",
+  "date": "2026-11-24T08:55:11+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjnitl/commit/20c865c790bd4de35615e08f6c43fefe4e96ea86",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Run iOS x64 simulator CI on macOS 15",
+    "category": "internal",
+    "impact": "none",
+    "what": "The CI runner for the iOS x64 simulator job moved from macos-14 to macos-15.",
+    "why": "Keeps CI on a current runner image.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

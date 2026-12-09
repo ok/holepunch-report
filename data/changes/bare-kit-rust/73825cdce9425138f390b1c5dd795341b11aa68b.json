@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-rust",
+  "sha": "73825cdce9425138f390b1c5dd795341b11aa68b",
+  "date": "2026-11-27T12:43:53+01:00",
+  "subject": "Fix Linux linking",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-rust/commit/73825cdce9425138f390b1c5dd795341b11aa68b",
+  "release": "0.1.0",
+  "files": 4,
+  "additions": 73,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix Linux linking by keeping system libraries out of the prebuilt archive",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Adds a Linux linker launcher for the relocatable link. It leaves out `-l` system libraries, which `-r` would otherwise pull in statically, and writes their names to `bare_kit.libs`. `build.rs` now reads that file on Linux and links those libraries dynamically, instead of hardcoding `dl`.",
+    "why": "Per the code comment, `-r` implies `-Bstatic`, so members of static system archives were copied into the output.",
+    "why_source": "code-comments",
+    "for_app_developers": "Linux builds now link system libraries dynamically. A custom prebuild passed via `BARE_KIT_DIR` must now include `bare_kit.libs` on Linux, or the build script panics."
+  }
+}

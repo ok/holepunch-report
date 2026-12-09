@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-android",
+  "sha": "7f24c069a61c790c36c981866c061522fe8bb46f",
+  "date": "2026-11-20T09:38:25+01:00",
+  "subject": "Defer deletions to thread-safe function finalizers (#115)",
+  "pr": 115,
+  "url": "https://github.com/holepunchto/bare-bluetooth-android/pull/115",
+  "release": "0.11.9",
+  "files": 1,
+  "additions": 45,
+  "deletions": 20,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Free native channel and peripheral objects only after their thread-safe functions finalize",
+    "category": "fix",
+    "impact": "low",
+    "what": "Native L2CAP channel and peripheral objects now keep a reference count. They are deleted when the last of their thread-safe function finalizers runs, not straight away when they are closed or destroyed. Destroying a peripheral now also marks it as exiting.",
+    "why": "Deleting these objects right away could leave queued callbacks pointing at freed memory, so this avoids use-after-free crashes during teardown.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Should fix crashes when channels or peripherals are closed or destroyed while callbacks are still queued. No API changes."
+  }
+}

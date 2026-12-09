@@ -1,0 +1,23 @@
+{
+  "repo": "bare-system-logger",
+  "sha": "d0ca3d51281e952238c9401298cf800ca8273f91",
+  "date": "2026-11-12T11:02:41+01:00",
+  "subject": "Update `liblog`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-system-logger/commit/d0ca3d51281e952238c9401298cf800ca8273f91",
+  "release": "1.0.7",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled liblog native dependency to ff6e524",
+    "category": "internal",
+    "impact": "low",
+    "what": "The pinned liblog commit in CMakeLists.txt moves from 0c473c7 to ff6e524.",
+    "why": "No reason is given. The diff only bumps the native logging library the module wraps.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API change is visible. The diff doesn't show what changed in liblog, so logging behaviour on some platforms might differ once you rebuild against this version."
+  }
+}

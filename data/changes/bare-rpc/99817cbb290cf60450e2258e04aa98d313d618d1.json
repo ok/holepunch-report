@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc",
+  "sha": "99817cbb290cf60450e2258e04aa98d313d618d1",
+  "date": "2026-11-30T08:08:48+01:00",
+  "subject": "Always use `bare-abort-controller` (#56)",
+  "pr": 56,
+  "url": "https://github.com/holepunchto/bare-rpc/pull/56",
+  "release": "2.1.0",
+  "files": 6,
+  "additions": 48,
+  "deletions": 98,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`req.signal` is always available; the `AbortController` option is removed",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`bare-abort-controller` is now a regular dependency, and incoming requests and events always have a non-null `signal`. The `AbortController` constructor option is removed and is ignored if passed.",
+    "why": "Not stated in the commit. The diff makes signals always available without extra setup.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You no longer need to pass `{ AbortController }` to `new RPC()`. `req.signal` and `event.signal` are now always `AbortSignal` objects, never `null`."
+  }
+}

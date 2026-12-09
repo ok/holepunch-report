@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-cli",
+  "sha": "9507271f0346d92dead959706d8589b67a5bdd3e",
+  "date": "2026-11-16T10:13:03+01:00",
+  "subject": "Add unknown-core-readded log (#64)",
+  "pr": 64,
+  "url": "https://github.com/holepunchto/blind-peer-cli/pull/64",
+  "release": "1.16.3",
+  "files": 1,
+  "additions": 14,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Log a warning when a core missing from the db is re-added",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a handler for the blind peer's `unknown-core-readded` event. It logs a warning, 'Repaired core in corestore but missing from db', with the handshake, the peer public key and the core record details.",
+    "why": "To make it visible when a core is found in the corestore but is missing from the database.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "A new warn-level log message can appear. You can monitor for it to spot db/corestore inconsistencies."
+  }
+}

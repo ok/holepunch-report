@@ -1,0 +1,23 @@
+{
+  "repo": "liburl",
+  "sha": "ff97e19028365538f3d74854e7e531e82d64c448",
+  "date": "2026-11-17T13:38:13+01:00",
+  "subject": "Update `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/liburl/commit/ff97e19028365538f3d74854e7e531e82d64c448",
+  "release": null,
+  "files": 2,
+  "additions": 2,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update cmake-test and simplify test linking",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps cmake-test to ^0.1.6, and tests now link `url::<TYPE>` instead of choosing shared or static by hand.",
+    "why": "The newer cmake-test chooses the library type automatically.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

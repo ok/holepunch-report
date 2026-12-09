@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-dart",
+  "sha": "d4b46a91c12329385063c4fb64a664d9026af135",
+  "date": "2026-11-24T15:35:41+01:00",
+  "subject": "Wait for worklet to exit in tests",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-dart/commit/d4b46a91c12329385063c4fb64a664d9026af135",
+  "release": "0.1.0",
+  "files": 3,
+  "additions": 17,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Tests wait for each worklet to exit after destroying it",
+    "category": "internal",
+    "impact": "none",
+    "what": "Test teardown now calls `destroy()` and then awaits `exitCode`.",
+    "why": "An exit callback that outlived the test isolate could fire after the test runner had killed it.",
+    "why_source": "code-comments",
+    "for_app_developers": "Nothing to do."
+  }
+}

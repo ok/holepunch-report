@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-21",
+  "headline": "bare-navigation-android 0.1.1 fixes a crash on app start, and sveltekit-adapter-bare 2.0.0 moves generated apps to bare-native 0.3",
+  "overview": "The most urgent fix is in bare-navigation-android 0.1.1, which now ships the BackHandlerBridge class as a prebuilt DEX. Earlier packages left it out, so apps crashed on launch. sveltekit-adapter-bare 2.0.0 is a breaking release that moves generated apps to bare-native 0.3. compact-encoding-python now rejects truncated frames, and the compact-encoding-test fixtures changed how they represent big integer inputs. The rest of the day was conformance tooling, documentation and build cleanup in bare-ndk, libcompact and compact-encoding-swift.",
+  "highlights": [
+    {
+      "repo": "bare-navigation-android",
+      "sha": "a890c779735ba743aa5d67e334e954714fb858ae",
+      "reason": "Earlier releases crashed apps on launch because the DEX was missing, so upgrade to 0.1.1 and make sure your app build bundles the installed DEX file."
+    },
+    {
+      "repo": "sveltekit-adapter-bare",
+      "sha": "c6fff708d0d0bfad6041be97b10e2f21db7a83d4",
+      "reason": "Breaking: generated apps now target bare-native 0.3, so update any custom code that uses the 0.1 APIs (loadURL, inspectable(), _native, 'will-close')."
+    },
+    {
+      "repo": "compact-encoding-python",
+      "sha": "ac8093ec550c31061f6ef8ec0f0ee4a5c4f8daaa",
+      "reason": "Truncated or malformed frames now raise OutOfBounds instead of returning a value, so handle this error where you decode untrusted input."
+    },
+    {
+      "repo": "compact-encoding-test",
+      "sha": "5b4cbe01e1477cf05a122b7427549fc1c80afc4e",
+      "reason": "Breaking for conformance harnesses: big integer inputs in fixtures are now strings ending in \"n\", so harnesses must parse them in input.value as well as in decoded answers."
+    }
+  ],
+  "stats": {
+    "changes": 12,
+    "repos": 7,
+    "by_impact": {
+      "high": 1,
+      "none": 5,
+      "low": 3,
+      "medium": 3
+    },
+    "by_category": {
+      "fix": 3,
+      "internal": 5,
+      "docs": 2,
+      "breaking": 2
+    }
+  },
+  "model": "opus"
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "quickbit-native",
+  "sha": "a8366b20ac2bc4e5fada6cfd08590eb28ba4458e",
+  "date": "2026-11-26T12:09:30+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/quickbit-native/commit/a8366b20ac2bc4e5fada6cfd08590eb28ba4458e",
+  "release": null,
+  "files": 2,
+  "additions": 4,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Native build now uses libnapish and needs CMake 4.0 or newer",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The addon now links the static libnapish library and no longer uses bare-compat-napi headers or the NAPI_VERSION=9 define. The minimum CMake version goes from 3.31 to 4.0, and cmake-napi goes to ^1.5.0.",
+    "why": "The commit message only says to use libnapish. The diff shows it replaces the bare-compat-napi include setup.",
+    "why_source": "commit-message",
+    "for_app_developers": "If you use prebuilds, nothing changes. If you build quickbit-native from source, you now need CMake 4.0 or newer."
+  }
+}

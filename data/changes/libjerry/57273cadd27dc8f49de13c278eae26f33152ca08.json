@@ -1,0 +1,23 @@
+{
+  "repo": "libjerry",
+  "sha": "57273cadd27dc8f49de13c278eae26f33152ca08",
+  "date": "2026-11-17T10:57:00+01:00",
+  "subject": "Update `cmake-prelude`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjerry/commit/57273cadd27dc8f49de13c278eae26f33152ca08",
+  "release": null,
+  "files": 2,
+  "additions": 9,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update cmake-prelude and make internal dependencies private",
+    "category": "internal",
+    "impact": "low",
+    "what": "Bumps cmake-prelude to ^0.1.3. libpath, libintrusive and jerry-core are now private link dependencies.",
+    "why": "Uses the new link-visibility options in cmake-prelude.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Link libpath yourself if your code used it through this library."
+  }
+}

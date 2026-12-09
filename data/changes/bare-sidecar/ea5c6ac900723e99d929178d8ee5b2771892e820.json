@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar",
+  "sha": "ea5c6ac900723e99d929178d8ee5b2771892e820",
+  "date": "2026-11-12T10:37:46+01:00",
+  "subject": "Update Bare to v1.37.1 (#50)",
+  "pr": 50,
+  "url": "https://github.com/holepunchto/bare-sidecar/pull/50",
+  "release": "0.5.16",
+  "files": 4,
+  "additions": 72,
+  "deletions": 47,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled Bare runtime to v1.37.1 and link bare-buffer, bare-sleep and bare-type-stripper",
+    "category": "feature",
+    "impact": "low",
+    "what": "The bundled Bare runtime goes from 1.36.2 to 1.37.1. bare-buffer and bare-sleep are added to the builtins, and bare-buffer, bare-sleep and bare-type-stripper are now linked into the sidecar executable.",
+    "why": "To keep the sidecar on a current Bare release. The commit message gives no further reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Sidecar entries now run on Bare 1.37.1, with bare-buffer and bare-sleep available as builtins. Sidecar.versions.bare reports the new version."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "de6081b4d74d50708bde274cd3d67d16ab258233",
+  "date": "2026-11-18T19:48:11+05:30",
+  "subject": "Record the integers finish test (#185)",
+  "pr": 185,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/185",
+  "release": "0.3.0",
+  "files": 3,
+  "additions": 38,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Spec corrected: integers outside ±(2^53−1) are written with the `n` suffix",
+    "category": "docs",
+    "impact": "medium",
+    "what": "CODECS.md now says the `n` suffix marks any integer outside -(2^53-1) through 2^53-1, including 2^53, which the generator already did. It also adds the integers finish-test record and new TODO entries.",
+    "why": "The integers finish test wrote 2^53 as a bare number, following the old wording, which disagreed with three committed fixtures.",
+    "why_source": "commit-message",
+    "for_app_developers": "Fixtures are unchanged. Harnesses should parse and emit the `n` form for every integer outside the safe range, 2^53 included."
+  }
+}

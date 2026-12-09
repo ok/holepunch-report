@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "91fba16f64e0139b8498646d0c99c005ea1ff1a0",
+  "date": "2026-11-11T14:05:14+01:00",
+  "subject": "Add `build` input to `compile-prebuilds` (#141)",
+  "pr": 141,
+  "url": "https://github.com/holepunchto/actions/pull/141",
+  "release": null,
+  "files": 1,
+  "additions": 10,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `build` input in compile-prebuilds sets the bare-make build directory",
+    "category": "feature",
+    "impact": "low",
+    "what": "compile-prebuilds now passes `--build <dir>` to bare-make generate, build and install. The directory comes from a new `build` input that defaults to `build`.",
+    "why": "So the same source tree can be compiled more than once, for example for several targets in one job.",
+    "why_source": "commit-message",
+    "for_app_developers": "Set `build:` to a different directory for each compile when building the same source more than once. Existing callers are unaffected."
+  }
+}

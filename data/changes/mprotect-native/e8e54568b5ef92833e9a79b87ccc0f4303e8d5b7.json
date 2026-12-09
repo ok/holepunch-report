@@ -1,0 +1,23 @@
+{
+  "repo": "mprotect-native",
+  "sha": "e8e54568b5ef92833e9a79b87ccc0f4303e8d5b7",
+  "date": "2026-11-24T15:58:50+01:00",
+  "subject": "bump macos and windows CI runners to latest images (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/mprotect-native/pull/2",
+  "release": "1.0.1",
+  "files": 2,
+  "additions": 14,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move CI prebuild and publish jobs to macos-26 and windows-2025 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now use macos-26 instead of macos-14 and windows-2025 instead of windows-2022. Linux jobs are unchanged.",
+    "why": "GitHub retired macos-14, so darwin and ios prebuild jobs could no longer start, and windows-2022 is scheduled for retirement next.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed. This only changes the CI machines that build the prebuilds."
+  }
+}

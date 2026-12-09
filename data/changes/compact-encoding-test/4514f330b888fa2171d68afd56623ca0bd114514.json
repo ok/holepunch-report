@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "4514f330b888fa2171d68afd56623ca0bd114514",
+  "date": "2026-11-18T19:24:11+05:30",
+  "subject": "Let a refusal be a conformant answer for an unpaired surrogate (#181)",
+  "pr": 181,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/181",
+  "release": "0.3.0",
+  "files": 4,
+  "additions": 14,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Refusing a string with an unpaired surrogate is now conformant",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`utf8-replaces-unpaired-surrogate` is added to alternatives.json, and its two cases now accept `refused: true` as well as the U+FFFD bytes.",
+    "why": "Ports whose strings cannot hold lone surrogates, such as Python, refuse these strings, and that was being scored as a divergence.",
+    "why_source": "commit-message",
+    "for_app_developers": "A port may refuse to encode such strings. A harness that honours `alternatives` will now pass it."
+  }
+}

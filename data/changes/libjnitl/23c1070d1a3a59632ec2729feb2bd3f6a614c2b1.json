@@ -1,0 +1,23 @@
+{
+  "repo": "libjnitl",
+  "sha": "23c1070d1a3a59632ec2729feb2bd3f6a614c2b1",
+  "date": "2026-12-03T12:23:32+01:00",
+  "subject": "Fix subscripts on 32-bit archs",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjnitl/commit/23c1070d1a3a59632ec2729feb2bd3f6a614c2b1",
+  "release": null,
+  "files": 1,
+  "additions": 4,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix array and ByteBuffer subscripting on 32-bit architectures",
+    "category": "fix",
+    "impact": "low",
+    "what": "`operator[]` on primitive `java_array_t<T>` and `java_byte_buffer_t` now takes `ptrdiff_t` instead of `size_t`.",
+    "why": "The commit only says it fixes subscripts on 32-bit architectures. Presumably `size_t` there made `arr[i]` ambiguous with the built-in pointer subscript through the implicit `T *` conversion.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Indexing arrays and byte buffers with `[]` should now compile on 32-bit targets. No changes are needed on 64-bit."
+  }
+}

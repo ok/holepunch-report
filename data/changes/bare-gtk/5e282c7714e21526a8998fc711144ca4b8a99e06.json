@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gtk",
+  "sha": "5e282c7714e21526a8998fc711144ca4b8a99e06",
+  "date": "2026-12-02T20:08:26+01:00",
+  "subject": "Fix timer rearming and add missing `bare-events` dependency (#33)",
+  "pr": 33,
+  "url": "https://github.com/holepunchto/bare-gtk/pull/33",
+  "release": "0.4.6",
+  "files": 3,
+  "additions": 56,
+  "deletions": 39,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix timers set from GTK callbacks firing late; add missing bare-events dependency",
+    "category": "fix",
+    "impact": "high",
+    "what": "The runtime now hooks the libuv loop into GLib through a custom GSource. GLib asks this source for the libuv timeout before every poll. Before, the runtime used an IO watch and one-off timeouts that were only rearmed after Bare's own loop ran. `bare-events` is now listed as a runtime dependency.",
+    "why": "A timer set from a GTK callback, outside the runtime's loop, was not rearmed and could fire late. The new test checks that a 100 ms timeout set after a frame callback fires within one second. `bare-events` was used but missing from dependencies.",
+    "why_source": "code-comments",
+    "for_app_developers": "`setTimeout` and other timers set inside GTK signal or frame callbacks now fire on time. Upgrade if timers in your app were delayed or stalled until other activity happened."
+  }
+}

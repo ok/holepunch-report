@@ -1,0 +1,23 @@
+{
+  "repo": "liblog",
+  "sha": "6064741b2c0a1b6d04eeea17c312784102de8fd0",
+  "date": "2026-11-16T11:59:32+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/liblog/pull/7",
+  "release": null,
+  "files": 9,
+  "additions": 78,
+  "deletions": 127,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build now uses cmake-prelude/cmake-test; Android drops shared lib; explicit symbol exports",
+    "category": "breaking",
+    "impact": "high",
+    "what": "CMakeLists.txt now requires the cmake-prelude and cmake-test packages from node_modules and defines its targets with add_library_targets instead of hand-written log/log_shared/log_static targets. On Android only the static library is built, and it links -llog through log_headers. log.h adds a LOG_EXPORT macro: dllexport/dllimport on Windows (controlled by LOG_BUILDING/LOG_SHARED), and default visibility on GCC/Clang. This replaces WINDOWS_EXPORT_ALL_SYMBOLS.",
+    "why": "To move to shared CMake helpers. Android shared builds were dropped because Android ships a system liblog.so that a shared library of ours would clash with.",
+    "why_source": "code-comments",
+    "for_app_developers": "If you embed liblog with CMake, install the cmake-prelude and cmake-test dependencies. Check which target you link against: the updated tests use log::shared and log::static. On Android, link the static library. On Windows, use the CMake targets so LOG_SHARED gets defined, otherwise dllimport is not applied when linking the DLL."
+  }
+}

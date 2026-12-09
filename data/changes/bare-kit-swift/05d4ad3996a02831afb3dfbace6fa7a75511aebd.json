@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-swift",
+  "sha": "05d4ad3996a02831afb3dfbace6fa7a75511aebd",
+  "date": "2026-11-12T08:49:46+01:00",
+  "subject": "Update step inputs",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-swift/commit/05d4ad3996a02831afb3dfbace6fa7a75511aebd",
+  "release": "2.3.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rename publish workflow input from asset to assets",
+    "category": "internal",
+    "impact": "none",
+    "what": "The publish workflow now passes `assets` to the publish-swift action instead of `asset`.",
+    "why": "Matches the action's input name.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libcompact",
+  "sha": "d98bbd1a1af7a14cb2628bfee0debc9eca0da222",
+  "date": "2026-11-20T19:55:39+05:30",
+  "subject": "record what the corpus run found (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/libcompact/pull/11",
+  "release": null,
+  "files": 1,
+  "additions": 14,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add TODO.md recording two utf8 findings from the conformance run",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a TODO.md file that tracks two utf8 differences from the reference implementation.",
+    "why": "Records the findings so a decision can be made before anything is fixed.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

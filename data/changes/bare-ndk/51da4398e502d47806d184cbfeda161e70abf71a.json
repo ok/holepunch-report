@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "51da4398e502d47806d184cbfeda161e70abf71a",
+  "date": "2026-11-21T10:17:17+01:00",
+  "subject": "Add `OUTPUT_NAME`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-ndk/commit/51da4398e502d47806d184cbfeda161e70abf71a",
+  "release": "0.3.7",
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Set an output name for the runtime DEX target",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds `OUTPUT_NAME classes` to the runtime's `add_dex` call.",
+    "why": "Build housekeeping. A later commit reverts it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-golang",
+  "sha": "24a4b1ebb6e2477dc42a8fe6d7e6b6a295409a61",
+  "date": "2026-11-25T10:09:55+01:00",
+  "subject": "Reset version",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-golang/commit/24a4b1ebb6e2477dc42a8fe6d7e6b6a295409a61",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reset prebuild.Version from 0.1.0 to 0.0.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "Changes the prebuild.Version constant from \"0.1.0\" to \"0.0.0\". Download uses this value for the release URL and the default cache directory.",
+    "why": "Not stated. The commit message only says \"Reset version\", which suggests the version is meant to be set by the release process.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Unreleased builds now look for prebuilds under v0.0.0, and the checksums table is still empty. Use a tagged release to download prebuilds."
+  }
+}

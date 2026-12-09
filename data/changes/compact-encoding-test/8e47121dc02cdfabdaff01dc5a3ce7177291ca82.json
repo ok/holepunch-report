@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "8e47121dc02cdfabdaff01dc5a3ce7177291ca82",
+  "date": "2026-11-18T19:29:59+05:30",
+  "subject": "Count what the document quotes (#182)",
+  "pr": 182,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/182",
+  "release": "0.3.0",
+  "files": 4,
+  "additions": 50,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `npm run quoted` to count answers the spec prints verbatim",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds quoted.js and a `quoted(hex)` export in lib/spec.js, which report per family how many committed hex answers appear verbatim in CODECS.md.",
+    "why": "So finish-test records can measure how many answers a run could copy rather than derive.",
+    "why_source": "commit-message",
+    "for_app_developers": "Optional tool for judging how much of the spec a port derived versus copied. No effect on fixtures."
+  }
+}

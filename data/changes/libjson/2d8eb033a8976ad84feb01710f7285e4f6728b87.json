@@ -1,0 +1,23 @@
+{
+  "repo": "libjson",
+  "sha": "2d8eb033a8976ad84feb01710f7285e4f6728b87",
+  "date": "2026-11-20T19:52:35+05:30",
+  "subject": "accept whitespace after the top level value (#3)",
+  "pr": 3,
+  "url": "https://github.com/holepunchto/libjson/pull/3",
+  "release": null,
+  "files": 3,
+  "additions": 30,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Decoder accepts trailing whitespace after the top-level value",
+    "category": "fix",
+    "impact": "medium",
+    "what": "json_decode_utf8 now skips whitespace after the top-level value before checking that all input was consumed. Any other trailing content still returns -1.",
+    "why": "RFC 8259 allows whitespace around the value, but documents ending in a newline were being rejected.",
+    "why_source": "commit-message",
+    "for_app_developers": "Files and payloads that end in a newline or other whitespace now decode. Trailing non-whitespace still fails."
+  }
+}

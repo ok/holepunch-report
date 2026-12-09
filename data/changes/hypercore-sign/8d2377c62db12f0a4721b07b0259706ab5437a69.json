@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore-sign",
+  "sha": "8d2377c62db12f0a4721b07b0259706ab5437a69",
+  "date": "2026-11-23T11:14:54Z",
+  "subject": "bump deps (#49)",
+  "pr": 49,
+  "url": "https://github.com/holepunchto/hypercore-sign/pull/49",
+  "release": "5.0.0",
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump dependencies, including major versions of hypercore-sign-lib and sodium-native",
+    "category": "internal",
+    "impact": "low",
+    "what": "Upgrades hypercore-sign-lib from ^1.0.0 to ^2.0.0, sodium-native from ^4.0.7 to ^5.2.1 and secure-prompt from ^1.2.0 to ^1.4.0.",
+    "why": "Routine dependency update. The commit does not say why.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No code changes in this repo. hypercore-sign-lib and sodium-native both move up a major version, so reinstall and retest your signing and verifying flows."
+  }
+}

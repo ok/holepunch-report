@@ -1,0 +1,23 @@
+{
+  "repo": "fs-native-extensions",
+  "sha": "25a83f53d25882eadce58d3f7e5b1ada3a3f3d87",
+  "date": "2026-11-24T09:09:33+01:00",
+  "subject": "Reject embedded `NULL` bytes (#28)",
+  "pr": 28,
+  "url": "https://github.com/holepunchto/fs-native-extensions/pull/28",
+  "release": "1.5.5",
+  "files": 4,
+  "additions": 159,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reject NUL bytes in attribute names; swap paths no longer limited to 4096 bytes",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "getAttr, setAttr and removeAttr, plus their sync versions, now throw a TypeError when the name contains a NUL byte. Before, the name was silently cut off at the NUL. swap and swapSync now allocate their path buffers on demand instead of using fixed 4097-byte buffers, so longer paths are passed through in full and paths too long for the platform fail with an error.",
+    "why": "Names and paths are passed to the OS as C strings. An embedded NUL cut the name short, so the call could act on a different attribute than the one requested.",
+    "why_source": "code-comments",
+    "for_app_developers": "Attribute names containing '\\0' now throw a TypeError (or reject the promise) instead of acting on a truncated name. Very long swap paths are no longer truncated."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libbase64",
+  "sha": "7d78f21a319dd63a81d2fe366c2ced754896bd09",
+  "date": "2026-11-13T15:47:42+01:00",
+  "subject": "Test on FreeRTOS",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libbase64/commit/7d78f21a319dd63a81d2fe366c2ced754896bd09",
+  "release": null,
+  "files": 2,
+  "additions": 20,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI now builds for Android, iOS and FreeRTOS and tests on FreeRTOS",
+    "category": "internal",
+    "impact": "none",
+    "what": "Added CI jobs that build for Android and iOS and build and test on FreeRTOS (riscv32 and armv8m) under QEMU, plus a blank line in CMakeLists.",
+    "why": "To cover more platforms in CI.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

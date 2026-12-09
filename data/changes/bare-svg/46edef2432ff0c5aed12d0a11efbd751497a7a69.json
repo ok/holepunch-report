@@ -1,0 +1,23 @@
+{
+  "repo": "bare-svg",
+  "sha": "46edef2432ff0c5aed12d0a11efbd751497a7a69",
+  "date": "2026-11-19T17:40:32+01:00",
+  "subject": "ci: bump macOS runner to 15 (#16)",
+  "pr": 16,
+  "url": "https://github.com/holepunchto/bare-svg/pull/16",
+  "release": "1.1.2",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: move macOS and iOS prebuild jobs to macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now run their darwin and iOS jobs on macos-15 instead of macos-14.",
+    "why": "CI runner upgrade; the commit gives no reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

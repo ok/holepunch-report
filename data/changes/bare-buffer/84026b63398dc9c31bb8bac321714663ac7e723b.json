@@ -1,0 +1,23 @@
+{
+  "repo": "bare-buffer",
+  "sha": "84026b63398dc9c31bb8bac321714663ac7e723b",
+  "date": "2026-11-13T08:30:32+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-buffer/commit/84026b63398dc9c31bb8bac321714663ac7e723b",
+  "release": "3.7.2",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build darwin and iOS prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish CI workflows now use macos-15 runners instead of macos-14.",
+    "why": "CI runner update.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

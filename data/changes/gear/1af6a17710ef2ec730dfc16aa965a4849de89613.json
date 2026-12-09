@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "1af6a17710ef2ec730dfc16aa965a4849de89613",
+  "date": "2026-11-20T23:24:49+02:00",
+  "subject": "fix: a retired key keeps the repo's release until the new key has one (#67)",
+  "pr": 67,
+  "url": "https://github.com/holepunchto/gear/pull/67",
+  "release": null,
+  "files": 5,
+  "additions": 47,
+  "deletions": 37,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "A retired key stays the repo's release until the new key has published one",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`activeKeys()` in the store now includes retired keys. `repoReleases` falls back to a retired key's latest release when the repo's new key has nothing released yet. So during a rotation, the Clone menu, badges and home page keep showing the retired key's release.",
+    "why": "Without this, the install commands and the last release disappeared from the repo while it was mid-rotation.",
+    "why_source": "commit-message",
+    "for_app_developers": "Callers of `ReleaseStore.activeKeys()` now also get retired keys. Filter on `retiredTo` if you need the old behaviour."
+  }
+}

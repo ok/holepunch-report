@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "15cc819cf8c573868219404da10156d1a98ee6c0",
+  "date": "2026-11-18T15:13:00+05:30",
+  "subject": "Let a delegated rule name a conformant alternative (#165)",
+  "pr": 165,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/165",
+  "release": "0.3.0",
+  "files": 8,
+  "additions": 34,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Delegated rules can now list other conformant answers as `alternatives`",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `fixtures/alternatives.json`, which lists the delegated rules whose other choice is also conformant. A case citing one of those rules can carry an `alternatives` array of answers that also pass. `float32-nan-signalling` now accepts `0100807f` as well as `0100c07f`, and `lib/corpus.js` exports `alternatives()`. The spec now says a case citing a delegated rule is otherwise held to the committed answer.",
+    "why": "Finish tests showed that a port making the choice the rule itself calls conformant was scored as a divergence.",
+    "why_source": "commit-message",
+    "for_app_developers": "A conformance harness should read a case's `alternatives` and pass any answer that matches one of them or the committed answer. A port with native binary32 now passes `float32-nan-signalling`."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module-lexer",
+  "sha": "76cb092bcde41c9f499e460bdbbf497f153d1aef",
+  "date": "2026-11-30T15:49:46+01:00",
+  "subject": "Don't count comparisons as exports",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-module-lexer/commit/76cb092bcde41c9f499e460bdbbf497f153d1aef",
+  "release": "1.7.1",
+  "files": 2,
+  "additions": 11,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Stop counting `exports.x == …` comparisons as exports",
+    "category": "fix",
+    "impact": "medium",
+    "what": "`exports.name` and `exports['name']` are now reported only when followed by `=` and not `==`. Equality comparisons such as `exports.foo === 1` no longer produce exports.",
+    "why": "Comparisons were wrongly reported as export assignments.",
+    "why_source": "tests",
+    "for_app_developers": "Code that compares exports properties will no longer list those names as exports, so results can contain fewer exports than before."
+  }
+}

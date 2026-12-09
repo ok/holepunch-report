@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit",
+  "sha": "6920cc97ca1d6cfb94d525ce45050ecb80b9f1e7",
+  "date": "2026-11-18T08:38:18+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#145)",
+  "pr": 145,
+  "url": "https://github.com/holepunchto/bare-kit/pull/145",
+  "release": "3.2.0",
+  "files": 10,
+  "additions": 375,
+  "deletions": 607,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rework the CMake build with cmake-prelude, rename targets and require whole-archive static linking",
+    "category": "breaking",
+    "impact": "high",
+    "what": "src/CMakeLists.txt is replaced by add_library_targets in the root CMakeLists.txt. The old bare_kit OBJECT target and the bare::kit, bare::kit::shared, bare::kit::static and bare::kit::exports aliases are gone. Targets are now used as bare_kit::static, bare_kit::shared, bare_kit::exports and bare_kit::headers. Public functions are marked with a new BARE_KIT_EXPORT macro, which uses dllimport on Windows when BARE_KIT_SHARED is defined. Bare moves to v1.38.0 and the worklet bundle is now compressed.",
+    "why": "The commit moves the build and tests to the shared cmake-prelude and cmake-test helpers.",
+    "why_source": "commit-message",
+    "for_app_developers": "Update your CMake to the new bare_kit::* target names. If you link statically, you now have to link `$<LINK_LIBRARY:WHOLE_ARCHIVE,bare_kit::static>` and `bare_kit::exports` instead of relying on ENABLE_EXPORTS."
+  }
+}

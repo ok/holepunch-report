@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer",
+  "sha": "a8caf3c1cd16060169d8efcd06394d820f3f59f8",
+  "date": "2026-11-24T11:03:16+01:00",
+  "subject": "test gc leak (#258)",
+  "pr": 258,
+  "url": "https://github.com/holepunchto/blind-peer/pull/258",
+  "release": "3.20.1",
+  "files": 2,
+  "additions": 82,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix bytesAllocated and digest accounting after a priority-2 redownload",
+    "category": "fix",
+    "impact": "medium",
+    "what": "When a core tracker loads, it now compares the record's `bytesAllocated` and `length` with the core's actual state. If they differ, it marks the record for update. This fixes inactive, GC'd cores redownloaded via priority 2 being left out of `bytesAllocated` and the digest.",
+    "why": "A priority-2 reset redownloads blocks without the core's length changing, so no 'append' event fires and the accounting was never updated.",
+    "why_source": "code-comments",
+    "for_app_developers": "Storage accounting and GC limits should now be correct after priority-2 resets. No action needed."
+  }
+}

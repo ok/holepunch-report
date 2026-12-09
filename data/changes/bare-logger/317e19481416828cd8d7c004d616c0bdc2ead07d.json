@@ -1,0 +1,23 @@
+{
+  "repo": "bare-logger",
+  "sha": "317e19481416828cd8d7c004d616c0bdc2ead07d",
+  "date": "2026-11-09T15:05:02+01:00",
+  "subject": "ci: switch to macos 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-logger/commit/317e19481416828cd8d7c004d616c0bdc2ead07d",
+  "release": "2.0.5",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: build darwin and iOS prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now run on macos-15 instead of macos-14.",
+    "why": "Not stated in the commit; it moves CI to newer runner images.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

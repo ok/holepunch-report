@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-apple",
+  "sha": "c65292000439d94f2bd2c547e7bb80826dd1f95c",
+  "date": "2026-12-03T17:34:18+01:00",
+  "subject": "fix: update libjstl and migrate binding.mm (#107)",
+  "pr": 107,
+  "url": "https://github.com/holepunchto/bare-bluetooth-apple/pull/107",
+  "release": "0.8.4",
+  "files": 2,
+  "additions": 2,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update the libjstl dependency and include its std header",
+    "category": "fix",
+    "impact": "low",
+    "what": "The pinned libjstl version moves from 7e31e67 to d38e6bb, and binding.mm now imports <jstl/std.h>.",
+    "why": "The commit message only says the binding was migrated to the newer libjstl. The new header probably provides the std type support the binding uses, such as std::vector and std::optional.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API change. Only affects builds from source."
+  }
+}

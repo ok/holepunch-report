@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-toolchains",
+  "sha": "7fa542f6e097630e3e1b5f4f758ca32742df4839",
+  "date": "2026-11-12T10:07:30+01:00",
+  "subject": "Fix whole-archive linking for WASI and FreeRTOS (#57)",
+  "pr": 57,
+  "url": "https://github.com/holepunchto/cmake-toolchains/pull/57",
+  "release": "2.3.2",
+  "files": 6,
+  "additions": 43,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix `$<LINK_LIBRARY:WHOLE_ARCHIVE,...>` on the WASI and FreeRTOS toolchains",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The `wasi-wasm32` toolchain and the FreeRTOS platform now define the `WHOLE_ARCHIVE` link feature themselves. WASI uses `--whole-archive`/`--no-whole-archive`, and FreeRTOS uses `--push-state`/`--pop-state`.",
+    "why": "CMake only defines this feature after it identifies the linker. It never does on these targets, because nothing is linked while it checks the compiler.",
+    "why_source": "code-comments",
+    "for_app_developers": "Whole-archive linking now works on WASI and FreeRTOS instead of failing at configure or link time."
+  }
+}

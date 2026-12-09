@@ -1,0 +1,23 @@
+{
+  "repo": "bare-win-ui",
+  "sha": "e648be4996407c353d5f5141147dc4315ca10141",
+  "date": "2026-12-03T17:40:20+01:00",
+  "subject": "Skip tests",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-win-ui/commit/e648be4996407c353d5f5141147dc4315ca10141",
+  "release": "0.4.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: stop running tests for now",
+    "category": "internal",
+    "impact": "none",
+    "what": "The `npm test` step is commented out in the CI workflow.",
+    "why": "Tests were turned off for a while; the step is re-enabled in commit f99b646.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

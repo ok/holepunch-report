@@ -1,0 +1,23 @@
+{
+  "repo": "bare-media",
+  "sha": "54e653ba778a491374d803494fd1d3bd2f161f8f",
+  "date": "2026-11-11T15:38:45+01:00",
+  "subject": "retry packets and frames rejected by codec backpressure (#82)",
+  "pr": 82,
+  "url": "https://github.com/holepunchto/bare-media/pull/82",
+  "release": "2.13.0",
+  "files": 1,
+  "additions": 68,
+  "deletions": 33,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Transcoder retries packets and frames rejected by codec backpressure instead of dropping them",
+    "category": "fix",
+    "impact": "medium",
+    "what": "When a decoder rejects a packet or an encoder rejects a frame, the transcoder now drains pending output and retries. Previously the packet or frame was silently skipped. If nothing can be drained and the codec still refuses input, it now throws an error naming the stream and codec. The exception is the encoder end-of-stream flush, which returns quietly.",
+    "why": "A rejected sendPacket or sendFrame call was treated as a skip, which could lose data when the codec was applying backpressure.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "`transcode()` output should no longer lose packets or frames under codec backpressure. In rare stuck cases it now throws 'Decoder could not accept packet…' or 'Encoder could not accept frame…' instead of producing incomplete output."
+  }
+}

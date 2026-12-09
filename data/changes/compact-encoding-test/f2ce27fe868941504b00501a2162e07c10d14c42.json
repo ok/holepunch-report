@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "f2ce27fe868941504b00501a2162e07c10d14c42",
+  "date": "2026-11-18T20:02:51+05:30",
+  "subject": "Say which answer a case commits beside each rule that states two (#186)",
+  "pr": 186,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/186",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 5,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Ceiling and signed-range rules state that cases commit the format's answer",
+    "category": "docs",
+    "impact": "low",
+    "what": "`encode-ceiling`, `decode-ceiling` and `signed-range` each now say that a citing case commits the format's answer, not the point where the reference stops.",
+    "why": "The integers finish test found this was settled only in the section preamble, far from the rules, and twelve answers depend on it.",
+    "why_source": "commit-message",
+    "for_app_developers": "No fixture change. Expect the format's answer rather than the reference's refusal for values past the reference's bounds."
+  }
+}

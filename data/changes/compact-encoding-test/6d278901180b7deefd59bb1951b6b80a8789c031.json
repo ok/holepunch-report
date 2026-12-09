@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "6d278901180b7deefd59bb1951b6b80a8789c031",
+  "date": "2026-11-19T19:17:05+05:30",
+  "subject": "Name every codec (#205)",
+  "pr": 205,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/205",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 111,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CODECS.md lists every codec, its family and whether it has cases",
+    "category": "docs",
+    "impact": "low",
+    "what": "Adds a 'The codecs' section with a table of all 82 fixture directories, each codec's family and whether it is covered. It explains that uncovered families are deliberately unspecified. A test keeps the table in sync with the corpus.",
+    "why": "To give readers the full inventory and to make clear that families without a section are unspecified on purpose.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use the table to see which codecs have conformance cases. Documents, typed arrays, big integers and network addresses are not specified."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "tt-native",
+  "sha": "b4298e7aa10bc9194ff9400e884c2d7bbd49871c",
+  "date": "2026-11-24T08:56:29+01:00",
+  "subject": "Reject embedded `NULL` bytes (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/tt-native/pull/9",
+  "release": "1.3.1",
+  "files": 4,
+  "additions": 60,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "spawn() now throws TypeError when file, args, cwd or env contain NUL bytes",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "spawn() now checks the file, every args entry, options.cwd, and every options.env key and value for '\\0' and throws a TypeError if one is found. The native binding runs the same check and throws without spawning. Clang-format settings were also adjusted.",
+    "why": "These values are passed on as C strings, so an embedded NUL would cut them short without any error.",
+    "why_source": "code-comments",
+    "for_app_developers": "spawn calls that used to run with silently truncated strings now throw a TypeError synchronously. If any of these values can come from untrusted input, validate it or catch the error."
+  }
+}

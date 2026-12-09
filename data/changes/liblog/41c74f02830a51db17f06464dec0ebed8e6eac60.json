@@ -1,0 +1,23 @@
+{
+  "repo": "liblog",
+  "sha": "41c74f02830a51db17f06464dec0ebed8e6eac60",
+  "date": "2026-11-13T15:38:25+01:00",
+  "subject": "Test on FreeRTOS",
+  "pr": null,
+  "url": "https://github.com/holepunchto/liblog/commit/41c74f02830a51db17f06464dec0ebed8e6eac60",
+  "release": null,
+  "files": 2,
+  "additions": 52,
+  "deletions": 48,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: add FreeRTOS (QEMU) and iOS builds, switch to shared Holepunch actions",
+    "category": "internal",
+    "impact": "none",
+    "what": "Replaces the test workflow with an integrate workflow that also builds FreeRTOS riscv32/armv8m under QEMU and iOS, and drops the extra Android architectures.",
+    "why": "To test the new FreeRTOS backend in CI.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

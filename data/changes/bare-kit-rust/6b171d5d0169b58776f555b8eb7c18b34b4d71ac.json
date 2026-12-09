@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-rust",
+  "sha": "6b171d5d0169b58776f555b8eb7c18b34b4d71ac",
+  "date": "2026-11-24T15:38:42+01:00",
+  "subject": "Use Ubuntu 24.04",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-rust/commit/6b171d5d0169b58776f555b8eb7c18b34b4d71ac",
+  "release": "0.1.0",
+  "files": 2,
+  "additions": 4,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move CI runners to Ubuntu 24.04",
+    "category": "internal",
+    "impact": "none",
+    "what": "Moves the Linux CI and prebuild runners from Ubuntu 22.04 to 24.04.",
+    "why": "Not stated; the runner image was changed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

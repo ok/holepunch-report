@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit",
+  "sha": "ff52230669fe9b6811d17b4acad0d188cca9f906",
+  "date": "2026-11-27T12:28:04+01:00",
+  "subject": "Update Bare to v1.39.0 (#150)",
+  "pr": 150,
+  "url": "https://github.com/holepunchto/bare-kit/pull/150",
+  "release": "3.4.0",
+  "files": 2,
+  "additions": 53,
+  "deletions": 53,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update Bare to v1.39.0",
+    "category": "feature",
+    "impact": "low",
+    "what": "The bundled Bare runtime goes from v1.38.0 to v1.39.0.",
+    "why": "Routine dependency update.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Worklets now run on Bare v1.39.0."
+  }
+}

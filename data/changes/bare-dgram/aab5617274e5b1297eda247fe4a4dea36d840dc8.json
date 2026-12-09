@@ -1,0 +1,23 @@
+{
+  "repo": "bare-dgram",
+  "sha": "aab5617274e5b1297eda247fe4a4dea36d840dc8",
+  "date": "2026-11-24T09:29:19+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-dgram/commit/aab5617274e5b1297eda247fe4a4dea36d840dc8",
+  "release": "1.1.2",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI prebuild and publish workflows moved to macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The darwin and iOS jobs in the prebuild and publish workflows now run on macos-15 instead of macos-14.",
+    "why": "CI runner update; the commit does not give a reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

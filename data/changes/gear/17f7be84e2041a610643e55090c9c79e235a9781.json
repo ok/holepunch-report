@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "17f7be84e2041a610643e55090c9c79e235a9781",
+  "date": "2026-11-20T23:44:49+02:00",
+  "subject": "docs: refresh README screenshots (#75)",
+  "pr": 75,
+  "url": "https://github.com/holepunchto/gear/pull/75",
+  "release": null,
+  "files": 5,
+  "additions": 6,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Refresh README screenshots",
+    "category": "docs",
+    "impact": "none",
+    "what": "Updated demo.png and added Library, Discover and Release keys screenshots to the README.",
+    "why": "To show the current UI.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

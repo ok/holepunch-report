@@ -1,0 +1,23 @@
+{
+  "repo": "libcompact",
+  "sha": "a75a2e216394e4d18cf1c57211ad193ad218466f",
+  "date": "2026-12-07T09:17:12+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libcompact/commit/a75a2e216394e4d18cf1c57211ad193ad218466f",
+  "release": null,
+  "files": 62,
+  "additions": 574,
+  "deletions": 652,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move the build to cmake-prelude and cmake-test; library target names change",
+    "category": "breaking",
+    "impact": "high",
+    "what": "CMake now uses cmake-prelude's add_library_targets and cmake-test, and requires CMake 4.0. The hand-written compact_shared and compact_static targets and their install rules are gone; tests link compact::<TYPE> and libutf through utf::<TYPE>. Public functions are now marked with a new COMPACT_EXPORT macro (dllexport/dllimport on Windows, default visibility with GCC/Clang). The commit also reformats the code, adds Prettier linting, and moves CI to an Integrate workflow that also builds for Android and iOS.",
+    "why": "Moves the repository onto shared Holepunch CMake tooling. The commit message gives no further reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If your CMake links compact_static or compact_shared, switch to the targets created by add_library_targets (the tests use compact::<TYPE>) and use CMake 4.0 or newer. If you use the shared library on Windows, check whether you need to define COMPACT_SHARED so functions are imported."
+  }
+}

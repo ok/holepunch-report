@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "954c40145eaf7478bc78dd1466008bdbdabda9e0",
+  "date": "2026-11-21T12:18:46+05:30",
+  "subject": "Stop saying the big-endian twins have no cases (#226)",
+  "pr": 226,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/226",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CODECS.md no longer says uintbe and intbe have no cases",
+    "category": "docs",
+    "impact": "low",
+    "what": "Removes the sentence saying uintbe and intbe carry no cases.",
+    "why": "The sentence was out of date.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

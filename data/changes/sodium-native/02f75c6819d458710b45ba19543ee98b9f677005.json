@@ -1,0 +1,23 @@
+{
+  "repo": "sodium-native",
+  "sha": "02f75c6819d458710b45ba19543ee98b9f677005",
+  "date": "2026-11-09T21:40:15+01:00",
+  "subject": "Fixed sign of fast path returns (#252)",
+  "pr": 252,
+  "url": "https://github.com/holepunchto/sodium-native/pull/252",
+  "release": "5.2.1",
+  "files": 1,
+  "additions": 8,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix AEAD and secretstream native fast paths returning errors as large positive numbers",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The native fast-path functions for xchacha20poly1305 and chacha20poly1305 IETF AEAD encrypt, decrypt and encrypt_detached, and for secretstream push and pull, now return int64 instead of uint64.",
+    "why": "With an unsigned return type, a negative error value such as -1 became a huge positive number. Callers could then fail to see the failure.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Failures in these calls (for example, decryption that fails authentication) now come back as negative values and are caught correctly. Upgrade so these errors are not mistaken for valid lengths."
+  }
+}

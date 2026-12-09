@@ -1,0 +1,23 @@
+{
+  "repo": "keet-mobile-releases",
+  "sha": "e983b1e3fe3f2fb642b5ea26bcf88cdebfa01432",
+  "date": "2026-12-02T22:10:54+07:00",
+  "subject": "Update CHANGELOG for version 4.27.0",
+  "pr": null,
+  "url": "https://github.com/holepunchto/keet-mobile-releases/commit/e983b1e3fe3f2fb642b5ea26bcf88cdebfa01432",
+  "release": null,
+  "files": 1,
+  "additions": 40,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Changelog adds Keet mobile 4.27.0 release notes",
+    "category": "docs",
+    "impact": "none",
+    "what": "Adds the 4.27.0 section to CHANGELOG.md. It lists a light theme, creating a group by adding contacts directly, inviting members by username, invite link previews, a new voice recorder UI, webm playback on iOS by default, and many UI and notification fixes.",
+    "why": "To document what the 4.27.0 Keet mobile release changed for users.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do. This only documents the end-user app and changes no API or module."
+  }
+}

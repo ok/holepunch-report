@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "523ac67a4278abb81249d419b7641c3e19adde85",
+  "date": "2026-11-21T10:18:03+01:00",
+  "subject": "Add visibility annotations",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-ndk/commit/523ac67a4278abb81249d419b7641c3e19adde85",
+  "release": "0.3.7",
+  "files": 1,
+  "additions": 6,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Mark runtime entry points as visible symbols",
+    "category": "fix",
+    "impact": "low",
+    "what": "`bare_native_activity`, `bare_native_wake` and the `Java_to_holepunch_bare_Activity_*` JNI functions now carry default-visibility or `JNIEXPORT` annotations.",
+    "why": "Not stated. The likely reason is that the stripped library exports only an explicit symbol list, so these entry points need explicit visibility to stay reachable.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. The runtime's JNI and native entry points stay exported."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "4c420724f9a6d4a19d01d1ffb4d1bda5ff8412ee",
+  "date": "2026-11-26T13:18:47+01:00",
+  "subject": "Add `add_library_exports()` (#27)",
+  "pr": 27,
+  "url": "https://github.com/holepunchto/cmake-prelude/pull/27",
+  "release": "0.1.14",
+  "files": 2,
+  "additions": 28,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add add_library_exports() to set exports after the library is created",
+    "category": "feature",
+    "impact": "low",
+    "what": "The new add_library_exports(<name> [EXPORTS ...] [EXPORTS_FROM ...]) creates `<name>::exports` and limits the shared library's exports, as if the options had been passed to add_library_targets().",
+    "why": "For cases where the symbols are only known after the call, such as when another project provides them.",
+    "why_source": "commit-message",
+    "for_app_developers": "Call add_library_exports() after add_library_targets() when the export list comes from elsewhere."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libqjs",
+  "sha": "8a3399182d754e1dac7a3ab6e0df2e548ca78e58",
+  "date": "2026-12-03T14:15:51+01:00",
+  "subject": "Add `js_on_stack_emptied()`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjs/commit/8a3399182d754e1dac7a3ab6e0df2e548ca78e58",
+  "release": null,
+  "files": 2,
+  "additions": 51,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `js_on_stack_emptied()` callback",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `js_on_stack_emptied` to register a callback. It runs whenever the JavaScript stack empties after a call, a microtask checkpoint or a module run, but not when execution is being terminated.",
+    "why": "Ports the libjs stack-emptied hook so embedders can act once JavaScript has fully unwound.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Register this callback to run work, such as flushing, after each top-level entry into JavaScript. It is not called during termination."
+  }
+}

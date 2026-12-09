@@ -1,0 +1,23 @@
+{
+  "repo": "libcompact",
+  "sha": "eaddb865922e6a372bb23dd77060c1362a1b578e",
+  "date": "2026-11-27T23:19:58+05:30",
+  "subject": "Run the substituting decoder in the harness (#20)",
+  "pr": 20,
+  "url": "https://github.com/holepunchto/libcompact/pull/20",
+  "release": null,
+  "files": 1,
+  "additions": 12,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use the replacing utf8 decoder in the conformance test",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test now decodes utf8 with compact_decode_utf8_with_replacement, and the utf8 cases are removed from the known-differences list.",
+    "why": "The replacing decoder gives the same results as the reference for those cases.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

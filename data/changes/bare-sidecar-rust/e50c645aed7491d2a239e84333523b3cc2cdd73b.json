@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-rust",
+  "sha": "e50c645aed7491d2a239e84333523b3cc2cdd73b",
+  "date": "2026-11-25T12:28:58+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-rust/commit/e50c645aed7491d2a239e84333523b3cc2cdd73b",
+  "release": "0.1.0",
+  "files": 34,
+  "additions": 2612,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First implementation of the bare-sidecar crate for spawning Bare processes with IPC",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the `bare-sidecar` crate. `spawn()` and `Sidecar::builder()` start a JS entry point in an embedded Bare 1.38.0 executable, with a bidirectional IPC connection exposed as `Bare.IPC`. `Sidecar` implements `Read`/`Write` (also through `&Sidecar`) and provides `terminate`, `kill`, `close`, `wait`, `try_wait` and `id`. Dropping a sidecar closes it and reaps the process in the background. `versions()` and `executable()` are also exported. The build script downloads checksum-verified prebuilds, or uses `BARE_SIDECAR_DIR` or `BARE_SIDECAR_MIRROR` when set.",
+    "why": "To let Rust applications run Bare code as a sidecar process and talk to it over IPC.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Add `bare-sidecar` and call `bare_sidecar::spawn(\"app.js\")` to get a readable and writable IPC stream. The embedded executable is extracted to the user cache directory on first use. Supported targets are Linux, macOS and Windows on x64 and arm64."
+  }
+}

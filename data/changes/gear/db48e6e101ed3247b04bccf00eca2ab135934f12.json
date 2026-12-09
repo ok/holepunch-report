@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "db48e6e101ed3247b04bccf00eca2ab135934f12",
+  "date": "2026-11-20T23:42:04+02:00",
+  "subject": "bump: gip-remote 2.3.0, gip-transport 3.1.0 (#74)",
+  "pr": 74,
+  "url": "https://github.com/holepunchto/gear/pull/74",
+  "release": null,
+  "files": 2,
+  "additions": 412,
+  "deletions": 46,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump gip-remote to 2.3.0 and gip-transport to 3.1.0 (major bump)",
+    "category": "internal",
+    "impact": "low",
+    "what": "gip-remote moved to ^2.3.0 and gip-transport from ^2.0.0 to ^3.1.0, a major version bump.",
+    "why": "Not stated. It is a dependency update.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Reinstall dependencies. gip-transport moved to a new major version, so code that uses it directly may need changes."
+  }
+}

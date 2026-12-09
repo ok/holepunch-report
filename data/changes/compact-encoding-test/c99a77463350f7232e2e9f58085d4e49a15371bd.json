@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "c99a77463350f7232e2e9f58085d4e49a15371bd",
+  "date": "2026-11-20T15:18:01+05:30",
+  "subject": "Track what the review of #213 found (#214)",
+  "pr": 214,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/214",
+  "release": "0.3.1",
+  "files": 1,
+  "additions": 10,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Record review findings for #213 in TODO.md",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds TODO entries for problems found in the new report code.",
+    "why": "Tracks follow-up work.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

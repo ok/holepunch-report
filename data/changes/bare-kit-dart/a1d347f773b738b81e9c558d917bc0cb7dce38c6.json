@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-dart",
+  "sha": "a1d347f773b738b81e9c558d917bc0cb7dce38c6",
+  "date": "2026-11-24T14:10:50+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-dart/commit/a1d347f773b738b81e9c558d917bc0cb7dce38c6",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README stub",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a two-line README.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

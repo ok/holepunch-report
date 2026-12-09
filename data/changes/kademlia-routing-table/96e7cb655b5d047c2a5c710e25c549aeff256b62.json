@@ -1,0 +1,23 @@
+{
+  "repo": "kademlia-routing-table",
+  "sha": "96e7cb655b5d047c2a5c710e25c549aeff256b62",
+  "date": "2026-12-01T14:54:56+01:00",
+  "subject": "fix: closest returns wrong peers + tweak (#10)",
+  "pr": 10,
+  "url": "https://github.com/holepunchto/kademlia-routing-table/pull/10",
+  "release": "1.0.7",
+  "files": 3,
+  "additions": 110,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "closest() now returns the k nodes nearest by XOR distance, and runs faster",
+    "category": "fix",
+    "impact": "high",
+    "what": "`closest(id, k)` used to collect rows in a simple index order, which could return nodes that are not the nearest. It now takes rows where the target differs from `table.id`, going up from the first differing bit, then rows where it matches, going down from the highest row in use. When only part of a row fits, it insertion-sorts that row by distance to the target. It also skips empty rows above the highest one in use. The example now calls `closest(table.id, 20)`.",
+    "why": "closest() was returning the wrong peers. The rewrite also makes lookups faster for targets close to the table id.",
+    "why_source": "commit-message",
+    "for_app_developers": "For the same table, `closest()` can now return a different, correct set of nodes, which changes DHT lookup results. Don't rely on the order of the result; sort by distance yourself if you need ordering."
+  }
+}

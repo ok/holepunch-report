@@ -1,0 +1,23 @@
+{
+  "repo": "libjerry",
+  "sha": "656eb5615938236787ed0f878d772fc015b1b992",
+  "date": "2026-11-11T22:31:14+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjerry/commit/656eb5615938236787ed0f878d772fc015b1b992",
+  "release": null,
+  "files": 1,
+  "additions": 5,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Run macOS CI jobs on macOS 15",
+    "category": "internal",
+    "impact": "none",
+    "what": "CI runners moved from macos-14 to macos-15.",
+    "why": "CI maintenance.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "c6b2fb8c73349525aa588bcd0d1bf08090c51611",
+  "date": "2026-11-19T11:36:27+05:30",
+  "subject": "Say what the unrepresentable marker covers (#191)",
+  "pr": 191,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/191",
+  "release": "0.3.0",
+  "files": 3,
+  "additions": 13,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Spec says refusal rules marked `unrepresentable` also accept `unrepresentable`",
+    "category": "docs",
+    "impact": "low",
+    "what": "CODECS.md explains that a rule whose answer is a refusal, such as `uint8` refusing 256, still carries the `unrepresentable` marker. A case citing it commits the refusal and also accepts `unrepresentable`. A new test checks that no case commits `unrepresentable` as its answer.",
+    "why": "A port whose types cannot hold the value cannot be handed it to refuse. The TODO had flagged this case of two acceptable answers.",
+    "why_source": "commit-message",
+    "for_app_developers": "A port whose parameter types cannot hold such a value may report `unrepresentable` on these eight refusal cases and still be conformant."
+  }
+}

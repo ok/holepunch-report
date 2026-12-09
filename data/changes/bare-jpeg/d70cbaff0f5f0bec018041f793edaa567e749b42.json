@@ -1,0 +1,23 @@
+{
+  "repo": "bare-jpeg",
+  "sha": "d70cbaff0f5f0bec018041f793edaa567e749b42",
+  "date": "2026-11-30T10:34:53+01:00",
+  "subject": "Handle wider `TypedArray` views (#26)",
+  "pr": 26,
+  "url": "https://github.com/holepunchto/bare-jpeg/pull/26",
+  "release": null,
+  "files": 2,
+  "additions": 37,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "encode now accepts pixel data in wider TypedArrays such as Uint32Array",
+    "category": "fix",
+    "impact": "low",
+    "what": "The native encode binding now multiplies the TypedArray's element count by its element size, so it measures the data in bytes. Pixel data passed as a Uint16Array, Uint32Array, Float64Array or other wider view is now read as raw bytes and gives the same output as the equivalent Uint8Array. A new test covers this.",
+    "why": "The binding used the element count as the byte length. Wider views were therefore treated as shorter than they are, and the RGBA length check could reject valid data.",
+    "why_source": "tests",
+    "for_app_developers": "You can pass RGBA pixel data to `jpeg.encode` as any TypedArray view over the bytes. Calls that used to throw 'RGBA data is too short' for wider views now succeed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libhc",
+  "sha": "fe2937a0338ea5dd8e7004a74281757903fa1dca",
+  "date": "2026-11-13T15:54:31+01:00",
+  "subject": "Only build benchmarks with `BENCH=ON`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libhc/commit/fe2937a0338ea5dd8e7004a74281757903fa1dca",
+  "release": null,
+  "files": 1,
+  "additions": 6,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Benchmarks only build when BENCH=ON",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a `BENCH` CMake option, off by default, that controls whether the bench directory is built.",
+    "why": "So normal builds skip the benchmarks.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. Pass `-D BENCH=ON` only if you want the benchmarks."
+  }
+}

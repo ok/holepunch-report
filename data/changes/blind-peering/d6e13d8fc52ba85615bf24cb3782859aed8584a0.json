@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peering",
+  "sha": "d6e13d8fc52ba85615bf24cb3782859aed8584a0",
+  "date": "2026-11-11T15:22:34+07:00",
+  "subject": "handle not existing auto.isLocalTrusted (#120)",
+  "pr": 120,
+  "url": "https://github.com/holepunchto/blind-peering/pull/120",
+  "release": "2.14.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Support autobase versions that lack isLocalTrusted",
+    "category": "fix",
+    "impact": "low",
+    "what": "`auto.isLocalTrusted` is now called with optional chaining. If the method does not exist, the recursive listing step is skipped.",
+    "why": "The previous commit assumed `isLocalTrusted` existed. On autobase versions without it, the call threw and the error was caught after the regular cores had already been processed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Older autobase versions without `isLocalTrusted` work again without errors. They just never get the recursive core listing."
+  }
+}

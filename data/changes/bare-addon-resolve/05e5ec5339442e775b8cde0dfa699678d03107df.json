@@ -1,0 +1,23 @@
+{
+  "repo": "bare-addon-resolve",
+  "sha": "05e5ec5339442e775b8cde0dfa699678d03107df",
+  "date": "2026-11-11T12:10:14+01:00",
+  "subject": "Add watchOS support (#22)",
+  "pr": 22,
+  "url": "https://github.com/holepunchto/bare-addon-resolve/pull/22",
+  "release": "1.12.0",
+  "files": 4,
+  "additions": 78,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add watchOS support for prebuild and linked addon resolution",
+    "category": "feature",
+    "impact": "medium",
+    "what": "watchOS hosts (watchos-arm64, watchos-arm64-32, watchos-arm64-simulator, watchos-x64-simulator) now fall back to watchos-universal prebuilds and resolve linked addons as .framework artefacts. Host strings are now parsed with the new bare-host-parser dependency instead of being split on '-'. For example, watchos-arm64-32 produces the matched conditions ['watchos', 'arm64-32'].",
+    "why": "Adds watchOS as a target platform. Host names like arm64-32 contain a hyphen inside the architecture, so splitting on '-' gives the wrong result.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Addons can now ship prebuilds under prebuilds/watchos-<arch>/ or prebuilds/watchos-universal/, or as linked frameworks for watchOS. Code that reads options.matchedConditions now gets conditions from bare-host-parser instead of a plain split on '-'. Results differ for hosts like watchos-arm64-32."
+  }
+}

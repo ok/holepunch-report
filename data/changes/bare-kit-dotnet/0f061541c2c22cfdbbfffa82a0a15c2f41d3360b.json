@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-dotnet",
+  "sha": "0f061541c2c22cfdbbfffa82a0a15c2f41d3360b",
+  "date": "2026-11-24T14:13:31+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-dotnet/commit/0f061541c2c22cfdbbfffa82a0a15c2f41d3360b",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a placeholder README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README that contains only the project name and a short description.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

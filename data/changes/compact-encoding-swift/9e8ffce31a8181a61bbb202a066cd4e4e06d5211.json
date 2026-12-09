@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-swift",
+  "sha": "9e8ffce31a8181a61bbb202a066cd4e4e06d5211",
+  "date": "2026-11-21T12:18:54+05:30",
+  "subject": "emit the conformance report CONFORMANCE.md defines (#24)",
+  "pr": 24,
+  "url": "https://github.com/holepunchto/compact-encoding-swift/pull/24",
+  "release": null,
+  "files": 3,
+  "additions": 121,
+  "deletions": 42,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Conformance test now prints the JSON report format defined in CONFORMANCE.md",
+    "category": "internal",
+    "impact": "none",
+    "what": "The conformance test now prints a JSON report in the shared format and checks that every corpus case is counted.",
+    "why": "So reports from different language ports can be diffed against each other.",
+    "why_source": "code-comments",
+    "for_app_developers": "Nothing changes for apps."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-logger",
+  "sha": "88068813f9fd2fe80bb5a4b7dbd01f1b02fc9ab5",
+  "date": "2026-11-09T14:44:49+01:00",
+  "subject": "fix: dropped records (#10)",
+  "pr": 10,
+  "url": "https://github.com/holepunchto/bare-logger/pull/10",
+  "release": "2.0.5",
+  "files": 7,
+  "additions": 218,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Log records no longer get dropped on full non-blocking pipes or mixed up between threads",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The native write path now writes each record and its newline in one buffer, straight to the file descriptor. It locks the stream while writing, flushes any buffered stdio data first, and retries on EINTR. On POSIX it also retries on EAGAIN by polling until the fd can accept more data.",
+    "why": "Before this fix, fwrite/fflush could lose records when stdout was a full non-blocking pipe, and two threads logging at once could cut into each other's records. The new tests check both cases: 20000 lines all arrive, and lines from two threads stay separate.",
+    "why_source": "tests",
+    "for_app_developers": "Logging to a slow or non-blocking pipe should no longer lose records, and records from different threads stay whole. On POSIX, a write may now block until the pipe can accept data instead of dropping the record."
+  }
+}

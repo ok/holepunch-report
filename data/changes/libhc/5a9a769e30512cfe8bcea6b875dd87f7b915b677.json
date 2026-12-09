@@ -1,0 +1,23 @@
+{
+  "repo": "libhc",
+  "sha": "5a9a769e30512cfe8bcea6b875dd87f7b915b677",
+  "date": "2026-12-07T14:58:55+01:00",
+  "subject": "Convert `crypto.c` to Rust (#16)",
+  "pr": 16,
+  "url": "https://github.com/holepunchto/libhc/pull/16",
+  "release": null,
+  "files": 8,
+  "additions": 322,
+  "deletions": 201,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Crypto moved to Rust; parent and tree hashes now match hypercore-crypto",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The `hc_crypto_*` functions are now implemented in Rust. `hc_crypto_parent` now hashes 0x01, then the combined size of both nodes, then the lower node's hash, then the higher node's hash. `hc_crypto_tree` now writes each root as hash, index, size instead of index, hash, size. Output buffers may now overlap the inputs.",
+    "why": "New tests check outputs against values computed with hypercore-crypto, which libhc must stay compatible with. The old parent and tree layouts did not match it.",
+    "why_source": "tests",
+    "for_app_developers": "Parent and tree hashes from earlier versions will not match. Data saved before this change will not verify, so regenerate it. The new hashes are compatible with JS hypercore."
+  }
+}

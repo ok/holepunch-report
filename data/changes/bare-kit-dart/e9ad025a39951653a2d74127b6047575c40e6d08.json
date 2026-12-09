@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-dart",
+  "sha": "e9ad025a39951653a2d74127b6047575c40e6d08",
+  "date": "2026-11-25T11:30:19+01:00",
+  "subject": "Only ignore root `src/`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-dart/commit/e9ad025a39951653a2d74127b6047575c40e6d08",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Only exclude the root `src/` folder from the pub.dev package",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Changes the `.pubignore` entry from `src/` to `/src/`, so `lib/src/` is published again.",
+    "why": "The pattern `src/` also excluded `lib/src/`, which holds the package implementation.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Published packages include `lib/src/` again. Use a version built after this commit."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "5b4cbe01e1477cf05a122b7427549fc1c80afc4e",
+  "date": "2026-11-21T12:18:37+05:30",
+  "subject": "Spell the big values as the rule says (#227)",
+  "pr": 227,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/227",
+  "release": null,
+  "files": 4,
+  "additions": 12,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Big integer inputs in fixtures are now strings like \"9223372036854775808n\"",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "uint and uint64 case inputs above 2^53 change from JSON numbers to wide-integer strings ending in `n`, and kinds.json now allows `wide integer` for integer input values.",
+    "why": "JSON numbers this large lose precision, so the inputs now use the notation the rules specify.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Harnesses must parse `\"...n\"` strings in `input.value` for integer codecs, not only in decoded answers."
+  }
+}

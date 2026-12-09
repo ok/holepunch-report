@@ -1,0 +1,23 @@
+{
+  "repo": "hyperscion",
+  "sha": "e35ac7eafaf968533474f12f7dcb63d4c8183244",
+  "date": "2026-11-28T16:52:14-06:00",
+  "subject": "Mine filter (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/hyperscion/pull/7",
+  "release": null,
+  "files": 7,
+  "additions": 74,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `--mine` filters for tasks and log; a failing `--json` command now prints `{\"error\"}` on stdout",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`hs task [list] --mine` shows only tasks you lead or co-lead, started after the lead, or whose start went stale. Task JSON gains a `role` field. `hs log --mine` lists only your own lands, and `-n` counts only those. Any command run with `--json` that fails now also prints `{\"error\": msg}` on stdout (exit code 1, and the message still goes to stderr). Version 0.3.4.",
+    "why": "So a worker can find the tasks it was on after a restart, and so scripts that ask for JSON always get JSON on stdout, even when the command fails.",
+    "why_source": "commit-message",
+    "for_app_developers": "Scripts that run `--json` commands should expect an `{\"error\": ...}` object on stdout when the exit code is 1, and should not treat any stdout as success. Use `task list --mine --json` to recover your tasks after a restart."
+  }
+}

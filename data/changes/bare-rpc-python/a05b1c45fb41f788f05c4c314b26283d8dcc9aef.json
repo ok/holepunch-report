@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-python",
+  "sha": "a05b1c45fb41f788f05c4c314b26283d8dcc9aef",
+  "date": "2026-11-15T09:31:41+01:00",
+  "subject": "Remove classifiers",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-python/commit/a05b1c45fb41f788f05c4c314b26283d8dcc9aef",
+  "release": null,
+  "files": 1,
+  "additions": 0,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove PyPI classifiers from pyproject.toml",
+    "category": "internal",
+    "impact": "none",
+    "what": "Removes the classifiers list from the package metadata.",
+    "why": "Not stated; packaging metadata housekeeping.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

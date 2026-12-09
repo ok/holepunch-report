@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-29",
+  "headline": "libutf fixes static-in-inline compiler warnings in utf/string.h",
+  "overview": "It was a quiet day across the Holepunch organization with a single low-impact fix in libutf. Including utf/string.h should no longer trigger static-in-inline compiler warnings. To make that work, two internal helpers are now exported symbols, so applications must not define functions with the same names.",
+  "highlights": [
+    {
+      "repo": "libutf",
+      "sha": "f7711c9756ec1b04328124f32a610cad32315e54",
+      "reason": "Builds that include utf/string.h should be free of static-in-inline warnings, but two helpers are now exported symbols that could clash with app functions of the same name."
+    }
+  ],
+  "stats": {
+    "changes": 1,
+    "repos": 1,
+    "by_impact": {
+      "low": 1
+    },
+    "by_category": {
+      "fix": 1
+    }
+  },
+  "model": "opus"
+}

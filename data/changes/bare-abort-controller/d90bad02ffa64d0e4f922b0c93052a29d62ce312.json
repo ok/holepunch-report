@@ -1,0 +1,23 @@
+{
+  "repo": "bare-abort-controller",
+  "sha": "d90bad02ffa64d0e4f922b0c93052a29d62ce312",
+  "date": "2026-11-30T09:13:04+01:00",
+  "subject": "Drop `toJSON()` from typings to stay Node.js compatible",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-abort-controller/commit/d90bad02ffa64d0e4f922b0c93052a29d62ce312",
+  "release": "1.1.3",
+  "files": 1,
+  "additions": 0,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove `toJSON()` from the AbortSignal TypeScript typings",
+    "category": "breaking",
+    "impact": "low",
+    "what": "The `toJSON(): { aborted: boolean; reason: any }` declaration was removed from the `AbortSignal` interface in `index.d.ts`. Only the typings changed; this commit does not touch any runtime code.",
+    "why": "To keep the typings compatible with Node.js's AbortSignal type, which does not declare `toJSON()`.",
+    "why_source": "commit-message",
+    "for_app_developers": "TypeScript code that calls `signal.toJSON()` will now fail to type-check. Read `signal.aborted` and `signal.reason` directly instead, or add a cast if you still need the method."
+  }
+}

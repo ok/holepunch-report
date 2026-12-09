@@ -1,0 +1,23 @@
+{
+  "repo": "libjsc",
+  "sha": "39930720204d3b8bb9938a5d5757346bf03577f3",
+  "date": "2026-11-16T19:42:37+01:00",
+  "subject": "Fix calls made before termination is processed (#35)",
+  "pr": 35,
+  "url": "https://github.com/holepunchto/libjsc/pull/35",
+  "release": null,
+  "files": 2,
+  "additions": 649,
+  "deletions": 770,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Terminating execution no longer surfaces as a catchable exception inside native callbacks",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Termination is now deferred while a native callback is the innermost frame, and re-requested when the callback returns, so JavaScript cannot catch it. Many internal asserts were replaced with returned errors. Built-in constructors are now looked up on the global object, so replaced globals are used. `js_destroy_context` now releases the JavaScriptCore context. The diff in the input is truncated.",
+    "why": "JavaScriptCore turns termination into an ordinary exception on its way back to native code. Native code calling the API right after a termination request could hit that exception or an assert.",
+    "why_source": "code-comments",
+    "for_app_developers": "`js_terminate_execution` now behaves more reliably when native code is running. Some API failures that used to assert now return errors you should handle."
+  }
+}

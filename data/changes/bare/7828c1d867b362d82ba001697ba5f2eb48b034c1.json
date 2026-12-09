@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "7828c1d867b362d82ba001697ba5f2eb48b034c1",
+  "date": "2026-11-18T08:18:16+01:00",
+  "subject": "Update `cmake-prelude`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare/commit/7828c1d867b362d82ba001697ba5f2eb48b034c1",
+  "release": "1.39.0",
+  "files": 2,
+  "additions": 3,
+  "deletions": 11,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update `cmake-prelude` and drop a redundant `ENABLE_EXPORTS` setting",
+    "category": "internal",
+    "impact": "none",
+    "what": "Removes the manual `ENABLE_EXPORTS` property on `bare_shared`.",
+    "why": "The updated `cmake-prelude` handles it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

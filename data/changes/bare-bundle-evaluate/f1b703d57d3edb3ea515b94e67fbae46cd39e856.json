@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-evaluate",
+  "sha": "f1b703d57d3edb3ea515b94e67fbae46cd39e856",
+  "date": "2026-11-11T13:33:59+01:00",
+  "subject": "Update addon fixtures",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-bundle-evaluate/commit/f1b703d57d3edb3ea515b94e67fbae46cd39e856",
+  "release": "2.0.2",
+  "files": 2,
+  "additions": 0,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rebuild macOS Bare addon test fixtures",
+    "category": "internal",
+    "impact": "none",
+    "what": "Replaced the darwin arm64 and x64 `.bare` test addon binaries.",
+    "why": "Keeps the test fixtures up to date.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

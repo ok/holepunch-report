@@ -1,0 +1,23 @@
+{
+  "repo": "libudx",
+  "sha": "8092cea6a7c45b395bda4458a892f06b0c3b499c",
+  "date": "2026-11-27T04:10:53-05:00",
+  "subject": "generate 1 rtt sample per ACK. (#332)",
+  "pr": 332,
+  "url": "https://github.com/holepunchto/libudx/pull/332",
+  "release": null,
+  "files": 2,
+  "additions": 55,
+  "deletions": 33,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "RTT estimator now takes one sample per ack instead of one per acked packet",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "srtt, rttvar, rto and min RTT are now updated once per received ack. The sample uses the send time of the most recently sent, never-retransmitted packet among those acked. rack_rtt is also set once per ack and is now computed before srtt is updated, so both use the same srtt in clamp_rtt.",
+    "why": "Updating on every acked packet gave many samples per ack and skewed the smoothed RTT. The commit also fixes the inconsistency where rack_rtt and srtt were clamped against different srtt values.",
+    "why_source": "commit-message",
+    "for_app_developers": "No API change. RTT, RTO and loss-detection timing may differ a little from before, especially when one ack covers many packets."
+  }
+}

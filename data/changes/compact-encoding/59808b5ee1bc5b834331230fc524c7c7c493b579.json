@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding",
+  "sha": "59808b5ee1bc5b834331230fc524c7c7c493b579",
+  "date": "2026-11-12T11:41:07Z",
+  "subject": "Refuse a non-number in float32 and float64 (#101)",
+  "pr": 101,
+  "url": "https://github.com/holepunchto/compact-encoding/pull/101",
+  "release": "3.7.0",
+  "files": 2,
+  "additions": 66,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "float32 and float64 encode now throw on values that are not numbers",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "float32.encode and float64.encode now throw TypeError('float must be a number') when the value's typeof is not 'number'. This covers strings, objects, bigints and symbols. NaN and ±Infinity are still accepted. preencode does not check the value.",
+    "why": "Assigning to a typed array silently converts the value to a number, so values like 'x' or {} were written as NaN bytes. A reader could not tell those apart from a NaN the caller meant to write.",
+    "why_source": "commit-message",
+    "for_app_developers": "Code that passed numeric strings or other non-numbers to float codecs will now throw. Convert values with Number() before encoding."
+  }
+}

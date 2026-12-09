@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "8997e91cd9775828b8d579cdddfa11d1c79438b8",
+  "date": "2026-11-11T11:36:42+01:00",
+  "subject": "Add missing exception checks (#89)",
+  "pr": 89,
+  "url": "https://github.com/holepunchto/libjs/pull/89",
+  "release": null,
+  "files": 7,
+  "additions": 116,
+  "deletions": 70,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Several APIs now refuse to run while an exception is pending; js_fatal_exception does nothing without a handler",
+    "category": "breaking",
+    "impact": "high",
+    "what": "While an exception is pending, `js_create_date`, `js_create_promise`, `js_resolve_deferred`, `js_reject_deferred`, `js_queue_microtask` and `js_queue_microtask_with_callback` now return `js_pending_exception`, and their header notes saying otherwise were removed. Engine failures in these functions and in `js_create_context` are now returned as errors instead of aborting. When the refused call is `js_resolve_deferred` or `js_reject_deferred`, the deferred stays unsettled. `js_fatal_exception` is now a no-op when no uncaught exception handler is set.",
+    "why": "Settling a deferred can run JavaScript, so these calls need the same pending-exception checks as other APIs, and engine failures should be reported rather than crash.",
+    "why_source": "tests",
+    "for_app_developers": "Clear any pending exception before you create promises or dates, settle deferreds or queue microtasks, and check the return codes. A refused settle leaves the deferred open, so retry it once the exception is cleared."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-swift",
+  "sha": "090f6a50712bc8976d09629c052153ecfd92edf6",
+  "date": "2026-11-30T13:36:52+01:00",
+  "subject": "Update Bare and align with `bare-sidecar`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-swift/commit/090f6a50712bc8976d09629c052153ecfd92edf6",
+  "release": null,
+  "files": 7,
+  "additions": 124,
+  "deletions": 125,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Sidecar now always exits when Bare.IPC closes, and closes IPC once the host ends it; Bare updated to 1.39.0",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "The runtime used to stop auto-exiting when user code added its own `Bare.IPC` 'close' listener. Now it always calls `Bare.exit()` on close. The IPC pipe is also created with `allowHalfOpen: false`, so the sidecar ends its side as soon as the host ends theirs. The bundled Bare runtime goes to 1.39.0.",
+    "why": "The code comment says ending the sidecar's side when the host ends theirs lets the connection and process close when the host goes away without closing it. The commit also aligns this package with `bare-sidecar`.",
+    "why_source": "code-comments",
+    "for_app_developers": "You can no longer keep the process alive or delay exit by adding a 'close' listener on `Bare.IPC`, and half-open IPC is no longer supported. To run cleanup or set an exit code, use `Bare.exitCode` and `Bare.on('exit')`, as the updated test fixtures do."
+  }
+}

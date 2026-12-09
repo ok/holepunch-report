@@ -1,0 +1,23 @@
+{
+  "repo": "bare-lief",
+  "sha": "a542ff11f68f72947ae76cd839fce62f20251eaa",
+  "date": "2026-11-24T09:20:46+01:00",
+  "subject": "Reject embedded `NULL` bytes (#21)",
+  "pr": 21,
+  "url": "https://github.com/holepunchto/bare-lief/pull/21",
+  "release": "0.2.12",
+  "files": 6,
+  "additions": 93,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "String arguments with embedded NUL bytes now throw a TypeError",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Every ELF, Mach-O and PE binding that takes a name or path string now throws `TypeError: String must not contain null bytes` if the string contains `\\0`. This includes section and symbol lookups, library add/remove, write paths, and rpath/runpath setters. bare-compat-napi was also pinned to 1.4.1 as a dev dependency.",
+    "why": "A string with an embedded NUL would be silently cut short when passed to C code, for example `libsafe.so\\0.evil` or `out\\0.txt`. The added tests check that such strings are rejected.",
+    "why_source": "tests",
+    "for_app_developers": "Calls like `addLibrary` or `toDisk` that receive a string containing `\\0` now throw a `TypeError` instead of using a truncated value. Validate or catch untrusted input before passing it in."
+  }
+}

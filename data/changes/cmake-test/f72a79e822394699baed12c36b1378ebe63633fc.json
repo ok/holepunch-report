@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-test",
+  "sha": "f72a79e822394699baed12c36b1378ebe63633fc",
+  "date": "2026-11-16T13:38:53+01:00",
+  "subject": "Fix racy DLL copying (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/cmake-test/pull/6",
+  "release": "0.1.3",
+  "files": 1,
+  "additions": 39,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Windows: fix sharing-violation failures when copying test DLLs in parallel",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Instead of one post-build copy per test, DLLs are now collected per directory. A single deferred custom target (`test_runtime_dlls_<dir>`, part of ALL) copies them once with copy_if_different, after all the directory's tests are built.",
+    "why": "When several tests copied the same DLL at the same time, the build failed with a sharing violation.",
+    "why_source": "code-comments",
+    "for_app_developers": "Parallel Windows builds of many tests should no longer fail while copying DLLs. A new custom target per test directory appears in the build."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "377afee4fbeff6c9b0979f3d6f071c6d855d27a3",
+  "date": "2026-12-07T13:45:46+01:00",
+  "subject": "feat: pick the device by name (#108)",
+  "pr": 108,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/108",
+  "release": null,
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Let the install script pick the target device by name",
+    "category": "internal",
+    "impact": "none",
+    "what": "The second argument is now a device name instead of an artifact path.",
+    "why": "To choose between several connected devices.",
+    "why_source": "commit-message",
+    "for_app_developers": "No impact."
+  }
+}

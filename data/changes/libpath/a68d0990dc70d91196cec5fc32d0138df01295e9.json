@@ -1,0 +1,23 @@
+{
+  "repo": "libpath",
+  "sha": "a68d0990dc70d91196cec5fc32d0138df01295e9",
+  "date": "2026-11-17T13:37:40+01:00",
+  "subject": "Update `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libpath/commit/a68d0990dc70d91196cec5fc32d0138df01295e9",
+  "release": null,
+  "files": 2,
+  "additions": 2,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-test and simplify test linking",
+    "category": "internal",
+    "impact": "none",
+    "what": "Raises the `cmake-test` dev dependency to ^0.1.6, and tests now link `path::<TYPE>` instead of picking shared or static themselves.",
+    "why": "The newer `cmake-test` can pick the library type itself.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do; this only affects the test build."
+  }
+}

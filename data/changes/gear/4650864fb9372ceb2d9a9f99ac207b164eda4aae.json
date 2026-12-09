@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "4650864fb9372ceb2d9a9f99ac207b164eda4aae",
+  "date": "2026-11-20T23:24:31+02:00",
+  "subject": "feat: library hero, repo cards and discover (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/gear/pull/11",
+  "release": null,
+  "files": 5,
+  "additions": 515,
+  "deletions": 223,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Library page redesign: hero, network panel, repo cards with sync ring, and a Discover section",
+    "category": "feature",
+    "impact": "low",
+    "what": "The library page now has a 'Your library' hero with New repository / Add by link buttons and a live network panel (peers, blind peers online out of configured, repos with peers, DHT nodes). Repos are shown as cards with a sync ring based on contiguousLength / length. A Discover section lists manifest repos not yet in the library, and the nav's Discover now links to /#discover. The page load now returns contiguousLength per repo, a global stats snapshot and the number of configured blind peers.",
+    "why": "To show sync state and network health at a glance and make manifest repos easy to add from the library.",
+    "why_source": "commit-message",
+    "for_app_developers": "The library load data now includes `contiguousLength`, `stats` and `blindPeersConfigured`, and the page listens for `stats` events on /api/events. The Discover nav item is now a link, not a button that opens the search overlay."
+  }
+}

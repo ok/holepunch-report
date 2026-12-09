@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "3db64ec1bec572ac3290a7031738c14bfe2aeac0",
+  "date": "2026-11-18T21:37:11+05:30",
+  "subject": "Give the front matter headings (#190)",
+  "pr": 190,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/190",
+  "release": "0.3.0",
+  "files": 1,
+  "additions": 6,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add headings to the front matter of CODECS.md",
+    "category": "docs",
+    "impact": "low",
+    "what": "Adds the headings 'Rules and markers', 'How a case is answered' and 'How the fixtures are written' over the existing opening paragraphs.",
+    "why": "Readers had reported that the answer-shape rules were buried in dense paragraphs. Headings make them easier to find.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No change in content, only easier navigation."
+  }
+}

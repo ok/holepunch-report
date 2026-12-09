@@ -1,0 +1,23 @@
+{
+  "repo": "libcompact",
+  "sha": "e6b48f80847cebc3b3a300ec4dd593b1a4f2d429",
+  "date": "2026-11-21T12:23:20+05:30",
+  "subject": "fail the run on a divergence that is not already a finding (#13)",
+  "pr": 13,
+  "url": "https://github.com/holepunchto/libcompact/pull/13",
+  "release": null,
+  "files": 2,
+  "additions": 64,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Make the conformance test fail on any difference not already on its known list",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test now fails on any difference that is not on its list of known ones, and reports known ones that have gone away as RESOLVED.",
+    "why": "Catches new differences while letting upstream fixes land without breaking the build.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

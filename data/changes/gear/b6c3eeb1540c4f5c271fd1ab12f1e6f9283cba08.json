@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "b6c3eeb1540c4f5c271fd1ab12f1e6f9283cba08",
+  "date": "2026-11-20T23:24:49+02:00",
+  "subject": "fix: making a key that already exists says so and opens it (#66)",
+  "pr": 66,
+  "url": "https://github.com/holepunchto/gear/pull/66",
+  "release": null,
+  "files": 4,
+  "additions": 22,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Creating a key that already exists now says so and opens it",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "`createKey` now returns `{ key, existed }` instead of a key string. When a live key with the same name, signers and threshold already exists, /releases/new redirects to /releases/<key>?existed. That page then shows an 'already exists' notice.",
+    "why": "Reusing an existing key used to show a banner claiming a new key had been created.",
+    "why_source": "commit-message",
+    "for_app_developers": "Code that calls `createKey` must destructure `.key` from the result. Expect the ?existed redirect when the key is reused."
+  }
+}

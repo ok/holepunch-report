@@ -1,0 +1,23 @@
+{
+  "repo": "bare-fs",
+  "sha": "db8321cb7ab48863fe175594c28b505b9b7b72eb",
+  "date": "2026-11-23T15:34:25+01:00",
+  "subject": "fix return value of mkdtemp/mkdtempSync (#64)",
+  "pr": 64,
+  "url": "https://github.com/holepunchto/bare-fs/pull/64",
+  "release": "4.8.7",
+  "files": 2,
+  "additions": 35,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "mkdtemp/mkdtempSync return the given prefix plus the random suffix",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "mkdtemp and mkdtempSync now return the caller's prefix (converted from a URL if needed) plus the 6 generated characters, not the namespaced path from the native layer. Relative prefixes stay relative.",
+    "why": "The return value should match the prefix the caller passed, as the new tests check for relative and URL prefixes.",
+    "why_source": "tests",
+    "for_app_developers": "Expect the returned directory path to start with your prefix exactly as given. Code that relied on a namespaced form of the path (for example on Windows) may see a different string."
+  }
+}

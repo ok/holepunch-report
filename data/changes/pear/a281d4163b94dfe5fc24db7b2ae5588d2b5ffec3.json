@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "a281d4163b94dfe5fc24db7b2ae5588d2b5ffec3",
+  "date": "2026-11-10T00:05:14+01:00",
+  "subject": "Rename content -> blobs (#1260)",
+  "pr": 1260,
+  "url": "https://github.com/holepunchto/pear/pull/1260",
+  "release": "3.8.0-rc.0",
+  "files": 4,
+  "additions": 6,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CLI output says \"blobs\" instead of \"content\"; pear info no longer prints a Content Key line",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "`pear gc`, `pear seed` and the help text now say \"blobs\" where they used to say \"content\". `pear info` no longer prints the separate `Content Key:` line.",
+    "why": "To use the same name everywhere for the Hyperdrive blobs core.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you parse human-readable output from `pear info`, `pear seed` or `pear gc`, update matches on \"Content Key\" or \"content core\". The JSON key `contentKey` in seed output is unchanged."
+  }
+}

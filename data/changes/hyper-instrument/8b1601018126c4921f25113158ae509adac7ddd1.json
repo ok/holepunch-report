@@ -1,0 +1,23 @@
+{
+  "repo": "hyper-instrument",
+  "sha": "8b1601018126c4921f25113158ae509adac7ddd1",
+  "date": "2026-11-17T09:37:41+01:00",
+  "subject": "add lunte, bump brittle to v4, remove the legacy deps from prom-client (#40)",
+  "pr": 40,
+  "url": "https://github.com/holepunchto/hyper-instrument/pull/40",
+  "release": "3.4.0",
+  "files": 2,
+  "additions": 5,
+  "deletions": 61,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Drop imports.json and the bare-* runtime dependencies once needed by prom-client; add lunte, brittle v4",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The published package no longer includes imports.json, which mapped Node built-ins such as crypto, fs, http and zlib to their bare-* equivalents. Eleven bare-* runtime dependencies were removed: bare-crypto, bare-events, bare-fs, bare-http1, bare-https, bare-os, bare-url, bare-utils, bare-v8, bare-zlib, plus imports.json itself. bare-path, bare-process and bare-prom-client are still dependencies. On the dev side, brittle moves to v4 and lunte linting is added to the test script, which now runs through brittle-node and brittle-bare.",
+    "why": "The commit message calls these dependencies legacy deps from prom-client, so they are no longer needed. The tooling changes move the repo to brittle v4 and add linting.",
+    "why_source": "commit-message",
+    "for_app_developers": "The module's API is unchanged. If your Bare app or bundling setup used hyper-instrument's imports.json, or relied on it to install those bare-* packages, add them to your own dependencies or import map."
+  }
+}

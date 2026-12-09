@@ -1,0 +1,23 @@
+{
+  "repo": "fs-native-extensions",
+  "sha": "3971688b5040805cd6e8fa7e2b6e9be93a413624",
+  "date": "2026-11-30T11:23:54+01:00",
+  "subject": "Add typings (#30)",
+  "pr": 30,
+  "url": "https://github.com/holepunchto/fs-native-extensions/pull/30",
+  "release": "1.6.0",
+  "files": 4,
+  "additions": 107,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add TypeScript typings and an exports map that blocks deep imports",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "Adds index.d.ts and runtime.d.ts with types for the full API. package.json replaces \"main\" with an \"exports\" map that exposes only \".\" (with types) and \"./package\".",
+    "why": "Provides TypeScript type definitions for the module.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "TypeScript users get types automatically. Deep imports such as require('fs-native-extensions/binding') or '/package.json' are no longer allowed; use the root entry, or './package' for package.json."
+  }
+}

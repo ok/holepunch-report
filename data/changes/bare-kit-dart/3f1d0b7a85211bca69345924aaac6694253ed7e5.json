@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-dart",
+  "sha": "3f1d0b7a85211bca69345924aaac6694253ed7e5",
+  "date": "2026-11-24T20:16:49+01:00",
+  "subject": "Update Bare Kit and add exit-port shim",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-dart/commit/3f1d0b7a85211bca69345924aaac6694253ed7e5",
+  "release": "0.1.0",
+  "files": 6,
+  "additions": 145,
+  "deletions": 11,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Exit codes now reach Dart through a native port, so a worklet can exit after its isolate shuts down",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Worklet exit is now reported through a small C shim that posts the exit code to a Dart `RawReceivePort`, replacing a `NativeCallable`. The bundled library is now a custom `bare-kit` shared library that statically links Bare Kit (updated to 3.3.0) together with the shim and the Dart API DL. It uses eager binding on Linux and `-z global` on Android. `Worklet.start()` now throws a `StateError` if the Dart API cannot be initialised.",
+    "why": "A `NativeCallable` does not survive the shutdown of the isolate that started the worklet, but a message posted to the port of a shut-down isolate is simply ignored.",
+    "why_source": "code-comments",
+    "for_app_developers": "Worklets that exit after their starting isolate has shut down should no longer crash. If you build your own prebuilds, the build now needs a Dart SDK, found on PATH or through `DART_HOME`, and produces a different library."
+  }
+}

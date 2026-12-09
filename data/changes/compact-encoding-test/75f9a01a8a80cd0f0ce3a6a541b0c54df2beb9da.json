@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "75f9a01a8a80cd0f0ce3a6a541b0c54df2beb9da",
+  "date": "2026-11-17T15:24:23+05:30",
+  "subject": "Correct the booleans and buffers finish-test records (#162)",
+  "pr": 162,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/162",
+  "release": "0.3.0",
+  "files": 3,
+  "additions": 25,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Correct the booleans and buffers finish-test records",
+    "category": "internal",
+    "impact": "none",
+    "what": "Updates the two write-ups to disclose prompt steering and gaps in sandboxing, and adds TODO entries.",
+    "why": "The original records overstated how isolated and unsteered the runs were.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

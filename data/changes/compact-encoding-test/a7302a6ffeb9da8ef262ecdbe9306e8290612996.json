@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "a7302a6ffeb9da8ef262ecdbe9306e8290612996",
+  "date": "2026-11-17T12:49:08+05:30",
+  "subject": "Track agent work in TODO.md (#156)",
+  "pr": 156,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/156",
+  "release": "0.3.0",
+  "files": 1,
+  "additions": 23,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add TODO.md to track agent work",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds TODO.md, which moves the open issues into checklist entries.",
+    "why": "To track agent tasks inside the repository.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

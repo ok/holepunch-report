@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module-lexer",
+  "sha": "25137c5117d2509ac23700e54d63df2519c86b63",
+  "date": "2026-11-24T20:19:55+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-module-lexer/commit/25137c5117d2509ac23700e54d63df2519c86b63",
+  "release": "1.7.1",
+  "files": 2,
+  "additions": 8,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build against libnapish instead of bare-compat-napi",
+    "category": "internal",
+    "impact": "low",
+    "what": "The native build now gets `libnapish` through `cmake-fetch` and links `napish::static`. It no longer uses the `bare-compat-napi` headers or `cmake-npm`. The minimum CMake version goes from 3.25 to 4.0.",
+    "why": "Not stated. The diff swaps the N-API compatibility layer for the `libnapish` package.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The JavaScript API does not change. Building the addon from source now requires CMake 4.0 or later."
+  }
+}

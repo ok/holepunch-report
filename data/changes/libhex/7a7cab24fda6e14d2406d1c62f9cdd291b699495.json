@@ -1,0 +1,23 @@
+{
+  "repo": "libhex",
+  "sha": "7a7cab24fda6e14d2406d1c62f9cdd291b699495",
+  "date": "2026-11-30T08:35:44+01:00",
+  "subject": "Link without C++ runtime",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libhex/commit/7a7cab24fda6e14d2406d1c62f9cdd291b699495",
+  "release": null,
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Link the C++ test with -nostdlib++ instead of the C linker",
+    "category": "internal",
+    "impact": "none",
+    "what": "The `cxx` test now passes `-nostdlib++` on GNU-style compilers instead of switching to the C linker.",
+    "why": "The commit title says the aim is to link without the C++ runtime.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

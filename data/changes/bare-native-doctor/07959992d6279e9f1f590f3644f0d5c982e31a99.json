@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "07959992d6279e9f1f590f3644f0d5c982e31a99",
+  "date": "2026-12-04T16:20:09+01:00",
+  "subject": "docs: rename project to Bare Native Doctor (#103)",
+  "pr": 103,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/103",
+  "release": null,
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rename the project to Bare Native Doctor in the README",
+    "category": "docs",
+    "impact": "none",
+    "what": "Updates the README title and replaces non-ASCII symbols.",
+    "why": "To match the project rename.",
+    "why_source": "commit-message",
+    "for_app_developers": "No impact."
+  }
+}

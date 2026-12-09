@@ -1,0 +1,23 @@
+{
+  "repo": "bare-realm",
+  "sha": "61566ebe7a537137743e41754b345d45fa5db415",
+  "date": "2026-11-12T09:32:00+01:00",
+  "subject": "Add `globalOf()` and `isFrom()` (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/bare-realm/pull/6",
+  "release": "2.1.0",
+  "files": 6,
+  "additions": 184,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add Realm.globalOf() and Realm.isFrom(); minimum Bare version raised to 1.37.0",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `Realm.globalOf(value)`, which returns the `globalThis` of the realm that created an object, or `null` for non-objects. Adds `Realm.isFrom(value, global)`, which checks whether an object comes from a given realm and has a fast typed path for optimized code. The `engines.bare` requirement goes from >=1.5.0 to >=1.37.0.",
+    "why": "Lets apps find out which realm a value came from. Per the type docs, `isFrom` is faster than comparing `globalOf` results because it can be called directly from optimized code.",
+    "why_source": "code-comments",
+    "for_app_developers": "Use `Realm.isFrom(value, global)` in hot paths and `Realm.globalOf(value)` when you need the realm's global object. You now need Bare 1.37.0 or later to use this release."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "7172f98f294819ad8c6db6bb65f786cf9dcee02d",
+  "date": "2026-11-20T23:24:31+02:00",
+  "subject": "feat: polish states, focus and contrast (#13)",
+  "pr": 13,
+  "url": "https://github.com/holepunchto/gear/pull/13",
+  "release": null,
+  "files": 6,
+  "additions": 47,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Loading skeletons, focus rings, clearer empty-repo text, and better text contrast",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds skeleton placeholders while the discover manifest loads, both in the library and in the search overlay. The empty-repo message now differs for repos you own and for replicas. Adds global mint focus-visible outlines and a 1px press on buttons. The fg-3 and neutral-500 colours change from #6f8279 to #7b8e85.",
+    "why": "Tertiary text was below 4.5:1 contrast on raised surfaces. The new colour gives 4.63 to 5.70 on every surface.",
+    "why_source": "commit-message",
+    "for_app_developers": "Anything styled with fg-3 or neutral-500 now renders slightly lighter, and every focusable element gets a global focus-visible outline."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "9e245da7b6282db52b33e314dbb13a37196cd7fa",
+  "date": "2026-11-11T16:59:58+05:30",
+  "subject": "Cover the ordered record (#148)",
+  "pr": 148,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/148",
+  "release": "0.3.0",
+  "files": 9,
+  "additions": 132,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add rules and cases for orderedRecord key sorting",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Three new rules and a new `orderedRecord-utf8-uint` fixture directory. Keys are sorted by their raw UTF-8 bytes, compared as unsigned values with a prefix sorting first. That order differs from UTF-16 code-unit order and from the length-prefixed encoded form. The delegated rule `ordered-record-accepts-unsorted-keys` says decoders accept unsorted input. The earlier wording 'sorts by their encoded bytes' is corrected.",
+    "why": "`orderedRecord` landed upstream, and ports need its sort order spelled out, since this is the part they're most likely to get wrong.",
+    "why_source": "commit-message",
+    "for_app_developers": "Ports implementing `orderedRecord` must compare the bare UTF-8 key bytes, not the language's string order or the encoded key bytes. Decoders must not reject unsorted pairs."
+  }
+}

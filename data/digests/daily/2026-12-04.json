@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-04",
+  "headline": "bare-stow now bundles its own runtime and bare-build moves its signing helpers to subpaths. pear-runtime-updater also starts enforcing minver by default.",
+  "overview": "The bare-stow 0.4.2 release changes how its runtime gets bundled, and bare-build 2.1.0 moves its Apple identity and signing helpers to subpath exports. pear-runtime-updater now skips updates whose minver is higher than the app's version, and pear-repo dropped its pinning ops. On the tooling side, bare-build, bare-refresh-build and bare-refresh-loop gained hooks for custom module reading, aliases and preload, and the bundle transforms (compress, lower, obfuscate, type-strip) each gained a /module subpath for handling one module at a time. Fixes landed in bare-kit (iOS), bare-tls, bare-lief, bare-type-stripper, bare-refresh and bark.",
+  "highlights": [
+    {
+      "repo": "bare-stow",
+      "sha": "4ce7b020d3c08566d2debdb20c8cff22db908649",
+      "reason": "bare-stow-runtime and bare-rpc are now bundled from bare-stow under node_modules/.bare-stow, so `base` and offloaded paths change; the new stow.bundle() handles dev and hot-reload builds."
+    },
+    {
+      "repo": "bare-build",
+      "sha": "ec8eb6706adcb3b64c69183bd0e722c1119489bc",
+      "reason": "Breaking: build.appleIdentities() is now require('bare-build/apple/identities')(), and the Apple and Windows signing helpers moved to subpath exports."
+    },
+    {
+      "repo": "pear-runtime-updater",
+      "sha": "82686573f2a28b7626f40d9d81e13ca46e190229",
+      "reason": "Updates whose minver is higher than the app's version are now skipped by default; listen for `minver-required` or pass `checkMinVersion: false` to keep the old behaviour."
+    },
+    {
+      "repo": "pear-repo",
+      "sha": "1b06d98345207259e490bab9674cdbce1ae870a2",
+      "reason": "The `resolved` and `unpinned` ops are gone, and links without a release tag are no longer pinned to a length."
+    },
+    {
+      "repo": "bare-lief",
+      "sha": "c2862d4a5e1cbf637e41e0051ebeeeff8dce2d6f",
+      "reason": "Editing Android libraries that use packed relocations now works, and a failed ELF build now throws instead of returning an empty buffer."
+    },
+    {
+      "repo": "bare-device",
+      "sha": "e64ef56fe76d96c215946f53387d380264f2ca6a",
+      "reason": "Device processes now emit 'stdout'/'stderr' line events and their streams carry newline-normalised lines, which affects code that read raw chunks."
+    },
+    {
+      "repo": "bare-kit",
+      "sha": "390cc74fa115ce415246cfbadd6f78a851e180d4",
+      "reason": "On iOS, the linger passed to suspend and the deadline passed to wakeup are now respected when the system reports no background time limit, instead of a fixed 30 seconds."
+    },
+    {
+      "repo": "bare-build",
+      "sha": "e48d32199db86bd1cc44653a66ff8afdca087cd0",
+      "reason": "New readModule, listPrefix and resolveModule hooks let you build from virtual or in-memory sources."
+    }
+  ],
+  "stats": {
+    "changes": 42,
+    "repos": 33,
+    "by_impact": {
+      "low": 13,
+      "medium": 22,
+      "none": 6,
+      "high": 1
+    },
+    "by_category": {
+      "feature": 13,
+      "behaviour-change": 9,
+      "fix": 10,
+      "internal": 8,
+      "breaking": 1,
+      "docs": 1
+    }
+  },
+  "model": "opus"
+}

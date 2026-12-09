@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "2caa7788d479886c83ec691f7599ce5ff17cd6b0",
+  "date": "2026-11-19T12:47:41+05:30",
+  "subject": "Fix what quiets a NaN (#193)",
+  "pr": 193,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/193",
+  "release": "0.3.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix the NaN rules: widening sets the quiet bit, and the signed example is corrected",
+    "category": "docs",
+    "impact": "low",
+    "what": "`float-nan-quiet-bit` now says the `float32` decode's widening to binary64 is what sets the quiet bit, not the narrowing on encode. `float-nan-pattern` replaces the signed example with `010000000000f8ff`, says only the reference NaN bytes are committed, and points to the quiet-bit rule as the exception.",
+    "why": "The earlier explanation and example were wrong.",
+    "why_source": "commit-message",
+    "for_app_developers": "Expect only the reference NaN bytes in `float-nan-pattern` cases. A port's other quiet-NaN encodings are not listed as alternatives."
+  }
+}

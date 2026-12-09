@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-python",
+  "sha": "b1558abbf4195c2d8873d6125b5adc4d2853b307",
+  "date": "2026-12-07T10:50:23+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-python/commit/b1558abbf4195c2d8873d6125b5adc4d2853b307",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README for the bare-rpc-schema Python code generator",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with the project name and a one-line description.",
+    "why": "Sets up the repository for the Python code generator for bare-rpc-schema.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do yet. The repository has no code."
+  }
+}

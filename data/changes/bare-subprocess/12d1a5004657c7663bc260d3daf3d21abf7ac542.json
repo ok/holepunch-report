@@ -1,0 +1,23 @@
+{
+  "repo": "bare-subprocess",
+  "sha": "12d1a5004657c7663bc260d3daf3d21abf7ac542",
+  "date": "2026-11-24T08:44:34+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-subprocess/commit/12d1a5004657c7663bc260d3daf3d21abf7ac542",
+  "release": "6.2.3",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI builds for macOS and iOS now run on macOS 15",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows switched their macOS and iOS jobs from `macos-14` to `macos-15` runners.",
+    "why": "Not stated in the commit; it is a CI runner upgrade.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

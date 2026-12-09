@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "9495aa76317ecd3d8070491358a1557eaef2f83d",
+  "date": "2026-12-04T08:45:24+01:00",
+  "subject": "Order addons by package (#70)",
+  "pr": 70,
+  "url": "https://github.com/holepunchto/bare-stow/pull/70",
+  "release": "0.4.1",
+  "files": 1,
+  "additions": 3,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Linked addons are ordered by package for stable output",
+    "category": "fix",
+    "impact": "low",
+    "what": "Addon packages found in a bundle are now sorted before linking, instead of following the order in which traversal finished resolving them.",
+    "why": "The traversal order changed between runs, which made the output non-deterministic.",
+    "why_source": "code-comments",
+    "for_app_developers": "Linked addon order and the generated manifests are now the same on every run."
+  }
+}

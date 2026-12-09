@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "6adafb54af6c347b56cd6c33eb2da7b59e390bfb",
+  "date": "2026-11-20T23:24:41+02:00",
+  "subject": "feat: sign a release key with a pear key from ~/.pear (#43)",
+  "pr": 43,
+  "url": "https://github.com/holepunchto/gear/pull/43",
+  "release": null,
+  "files": 18,
+  "additions": 416,
+  "deletions": 34,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Gear can sign a release key with a pear multisig key from ~/.pear",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Key setup adds a \"You sign as\" choice between this device's Gear key and a pear key listed from `~/.pear/*.public` (desktop only; `GEAR_PEAR_DIR` sets another directory). With a pear key, proposing and signing ask for its password and sign via hypercore-sign-lib. The key file is read only at signing time, and the password goes into a sodium buffer that is then freed. Pasting a proposal for one of your pear keys selects that key. Settings now lists all your signing keys.",
+    "why": "This lets pear key holders sign in Gear instead of only through the pear CLI. The previous docs listed it as not done.",
+    "why_source": "commit-message",
+    "for_app_developers": "On desktop you can sign releases with an existing pear multisig key and its password. The password only goes to the local server in a loopback form post and is never stored or logged."
+  }
+}

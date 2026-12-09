@@ -1,0 +1,23 @@
+{
+  "repo": "bare-device",
+  "sha": "e64ef56fe76d96c215946f53387d380264f2ca6a",
+  "date": "2026-12-04T15:32:42+01:00",
+  "subject": "Emit lines for `stdout` and `stderr` (#32)",
+  "pr": 32,
+  "url": "https://github.com/holepunchto/bare-device/pull/32",
+  "release": "0.1.13",
+  "files": 9,
+  "additions": 187,
+  "deletions": 30,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Device processes emit 'stdout'/'stderr' line events; the streams now carry whole lines",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`DeviceProcess` is now an EventEmitter that emits `stdout` and `stderr` events with one line each, and it has a new `ended` promise that resolves when all output is done. The `stdout`/`stderr` properties are now bare-stream Readables that are created the first time they are read, and they carry lines that each end in `\\n` instead of the child's raw output. Output is held until something listens or reads.",
+    "why": "Output is held until something takes it because the process object is handed over only after the process has started printing. Emitting lines makes app output easier to consume.",
+    "why_source": "code-comments",
+    "for_app_developers": "Prefer `proc.on('stdout', line => ...)`, and wait for `proc.ended` to be sure you have all output. Code that relied on raw chunks or `\\r\\n` endings from the streams will see newline-normalised lines."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "pear-mobile",
+  "sha": "e0c5afb81682eaaa2062859a50af87f26d9db740",
+  "date": "2026-11-18T15:17:22+01:00",
+  "subject": "fix pkg (#16)",
+  "pr": 16,
+  "url": "https://github.com/holepunchto/pear-mobile/pull/16",
+  "release": "4.4.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use git+https form for the repository URL in package.json",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds the git+ prefix to the repository URL in package.json.",
+    "why": "Package metadata fix.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

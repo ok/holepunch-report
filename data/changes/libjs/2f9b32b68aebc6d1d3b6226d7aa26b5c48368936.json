@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "2f9b32b68aebc6d1d3b6226d7aa26b5c48368936",
+  "date": "2026-11-09T14:27:24+01:00",
+  "subject": "Handle exceptions from microtask callbacks (#86)",
+  "pr": 86,
+  "url": "https://github.com/holepunchto/libjs/pull/86",
+  "release": null,
+  "files": 4,
+  "additions": 197,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Errors thrown by microtask callbacks are now reported as uncaught exceptions",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "An exception thrown from a `js_queue_microtask_with_callback` callback now goes to the uncaught exception handler. With no handler, it stays pending on the environment. A script that queued the microtask still returns success.",
+    "why": "A microtask is not part of the call that queued it, so nothing receives its exceptions and V8 would silently drop them.",
+    "why_source": "code-comments",
+    "for_app_developers": "Errors from native microtask callbacks are no longer dropped. Expect them in your `js_on_uncaught_exception` handler, or as a pending exception if you have none."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "c30ecb51bdeafb426b7d80a8efc39b8fe1363426",
+  "date": "2026-11-19T19:21:07+05:30",
+  "subject": "Use one word for a group of codecs (#206)",
+  "pr": 206,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/206",
+  "release": "0.3.0",
+  "files": 1,
+  "additions": 7,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Call a group of codecs a 'category' throughout the spec",
+    "category": "docs",
+    "impact": "low",
+    "what": "The spec now uses 'category' instead of 'family' for a group of codecs. It also says that `fixtures/index.json` is the capability taxonomy and that zero-case codecs give a reason in their `cases.json`.",
+    "why": "To use one word for one concept, matching the `category` field in the fixtures.",
+    "why_source": "commit-message",
+    "for_app_developers": "No behaviour change. The term now matches the `category` field."
+  }
+}

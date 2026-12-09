@@ -1,0 +1,23 @@
+{
+  "repo": "expo-cable",
+  "sha": "a7cb8e40a1e92066866d58deb9731174745c7e80",
+  "date": "2026-12-09T11:24:55+01:00",
+  "subject": "Fix teardown order in test",
+  "pr": null,
+  "url": "https://github.com/holepunchto/expo-cable/commit/a7cb8e40a1e92066866d58deb9731174745c7e80",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix test teardown order on Windows",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test project directory is now removed after all other teardowns have run.",
+    "why": "Windows can't remove a directory that a running process is using as its working directory.",
+    "why_source": "code-comments",
+    "for_app_developers": "Nothing to do."
+  }
+}

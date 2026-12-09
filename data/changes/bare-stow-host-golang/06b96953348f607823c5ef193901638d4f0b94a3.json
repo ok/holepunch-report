@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-host-golang",
+  "sha": "06b96953348f607823c5ef193901638d4f0b94a3",
+  "date": "2026-11-24T20:32:45+01:00",
+  "subject": "Add publish workflow",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow-host-golang/commit/06b96953348f607823c5ef193901638d4f0b94a3",
+  "release": null,
+  "files": 1,
+  "additions": 16,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add a GitHub workflow that publishes on version tags",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a GitHub Actions workflow that publishes the Go module when a `v*` tag is pushed.",
+    "why": "Automates releases.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

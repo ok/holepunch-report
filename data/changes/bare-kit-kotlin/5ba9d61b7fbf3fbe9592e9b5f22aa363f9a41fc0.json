@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-kotlin",
+  "sha": "5ba9d61b7fbf3fbe9592e9b5f22aa363f9a41fc0",
+  "date": "2026-11-12T20:59:31+01:00",
+  "subject": "Build engines in separate directories",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-kotlin/commit/5ba9d61b7fbf3fbe9592e9b5f22aa363f9a41fc0",
+  "release": "0.2.6",
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use a separate Gradle build directory for each engine",
+    "category": "internal",
+    "impact": "low",
+    "what": "Gradle build output moves from `build/gradle` to `build/gradle/<engine>`.",
+    "why": "So V8 and QuickJS builds, such as the two JitPack publish runs, don't overwrite each other's outputs.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Only matters if your scripts read files from `build/gradle` directly. Update those paths to include the engine name."
+  }
+}

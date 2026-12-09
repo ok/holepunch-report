@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gtk",
+  "sha": "8e3764452d44382342cf16aa1a884b1fd7186806",
+  "date": "2026-12-03T13:56:57+01:00",
+  "subject": "Update Bare (#35)",
+  "pr": 35,
+  "url": "https://github.com/holepunchto/bare-gtk/pull/35",
+  "release": "0.4.7",
+  "files": 3,
+  "additions": 2,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Runtime updated to Bare 1.40.0",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The bundled runtime is now built against Bare 1.40.0, and `cmake-fetch` is bumped to ^1.6.0. A code comment in runtime.c was removed.",
+    "why": "Not stated beyond the title: \"Update Bare\".",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Apps running on the bare-gtk runtime will now run on Bare 1.40.0."
+  }
+}

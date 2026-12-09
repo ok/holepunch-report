@@ -1,0 +1,23 @@
+{
+  "repo": "bare-type",
+  "sha": "9f3a64eab949d0816452b873f4df64ac36c58d22",
+  "date": "2026-11-12T11:42:28+01:00",
+  "subject": "Add `isMapIterator()` and `isSetIterator()` (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/bare-type/pull/19",
+  "release": "1.6.0",
+  "files": 4,
+  "additions": 31,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add isMapIterator() and isSetIterator() predicates",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds `isMapIterator()` and `isSetIterator()` to `Type`, plus `MAP_ITERATOR` and `SET_ITERATOR` constants that `type.of()` returns for Map and Set iterators.",
+    "why": "Not stated in the commit message. The new tests show it lets callers detect Map and Set iterators, and tell them apart from each other and from array iterators.",
+    "why_source": "tests",
+    "for_app_developers": "Use `type(x).isMapIterator()` or `isSetIterator()`, or compare `type.of(x)` with the new constants, to detect Map and Set iterators across realms."
+  }
+}

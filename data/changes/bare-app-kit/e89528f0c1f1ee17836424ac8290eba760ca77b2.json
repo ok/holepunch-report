@@ -1,0 +1,23 @@
+{
+  "repo": "bare-app-kit",
+  "sha": "e89528f0c1f1ee17836424ac8290eba760ca77b2",
+  "date": "2026-12-03T19:05:04+01:00",
+  "subject": "Run tests",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-app-kit/commit/e89528f0c1f1ee17836424ac8290eba760ca77b2",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Re-enable tests in CI",
+    "category": "internal",
+    "impact": "none",
+    "what": "The `npm test` step in the CI workflow is restored.",
+    "why": "Turns the tests back on after they were disabled earlier in this range.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module-traverse",
+  "sha": "f8cf5be4f593ab43389a5f0c812b2be1a20916e9",
+  "date": "2026-12-09T08:05:16+01:00",
+  "subject": "Only follow matching host conditions in `preresolved()` (#84)",
+  "pr": 84,
+  "url": "https://github.com/holepunchto/bare-module-traverse/pull/84",
+  "release": "2.10.0",
+  "files": 4,
+  "additions": 103,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`preresolved()` now follows only the addons for the hosts being traversed",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "When `preresolved()` walks addon resolutions, it follows only the condition branches that a resolver would pick for the traversed hosts. These are `addonHost`, or else `hosts`, or else the default hosts. Addons for other hosts are no longer read. The default-hosts logic moved into `lib/hosts.js`.",
+    "why": "So that a bundle with the other hosts' addons left out still loads.",
+    "why_source": "code-comments",
+    "for_app_developers": "Traversing with a resolutions map no longer fails because another platform's addon is missing. A missing addon for the target host now fails with `MODULE_NOT_FOUND`, and only the target host's addons appear in `artifacts.addons`."
+  }
+}

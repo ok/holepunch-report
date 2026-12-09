@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-23",
+  "headline": "Bare modules now throw on NUL bytes instead of truncating, libjson has a breaking build change plus UTF-16LE support, and bare-sandbox ships its first release",
+  "overview": "Several Bare modules now reject strings that contain NUL bytes and stop cutting long paths off at 4096 bytes: bare-fs, bare-subprocess, bare-daemon, bare-dns and rocksdb-native. Inputs that used to be quietly truncated now throw. In the native libraries, libjson changes its CMake targets, fixes json_equal/json_compare and adds UTF-16LE support, and libutf now writes U+FFFD for lone surrogates instead of dropping them. Also new: bare-sandbox ships its first release, the bare-unpack CLI refuses to unpack files outside `--out` by default, and the snake example apps move releases to external CI with multisig signing.",
+  "highlights": [
+    {
+      "repo": "libjson",
+      "sha": "402d17da7460d727c543016dcfa851113c9aaef6",
+      "reason": "The json_shared and json_static CMake targets have been replaced, so builds that link them break. json_equal and json_compare now return correct results, which changes behaviour for any code that relied on the old output."
+    },
+    {
+      "repo": "libutf",
+      "sha": "93ef32868b56dea1b32a3c7dfe281043a411a434",
+      "reason": "UTF-16 to UTF-8 conversion now writes U+FFFD for lone surrogates, so output can be longer than before. Size buffers with utf8_length_from_utf16le to avoid overflows."
+    },
+    {
+      "repo": "bare-fs",
+      "sha": "1a156e8f736f62350ae278e2dfb39ea096d2e583",
+      "reason": "Paths with embedded null bytes now throw a TypeError or reject instead of being silently truncated, so filesystem calls that take user input need validation or error handling."
+    },
+    {
+      "repo": "bare-subprocess",
+      "sha": "88e9512faec6f637eb6121f4cb31ab003d1a57a2",
+      "reason": "spawn and spawnSync now throw a TypeError when an argument or environment value contains a NUL character. spawnSync throws rather than returning an error result."
+    },
+    {
+      "repo": "bare-bluetooth",
+      "sha": "f82a08729beca121057b036b98150e543ac70456",
+      "reason": "Empty characteristic reads and notifications now give an empty Uint8Array instead of null. Code that checks for null should check data.length === 0 instead."
+    },
+    {
+      "repo": "snake-mobile",
+      "sha": "e3b9df5436aa699df5d4efd8fd4362fb3f7146d8",
+      "reason": "The bundle ID has changed, EAS releases from this repo no longer work, and production OTA updates now need 3 of 5 multisig signatures plus a version bump in package.json. Worker message handling also changes."
+    },
+    {
+      "repo": "bare-unpack",
+      "sha": "9189a6025c81d651e88f89214e92d419b8800b0e",
+      "reason": "For security, the CLI now refuses to unpack files outside --out unless you pass --allow-escape. Scripts that unpack such bundles will fail until they add the flag."
+    },
+    {
+      "repo": "bare-sandbox",
+      "sha": "6011c1b0760fdf4c15280bdc8e3033d935b7c36f",
+      "reason": "New module that spawns processes under an OS-enforced filesystem and network policy. The README says version 0 must not be relied on for security yet."
+    }
+  ],
+  "stats": {
+    "changes": 30,
+    "repos": 21,
+    "by_impact": {
+      "none": 5,
+      "low": 8,
+      "medium": 12,
+      "high": 5
+    },
+    "by_category": {
+      "internal": 6,
+      "performance": 1,
+      "behaviour-change": 11,
+      "fix": 5,
+      "feature": 2,
+      "security": 2,
+      "breaking": 3
+    }
+  },
+  "model": "opus"
+}

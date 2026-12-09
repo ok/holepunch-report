@@ -1,0 +1,23 @@
+{
+  "repo": "libz32",
+  "sha": "1f145db039aa7db3ddc35f9971af1c52b70822f5",
+  "date": "2026-11-17T13:38:23+01:00",
+  "subject": "Update `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libz32/commit/1f145db039aa7db3ddc35f9971af1c52b70822f5",
+  "release": null,
+  "files": 2,
+  "additions": 2,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update cmake-test and simplify how tests pick the library target",
+    "category": "internal",
+    "impact": "none",
+    "what": "cmake-test is bumped to ^0.1.6, and tests link `z32::<TYPE>` instead of choosing between the shared and static targets by hand.",
+    "why": "The newer cmake-test chooses the library type itself.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

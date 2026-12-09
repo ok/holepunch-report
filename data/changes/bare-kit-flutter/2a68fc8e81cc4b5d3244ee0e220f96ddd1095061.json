@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-flutter",
+  "sha": "2a68fc8e81cc4b5d3244ee0e220f96ddd1095061",
+  "date": "2026-11-25T14:16:33+01:00",
+  "subject": "Drop publish dry-run",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-flutter/commit/2a68fc8e81cc4b5d3244ee0e220f96ddd1095061",
+  "release": "0.1.0",
+  "files": 2,
+  "additions": 3,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove the publish dry-run from CI and exclude build/ from analysis",
+    "category": "internal",
+    "impact": "none",
+    "what": "Removes the `flutter pub publish --dry-run` step from CI and makes the analyzer skip `build/`.",
+    "why": "Simplifies the CI lint job.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

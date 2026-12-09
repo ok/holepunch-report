@@ -1,0 +1,23 @@
+{
+  "repo": "librlimit",
+  "sha": "c52833d914938f91d1b629a129a8c8de7c703218",
+  "date": "2026-11-13T08:02:55+01:00",
+  "subject": "Only build shared library when supported",
+  "pr": null,
+  "url": "https://github.com/holepunchto/librlimit/commit/c52833d914938f91d1b629a129a8c8de7c703218",
+  "release": null,
+  "files": 1,
+  "additions": 23,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build the shared library only on platforms that support it, and require CMake 4.0",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The build now checks TARGET_SUPPORTS_SHARED_LIBS. It only defines and installs `rlimit_shared` when that check passes, and only turns on position-independent code in that case. The minimum CMake version went from 3.25 to 4.0.",
+    "why": "The diff suggests this lets the library build on targets that have no shared-library support. The static library is still always built and installed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You now need CMake 4.0 or newer to build librlimit. On platforms without shared-library support, `rlimit_shared` no longer exists, so link `rlimit_static` instead."
+  }
+}

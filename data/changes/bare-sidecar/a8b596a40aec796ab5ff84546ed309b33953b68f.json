@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar",
+  "sha": "a8b596a40aec796ab5ff84546ed309b33953b68f",
+  "date": "2026-11-25T12:24:59+01:00",
+  "subject": "Update Bare and switch to `cmake-prelude`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar/commit/a8b596a40aec796ab5ff84546ed309b33953b68f",
+  "release": "0.5.17",
+  "files": 4,
+  "additions": 100,
+  "deletions": 100,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled Bare to v1.38.0 and move the build to cmake-prelude",
+    "category": "internal",
+    "impact": "low",
+    "what": "The bundled Bare runtime goes from 1.37.1 to 1.38.0. CMakeLists.txt now uses cmake-prelude's add_executable_target and links modules from lib/builtins.json. The cmake-bare, cmake-bare-bundle and cmake-fetch dev dependencies are bumped.",
+    "why": "To update Bare and simplify the build setup. The commit message gives no further reason.",
+    "why_source": "commit-message",
+    "for_app_developers": "Sidecars now run on Bare 1.38.0. The build moved to cmake-prelude and the explicit Release strip flags are gone; this only matters if you build bare-sidecar from source."
+  }
+}

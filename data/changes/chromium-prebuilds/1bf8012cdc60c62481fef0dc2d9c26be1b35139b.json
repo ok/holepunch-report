@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "1bf8012cdc60c62481fef0dc2d9c26be1b35139b",
+  "date": "2026-11-25T16:23:13+01:00",
+  "subject": "Disable Perfetto",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/1bf8012cdc60c62481fef0dc2d9c26be1b35139b",
+  "release": null,
+  "files": 1,
+  "additions": 7,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Disable Perfetto in V8 builds",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Sets `v8_use_perfetto = false`. Trace events now go through the embedder's `TracingController` instead of being written to Perfetto directly.",
+    "why": "Otherwise embedders would need to link the same version of Perfetto, and the public headers would include Perfetto headers that are not packaged.",
+    "why_source": "code-comments",
+    "for_app_developers": "To collect V8 trace events, provide a `TracingController` on your platform. Perfetto-based tracing is no longer available."
+  }
+}

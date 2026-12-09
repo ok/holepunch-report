@@ -1,0 +1,23 @@
+{
+  "repo": "rocksdb-native",
+  "sha": "193010cf40faf62b158c6d90d5a79009a0472bb3",
+  "date": "2026-11-26T12:10:02+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/rocksdb-native/commit/193010cf40faf62b158c6d90d5a79009a0472bb3",
+  "release": "3.20.0",
+  "files": 2,
+  "additions": 3,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "N-API build now uses libnapish instead of bare-compat-napi",
+    "category": "internal",
+    "impact": "low",
+    "what": "The Node-API target now links `libnapish` statically, replacing the bare-compat-napi headers and cmake-npm. The cmake-napi requirement is now ^1.5.0.",
+    "why": "The commit doesn't say. It simplifies the native build setup.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing changes at the API level. This only matters if you build the addon from source."
+  }
+}

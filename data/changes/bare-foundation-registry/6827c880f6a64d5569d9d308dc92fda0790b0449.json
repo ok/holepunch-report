@@ -1,0 +1,23 @@
+{
+  "repo": "bare-foundation-registry",
+  "sha": "6827c880f6a64d5569d9d308dc92fda0790b0449",
+  "date": "2026-12-09T14:18:10+01:00",
+  "subject": "Support foreign wrappers (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/bare-foundation-registry/pull/6",
+  "release": "0.1.1",
+  "files": 4,
+  "additions": 152,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add registry.wrap and registry.from so addons can return objects that belong to other addons",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a shared `from` symbol (`Symbol.for('bare.foundation.from')`) and a `wrap(binding, tag, Class)` function. `wrap` first looks for an existing wrapper in the binding's registry. If there is none, it calls `Class[from](binding.handle(tag))`, claims the result in that registry and returns it. A `null` tag returns `null`. TypeScript types for `from`, `WrapperClass` and `wrap` are added, plus README docs and tests.",
+    "why": "An addon that returns a Foundation object owned by another addon needs to give JavaScript the owning addon's wrapper class, and return the same wrapper every time.",
+    "why_source": "commit-message",
+    "for_app_developers": "Addon authors can add a static `[registry.from](handle)` method to their wrapper classes so other addons can wrap their objects. When returning a foreign object, call `registry.wrap(binding, tag, ForeignClass)` to get a wrapper that stays the same across calls."
+  }
+}

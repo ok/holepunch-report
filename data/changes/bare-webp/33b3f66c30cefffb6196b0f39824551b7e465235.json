@@ -1,0 +1,23 @@
+{
+  "repo": "bare-webp",
+  "sha": "33b3f66c30cefffb6196b0f39824551b7e465235",
+  "date": "2026-11-19T17:26:26+01:00",
+  "subject": "chore: bump cmake-bare to 1.18.0 (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/bare-webp/pull/15",
+  "release": "1.4.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to 1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Updated the cmake-bare dev dependency from ^1.10.1 to ^1.18.0.",
+    "why": "Keeps build tooling up to date.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

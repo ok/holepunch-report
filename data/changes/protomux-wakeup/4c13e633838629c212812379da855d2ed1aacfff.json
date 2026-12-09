@@ -1,0 +1,23 @@
+{
+  "repo": "protomux-wakeup",
+  "sha": "4c13e633838629c212812379da855d2ed1aacfff",
+  "date": "2026-11-25T09:35:24+01:00",
+  "subject": "Validate channel id in _onpair (#20)",
+  "pr": 20,
+  "url": "https://github.com/holepunchto/protomux-wakeup/pull/20",
+  "release": "2.9.3",
+  "files": 2,
+  "additions": 24,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reject wakeup channels opened without a channel id",
+    "category": "fix",
+    "impact": "low",
+    "what": "`_onpair` now returns early when a remote opens a wakeup channel without an id. It no longer converts the missing id to hex and looks up a topic. The test shows that such a channel gets closed.",
+    "why": "A remote peer could open a wakeup channel without an id, and that missing id went straight into hex conversion and the topic lookup. The new test checks that such channels are rejected.",
+    "why_source": "tests",
+    "for_app_developers": "You don't need to change anything. Wakeup channels from remotes that send no id are now closed, and `onwakeup` is not called for them."
+  }
+}

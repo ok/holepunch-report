@@ -1,0 +1,23 @@
+{
+  "repo": "rocksdb-native",
+  "sha": "2ca030decf825771e28946b0999de6e8f391be3a",
+  "date": "2026-11-23T14:54:05+01:00",
+  "subject": "Avoid truncating overlong paths (#134)",
+  "pr": 134,
+  "url": "https://github.com/holepunchto/rocksdb-native/pull/134",
+  "release": "3.19.7",
+  "files": 4,
+  "additions": 70,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Overlong paths and names with NUL bytes now throw instead of being truncated",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Opening a database with a path longer than the native buffer now rejects with ENAMETOOLONG instead of silently truncating the path. Paths, column family names and property names that contain NUL bytes now throw a TypeError. The commit also bumps librocksdb.",
+    "why": "Truncated or NUL-containing paths could open or create a database somewhere other than the requested location.",
+    "why_source": "tests",
+    "for_app_developers": "`ready()` now rejects for very long paths or paths with `\\0`. `columnFamily()` and `getProperty()` throw for names that contain `\\0`. Validate inputs if you build paths or names from user data."
+  }
+}

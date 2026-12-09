@@ -1,0 +1,23 @@
+{
+  "repo": "bare-timers",
+  "sha": "b0b1f0f03e1809f1c775879f2d0fd427caa30075",
+  "date": "2026-12-03T10:36:58+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-timers/commit/b0b1f0f03e1809f1c775879f2d0fd427caa30075",
+  "release": "3.2.5",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: build darwin and iOS prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now use macos-15 runners instead of macos-14.",
+    "why": "The commit message doesn't give a reason. It only moves the macOS runners to version 15.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

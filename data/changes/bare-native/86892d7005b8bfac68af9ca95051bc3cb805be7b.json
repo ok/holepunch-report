@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native",
+  "sha": "86892d7005b8bfac68af9ca95051bc3cb805be7b",
+  "date": "2026-12-09T08:24:28+01:00",
+  "subject": "Support `file:` URLs for images (#45)",
+  "pr": 45,
+  "url": "https://github.com/holepunchto/bare-native/pull/45",
+  "release": "0.3.12",
+  "files": 3,
+  "additions": 44,
+  "deletions": 18,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Image sources accept file: URLs",
+    "category": "feature",
+    "impact": "low",
+    "what": "`Image.source` now accepts a `file:` URL, converts it to a path before decoding, and keeps the value as it was set. The TypeError message for a non-string source changed to 'An image source is the path or file: URL of a file', and decode error messages use the converted path.",
+    "why": "Inferred from the updated typings: it lets you pass values such as the result of `import.meta.asset()` directly.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can now set `image.source` to a `file:` URL as well as a path. Code that matches on the old 'path of a file' error message needs updating."
+  }
+}

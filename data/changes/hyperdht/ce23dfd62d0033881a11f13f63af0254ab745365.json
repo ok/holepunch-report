@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht",
+  "sha": "ce23dfd62d0033881a11f13f63af0254ab745365",
+  "date": "2026-11-19T16:39:36+01:00",
+  "subject": "Count requests with stats.requests.total in announcer test (#325)",
+  "pr": 325,
+  "url": "https://github.com/holepunchto/hyperdht/pull/325",
+  "release": "6.37.0",
+  "files": 1,
+  "additions": 3,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Announcer test counts requests with stats.requests.total instead of a private field",
+    "category": "internal",
+    "impact": "none",
+    "what": "The announcer background test now uses the public stats.requests.total counter instead of dht-rpc's private _tid.",
+    "why": "The test no longer depends on a private dht-rpc field.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

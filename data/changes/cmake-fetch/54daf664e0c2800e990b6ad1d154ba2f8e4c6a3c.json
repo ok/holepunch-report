@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-fetch",
+  "sha": "54daf664e0c2800e990b6ad1d154ba2f8e4c6a3c",
+  "date": "2026-11-17T08:53:53+01:00",
+  "subject": "Never write lockfiles (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/cmake-fetch/pull/15",
+  "release": "1.5.5",
+  "files": 4,
+  "additions": 18,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "npm install for fetched packages no longer writes a package-lock.json",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "When a fetched package has a `package.json` but no `package-lock.json`, its dependencies are now installed with `npm install --no-package-lock`. Packages that ship a lockfile are still installed with `npm clean-install`.",
+    "why": "Only a lockfile that ships with the package is trusted. A generated one could conflict with a later update of the package.",
+    "why_source": "code-comments",
+    "for_app_developers": "Fetched source directories no longer get a generated `package-lock.json`. Dependencies of packages without a lockfile are resolved fresh on each install."
+  }
+}

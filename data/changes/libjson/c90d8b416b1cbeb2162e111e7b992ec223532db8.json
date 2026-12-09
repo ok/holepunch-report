@@ -1,0 +1,23 @@
+{
+  "repo": "libjson",
+  "sha": "c90d8b416b1cbeb2162e111e7b992ec223532db8",
+  "date": "2026-11-20T19:52:27+05:30",
+  "subject": "read an object's properties by index (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/libjson/pull/2",
+  "release": null,
+  "files": 4,
+  "additions": 60,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add json_object_key and json_object_value to read object properties by index",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds json_object_key(object, index) and json_object_value(object, index). Both return NULL when the index is out of range or the slot is empty.",
+    "why": "json_object_get needs a known key, so there was no way to walk an object whose keys you don't know in advance.",
+    "why_source": "commit-message",
+    "for_app_developers": "To iterate an object, loop from 0 to json_object_size() with these accessors, the same way you use the array accessors. Skip any NULL results."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-toolchains",
+  "sha": "dedc6f7a01766997bca441d90dc4dced15a34bf6",
+  "date": "2026-11-11T13:47:05+01:00",
+  "subject": "Bump `watchos-arm64` deployment target to 26 (#55)",
+  "pr": 55,
+  "url": "https://github.com/holepunchto/cmake-toolchains/pull/55",
+  "release": "2.3.1",
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Raise the `watchos-arm64` deployment target from watchOS 10.0 to 26.0",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The `watchos-arm64` toolchain now compiles for `arm64-apple-watchos26.0` and sets `CMAKE_OSX_DEPLOYMENT_TARGET` to 26.0. The other watchOS toolchains stay at 10.0.",
+    "why": "The commit does not give a reason. The diff only raises the minimum OS version for the arm64 device target.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Binaries built with `watchos-arm64` now require watchOS 26 or later. Use `watchos-arm64-32` for older devices."
+  }
+}

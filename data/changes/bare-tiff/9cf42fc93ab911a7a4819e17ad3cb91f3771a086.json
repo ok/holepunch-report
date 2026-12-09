@@ -1,0 +1,23 @@
+{
+  "repo": "bare-tiff",
+  "sha": "9cf42fc93ab911a7a4819e17ad3cb91f3771a086",
+  "date": "2026-11-19T17:26:20+01:00",
+  "subject": "chore: bump cmake-bare to 1.18.0 (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/bare-tiff/pull/17",
+  "release": "1.1.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to ^1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "The cmake-bare devDependency now requires ^1.18.0 instead of ^1.10.1.",
+    "why": "Keeps the build tooling up to date.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

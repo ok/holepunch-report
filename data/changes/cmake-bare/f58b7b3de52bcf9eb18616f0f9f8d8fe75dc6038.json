@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-bare",
+  "sha": "f58b7b3de52bcf9eb18616f0f9f8d8fe75dc6038",
+  "date": "2026-11-26T14:40:26+01:00",
+  "subject": "Handle multi-architecture build trees and fix linker escaping",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-bare/commit/f58b7b3de52bcf9eb18616f0f9f8d8fe75dc6038",
+  "release": null,
+  "files": 2,
+  "additions": 8,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "bare_arch returns 'universal' for multi-arch Apple builds; use LINKER:SHELL for export options",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "When `CMAKE_OSX_ARCHITECTURES` lists more than one architecture, `bare_arch` now returns `universal`. The export list and version script linker options now use CMake's `LINKER:SHELL:` form.",
+    "why": "Multi-architecture build trees previously produced an incorrect arch. The commit title also states the linker escaping fix.",
+    "why_source": "commit-message",
+    "for_app_developers": "Universal Apple builds now produce `darwin-universal`-style target names and prebuild directories. Update any tooling that expects a single arch."
+  }
+}

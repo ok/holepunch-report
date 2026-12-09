@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth",
+  "sha": "eb43c2e63da3f8aa9d9d0d0b78a63e30c5163a4b",
+  "date": "2026-11-18T13:09:33+01:00",
+  "subject": "feat(*): expose service uuids (#41)",
+  "pr": 41,
+  "url": "https://github.com/holepunchto/bare-bluetooth/pull/41",
+  "release": "0.6.6",
+  "files": 5,
+  "additions": 38,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Discovered peripherals now expose advertised service UUIDs",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Discovered peripherals have a new `serviceUUIDs` property. It is an array of advertised service UUIDs in full 128-bit lowercase form, and it is empty when the peripheral advertised none. On Linux the value comes from the BlueZ device's `uuids`. The `toUUID` helper moved from linux.js to common.js so every platform can use it.",
+    "why": "Platforms write UUIDs in different forms, so the helper expands 16- and 32-bit shorthand to one form on every platform. The commit message doesn't say why the property itself was added.",
+    "why_source": "code-comments",
+    "for_app_developers": "Read `peripheral.serviceUUIDs` in your `discover` handler to see which services a peripheral advertises. Compare against full 128-bit lowercase UUIDs, because shorthand like '180d' comes back expanded."
+  }
+}

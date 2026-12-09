@@ -1,0 +1,23 @@
+{
+  "repo": "bare-dns",
+  "sha": "a4e3d97c6bf571ceba4ca26f5c49daff42ec17e0",
+  "date": "2026-11-11T14:00:14+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-dns/commit/a4e3d97c6bf571ceba4ca26f5c49daff42ec17e0",
+  "release": "2.3.2",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build and publish prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now run Darwin and iOS jobs on macos-15 instead of macos-14.",
+    "why": "CI runner update; the commit gives no other reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

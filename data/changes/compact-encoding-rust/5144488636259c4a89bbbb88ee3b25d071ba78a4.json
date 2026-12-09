@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-rust",
+  "sha": "5144488636259c4a89bbbb88ee3b25d071ba78a4",
+  "date": "2026-12-07T10:59:42+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/compact-encoding-rust/commit/5144488636259c4a89bbbb88ee3b25d071ba78a4",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with the project name and a one-line description.",
+    "why": "Sets up the repository.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do. This commit adds no code."
+  }
+}

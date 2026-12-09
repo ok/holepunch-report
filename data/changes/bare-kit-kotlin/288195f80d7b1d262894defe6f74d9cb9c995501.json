@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-kotlin",
+  "sha": "288195f80d7b1d262894defe6f74d9cb9c995501",
+  "date": "2026-11-18T12:10:37+01:00",
+  "subject": "Update Bare Kit to v3.2.1 (#31)",
+  "pr": 31,
+  "url": "https://github.com/holepunchto/bare-kit-kotlin/pull/31",
+  "release": "0.2.7",
+  "files": 5,
+  "additions": 51,
+  "deletions": 50,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update Bare Kit to v3.2.1 and rework native library build",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Bumps Bare Kit to v3.2.1 and the QuickJS engine pin. The library is now built with cmake-prelude's `add_library_targets`: Bare Kit's static library is whole-archive linked, and JNI exports come from an explicit list in `exports.json` instead of a `Java_*` wildcard. The library is always stripped, not only in Release builds.",
+    "why": "Moves to the newer Bare Kit release and its build tooling, and simplifies per-platform linker settings.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The public Kotlin API is unchanged. Worklets run on Bare Kit v3.2.1. The shipped `bare-kit` library now exports only the listed JNI functions plus Bare Kit's own exports, and it is always stripped."
+  }
+}

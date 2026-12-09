@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-13",
+  "headline": "bare-tls 4 and bare-https 4 rename handshake events and add a TLS timeout, hrpc now dispatches commands by declared id, and the Electron Forge plugins move to Forge 8 and ESM",
+  "overview": "The biggest change is the TLS stack. bare-tls 4.0.0 renames its handshake events to match Node.js, and bare-https 4.0.0 adds a 120 s handshake timeout. bare-fetch, bare-ws, bare-node-runtime and bare-wdk-runtime were updated to use these new versions. hrpc 4.3.2 changes how route ids are assigned and used on the wire, so both peers need regenerated code. The four Electron Forge makers and plugins are now ESM-only and require Forge 8 and Node 22.13 or later. Across the native libraries, shared builds are now limited to platforms that support them, CMake 4.0 is often required, and FreeRTOS/QEMU support is spreading.",
+  "highlights": [
+    {
+      "repo": "bare-tls",
+      "sha": "fa813b65ed7a621aac99d7126a4823bb800d273a",
+      "reason": "Breaking: TLS sockets now emit 'secureConnect' and servers emit 'secureConnection' instead of 'connect' and 'connection', and handshake failures arrive as 'tlsClientError', so existing listeners must be updated."
+    },
+    {
+      "repo": "hrpc",
+      "sha": "192d83e204b89e0bd35ed39e339d589782d4b65a",
+      "reason": "Breaking: generated code now sends and dispatches commands by declared id, so both peers must be regenerated and deployed together to keep interoperating."
+    },
+    {
+      "repo": "hrpc",
+      "sha": "308e95f9cf2b03fbd7835a06a14a5d0b02271bf1",
+      "reason": "New routes get the next free id so existing ids stay stable, and builds now throw if an explicit id conflicts with the stored one."
+    },
+    {
+      "repo": "bare-https",
+      "sha": "ffdee90227488a1938ab27c646a21eb4f933d81f",
+      "reason": "HTTPS servers now drop TLS handshakes that take longer than 120 s by default (configurable with handshakeTimeout) and add tlsClientError and secureConnection events. bare-fetch, bare-ws and the runtimes now use this version."
+    },
+    {
+      "repo": "libqjsng",
+      "sha": "dbd1c7e27f81341b781c699491df8c1a38d35538",
+      "reason": "Code caches are no longer checked against their source, so passing a cache built from different source is now undefined behaviour instead of being rejected."
+    },
+    {
+      "repo": "electron-forge-plugin-universal-prebuilds",
+      "sha": "be148f2df48f8453d6e729feecd7b4aa59f667fc",
+      "reason": "This and the other Holepunch Electron Forge makers and plugins are now ESM-only and require Forge 8 and Node 22.13 or later; Forge 7 users must stay on the previous major version."
+    },
+    {
+      "repo": "autobee",
+      "sha": "50c5e113a8a9649619ff9dd5c7a1c256b396b9d4",
+      "reason": "v2 stores now skip remapping with a warning unless Hypercore.setRecoveryPeers is called before the store is opened."
+    },
+    {
+      "repo": "rocksdb-native",
+      "sha": "f68380b54b64accc89baaa4b3d240e3e0a1ab8a2",
+      "reason": "Batches on a database that fails to open, such as a locked directory, now reject with the open error instead of hanging."
+    }
+  ],
+  "stats": {
+    "changes": 81,
+    "repos": 49,
+    "by_impact": {
+      "low": 19,
+      "medium": 22,
+      "none": 32,
+      "high": 8
+    },
+    "by_category": {
+      "feature": 7,
+      "behaviour-change": 18,
+      "fix": 9,
+      "internal": 33,
+      "docs": 3,
+      "breaking": 11
+    }
+  },
+  "model": "opus"
+}

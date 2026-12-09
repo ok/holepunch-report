@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-python",
+  "sha": "5696b1d9766a60f422df8dc6ff2d2810057be58e",
+  "date": "2026-11-25T19:34:41+05:30",
+  "subject": "Fail the build on a new conformance divergence (#31)",
+  "pr": 31,
+  "url": "https://github.com/holepunchto/compact-encoding-python/pull/31",
+  "release": "0.1.2",
+  "files": 3,
+  "additions": 23,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI fails when any conformance case diverges",
+    "category": "internal",
+    "impact": "none",
+    "what": "CI now installs npm dependencies, and new pytest tests require zero conformance divergences and check that every case is counted as matched, diverged or unrun. The tests are skipped when the corpus is not installed.",
+    "why": "Every corpus case the port can run now matches, so any divergence is a regression.",
+    "why_source": "commit-message",
+    "for_app_developers": "No library change."
+  }
+}

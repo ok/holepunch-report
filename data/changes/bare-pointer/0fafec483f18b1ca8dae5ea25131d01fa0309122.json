@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pointer",
+  "sha": "0fafec483f18b1ca8dae5ea25131d01fa0309122",
+  "date": "2026-12-04T15:33:01+01:00",
+  "subject": "Support `bare-native` views (#28)",
+  "pr": 28,
+  "url": "https://github.com/holepunchto/bare-pointer/pull/28",
+  "release": "0.2.3",
+  "files": 4,
+  "additions": 41,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Accept bare-native nodes in place of platform views",
+    "category": "feature",
+    "impact": "medium",
+    "what": "tap(), down() and move() now accept any object that holds a view under Symbol.for('bare.native.view'), including bare-native nodes. The pointer acts on the view the object wraps.",
+    "why": "So that apps built with bare-native can press their nodes directly.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass a bare-native node straight to the pointer methods. You no longer need to pull out the underlying platform view."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libqjs",
+  "sha": "6afa57436a1bc73b38be6592269daafd42a64faf",
+  "date": "2026-11-19T15:22:38+01:00",
+  "subject": "Align thread-safe function abort behavior",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjs/commit/6afa57436a1bc73b38be6592269daafd42a64faf",
+  "release": null,
+  "files": 1,
+  "additions": 5,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Stop dispatching queued threadsafe calls to JavaScript after abort",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "After `js_release_threadsafe_function` with abort mode, queued items are no longer dispatched to JavaScript. The function closes, and the remaining items go to the callback with NULL env and function.",
+    "why": "To align abort behaviour with libjs.",
+    "why_source": "commit-message",
+    "for_app_developers": "After an abort, expect queued data to reach your callback with a NULL env so you can free it, not a normal JavaScript call."
+  }
+}

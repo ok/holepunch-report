@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "6edc91ee3543c8dc827c205c24aadec85972c68c",
+  "date": "2026-11-20T23:24:36+02:00",
+  "subject": "feat: interop with pear multisig keys (#30)",
+  "pr": 30,
+  "url": "https://github.com/holepunchto/gear/pull/30",
+  "release": null,
+  "files": 9,
+  "additions": 109,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "pear multisig keys can sign Gear release proposals through the pear CLI",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a static `ReleaseKey.request(proposal)` that returns the raw z32 signing request, and adds `request` to each `Pending` proposal. A new \"Sign with the pear CLI\" panel shows the request and a `pear multisig sign <request> <name>` command. \"Paste a signature\" now also accepts the CLI's response. The signer list says pear multisig keys can be added as seats.",
+    "why": "So signers whose keys are in `~/.pear` can hold a seat next to Gear device seats. The CLI's response uses the same format as `ReleaseKey.sign`.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can add a `pear multisig keys get <name>` key as a signer and paste its CLI response like any co-signer's signature. The CLI does not inspect the release, so check the proposal in Gear before signing."
+  }
+}

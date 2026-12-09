@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-toolchains",
+  "sha": "5d7f72bca7ab8d88b908fb0ef2cb8dbd05dbb058",
+  "date": "2026-11-10T09:20:36+01:00",
+  "subject": "Add FreeRTOS toolchains (#52)",
+  "pr": 52,
+  "url": "https://github.com/holepunchto/cmake-toolchains/pull/52",
+  "release": "2.3.0",
+  "files": 13,
+  "additions": 270,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add FreeRTOS toolchains for Armv8-M (Cortex-M33) and 32-bit RISC-V",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds the `freertos-armv8m` and `freertos-riscv32` toolchains, exported from index.js. They use clang/lld with a picolibc sysroot, define `__FREERTOS__`, and register a `FreeRTOS` CMake platform. Executables link against picolibc's generic linker script until you pass your own with `-T`. try_compile checks build static libraries. `picolibc-sysroot` is now an optional peer dependency.",
+    "why": "To cross-compile for FreeRTOS firmware on Cortex-M33 and RV32IMAC targets. The extra flags add the single-precision FPU on Arm and the CSR/fence extensions on RISC-V, both of which the FreeRTOS RISC-V port or the hardware needs.",
+    "why_source": "code-comments",
+    "for_app_developers": "To target FreeRTOS, install `picolibc-sysroot` and use `freertos-armv8m` or `freertos-riscv32`. Pass your board's linker script with `-T`. These toolchains have no shared libraries and no C++ standard library yet."
+  }
+}

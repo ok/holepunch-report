@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht",
+  "sha": "b7c63c88620f8ee7b02cc3a859138db993f7c13c",
+  "date": "2026-12-02T13:35:27+01:00",
+  "subject": "Keep pending LAN test DHTs firewalled (#326)",
+  "pr": 326,
+  "url": "https://github.com/holepunchto/hyperdht/pull/326",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Pending-LAN test DHTs stay firewalled so the test is reliable",
+    "category": "internal",
+    "impact": "none",
+    "what": "The pending LAN test now creates its DHTs with quickFirewall: false and ephemeral: true.",
+    "why": "The quick NAT check could finish mid-connect and skip the LAN path, which made the test flaky.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

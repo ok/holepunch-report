@@ -1,0 +1,23 @@
+{
+  "repo": "bare-daemon",
+  "sha": "12b48651456e4d07a671b55401bd4687de1a6696",
+  "date": "2026-11-24T08:45:10+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-daemon/commit/12b48651456e4d07a671b55401bd4687de1a6696",
+  "release": "1.2.6",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI prebuild and publish workflows now run on macOS 15",
+    "category": "internal",
+    "impact": "none",
+    "what": "The darwin and iOS jobs in the prebuild and publish workflows moved from macos-14 to macos-15 runners.",
+    "why": "No reason is given; this looks like routine CI runner maintenance.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

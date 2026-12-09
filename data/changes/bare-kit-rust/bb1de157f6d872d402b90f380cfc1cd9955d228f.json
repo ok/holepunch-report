@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-rust",
+  "sha": "bb1de157f6d872d402b90f380cfc1cd9955d228f",
+  "date": "2026-11-27T12:50:06+01:00",
+  "subject": "Expose dynamic symbol list on Linux",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-rust/commit/bb1de157f6d872d402b90f380cfc1cd9955d228f",
+  "release": "0.1.0",
+  "files": 3,
+  "additions": 36,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Export Bare symbols on Linux via a dynamic list so native addons can load",
+    "category": "feature",
+    "impact": "high",
+    "what": "Linux prebuilds now ship a `bare_kit.dynamic` symbol list. The build script passes `--dynamic-list` to the crate's own links and exposes the path to dependent build scripts as `DEP_BARE_KIT_DYNAMIC_LIST`.",
+    "why": "On Linux an executable only exports the symbols its link names, so native addons could not resolve Bare's symbols.",
+    "why_source": "commit-message",
+    "for_app_developers": "Linux apps that load native addons must pass `-Wl,--dynamic-list=$DEP_BARE_KIT_DYNAMIC_LIST` from their own build.rs, as the README shows. Custom Linux prebuilds must include `bare_kit.dynamic`."
+  }
+}

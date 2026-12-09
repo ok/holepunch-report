@@ -1,0 +1,23 @@
+{
+  "repo": "cable",
+  "sha": "93bb966ddce9ea5b958cd6f4c213201577e40a88",
+  "date": "2026-12-09T04:35:25+01:00",
+  "subject": "Improve `cable call` and document Bark usage",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cable/commit/93bb966ddce9ea5b958cd6f4c213201577e40a88",
+  "release": "2.0.0-0",
+  "files": 14,
+  "additions": 1110,
+  "deletions": 109,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`cable call` accepts field-style data and adds --list and --wait; the `bare` target now leaves packing to the app",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`cable call` now takes its data as HTTPie-style fields (`name=value`, `name:=json`, `@file`, nested `a.b=value`), as whole JSON, as `@file`, or as `-` for stdin. The fields are checked against the schema before the core starts. Commands can be named in kebab-case or camelCase. The new `--list` flag prints the schema's commands and types. What the core sends to the app is printed to stderr marked `<-`, and its requests are refused. `--wait` keeps the core running after the replies until Ctrl+C. In the programmatic API, the new `args` (string[]) option takes data as written on the command line, and `data` now means a value sent as it is instead of a string to parse. The API also gains `list`, `wait`, `signal` and `read` options and yields new `receive` and `schema` events. The `bare` target now writes a shim (`main.cjs`) that boots the core from source instead of an `index.bundle`, so the app packs the core itself, and `obfuscate` and `transforms` no longer apply to it.",
+    "why": "The commit message gives two aims: improve `cable call` and document Bark usage. According to the README and code comments, letting the app pack the core means the app links the core's addons for every host it's built for, so a core runs in Bark apps on desktop and on phones.",
+    "why_source": "code-comments",
+    "for_app_developers": "If you call `require('cable/commands/call')` with a string in `data`, pass it as `args: [string]` instead, and handle the new `receive` and `schema` event types. Apps using the `bare` target must pack the core themselves from the generated shim, as Bark apps do, and should not expect obfuscation or custom transforms on it."
+  }
+}

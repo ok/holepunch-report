@@ -1,0 +1,23 @@
+{
+  "repo": "pear-make",
+  "sha": "59b9f2acdc24cb57709b5638fb6b692a19c1715d",
+  "date": "2026-11-10T09:43:54+01:00",
+  "subject": "update prod key (#12)",
+  "pr": 12,
+  "url": "https://github.com/holepunchto/pear-make/pull/12",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Production upgrade channel now points to a new pear:// key",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The `upgrade.production` link in package.json changed from `pear://eqzdcjwn...` to `pear://u3d88853...`.",
+    "why": "The commit message only says \"update prod key\". The diff shows production updates now come from a new key.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Production installs now get over-the-air updates from the new key. If you installed from the old production link, reinstall from `pear://u3d888539k964t6omfzxdmf1a9c4jx4iiprm8jyt56x91izm78sy`."
+  }
+}

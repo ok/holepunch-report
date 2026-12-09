@@ -1,0 +1,23 @@
+{
+  "repo": "dht-rpc",
+  "sha": "97b56128f3fe2b62d228ac5efd27534543f2ba77",
+  "date": "2026-11-24T16:44:28+01:00",
+  "subject": "refresh routing table rows that aren't full instead of random peers (#142)",
+  "pr": 142,
+  "url": "https://github.com/holepunchto/dht-rpc/pull/142",
+  "release": "6.30.0",
+  "files": 4,
+  "additions": 171,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "refresh() now looks up ids in routing table rows that aren't full, not random peers",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "refresh() now looks up a random id in the least recently refreshed routing table row that has fewer than k nodes, up to the deepest non-empty row. If the table is empty or all those rows are full, it looks up the node's own id. It no longer looks up a random known peer. The README documents the new behaviour.",
+    "why": "Looking up random known peers fills rows poorly. Targeting rows that aren't full fills rows outside the region the table was seeded with, as the new test checks.",
+    "why_source": "tests",
+    "for_app_developers": "Routing tables should fill more evenly over time. If you call node.refresh() yourself, it now targets row-specific ids instead of a known peer."
+  }
+}

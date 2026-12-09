@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "88b3f345a9da0a1711d31c4755b155e64347060f",
+  "date": "2026-12-03T10:39:13Z",
+  "subject": "emit `orphaned` event to remaining weak sessions (#961)",
+  "pr": 961,
+  "url": "https://github.com/holepunchto/hypercore/pull/961",
+  "release": "11.41.0",
+  "files": 5,
+  "additions": 134,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Weak sessions get an `orphaned` event, and can no longer create strong sessions",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "When a core's last strong session closes, each remaining weak session emits `orphaned` once. The flag resets when a strong session returns, including through `moveTo`. If a listener reopens the core, `onidle` is skipped. Calling `session({ weak: false })` (or any other falsy `weak` value) on a weak session now throws `Cannot make a strong session on a weak session`.",
+    "why": "Weak sessions had no signal that nothing was keeping the core open. A weak session must not hand out a session that keeps the core open.",
+    "why_source": "commit-message",
+    "for_app_developers": "Listen for `orphaned` on weak sessions to react when all strong sessions are gone. Code that creates strong sessions from a weak one must now use a strong session instead."
+  }
+}

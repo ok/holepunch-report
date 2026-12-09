@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-host-golang",
+  "sha": "d0de01252dc58020b8a16bbd7be0b0da49329b58",
+  "date": "2026-11-24T14:30:59+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow-host-golang/commit/d0de01252dc58020b8a16bbd7be0b0da49329b58",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README stub",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a two-line README with the repository's name and description.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

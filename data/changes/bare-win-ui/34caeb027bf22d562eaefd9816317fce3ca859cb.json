@@ -1,0 +1,23 @@
+{
+  "repo": "bare-win-ui",
+  "sha": "34caeb027bf22d562eaefd9816317fce3ca859cb",
+  "date": "2026-12-03T19:05:38+01:00",
+  "subject": "Update `bare-native-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-win-ui/commit/34caeb027bf22d562eaefd9816317fce3ca859cb",
+  "release": "0.4.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update `bare-native-test` dev dependency to ^0.2.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "The `bare-native-test` dev dependency is bumped to ^0.2.0.",
+    "why": "Routine dependency update.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

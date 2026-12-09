@@ -1,0 +1,23 @@
+{
+  "repo": "bare-tiff",
+  "sha": "cd2447e53eff14e0a62bc62cb2a8d8edf0423c9e",
+  "date": "2026-11-30T10:35:02+01:00",
+  "subject": "Handle wider `TypedArray` views (#20)",
+  "pr": 20,
+  "url": "https://github.com/holepunchto/bare-tiff/pull/20",
+  "release": null,
+  "files": 2,
+  "additions": 37,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "encode() now measures pixel data in bytes for any TypedArray type",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The native encode binding now multiplies the TypedArray length by the element size, so it gets the byte length of the data. Pixel data passed as a wider view, such as a Uint32Array, now encodes to the same output as the equivalent Uint8Array.",
+    "why": "Before this, the binding read the element count as the byte count. A wider view looked smaller than it was, so encode could reject it as too small for the given dimensions. A new test checks that a Uint32Array and a Uint8Array over the same buffer produce identical output.",
+    "why_source": "tests",
+    "for_app_developers": "You can pass pixel data to tiff.encode() as any TypedArray view, such as Uint32Array. Calls that used to fail with a buffer-too-small error now succeed. Results for Uint8Array input are unchanged."
+  }
+}

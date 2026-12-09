@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "bf6f164c894de2e298bfb01490d9ce5172e90d39",
+  "date": "2026-11-19T15:21:43+01:00",
+  "subject": "Align abort behavior of thread-safe functions with Node.js",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/bf6f164c894de2e298bfb01490d9ce5172e90d39",
+  "release": null,
+  "files": 4,
+  "additions": 26,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Calls queued before an abort release are no longer dispatched to JavaScript",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "After `js_release_threadsafe_function()` in abort mode, calls that were already queued are no longer run on the loop. They are passed to `cb` with a NULL env and NULL function so their data can be freed, or dropped if there is no `cb`. Release mode still dispatches queued calls.",
+    "why": "Matches how Node.js handles aborting a threadsafe function.",
+    "why_source": "commit-message",
+    "for_app_developers": "If you abort, expect queued calls to reach `cb` with a NULL env, and free their data there instead of relying on them running."
+  }
+}

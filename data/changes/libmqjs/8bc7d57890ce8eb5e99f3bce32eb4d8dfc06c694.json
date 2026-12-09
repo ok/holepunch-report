@@ -1,0 +1,23 @@
+{
+  "repo": "libmqjs",
+  "sha": "8bc7d57890ce8eb5e99f3bce32eb4d8dfc06c694",
+  "date": "2026-11-19T14:51:00+01:00",
+  "subject": "Align with `libjs` (#23)",
+  "pr": 23,
+  "url": "https://github.com/holepunchto/libmqjs/pull/23",
+  "release": null,
+  "files": 2,
+  "additions": 367,
+  "deletions": 116,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rework thread-safe functions, termination and stubs to match libjs",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "Thread-safe functions now respect `queue_limit`: blocking calls wait for space and non-blocking calls return `js_queue_full`. Calls, acquires and releases return `js_closing` or `js_invalid_state` instead of -1. Items still queued at close are passed to the callback with NULL env and function, and destroying the env closes any thread-safe functions still open. Creating one while the env closes now throws, and a terminated execution is no longer reported as an uncaught exception. Failed heap allocation returns `js_out_of_memory` or throws, and new unsupported stubs cover snapshots, external references, rebind handlers and the script/module lookup-by-id functions.",
+    "why": "The commit title says the goal is to match libjs. The changes also fix a bug where the queue's `tail` was wrong after the queue grew, and they make teardown safe while thread-safe functions are still open.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Check thread-safe function return codes against the new `js_*` status values instead of -1. Make your callback handle a NULL env, which means the item is being drained at close."
+  }
+}

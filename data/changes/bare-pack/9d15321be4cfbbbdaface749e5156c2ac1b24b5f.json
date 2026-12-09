@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pack",
+  "sha": "9d15321be4cfbbbdaface749e5156c2ac1b24b5f",
+  "date": "2026-11-11T13:40:01+01:00",
+  "subject": "Add watchOS preset (#39)",
+  "pr": 39,
+  "url": "https://github.com/holepunchto/bare-pack/pull/39",
+  "release": "3.1.0",
+  "files": 2,
+  "additions": 5,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add a watchOS preset",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a `watchos` preset that sets `linked: true` and targets the hosts watchos-arm64, watchos-arm64-32, watchos-arm64-simulator and watchos-x64-simulator.",
+    "why": "Inferred: lets watchOS apps be packed with a ready-made host list, like the existing iOS and mobile presets.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use the `watchos` preset to pack for Apple Watch devices and simulators with linked addons."
+  }
+}

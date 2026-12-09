@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-lower",
+  "sha": "dfe8d3ff8ef21c80a0fe968505163c67db82f603",
+  "date": "2026-11-26T10:03:32+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-bundle-lower/commit/dfe8d3ff8ef21c80a0fe968505163c67db82f603",
+  "release": "0.1.0",
+  "files": 25,
+  "additions": 3878,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First implementation: lower the syntax of every module in a Bare bundle with SWC",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds `lower(bundle, { target })`, a native addon built with Rust and SWC that lowers each script/module file in a bundle to a target ECMAScript version from `es5` to `esnext` (default `es5`) and returns a new Bundle. For targets before ES2015, ES modules become CommonJS: they are recorded as type `script`, their `import` resolution conditions become `require`, and `import.meta` properties are rewritten to Bare's CommonJS equivalents. Parse failures and top-level await throw a `SyntaxError` that has a `diagnostics` array.",
+    "why": "Lets you run Bare bundles on engines that only support older syntax. It runs at build time, between bundling and writing or compiling the bundle.",
+    "why_source": "commit-message",
+    "for_app_developers": "Run `lower()` on a bundle before writing it or passing it to `bare-bundle-compile`. Runtime APIs such as `Promise` are not polyfilled, so the target engine must provide them. Assets and files that aren't modules are left unchanged."
+  }
+}

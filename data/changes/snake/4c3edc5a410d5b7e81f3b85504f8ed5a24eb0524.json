@@ -1,0 +1,23 @@
+{
+  "repo": "snake",
+  "sha": "4c3edc5a410d5b7e81f3b85504f8ed5a24eb0524",
+  "date": "2026-11-23T11:15:36+01:00",
+  "subject": "Add multisig & adjust builds (#10)",
+  "pr": 10,
+  "url": "https://github.com/holepunchto/snake/pull/10",
+  "release": null,
+  "files": 8,
+  "additions": 41,
+  "deletions": 1392,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move signing and releases to pear-snake-ci-build, remove bootstrap script, set real multisig keys",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "Removed the `npm run bootstrap` script, the macOS signing/notarization config, the Windows sign hook, the UPGRADE_KEY override and the postMake step that moved MSIX files. Windows MSIX builds are now unsigned (`sign: false`) and the manifest takes its logo from assets/. package.json now sets a fixed `upgrade` pear link, and pear.json lists five real multisig keys with a quorum of 3, up from 2.",
+    "why": "The commit says signing moves to the pear-snake-ci-build repo, which builds with the shared make-pear-app action. The app should always use the upgrade key from package.json.",
+    "why_source": "commit-message",
+    "for_app_developers": "`npm run bootstrap` and the signing environment variables (MAC_CODESIGN_IDENTITY, WINDOWS_SIGN_HOOK, UPGRADE_KEY) no longer work. Local builds are unsigned, and releases should go through the Build Snake Desktop workflow in pear-snake-ci-build."
+  }
+}

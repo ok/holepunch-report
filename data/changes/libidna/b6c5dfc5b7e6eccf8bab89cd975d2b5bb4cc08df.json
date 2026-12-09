@@ -1,0 +1,23 @@
+{
+  "repo": "libidna",
+  "sha": "b6c5dfc5b7e6eccf8bab89cd975d2b5bb4cc08df",
+  "date": "2026-12-02T08:52:39+01:00",
+  "subject": "Add `idna_url_to_unicode()` (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/libidna/pull/6",
+  "release": null,
+  "files": 8,
+  "additions": 370,
+  "deletions": 144,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add idna_url_to_unicode() to convert domains to their Unicode display form",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `idna_url_to_unicode()`, which implements UTS #46 ToUnicode with the same flags as `idna_url_to_ascii()` and appends the result to `result`. It returns -1 on any recorded error instead of a partial conversion. The shared processing and validation code was split out so both functions use it. Conformance tests now cover ToUnicode, and new unit and fuzz tests were added.",
+    "why": "To provide the Unicode form of a domain that is shown to people, as a URL parser needs, alongside the existing ASCII form.",
+    "why_source": "commit-message",
+    "for_app_developers": "Call `idna_url_to_unicode(domain, &result)` to get a domain's display form, for example `xn--bcher-kva.example` becomes `bücher.example`. It succeeds exactly when `idna_url_to_ascii()` succeeds for the same input."
+  }
+}

@@ -11,7 +11,14 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T15:21:57Z"
+    "pushed_at": "2026-12-09T17:15:18Z"
+  },
+  "awesome-pears": {
+    "description": "Official collection of awesome things regarding Pears",
+    "language": null,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-27T15:21:50Z"
   },
   "b4a": {
     "description": "Bridging the gap between buffers and typed arrays",
@@ -20,12 +27,110 @@
     "default_branch": "main",
     "pushed_at": "2026-12-04T08:53:11Z"
   },
+  "bare": {
+    "description": "Small and modular JavaScript runtime for desktop and mobile",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T14:04:13Z"
+  },
+  "bare-abort": {
+    "description": "Cause abnormal program termination and generate a crash report",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T17:26:43Z"
+  },
+  "bare-abort-controller": {
+    "description": "Abort controller support for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T08:21:15Z"
+  },
+  "bare-addon-resolve": {
+    "description": "Low-level addon resolution algorithm for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-11T11:16:32Z"
+  },
+  "bare-android": {
+    "description": "Example of embedding Bare in an Android application using https://github.com/holepunchto/bare-kit",
+    "language": "Kotlin",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-28T19:09:17Z"
+  },
+  "bare-animation-frame": {
+    "description": "The HTML animation frame API for native apps built with Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T18:02:37Z"
+  },
+  "bare-ansi-escapes": {
+    "description": "Parse and produce ANSI escape sequences",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-28T19:15:29Z"
+  },
+  "bare-apk": {
+    "description": "APK packaging tools for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T07:18:50Z"
+  },
   "bare-app-kit": {
     "description": "AppKit bindings and runtime for Bare",
     "language": "Objective-C",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-09T16:21:25Z"
+  },
+  "bare-async-context": {
+    "description": "Async context propagation for Bare",
+    "language": null,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-11T08:31:25Z"
+  },
+  "bare-async-hooks": {
+    "description": "`async_hooks` shim for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T17:26:51Z"
+  },
+  "bare-atomics": {
+    "description": "Native synchronization primitives for JavaScript",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T17:26:40Z"
+  },
+  "bare-bluetooth": {
+    "description": "Bluetooth bindings for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-23T13:43:43Z"
+  },
+  "bare-bluetooth-android": {
+    "description": "Android Bluetooth bindings for Bare",
+    "language": "C++",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T16:59:59Z"
+  },
+  "bare-bluetooth-apple": {
+    "description": "CoreBluetooth bindings for Bare",
+    "language": "Objective-C++",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T16:59:41Z"
   },
   "bare-bluetooth-linux": {
     "description": "Linux bluetooth bindings for Bare",
@@ -34,6 +139,20 @@
     "default_branch": "main",
     "pushed_at": "2026-12-04T14:58:40Z"
   },
+  "bare-bmp": {
+    "description": "Native BMP codec for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T09:34:52Z"
+  },
+  "bare-buffer": {
+    "description": "Native buffers for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T08:52:19Z"
+  },
   "bare-build": {
     "description": "Application builder for Bare",
     "language": "JavaScript",
@@ -41,12 +160,40 @@
     "default_branch": "main",
     "pushed_at": "2026-12-04T15:06:24Z"
   },
+  "bare-bundle": {
+    "description": "Application bundle format for JavaScript, inspired by https://github.com/electron/asar",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-16T09:56:50Z"
+  },
+  "bare-bundle-compile": {
+    "description": "Compile a bundle of CommonJS modules to a single module",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T14:41:42Z"
+  },
   "bare-bundle-compress": {
     "description": "Minify the modules of a Bare bundle",
     "language": "Rust",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-04T15:20:09Z"
+  },
+  "bare-bundle-evaluate": {
+    "description": "Evaluate a bundle of CommonJS modules across JavaScript runtimes",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T14:41:00Z"
+  },
+  "bare-bundle-id": {
+    "description": "Construct a unique ID for a bundle",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T08:00:52Z"
   },
   "bare-bundle-lower": {
     "description": "Lower the syntax of the modules of a Bare bundle",
@@ -69,12 +216,61 @@
     "default_branch": "main",
     "pushed_at": "2026-12-04T15:20:15Z"
   },
+  "bare-collabora": {
+    "description": "Collabora bindings for Bare",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-30T13:24:13Z"
+  },
+  "bare-compat-napi": {
+    "description": "Bare compatibility headers for Node-API",
+    "language": "C",
+    "archived": true,
+    "default_branch": "main",
+    "pushed_at": "2026-11-19T14:44:04Z"
+  },
+  "bare-core-animation": {
+    "description": "Core Animation bindings for Bare",
+    "language": "Objective-C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-09T18:07:39Z"
+  },
+  "bare-core-text": {
+    "description": "Core Text bindings for Bare",
+    "language": "Objective-C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-09T18:07:04Z"
+  },
+  "bare-cpu-info": {
+    "description": "libcpuinfo bindings for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-20T09:56:20Z"
+  },
   "bare-crypto": {
     "description": "Cryptographic primitives for JavaScript",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-09T11:50:23Z"
+  },
+  "bare-daemon": {
+    "description": "Create and manage daemon processes in JavaScript",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T19:19:04Z"
+  },
+  "bare-debug-log": {
+    "description": "Simple debug log for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T17:25:39Z"
   },
   "bare-device": {
     "description": "Find devices and run apps on them",
@@ -83,12 +279,82 @@
     "default_branch": "main",
     "pushed_at": "2026-12-07T13:48:38Z"
   },
+  "bare-dgram": {
+    "description": "Native UDP for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T08:56:48Z"
+  },
+  "bare-diagnostics-channel": {
+    "description": "Create and publish data to named channels for diagnostics purposes",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T17:25:35Z"
+  },
+  "bare-directory": {
+    "description": "Capability based directory access for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-18T14:47:54Z"
+  },
+  "bare-dns": {
+    "description": "Domain name resolution for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-23T12:39:41Z"
+  },
+  "bare-encoding": {
+    "description": "WHATWG text encoding interfaces for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T11:37:11Z"
+  },
+  "bare-events": {
+    "description": "Event emitters for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T11:37:45Z"
+  },
+  "bare-exif": {
+    "description": "EXIF support for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-20T13:27:28Z"
+  },
+  "bare-expo": {
+    "description": "Example of embedding Bare in an Expo application using https://github.com/holepunchto/react-native-bare-kit",
+    "language": "TypeScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-18T10:55:23Z"
+  },
+  "bare-fetch": {
+    "description": "WHATWG Fetch implementation for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-13T13:57:51Z"
+  },
   "bare-ffmpeg": {
     "description": "Low-level FFmpeg bindings for Bare",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-07T10:11:36Z"
+  },
+  "bare-ffmpeg-encodings": {
+    "description": "hyperschema for bare-ffmpeg types",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:26:03Z"
   },
   "bare-firebase-messaging": {
     "description": "Firebase Cloud Messaging bindings for Bare",
@@ -97,12 +363,54 @@
     "default_branch": "main",
     "pushed_at": "2026-12-09T08:43:41Z"
   },
+  "bare-format": {
+    "description": "String formatting for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:25:52Z"
+  },
+  "bare-foundation": {
+    "description": "Foundation bindings for Bare",
+    "language": "Objective-C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-09T17:45:12Z"
+  },
   "bare-foundation-registry": {
     "description": "A registry of live Foundation objects, shared by Bare addons",
     "language": "Objective-C",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-09T13:34:29Z"
+  },
+  "bare-fs": {
+    "description": "Native file system operations for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T08:00:46Z"
+  },
+  "bare-gif": {
+    "description": "GIF support for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T09:34:45Z"
+  },
+  "bare-gpac": {
+    "description": "GPAC bindings for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-20T13:27:39Z"
+  },
+  "bare-gpu-info": {
+    "description": "libgpuinfo bindings for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-20T08:55:23Z"
   },
   "bare-gtk": {
     "description": "GTK bindings and runtime for Bare",
@@ -111,6 +419,76 @@
     "default_branch": "main",
     "pushed_at": "2026-12-07T14:11:50Z"
   },
+  "bare-hc": {
+    "description": "Bare bindings for libhc",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T17:27:24Z"
+  },
+  "bare-headers": {
+    "description": "Development headers for Bare",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T14:10:01Z"
+  },
+  "bare-heif": {
+    "description": "HEIF support for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T13:13:04Z"
+  },
+  "bare-host-parser": {
+    "description": "Parse and format Bare host identifiers",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-10T16:02:21Z"
+  },
+  "bare-https": {
+    "description": "HTTPS library for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-13T12:59:08Z"
+  },
+  "bare-ico": {
+    "description": "ICO support for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-20T13:27:46Z"
+  },
+  "bare-image-resample": {
+    "description": "Image resampling support for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T09:35:11Z"
+  },
+  "bare-inspect": {
+    "description": "Inspect objects as strings for debugging",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-13T15:45:38Z"
+  },
+  "bare-intl": {
+    "description": "ECMAScript Internationalization API for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:25:43Z"
+  },
+  "bare-jpeg": {
+    "description": "JPEG support for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T09:34:57Z"
+  },
   "bare-kit": {
     "description": "Bare for native application development",
     "language": "C",
@@ -118,12 +496,54 @@
     "default_branch": "main",
     "pushed_at": "2026-12-07T09:01:44Z"
   },
+  "bare-kit-dart": {
+    "description": "Dart bindings for Bare Kit",
+    "language": "Dart",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T13:09:15Z"
+  },
+  "bare-kit-dotnet": {
+    "description": ".NET bindings for Bare Kit",
+    "language": "C#",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T19:22:38Z"
+  },
+  "bare-kit-flutter": {
+    "description": "Flutter support for Bare Kit",
+    "language": "Dart",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T13:32:29Z"
+  },
+  "bare-kit-golang": {
+    "description": "Go bindings for Bare Kit",
+    "language": "Go",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T09:42:13Z"
+  },
   "bare-kit-kotlin": {
     "description": "Kotlin bindings for Bare Kit",
     "language": "Kotlin",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-04T09:16:32Z"
+  },
+  "bare-kit-python": {
+    "description": "Python bindings for Bare Kit",
+    "language": "Python",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-18T11:34:54Z"
+  },
+  "bare-kit-rust": {
+    "description": "Rust bindings for Bare Kit",
+    "language": "Rust",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-27T13:06:21Z"
   },
   "bare-kit-swift": {
     "description": "Swift bindings for Bare Kit",
@@ -138,6 +558,62 @@
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-04T08:53:03Z"
+  },
+  "bare-link": {
+    "description": "Native addon linker for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T14:32:22Z"
+  },
+  "bare-logger": {
+    "description": "Low-level logger for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-12T10:38:45Z"
+  },
+  "bare-macos": {
+    "description": "Example of embedding Bare in an MacOS application using https://github.com/holepunchto/bare-kit",
+    "language": "Swift",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-28T13:11:27Z"
+  },
+  "bare-make": {
+    "description": "Opinionated build system generator based on CMake",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-05T08:30:13Z"
+  },
+  "bare-mdns-discovery": {
+    "description": "Simple bare friendly MDNS discovery",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-28T19:15:11Z"
+  },
+  "bare-media": {
+    "description": "A set of media APIs for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-20T14:59:34Z"
+  },
+  "bare-meshtastic": {
+    "description": "Meshtastic protocol codec and client",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T13:44:44Z"
+  },
+  "bare-module": {
+    "description": "Module support for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T08:00:52Z"
   },
   "bare-module-lexer": {
     "description": "Heuristic lexer for detecting imports and exports in JavaScript modules",
@@ -165,7 +641,14 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T16:36:36Z"
+    "pushed_at": "2026-12-09T17:38:02Z"
+  },
+  "bare-native-query": {
+    "description": "Query the nodes of a bare-native tree by what they show",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-02T15:02:20Z"
   },
   "bare-native-react": {
     "description": "React renderer for bare-native",
@@ -181,6 +664,13 @@
     "default_branch": "main",
     "pushed_at": "2026-12-09T15:00:56Z"
   },
+  "bare-navigation-android": {
+    "description": "Android navigation controls and handlers for Bare",
+    "language": "C++",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-21T08:22:20Z"
+  },
   "bare-ndk": {
     "description": "Android NDK runtime and bindings for Bare",
     "language": "JavaScript",
@@ -188,12 +678,117 @@
     "default_branch": "main",
     "pushed_at": "2026-12-09T09:44:34Z"
   },
+  "bare-node-fetch": {
+    "description": "Cross runtime fetch module",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:25:33Z"
+  },
+  "bare-node-runtime": {
+    "description": "Compatibility layer for Node.js builtins and globals in Bare ",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-27T14:01:54Z"
+  },
+  "bare-open": {
+    "description": "Cross-platform application launcher for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T08:56:32Z"
+  },
+  "bare-os": {
+    "description": "Operating system utilities for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-03T10:56:17Z"
+  },
+  "bare-pack": {
+    "description": "Bundle packing for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T07:18:43Z"
+  },
+  "bare-path": {
+    "description": "Path manipulation library for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-12T10:06:20Z"
+  },
+  "bare-performance": {
+    "description": "Performance monitoring for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-19T13:44:47Z"
+  },
+  "bare-pipe": {
+    "description": "Native I/O pipes for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T07:54:34Z"
+  },
+  "bare-png": {
+    "description": "PNG support for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T09:35:02Z"
+  },
   "bare-pointer": {
     "description": "Simulated pointer input for testing Bare apps",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-04T15:32:59Z"
+  },
+  "bare-posix": {
+    "description": "POSIX-specific bindings for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T08:56:44Z"
+  },
+  "bare-prebuild": {
+    "description": "Tool for recursively prebuilding installed native addons from source",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:25:24Z"
+  },
+  "bare-prom-client": {
+    "description": "Prometheus client for node.js with bare support",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "bareify",
+    "pushed_at": "2026-11-18T03:11:44Z"
+  },
+  "bare-punycode": {
+    "description": "Punycode support for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-27T13:06:26Z"
+  },
+  "bare-queue-microtask": {
+    "description": "Microtask queuing for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:25:03Z"
+  },
+  "bare-realm": {
+    "description": "Realm support for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-12T10:06:17Z"
   },
   "bare-refresh": {
     "description": "Refresh a running Bare application without restarting it",
@@ -216,12 +811,61 @@
     "default_branch": "main",
     "pushed_at": "2026-12-08T13:11:57Z"
   },
+  "bare-refresh-transport-tcp": {
+    "description": "TCP transport for bare-refresh",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T07:18:47Z"
+  },
   "bare-rpc": {
     "description": "https://github.com/holepunchto/librpc ABI compatible RPC for Bare",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-07T08:44:13Z"
+  },
+  "bare-rpc-dart": {
+    "description": "https://github.com/holepunchto/librpc ABI compatible RPC for Dart",
+    "language": null,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T13:25:49Z"
+  },
+  "bare-rpc-dotnet": {
+    "description": "https://github.com/holepunchto/librpc ABI compatible RPC for .NET",
+    "language": null,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T13:26:37Z"
+  },
+  "bare-rpc-golang": {
+    "description": "Golang RPC client and server compatible with the bare RPC protocol",
+    "language": "Go",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T11:09:34Z"
+  },
+  "bare-rpc-kotlin": {
+    "description": "https://github.com/holepunchto/librpc ABI compatible RPC for Kotlin",
+    "language": "Kotlin",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-10T13:27:15Z"
+  },
+  "bare-rpc-python": {
+    "description": "https://github.com/holepunchto/librpc ABI compatible RPC for Python ",
+    "language": "Python",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-15T08:32:04Z"
+  },
+  "bare-rpc-rust": {
+    "description": "https://github.com/holepunchto/librpc ABI compatible RPC for Rust",
+    "language": null,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T13:27:52Z"
   },
   "bare-rpc-schema": {
     "description": "Typed schema declarations for https://github.com/holepunchto/bare-rpc code generation",
@@ -293,6 +937,111 @@
     "default_branch": "main",
     "pushed_at": "2026-12-08T10:16:33Z"
   },
+  "bare-rpc-test": {
+    "description": "Cross-language conformance vectors, normative spec and reference peer for bare-rpc",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-28T07:17:33Z"
+  },
+  "bare-run": {
+    "description": "Cross-platform script runner for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-11T12:09:46Z"
+  },
+  "bare-runtime": {
+    "description": "Prebuilt Bare binaries for macOS, iOS, Linux, Android, and Windows",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T14:10:57Z"
+  },
+  "bare-sandbox": {
+    "description": "Process sandboxing for JavaScript",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T08:55:23Z"
+  },
+  "bare-sdl": {
+    "description": "SDL bindings for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T17:51:27Z"
+  },
+  "bare-sidecar": {
+    "description": "Start and manage Bare sidecar processes from Node.js and Electron",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T13:14:28Z"
+  },
+  "bare-sidecar-dotnet": {
+    "description": "Start and manage Bare sidecar processes from .NET",
+    "language": "C#",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T13:05:46Z"
+  },
+  "bare-sidecar-golang": {
+    "description": "Start and manage Bare sidecar processes from Go",
+    "language": "Go",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T12:36:22Z"
+  },
+  "bare-sidecar-python": {
+    "description": "Start and manage Bare sidecar processes from Python",
+    "language": "Python",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T12:36:35Z"
+  },
+  "bare-sidecar-rust": {
+    "description": "Start and manage Bare sidecar processes from Rust",
+    "language": "Rust",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T12:36:45Z"
+  },
+  "bare-sidecar-swift": {
+    "description": "Start and manage Bare sidecar processes from Swift",
+    "language": "Swift",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T12:36:58Z"
+  },
+  "bare-signals": {
+    "description": "Native signal handling for JavaScript",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T12:42:52Z"
+  },
+  "bare-sleep": {
+    "description": "Blocking sleep for JavaScript",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-12T10:38:43Z"
+  },
+  "bare-sqlite": {
+    "description": "SQLite bindings for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T08:56:35Z"
+  },
+  "bare-storage": {
+    "description": "Minimal, cross‑platform directory locator for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T19:20:15Z"
+  },
   "bare-stow": {
     "description": "Module bundling and harness generation for Bare",
     "language": "JavaScript",
@@ -307,6 +1056,27 @@
     "default_branch": "main",
     "pushed_at": "2026-12-07T12:04:49Z"
   },
+  "bare-stow-host-dart": {
+    "description": "Host side of the bare-stow lifecycle for Dart",
+    "language": "Dart",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T14:19:34Z"
+  },
+  "bare-stow-host-dotnet": {
+    "description": "Host side of the bare-stow lifecycle for .NET",
+    "language": "C#",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T13:59:04Z"
+  },
+  "bare-stow-host-golang": {
+    "description": "Host side of the bare-stow lifecycle for Go",
+    "language": "Go",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T19:34:44Z"
+  },
   "bare-stow-host-kotlin": {
     "description": "Host side of the bare-stow lifecycle for Kotlin",
     "language": "Kotlin",
@@ -320,6 +1090,13 @@
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-07T15:26:31Z"
+  },
+  "bare-stow-host-rust": {
+    "description": "Host side of the bare-stow lifecycle for Rust",
+    "language": "Rust",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T14:20:57Z"
   },
   "bare-stow-host-swift": {
     "description": "Host side of the bare-stow lifecycle for Swift",
@@ -342,12 +1119,131 @@
     "default_branch": "main",
     "pushed_at": "2026-12-07T12:23:17Z"
   },
+  "bare-stow-target-pear-runtime": {
+    "description": "Pear Runtime target for bare-stow",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T13:59:43Z"
+  },
+  "bare-stow-target-react-native": {
+    "description": "React Native target for bare-stow",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T13:58:34Z"
+  },
+  "bare-stow-transform-obfuscate": {
+    "description": "Obfuscate the modules of a stowed bundle",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T13:58:16Z"
+  },
+  "bare-stream": {
+    "description": "Streaming data for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T14:52:44Z"
+  },
+  "bare-string-decoder": {
+    "description": "`string_decoder` shim for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T14:19:06Z"
+  },
+  "bare-structured-clone": {
+    "description": "Structured cloning algorithm for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T07:07:22Z"
+  },
+  "bare-stylize": {
+    "description": "Terminal string styling for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:24:37Z"
+  },
+  "bare-subprocess": {
+    "description": "Native process spawning for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T08:55:27Z"
+  },
+  "bare-svg": {
+    "description": "SVG support for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-20T13:28:11Z"
+  },
+  "bare-switch-core": {
+    "description": "Shared peer-to-peer switch core behind the bare example apps (bare-macos, bare-ios)",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-28T15:35:32Z"
+  },
+  "bare-system-logger": {
+    "description": "System logger for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-17T10:20:31Z"
+  },
+  "bare-tap": {
+    "description": "Minimal TAP library for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T07:18:28Z"
+  },
+  "bare-thread": {
+    "description": "Thread support for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T07:18:38Z"
+  },
+  "bare-tiff": {
+    "description": "TIFF support for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T09:35:05Z"
+  },
+  "bare-timers": {
+    "description": "Native timers for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T11:05:54Z"
+  },
   "bare-tls": {
     "description": "Transport Layer Security (TLS) streams for JavaScript",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-09T09:44:43Z"
+  },
+  "bare-tty": {
+    "description": "Native TTY streams for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-29T14:25:10Z"
+  },
+  "bare-type": {
+    "description": "Cross-realm type predicates for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-12T11:31:14Z"
   },
   "bare-type-stripper": {
     "description": "Heuristic lexer for stripping TypeScript type syntax to produce plain JavaScript",
@@ -356,6 +1252,27 @@
     "default_branch": "main",
     "pushed_at": "2026-12-04T15:19:53Z"
   },
+  "bare-ui-kit": {
+    "description": "UIKit bindings and runtime for Bare",
+    "language": "Objective-C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-09T17:41:39Z"
+  },
+  "bare-unpack": {
+    "description": "Bundle unpacking for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T08:00:57Z"
+  },
+  "bare-url": {
+    "description": "WHATWG URL implementation for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T11:17:24Z"
+  },
   "bare-user-notifications": {
     "description": "User Notifications bindings for Bare",
     "language": null,
@@ -363,12 +1280,117 @@
     "default_branch": "main",
     "pushed_at": "2026-12-08T09:58:09Z"
   },
+  "bare-utils": {
+    "description": "Node.js-compatible utility functions for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:24:20Z"
+  },
+  "bare-v8": {
+    "description": "V8 utilities for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T17:26:14Z"
+  },
+  "bare-vips": {
+    "description": "libvips bindings for Bare",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-06T15:17:04Z"
+  },
+  "bare-vm": {
+    "description": "Isolated JavaScript contexts for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:24:10Z"
+  },
+  "bare-wasi": {
+    "description": "Capability based WASI for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-05T09:32:54Z"
+  },
+  "bare-wasm-abi": {
+    "description": "The libjs ABI for WebAssembly addons",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-12T13:09:58Z"
+  },
+  "bare-wdk-runtime": {
+    "description": "The runtime modules to make the dependencies of WDK run",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-27T14:02:06Z"
+  },
+  "bare-web-kit": {
+    "description": "WebKit bindings for Bare",
+    "language": "Objective-C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-09T17:43:58Z"
+  },
+  "bare-web-kit-gtk": {
+    "description": "WebKitGTK bindings for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T19:09:53Z"
+  },
+  "bare-webp": {
+    "description": "WebP support for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T09:34:49Z"
+  },
+  "bare-which": {
+    "description": "Find a program in $PATH",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:23:49Z"
+  },
   "bare-win-ui": {
     "description": "WinUI bindings and runtime for Bare",
     "language": "C++",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-07T08:43:50Z"
+  },
+  "bare-ws": {
+    "description": "WebSocket library for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-13T13:57:12Z"
+  },
+  "bare-yoga": {
+    "description": "Yoga bindings for Bare",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T07:18:30Z"
+  },
+  "bare-zlib": {
+    "description": "Stream-based zlib bindings for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-20T08:55:27Z"
+  },
+  "bare-zmq": {
+    "description": "Low-level ZeroMQ bindings for JavaScript",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T17:26:10Z"
   },
   "bark": {
     "description": "Build native applications with Bare and React",
@@ -384,12 +1406,61 @@
     "default_branch": "main",
     "pushed_at": "2026-12-04T08:36:26Z"
   },
+  "bitarray-native": {
+    "description": "https://github.com/holepunchto/libbitarray bindings for JavaScript",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T11:08:56Z"
+  },
+  "bitarray-universal": {
+    "description": "Universal wrapper for https://github.com/holepunchto/libbitarray with a JavaScript fallback",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:23:40Z"
+  },
+  "ble-swarm": {
+    "description": "A BLE swarm transport",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-02T08:47:51Z"
+  },
+  "blind-peer": {
+    "description": "Peer that is blind",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T22:39:28Z"
+  },
+  "blind-peer-cli": {
+    "description": "CLI for running a blind peer",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T08:16:20Z"
+  },
   "blind-peer-docker": {
     "description": "Docker image for blind-peer",
     "language": "Dockerfile",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-08T13:02:51Z"
+  },
+  "blind-peer-muxer": {
+    "description": "Protomux channel muxer for blind peers",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-20T16:04:36Z"
+  },
+  "blind-peer-router": {
+    "description": null,
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-28T10:18:26Z"
   },
   "blind-peering": {
     "description": "Peer side mirror manager",
@@ -398,12 +1469,40 @@
     "default_branch": "main",
     "pushed_at": "2026-12-09T07:45:44Z"
   },
+  "blind-peering-cli": {
+    "description": "CLI for blind-peering",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-28T10:18:08Z"
+  },
+  "blind-push": {
+    "description": null,
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-20T15:09:57Z"
+  },
   "blind-relay-service": {
     "description": "CLI for running blind relays",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-08T08:34:47Z"
+  },
+  "brittle": {
+    "description": "Brittle TAP test framework",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T12:33:11Z"
+  },
+  "bundlebee-cli": {
+    "description": "Manage, push, sign and seed your Bundles with Bees!",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T21:19:08Z"
   },
   "cable": {
     "description": "Link your app to the internet of peers",
@@ -412,6 +1511,48 @@
     "default_branch": "main",
     "pushed_at": "2026-12-09T09:58:00Z"
   },
+  "canary-runner": {
+    "description": "Run all tests of a list of repositories",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-29T10:48:25Z"
+  },
+  "chromium-prebuilds": {
+    "description": "Build definitions for making prebuilds of Chromium modules",
+    "language": "Python",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T17:13:11Z"
+  },
+  "cmake-android": {
+    "description": "Android utilities for CMake",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-19T08:32:10Z"
+  },
+  "cmake-app-image": {
+    "description": "AppImage packaging utilities for CMake",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:22:33Z"
+  },
+  "cmake-bare": {
+    "description": "Bare utilities for CMake",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T13:40:48Z"
+  },
+  "cmake-bare-bundle": {
+    "description": "Bare bundling utilities for CMake",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T11:33:41Z"
+  },
   "cmake-cargo": {
     "description": "Cargo bridge for CMake",
     "language": "CMake",
@@ -419,12 +1560,68 @@
     "default_branch": "main",
     "pushed_at": "2026-12-08T08:41:03Z"
   },
+  "cmake-fetch": {
+    "description": "Minimal package manager for CMake based on FetchContent",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T07:15:48Z"
+  },
+  "cmake-fuzz": {
+    "description": "Fuzz testing utilities for CMake",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-16T10:45:18Z"
+  },
+  "cmake-gn": {
+    "description": "Bridging CMake and GN, the meta-build system from Google",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T11:18:26Z"
+  },
+  "cmake-napi": {
+    "description": "Node-API utilities for CMake",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-17T14:24:07Z"
+  },
+  "cmake-npm": {
+    "description": "npm utilities for CMake",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-28T08:40:28Z"
+  },
   "cmake-ports": {
     "description": "Simple build recipe manager for CMake based on ExternalProject",
     "language": "CMake",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-07T09:34:36Z"
+  },
+  "cmake-prelude": {
+    "description": "Common CMake patterns for Holepunch projects",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T18:32:18Z"
+  },
+  "cmake-test": {
+    "description": "Testing utilities for CMake",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-17T13:13:36Z"
+  },
+  "cmake-toolchains": {
+    "description": "Clang-based CMake toolchain definitions for easy cross compilation",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-18T13:42:11Z"
   },
   "compact-encoding": {
     "description": "A series of compact encoding schemes for building small and fast parsers and serializers",
@@ -446,6 +1643,13 @@
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-07T09:54:34Z"
+  },
+  "compact-encoding-golang": {
+    "description": "Compact encoding schemes for Golang with the same ABI as https://github.com/holepunchto/compact-encoding",
+    "language": "Go",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T10:42:43Z"
   },
   "compact-encoding-kotlin": {
     "description": "Compact encoding schemes for Kotlin with the same ABI as https://github.com/holepunchto/compact-encoding",
@@ -475,6 +1679,104 @@
     "default_branch": "main",
     "pushed_at": "2026-12-08T08:02:11Z"
   },
+  "compact-encoding-test": {
+    "description": "Cross-language conformance vectors and normative spec for compact-encoding",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T13:17:41Z"
+  },
+  "corestore": {
+    "description": "A simple corestore that wraps a random-access-storage module",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T08:40:19Z"
+  },
+  "crc-native": {
+    "description": "https://github.com/holepunchto/libcrc JavaScript bindings for Node.js",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T11:09:06Z"
+  },
+  "crc-universal": {
+    "description": "Universal wrapper for https://github.com/holepunchto/libcrc with a JavaScript fallback",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T17:27:12Z"
+  },
+  "cross-worker": {
+    "description": "Cross-runtime worker abstractions",
+    "language": "JavaScript",
+    "archived": true,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:23:27Z"
+  },
+  "cross-worker-bare-kit": {
+    "description": null,
+    "language": "JavaScript",
+    "archived": true,
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T08:17:39Z"
+  },
+  "cross-worker-pear": {
+    "description": null,
+    "language": "JavaScript",
+    "archived": true,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T17:27:18Z"
+  },
+  "dht-rpc": {
+    "description": "Make RPC calls over a Kademlia based DHT.",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-02T14:58:28Z"
+  },
+  "dl-native": {
+    "description": "Dynamic library JavaScript bindings for Node.js",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T11:09:16Z"
+  },
+  "electron-forge-maker-appimage": {
+    "description": "An electron-forge builder for AppImage.",
+    "language": "TypeScript",
+    "archived": false,
+    "default_branch": "master",
+    "pushed_at": "2026-11-12T11:02:51Z"
+  },
+  "electron-forge-maker-flatpak": {
+    "description": "An electron-forge builder for Flatpak.",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-13T07:13:39Z"
+  },
+  "electron-forge-maker-snap": {
+    "description": "An electron-forge builder for Snap.",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-13T07:13:19Z"
+  },
+  "electron-forge-plugin-prune-prebuilds": {
+    "description": "Prune unused native prebuilds from your packaged Electron app",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-13T08:46:02Z"
+  },
+  "electron-forge-plugin-universal-prebuilds": {
+    "description": "Universal prebuild support for your Electron app",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-13T08:45:56Z"
+  },
   "expo-bare-kit": {
     "description": "https://github.com/holepunchto/bare-kit for Expo",
     "language": "JavaScript",
@@ -489,6 +1791,13 @@
     "default_branch": "main",
     "pushed_at": "2026-12-09T10:25:30Z"
   },
+  "fs-native-extensions": {
+    "description": "Native file system extensions for advanced file operations",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T10:54:08Z"
+  },
   "gear": {
     "description": null,
     "language": "Svelte",
@@ -496,19 +1805,243 @@
     "default_branch": "main",
     "pushed_at": "2026-12-07T23:51:49Z"
   },
+  "gip-remote": {
+    "description": null,
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T15:41:55Z"
+  },
+  "gip-transport": {
+    "description": null,
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T15:58:13Z"
+  },
+  "hello-pear-bare": {
+    "description": "Integrating Pear into a hello world cli tool",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T15:21:01Z"
+  },
+  "hello-pear-bare-tui": {
+    "description": "TUI mode Pear Runtime CLI boilerplate using Bare with OTA updater support",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T17:22:14Z"
+  },
+  "hello-pear-daemon": {
+    "description": "Integrating Pear into a hello world cli tool with updater daemon",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T15:21:25Z"
+  },
+  "hello-pear-electron": {
+    "description": "Integrating Pear into a hello world electron desktop app",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-17T21:45:26Z"
+  },
+  "hello-pear-qvac-tui": {
+    "description": "TUI/QVAC cli boilerplate using Bare. Includes OTA updater support",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-29T13:16:18Z"
+  },
+  "hello-pear-react-native": {
+    "description": "Integrating Pear into a hello world react-native mobile app",
+    "language": "TypeScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-12T00:21:45Z"
+  },
+  "hello-pear-worker": {
+    "description": "The worker used in all 'hello-pear' boilerplates that use a worker",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-11T18:11:47Z"
+  },
+  "hrpc": {
+    "description": "Append only API definition and code generation.",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-14T08:17:42Z"
+  },
+  "hrpc-python": {
+    "description": "Python code generation for HRPC",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-09T17:52:43Z"
+  },
+  "hrpc-swift": {
+    "description": "Swift code generation for HRPC",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-09T18:38:11Z"
+  },
+  "hrpc-test": {
+    "description": "Cross-language wire-conformance vectors and normative spec for the bare-rpc / hrpc wire protocol",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-06T10:48:34Z"
+  },
+  "hyper-cmd-lib-keys": {
+    "description": null,
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-06T16:46:14Z"
+  },
+  "hyper-cmd-lib-net": {
+    "description": null,
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-06T16:46:19Z"
+  },
+  "hyper-cmd-lib-utils": {
+    "description": null,
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-06T16:46:10Z"
+  },
+  "hyper-health-check": {
+    "description": "Check the health of hypercores and export as prometheus metrics",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T08:11:42Z"
+  },
+  "hyper-instrument": {
+    "description": "Instrument services within the hypercore ecosystem",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-18T03:09:17Z"
+  },
+  "hyper-multisig": {
+    "description": "multisig hypercore and hyperdrive",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T14:56:07Z"
+  },
+  "hyper-multisig-cli": {
+    "description": "CLI of hyper-multisig",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T08:28:46Z"
+  },
+  "hyperannounce": {
+    "description": "Stateful hyperdht topic",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-13T15:21:03Z"
+  },
+  "hyperbeam": {
+    "description": "A 1-1 end-to-end encrypted internet pipe powered by Hyperswarm",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-27T10:17:06Z"
+  },
+  "hyperbee2": {
+    "description": "Scalable P2P BTree",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-29T13:51:57Z"
+  },
+  "hyperbee2-bench": {
+    "description": "Benchmark suite for hyperbee2",
+    "language": null,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-11T16:11:16Z"
+  },
   "hypercore": {
     "description": "Hypercore is a secure, distributed append-only log.",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T16:01:05Z"
+    "pushed_at": "2026-12-09T17:40:45Z"
+  },
+  "hypercore-sign": {
+    "description": "Sign and verify Hypercores",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T13:37:33Z"
+  },
+  "hypercore-stats": {
+    "description": "Stats for Hypercores, with Prometheus support",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T09:04:40Z"
+  },
+  "hypercore-storage": {
+    "description": "RocksDB storage driver for Hypercore",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T14:56:05Z"
+  },
+  "hyperdb": {
+    "description": "P2P first database",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T20:55:55Z"
+  },
+  "hyperdht": {
+    "description": "The DHT powering Hyperswarm",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-02T12:36:34Z"
+  },
+  "hyperdht-cache": {
+    "description": "Persistent cache for the DHT",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-02T19:50:33Z"
+  },
+  "hyperdht-prometheus-bridge-docker": {
+    "description": "Build and publish container for hyperdht-prometheus-bridge",
+    "language": "Dockerfile",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-19T05:48:33Z"
+  },
+  "hyperdrive-profiler": {
+    "description": "Profile hyperdrive download performancce",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-28T10:18:43Z"
   },
   "hyperjoin": {
     "description": "Topic session manager for connecting with peers",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-08T15:39:04Z"
+    "pushed_at": "2026-12-09T18:07:55Z"
   },
   "hyperlogger": {
     "description": "Small, hardened logger for Holepunch modules, silent until the app turns it on",
@@ -524,6 +2057,69 @@
     "default_branch": "main",
     "pushed_at": "2026-12-07T09:49:38Z"
   },
+  "hyperschema-python": {
+    "description": "Python code generation for Hyperschema",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-29T14:12:58Z"
+  },
+  "hyperschema-swift": {
+    "description": "Swift code generation for Hyperschema",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-09T18:19:20Z"
+  },
+  "hyperscion": {
+    "description": "p2p source control for agent-scale change volume",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-28T22:52:18Z"
+  },
+  "hyperswarm-stats": {
+    "description": "Stats for Hyperswarm and the connections it swarms, with Prometheus support",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-03T07:57:49Z"
+  },
+  "hypertele": {
+    "description": null,
+    "language": null,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-27T11:49:36Z"
+  },
+  "hypertele-server-docker": {
+    "description": "Docker image for hypertele server",
+    "language": null,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-03T10:53:19Z"
+  },
+  "hypertracker": {
+    "description": "Peer discovery powered by HyperDHT",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-09T09:56:07Z"
+  },
+  "instrumented-dht-node": {
+    "description": "A DHT node exposing Prometheus metrics",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-28T10:34:17Z"
+  },
+  "kademlia-routing-table": {
+    "description": "XOR distance based routing table used for P2P networks such as a Kademlia DHT.",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T15:10:44Z"
+  },
   "keet-identity-key": {
     "description": "Hierarchical deterministic key pairs for use in Keet identity system ",
     "language": "JavaScript",
@@ -537,6 +2133,13 @@
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-03T23:14:01Z"
+  },
+  "libbase64": {
+    "description": "Encoder and decoder for base64 in C",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T07:39:12Z"
   },
   "libcompact": {
     "description": "Compact encoding schemes for C with the same ABI as https://github.com/holepunchto/compact-encoding",
@@ -552,12 +2155,89 @@
     "default_branch": "main",
     "pushed_at": "2026-12-07T08:19:36Z"
   },
+  "libgpuinfo": {
+    "description": "C library for querying information about available GPUs",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-06T11:26:18Z"
+  },
   "libhc": {
     "description": "C workhorse library for hypercore",
     "language": "C",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-08T09:06:21Z"
+  },
+  "libhermes": {
+    "description": "ABI compatible replacement for https://github.com/holepunchto/libjs built on Hermes",
+    "language": "C++",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T13:16:30Z"
+  },
+  "libhex": {
+    "description": "Encoder and decoder for hex in C",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T07:39:08Z"
+  },
+  "libidna": {
+    "description": "Unicode IDNA compatibility processing in C",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-02T07:52:42Z"
+  },
+  "libintrusive": {
+    "description": "Allocation-free intrusive data structures for C",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-16T14:14:09Z"
+  },
+  "libjerry": {
+    "description": "ABI compatible replacement for https://github.com/holepunchto/libjs built on JerryScript",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T13:15:44Z"
+  },
+  "libjnitl": {
+    "description": "C++ template library for the Java Native Interface (JNI)",
+    "language": "C++",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T11:23:48Z"
+  },
+  "libjs": {
+    "description": "Simple and ABI stable C bindings to V8 built on libuv",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-02T18:42:52Z"
+  },
+  "libjsc": {
+    "description": "ABI compatible replacement for https://github.com/holepunchto/libjs built on JavaScriptCore",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T13:15:31Z"
+  },
+  "libjsi": {
+    "description": "React Native JavaScript Interface (JSI) implemented on top of https://github.com/holepunchto/libjs",
+    "language": "C++",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T18:37:07Z"
+  },
+  "libjson": {
+    "description": "Small and memory efficient library for working with JSON in C",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-23T17:23:27Z"
   },
   "libjstl": {
     "description": "C++ template library for https://github.com/holepunchto/libjs",
@@ -573,6 +2253,76 @@
     "default_branch": "main",
     "pushed_at": "2026-12-07T08:19:03Z"
   },
+  "liblog": {
+    "description": "Simple logging library with a unified interface to os_log, syslog, Logcat, and TraceLogging",
+    "language": "C++",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-17T12:37:15Z"
+  },
+  "libmprotect": {
+    "description": "Guarded, access controlled memory for secrets",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-23T11:15:24Z"
+  },
+  "libmqjs": {
+    "description": "ABI compatible replacement for https://github.com/holepunchto/libjs built on Micro QuickJS",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T13:16:20Z"
+  },
+  "libnapi": {
+    "description": "Node-API compatibility layer for https://github.com/holepunchto/libjs",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T17:42:47Z"
+  },
+  "libnapish": {
+    "description": "Bare native addon APIs implemented on top of Node-API",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T14:33:49Z"
+  },
+  "libnormalize": {
+    "description": "Unicode normalization in C",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-17T12:37:36Z"
+  },
+  "libpath": {
+    "description": "Low-level filesystem path manipulation library",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-17T12:37:45Z"
+  },
+  "libpunycode": {
+    "description": "Encoder and decoder for Punycode in C",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-17T12:37:55Z"
+  },
+  "libqjs": {
+    "description": "ABI compatible replacement for https://github.com/holepunchto/libjs built on QuickJS",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T13:15:58Z"
+  },
+  "libqjsng": {
+    "description": "ABI compatible replacement for https://github.com/holepunchto/libjs built on QuickJS-NG",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T13:16:09Z"
+  },
   "libquickbit": {
     "description": "The fastest bit in the West; a library for working with bit fields, accelerated using SIMD on supported hardware",
     "language": "C",
@@ -580,12 +2330,82 @@
     "default_branch": "main",
     "pushed_at": "2026-12-06T20:22:22Z"
   },
+  "librlimit": {
+    "description": "Small library for managing process-wide resource limits",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-17T12:38:10Z"
+  },
+  "librocksdb": {
+    "description": "Asynchronous C bindings to RocksDB with support for batch operations",
+    "language": "C++",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T11:55:06Z"
+  },
+  "librpc": {
+    "description": "Low-level RPC codec implemented in C for wide language support",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-09T16:47:37Z"
+  },
   "libtt": {
     "description": "Virtual console extensions built on libuv",
     "language": "C",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-08T13:55:39Z"
+  },
+  "libudx": {
+    "description": "udx is reliable, multiplexed, and congestion-controlled streams over udp",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-27T09:10:54Z"
+  },
+  "liburl": {
+    "description": "WHATWG URL parser in C",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-17T12:38:19Z"
+  },
+  "libutf": {
+    "description": "Small library for working with Unicode in C",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-29T09:47:07Z"
+  },
+  "libz32": {
+    "description": "Encoder and decoder for z-base-32 in C",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T07:39:17Z"
+  },
+  "llvm-runtime": {
+    "description": "Prebuilt LLVM toolchains for macOS, Linux, and Windows",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-09T17:14:30Z"
+  },
+  "localdrive": {
+    "description": "File system API that is similar to Hyperdrive",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T13:23:50Z"
+  },
+  "localwatch": {
+    "description": "Watch a directory and get a diff of changes",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-30T21:50:48Z"
   },
   "lunte": {
     "description": "Self-contained linter for Pear/Bare projects",
@@ -601,12 +2421,61 @@
     "default_branch": "main",
     "pushed_at": "2026-12-07T14:48:04Z"
   },
+  "mirror-drive": {
+    "description": "Mirror two drives",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-17T21:58:37Z"
+  },
+  "mprotect-native": {
+    "description": "Guarded, access controlled memory for secrets, for Bare and Node.js",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T12:17:22Z"
+  },
+  "msix-manager": {
+    "description": "Install and update MSIX packages from JavaScript",
+    "language": "C++",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T11:13:53Z"
+  },
+  "musl-sysroot": {
+    "description": "Prebuilt musl sysroots for the llvm-runtime compiler",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-30T08:52:03Z"
+  },
+  "noise-curve-ed": {
+    "description": "Ed25519 elliptic curve operations for noise-handshake",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-09T22:14:53Z"
+  },
+  "noise-handshake": {
+    "description": "Simple noise handshake, supporting generic handshake patterns",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-09T22:01:35Z"
+  },
   "paparam": {
     "description": "Strict and fair parameter papa",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-08T17:59:32Z"
+  },
+  "passive-core-watcher": {
+    "description": "Run conditional logic on a corestore's hypercores",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-28T10:19:34Z"
   },
   "pear": {
     "description": "Peer-to-Peer (P2P) Install & Deploy CLI",
@@ -622,12 +2491,26 @@
     "default_branch": "main",
     "pushed_at": "2026-12-08T18:01:18Z"
   },
+  "pear-cli": {
+    "description": "🍐",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T13:59:13Z"
+  },
+  "pear-docker": {
+    "description": "Docker image for running pear & pear-install inside Ubuntu",
+    "language": "Dockerfile",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T19:27:24Z"
+  },
   "pear-docs": {
     "description": null,
     "language": null,
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T16:07:58Z"
+    "pushed_at": "2026-12-09T18:18:48Z"
   },
   "pear-install": {
     "description": "Install Pear and Pear Applications",
@@ -664,6 +2547,13 @@
     "default_branch": "main",
     "pushed_at": "2026-12-08T14:39:11Z"
   },
+  "pear-runtime": {
+    "description": "Embeddable Runtime library for Pear with P2P OTA updates, Bare workers and storage APIs",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-18T14:15:16Z"
+  },
   "pear-runtime-react-native": {
     "description": "native scripts and configs for OTA updates with pear-runtime in react-native mobile apps",
     "language": "JavaScript",
@@ -678,6 +2568,153 @@
     "default_branch": "main",
     "pushed_at": "2026-12-04T20:50:16Z"
   },
+  "picolibc-sysroot": {
+    "description": "Prebuilt picolibc sysroots for the llvm-runtime compiler",
+    "language": "CMake",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-09T11:51:19Z"
+  },
+  "protomux": {
+    "description": "Multiplex multiple message oriented protocols over a stream",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-09T20:28:46Z"
+  },
+  "protomux-rpc-client-pool": {
+    "description": "Reliably connect to one of a pool of protomux-rpc servers",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-13T08:44:12Z"
+  },
+  "protomux-wakeup": {
+    "description": "Wakeup protocol over protomux",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T08:53:11Z"
+  },
+  "pty-native": {
+    "description": "Run a process on a pseudo-terminal, for testing interactive programs",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T18:26:32Z"
+  },
+  "quickbit-native": {
+    "description": "https://github.com/holepunchto/libquickbit JavaScript bindings for Node.js",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T11:09:36Z"
+  },
+  "quickbit-universal": {
+    "description": "Universal wrapper for https://github.com/holepunchto/libquickbit with a JavaScript fallback",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T17:51:15Z"
+  },
+  "rabin-native": {
+    "description": "https://github.com/holepunchto/librabin bindings for JavaScript",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T11:09:50Z"
+  },
+  "raw-text-display-parser": {
+    "description": "Small state machine to parse chat input state when using raw text",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-06T15:11:07Z"
+  },
+  "react-native-b4a": {
+    "description": "Bridging the gap between buffers and typed arrays in React Native",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:22:47Z"
+  },
+  "react-native-bare-kit": {
+    "description": "https://github.com/holepunchto/bare-kit for React Native",
+    "language": "C++",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-03T14:36:19Z"
+  },
+  "rocksdb-native": {
+    "description": "https://github.com/holepunchto/librocksdb bindings for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-01T13:56:34Z"
+  },
+  "rpc": {
+    "description": "RPC over the Hyperswarm DHT",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-05T22:14:41Z"
+  },
+  "secure-prompt": {
+    "description": "Securely prompt stdio using secure buffers",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-19T14:18:54Z"
+  },
+  "secure-prompt-native": {
+    "description": "Prompt for secrets on the terminal straight into guarded memory",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-25T12:29:10Z"
+  },
+  "simdle-native": {
+    "description": "https://github.com/holepunchto/libsimdle JavaScript bindings for Node.js",
+    "language": "C++",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T11:10:23Z"
+  },
+  "simdle-universal": {
+    "description": "Universal wrapper for https://github.com/holepunchto/libsimdle with a JavaScript fallback",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:22:43Z"
+  },
+  "slab-hunter": {
+    "description": "Hunt for Buffer slabs indicative of a memory leak",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-28T10:53:28Z"
+  },
+  "slack-build-status": {
+    "description": "GitHub Actions for posting and updating build status messages in Slack. Creates a rich message with grouped build statuses, changelogs, and emoji indicators — then updates individual builds as they complete.",
+    "language": "TypeScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-29T18:17:29Z"
+  },
+  "snake": {
+    "description": "Multiplayer P2P Snake Game on Pear",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-23T10:52:35Z"
+  },
+  "snake-mobile": {
+    "description": "Multiplayer P2P Snake Game on Pear for Mobile",
+    "language": "TypeScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-23T10:52:43Z"
+  },
   "sodium-native": {
     "description": "Low level bindings for libsodium",
     "language": "JavaScript",
@@ -685,12 +2722,75 @@
     "default_branch": "main",
     "pushed_at": "2026-12-04T18:58:35Z"
   },
+  "speedtest-p2p": {
+    "description": "Pear TUI app for testing peer-to-peer network speeds",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-27T18:43:01Z"
+  },
+  "sqlite3-native": {
+    "description": "Asynchronous SQLite3 bindings for JavaScript with VFS support",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T11:11:07Z"
+  },
   "SublimeLinter-contrib-lunte": {
     "description": "SublimeLinter plugin for Lunte",
     "language": "Python",
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-08T11:58:33Z"
+  },
+  "suspend-resource": {
+    "description": "Ready resource with suspend/resume",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-28T10:21:23Z"
+  },
+  "sveltekit-adapter-bare": {
+    "description": "SvelteKit everywhere on Bare Native",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-30T09:59:53Z"
+  },
+  "test-suspend": {
+    "description": "Utilities for testing process suspension",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-27T16:22:40Z"
+  },
+  "thread-stats": {
+    "description": "Get resource usage for individual threads in the current process",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T11:11:17Z"
+  },
+  "tt-native": {
+    "description": "https://github.com/holepunchto/libtt JavaScript bindings for Node.js",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T11:11:28Z"
+  },
+  "udx-native": {
+    "description": "udx is reliable, multiplexed, and congestion-controlled streams over udp",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-03T16:43:39Z"
+  },
+  "uncaughts": {
+    "description": "Cleanly register uncaughtException and unhandledRejection handlers",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-10-28T10:21:45Z"
   },
   "vscode-lunte": {
     "description": "Visual Studio Code extension for Lunte JavaScript linter",

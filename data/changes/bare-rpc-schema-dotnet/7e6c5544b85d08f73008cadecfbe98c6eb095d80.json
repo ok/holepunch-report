@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-dotnet",
+  "sha": "7e6c5544b85d08f73008cadecfbe98c6eb095d80",
+  "date": "2026-12-07T10:48:17+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-dotnet/commit/7e6c5544b85d08f73008cadecfbe98c6eb095d80",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit adding a README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with the project name and a one-line description.",
+    "why": "Sets up the new repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. The repository has no generator code yet."
+  }
+}

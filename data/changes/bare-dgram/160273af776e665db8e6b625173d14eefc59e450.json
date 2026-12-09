@@ -1,0 +1,23 @@
+{
+  "repo": "bare-dgram",
+  "sha": "160273af776e665db8e6b625173d14eefc59e450",
+  "date": "2026-11-24T08:56:45+01:00",
+  "subject": "Reject embedded `NULL` bytes (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/bare-dgram/pull/14",
+  "release": "1.1.2",
+  "files": 3,
+  "additions": 29,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Addresses containing NUL bytes are now rejected with INVALID_HOST",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Address validation in JS now throws INVALID_HOST if an address string contains '\\0'. The native binding also throws a TypeError if the converted address is cut short by an embedded null byte. Tests cover setMulticastInterface, addMembership, dropMembership and addSourceSpecificMembership.",
+    "why": "Addresses are passed to native code as C strings, so an embedded NUL would silently cut the address short and the call would use a different address than intended.",
+    "why_source": "code-comments",
+    "for_app_developers": "Calls with addresses containing null bytes now throw INVALID_HOST instead of quietly using the part before the NUL. Validate or sanitise untrusted address input before passing it in."
+  }
+}

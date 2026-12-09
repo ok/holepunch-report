@@ -1,0 +1,23 @@
+{
+  "repo": "ble-swarm",
+  "sha": "a7e9e2acd8462cb11daafdfc1dc6322921d375cb",
+  "date": "2026-12-02T02:13:13-06:00",
+  "subject": "Expose discovered advertisers (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/ble-swarm/pull/25",
+  "release": "2.5.0",
+  "files": 4,
+  "additions": 419,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add bt.discovered: devices recently heard advertising the topic, whether linked or not",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a new `bt.discovered` getter. It returns `{ id, publicKey, linked, heard }` for each device heard advertising the topic. An entry is dropped after two complete scan windows in which the device was not heard. The list is cleared on suspend, stop and radio-off. The 'update' event now also fires when an entry is added, removed, re-heard or gets its key, so it may fire more often than before.",
+    "why": "Apps can now see nearby advertisers that are not linked, for example because of `maxOutbound` caps or the `shouldConnect` policy.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Read `bt.discovered` on 'update' to show nearby devices. `publicKey` is only the key the device claimed, not proof of identity. It stays null for a peer that dialed us until we dial its advertisement ourselves. Expect more 'update' events than before."
+  }
+}

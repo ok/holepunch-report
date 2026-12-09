@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "9adeaf5885221365cde1efd4a101c1b407e58983",
+  "date": "2026-11-20T10:18:08+01:00",
+  "subject": "Limit concurrency of fetches",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/9adeaf5885221365cde1efd4a101c1b407e58983",
+  "release": null,
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Limit gclient sync concurrency in CI",
+    "category": "internal",
+    "impact": "none",
+    "what": "CI now runs `gclient sync` with `-j 4`.",
+    "why": "Limits the number of parallel fetches.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

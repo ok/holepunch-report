@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "5168710e3f4f8464a38c3389aaadedd684af60a1",
+  "date": "2026-11-30T12:19:28+01:00",
+  "subject": "add manifest to make output directory (#1277)",
+  "pr": 1277,
+  "url": "https://github.com/holepunchto/pear/pull/1277",
+  "release": null,
+  "files": 1,
+  "additions": 18,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`pear make` writes the project package.json into the output directory",
+    "category": "feature",
+    "impact": "low",
+    "what": "Before running pear-make, copies the project's package.json to `<path>/package.json`, but only if that file does not already exist.",
+    "why": "To ship a manifest alongside the made app.",
+    "why_source": "commit-message",
+    "for_app_developers": "Expect a package.json at the root of the `--path` output directory."
+  }
+}

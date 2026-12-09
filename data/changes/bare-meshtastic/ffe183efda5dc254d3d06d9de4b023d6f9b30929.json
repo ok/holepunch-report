@@ -1,0 +1,23 @@
+{
+  "repo": "bare-meshtastic",
+  "sha": "ffe183efda5dc254d3d06d9de4b023d6f9b30929",
+  "date": "2026-11-17T09:14:52+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-meshtastic/commit/ffe183efda5dc254d3d06d9de4b023d6f9b30929",
+  "release": "0.0.1",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README stub",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with the project name and a one-line description.",
+    "why": "Sets up the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

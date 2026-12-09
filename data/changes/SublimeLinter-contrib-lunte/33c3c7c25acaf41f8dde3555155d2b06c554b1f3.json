@@ -1,0 +1,23 @@
+{
+  "repo": "SublimeLinter-contrib-lunte",
+  "sha": "33c3c7c25acaf41f8dde3555155d2b06c554b1f3",
+  "date": "2026-12-01T13:49:19+01:00",
+  "subject": "adapt the sublime plugin for standalone use (#1)",
+  "pr": 1,
+  "url": "https://github.com/holepunchto/SublimeLinter-contrib-lunte/pull/1",
+  "release": null,
+  "files": 10,
+  "additions": 586,
+  "deletions": 21,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Lint the unsaved buffer over stdin, report warnings separately, and show rule IDs",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "The linter now runs `lunte --stdin [args] -- <file>` instead of `lunte --verbose`, so it checks the current buffer rather than the saved file. Unsaved JSX buffers are given the name `untitled.jsx`. A new regex tells ERROR apart from WARNING, reads the rule ID as the error code, ignores ANSI colour codes and uses UTF-16 columns. The explicit `name = 'Lunte'` and the `enable_if_dependency` default were removed, and the commit adds unit tests and CLI smoke tests.",
+    "why": "The commit adapts the plugin to work as a standalone package. Stdin mode with a filename lets lunte pick the correct parser, including for JSX, and lets you lint edits before saving.",
+    "why_source": "commit-message",
+    "for_app_developers": "Expect lint results on unsaved edits, separate warnings, and rule IDs as error codes. `.lunteignore` no longer applies, so skip files with SublimeLinter's `excludes` setting. Settings now go under the lowercase `lunte` key, so check any existing `Lunte` key. Pass extra flags through `args` and override the binary with `executable`."
+  }
+}

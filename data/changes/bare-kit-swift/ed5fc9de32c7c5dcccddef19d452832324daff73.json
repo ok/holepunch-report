@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-swift",
+  "sha": "ed5fc9de32c7c5dcccddef19d452832324daff73",
+  "date": "2026-11-16T14:54:28+01:00",
+  "subject": "Ship with privacy manifest (#16)",
+  "pr": 16,
+  "url": "https://github.com/holepunchto/bare-kit-swift/pull/16",
+  "release": "2.4.1",
+  "files": 3,
+  "additions": 84,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Ship a privacy manifest inside the BareKit framework",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The framework now contains a PrivacyInfo.xcprivacy for the engine it was built with. Both manifests declare file-timestamp (C617.1, 0A2A.1) and disk-space (E174.1) API use. The V8 manifest also declares system boot time (35F9.1). Neither declares tracking or collected data.",
+    "why": "Apple requires privacy manifests that declare required-reason API use, and the framework needs one for App Store submission.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The framework now declares its own required-reason APIs, so your app's privacy manifest doesn't need to cover them."
+  }
+}

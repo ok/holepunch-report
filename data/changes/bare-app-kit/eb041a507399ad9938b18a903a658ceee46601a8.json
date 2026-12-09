@@ -1,0 +1,23 @@
+{
+  "repo": "bare-app-kit",
+  "sha": "eb041a507399ad9938b18a903a658ceee46601a8",
+  "date": "2026-12-03T19:04:57+01:00",
+  "subject": "Update `bare-native-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-app-kit/commit/eb041a507399ad9938b18a903a658ceee46601a8",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bare-native-test dev dependency to 0.2.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps the `bare-native-test` dev dependency from ^0.1.0 to ^0.2.0.",
+    "why": "Keeps the test tooling up to date.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "90874f8df6a16d2ef32cbfb289532179d618b2ca",
+  "date": "2026-11-13T16:25:06+01:00",
+  "subject": "Recount local processed nodes when writer is reset (#387)",
+  "pr": 387,
+  "url": "https://github.com/holepunchto/autobee/pull/387",
+  "release": "2.13.5",
+  "files": 2,
+  "additions": 82,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Own writes applied but not flushed are no longer lost across a fast-forward",
+    "category": "fix",
+    "impact": "medium",
+    "what": "`Writer.reset()` now sets the processed count back to 0, so local nodes are counted again after a reset.",
+    "why": "A fast-forward could move the system below local nodes that had been applied but not yet flushed. The stale processed count then skipped those nodes, so they were never applied locally even though the flush recorded them as applied.",
+    "why_source": "commit-message",
+    "for_app_developers": "Local appends made while a fast-forward lands now end up in the local view, including after a restart. No code changes are needed."
+  }
+}

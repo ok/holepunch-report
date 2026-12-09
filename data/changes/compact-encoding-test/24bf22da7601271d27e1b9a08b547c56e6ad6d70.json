@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "24bf22da7601271d27e1b9a08b547c56e6ad6d70",
+  "date": "2026-11-18T19:30:16+05:30",
+  "subject": "Check the float rules on values the document does not name (#183)",
+  "pr": 183,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/183",
+  "release": "0.3.0",
+  "files": 6,
+  "additions": 68,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New float cases for values the spec does not name",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds four cases: `float32-nan-signalling-payload`, which accepts an alternative answer, `float32-infinity-decode`, `float64-infinity-decode` and `float32-overflow-unnamed` (1e39). Also adds a mutant that reads an all-ones exponent as the largest finite value.",
+    "why": "To check the float rules on inputs the spec does not print, so a port cannot pass by copying the examples.",
+    "why_source": "commit-message",
+    "for_app_developers": "Run your float implementation against the new cases. Infinity must decode as infinity."
+  }
+}

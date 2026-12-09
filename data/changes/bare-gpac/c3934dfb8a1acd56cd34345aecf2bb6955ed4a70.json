@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gpac",
+  "sha": "c3934dfb8a1acd56cd34345aecf2bb6955ed4a70",
+  "date": "2026-11-19T17:25:39+01:00",
+  "subject": "chore: bump cmake-bare to 1.18.0 (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/bare-gpac/pull/8",
+  "release": "0.1.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to ^1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "The cmake-bare devDependency now requires ^1.18.0 instead of ^1.1.2.",
+    "why": "The commit message doesn't say why; it reads as routine build tooling maintenance.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. This only affects building the addon."
+  }
+}

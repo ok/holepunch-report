@@ -1,0 +1,23 @@
+{
+  "repo": "bare-crypto",
+  "sha": "6bed1fd38fea5fcfdc3e70b439b5be47a57a4241",
+  "date": "2026-11-18T15:51:36+01:00",
+  "subject": "Update `cmake-bare`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-crypto/commit/6bed1fd38fea5fcfdc3e70b439b5be47a57a4241",
+  "release": "1.16.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to ^1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Raises the cmake-bare dev dependency from ^1.15.0 to ^1.18.0.",
+    "why": "Not stated; routine dependency update.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

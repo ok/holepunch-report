@@ -1,0 +1,23 @@
+{
+  "repo": "libjerry",
+  "sha": "06b18e95cd2adcfdc8adb9f687b2f82d3038caab",
+  "date": "2026-12-03T14:15:39+01:00",
+  "subject": "Add `js_on_stack_emptied()`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjerry/commit/06b18e95cd2adcfdc8adb9f687b2f82d3038caab",
+  "release": null,
+  "files": 2,
+  "additions": 166,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add js_on_stack_emptied() callback",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `js_on_stack_emptied` to register a callback. The callback runs when a top-level API call that executes JavaScript finishes, whether it succeeded or threw, and when the outermost microtask checkpoint finishes. It does not run while execution is terminating.",
+    "why": "Adds the stack-emptied hook from libjs.",
+    "why_source": "commit-message",
+    "for_app_developers": "Register a callback to run work once the JS stack unwinds back to native code."
+  }
+}

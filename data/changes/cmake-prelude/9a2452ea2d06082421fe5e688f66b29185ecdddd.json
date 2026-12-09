@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "9a2452ea2d06082421fe5e688f66b29185ecdddd",
+  "date": "2026-11-16T11:29:08+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-prelude/commit/9a2452ea2d06082421fe5e688f66b29185ecdddd",
+  "release": "0.1.0",
+  "files": 8,
+  "additions": 808,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release: add_library_targets() and add_executable_target() helpers",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the cmake-prelude npm package. add_library_targets() creates headers, object, static and shared targets with symbols hidden by default and <NAME>_BUILDING/<NAME>_SHARED macros. add_executable_target() creates an executable with symbol exports, release stripping and an rpath. Both install an exported <name> package with a config file that finds its dependencies.",
+    "why": "Shares common CMake patterns across Holepunch projects.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Install with `npm i cmake-prelude` and load it with `find_package(cmake-prelude REQUIRED PATHS node_modules/cmake-prelude)`. Use `<package>::<TYPE>` in LINK to pull in a dependency's matching headers, static and shared targets."
+  }
+}

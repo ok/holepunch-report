@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "afc3c5601ea822d35b3712cb40eae7d77c211a60",
+  "date": "2026-11-20T23:24:34+02:00",
+  "subject": "feat: local store for release keys and proposals (#23)",
+  "pr": 23,
+  "url": "https://github.com/holepunchto/gear/pull/23",
+  "release": null,
+  "files": 5,
+  "additions": 247,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Local-only store for release keys, proposals and responses; signer seat key derived from the corestore",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds ReleaseStore, a hyperbee in the `gear/releases/v1` corestore namespace that holds the keys this device owns or signs for, pending proposals and the responses collected for them. Deleting a proposal also deletes its responses. The seat key is derived with `store.createKeyPair('gear/release-signer/v1')`. Tests are added to `npm test`.",
+    "why": "To persist release-key state on this device without replicating it.",
+    "why_source": "commit-message",
+    "for_app_developers": "Not wired into the app yet. The store is never replicated, and the seat key stays the same across restarts."
+  }
+}

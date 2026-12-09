@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-evaluate",
+  "sha": "9f6a827e0d6a85d41c87c1f7e59839f92399b03e",
+  "date": "2026-11-26T15:16:41+01:00",
+  "subject": "Rely on declared module `type` when given (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/bare-bundle-evaluate/pull/8",
+  "release": "2.1.0",
+  "files": 3,
+  "additions": 60,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use the module type declared in the bundle when no type is asserted",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "If a `require` has no `with: { type }` attribute, the evaluator now uses the type the bundle declares for that module (`bundle.type(url)`) before falling back to the file extension. An asserted type still wins. `module.type` is now set from `constants.types.*` instead of `constants.*`, which looks like the wrong lookup. Dependencies were updated, and the `bare-bundle` peer dependency is now `^1.12.0`.",
+    "why": "So modules that the bundle marks with a type, such as JSON stored in a `.js` file, are evaluated as that type.",
+    "why_source": "tests",
+    "for_app_developers": "Modules written with an explicit `type` are now loaded according to that type rather than their extension. Assert a type with `with: { type }` if you need a different one. Upgrade to `bare-bundle` 1.12.0 or later to meet the new peer dependency."
+  }
+}

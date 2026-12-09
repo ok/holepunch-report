@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "5da77992daec844e53ac079a1b537a7b145f9857",
+  "date": "2026-12-03T19:08:00+01:00",
+  "subject": "fix: update libjstl and migrate binding.cc (#282)",
+  "pr": 282,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/282",
+  "release": "1.7.5",
+  "files": 4,
+  "additions": 4,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update libjstl; FilterInOut.name now returns null instead of undefined when unset",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The libjstl dependency is updated and binding.cc now includes jstl/std.h. As a result, FilterInOut.name returns null when no name has been set, where it used to return undefined. The docs and tests are updated to match.",
+    "why": "The commit migrates the binding to the newer libjstl, and the change in return value appears to come from that migration.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Code that checks `filterInOut.name === undefined` should check for null instead, or use `== null`."
+  }
+}

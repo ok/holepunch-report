@@ -1,0 +1,23 @@
+{
+  "repo": "bare-realm",
+  "sha": "f4663fd60f8fb6f2a8f229c443fbd09601b9ce9b",
+  "date": "2026-11-12T09:33:39+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-realm/commit/f4663fd60f8fb6f2a8f229c443fbd09601b9ce9b",
+  "release": "2.1.0",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "CI prebuild and publish workflows now use macOS 15 runners instead of macOS 14.",
+    "why": "Keeps the CI runners up to date.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

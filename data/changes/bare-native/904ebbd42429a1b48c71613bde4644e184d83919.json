@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native",
+  "sha": "904ebbd42429a1b48c71613bde4644e184d83919",
+  "date": "2026-12-03T20:18:57+01:00",
+  "subject": "Update dependencies (#39)",
+  "pr": 39,
+  "url": "https://github.com/holepunchto/bare-native/pull/39",
+  "release": "0.3.9",
+  "files": 28,
+  "additions": 634,
+  "deletions": 233,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Dependency update brings Android dark mode, a placeholderTextColor property, and an iOS window background",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Updates bare-ndk, bare-app-kit, bare-ui-kit, bare-gtk, bare-win-ui and bare-web-kit-gtk to new minor versions and rewrites the Android backends for the new bare-ndk API. Android now applies the Theme_DeviceDefault_DayNight theme and restyles text, text inputs, switches and activity indicators when night mode changes. iOS windows get a systemBackgroundColor background, and TextInput gains a `placeholderTextColor` property on all platforms.",
+    "why": "The new bare-ndk version replaced the old property-style wrappers with Java-style methods. Code comments say Android apps without their own theme stayed light whatever the night mode, and iOS windows with no background showed black.",
+    "why_source": "code-comments",
+    "for_app_developers": "On Android, apps now follow the system dark mode, and code that uses `.native` now gets bare-ndk 0.4 objects (for example NDKEditText and NDKSwitch) with getter/setter methods. You can set `input.placeholderTextColor`; `undefined` or `null` uses the system colour, and an invalid colour throws."
+  }
+}

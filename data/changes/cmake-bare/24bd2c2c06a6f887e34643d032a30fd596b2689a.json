@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-bare",
+  "sha": "24bd2c2c06a6f887e34643d032a30fd596b2689a",
+  "date": "2026-11-11T13:26:19+01:00",
+  "subject": "Fix Node-API addons compiled for Bare (#45)",
+  "pr": 45,
+  "url": "https://github.com/holepunchto/cmake-bare/pull/45",
+  "release": "1.14.1",
+  "files": 6,
+  "additions": 41,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Keep the Node-API registration symbol exported so Node-API addons load",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The ELF version script that hides addon symbols now keeps `napi_register_module_v*` global. A Node-API addon fixture was added to the tests.",
+    "why": "The script made every symbol local except Bare's own entry points. Bare then could not find the registration symbol of addons built with `NAPI_MODULE`.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Node-API addons built with `add_bare_module` now load on Linux, Android and other ELF platforms."
+  }
+}

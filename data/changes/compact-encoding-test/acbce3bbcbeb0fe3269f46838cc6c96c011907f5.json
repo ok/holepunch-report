@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "acbce3bbcbeb0fe3269f46838cc6c96c011907f5",
+  "date": "2026-11-17T15:53:16+05:30",
+  "subject": "Triage the finish-test findings (#164)",
+  "pr": 164,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/164",
+  "release": "0.3.0",
+  "files": 1,
+  "additions": 33,
+  "deletions": 31,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Triage the finish-test findings in TODO.md",
+    "category": "internal",
+    "impact": "none",
+    "what": "Relabels the TODO entries from needs-triage to ready-for-agent or ready-for-human and adds two notes on finish-test runs.",
+    "why": "Housekeeping after the finish tests.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

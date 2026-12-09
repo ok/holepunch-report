@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ui-kit",
+  "sha": "13f7c048f9a7b92c6feadbe2637b2316a96ed9bf",
+  "date": "2026-12-03T15:45:24+01:00",
+  "subject": "Update `bare-build`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-ui-kit/commit/13f7c048f9a7b92c6feadbe2637b2316a96ed9bf",
+  "release": "0.4.0",
+  "files": 2,
+  "additions": 9,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "bare-build peer dependency moves to ^2.0.0 and is now optional",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The `bare-build` peer dependency changes from ^1.0.0 to ^2.0.0 and is marked optional. `runtime.js` no longer requires `bare-build/constants` and sets the prebuild type to the string 'executable'.",
+    "why": "This updates the package for bare-build 2 and removes the hard runtime dependency on bare-build's constants.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Upgrade to bare-build 2.x when building apps with this runtime. Projects still on bare-build 1.x will get a peer dependency mismatch."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libqjs",
+  "sha": "acb90b72c20f60f15e58411f56ef99c068e9a32c",
+  "date": "2026-11-11T19:50:29+01:00",
+  "subject": "Align with `libjs`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjs/commit/acb90b72c20f60f15e58411f56ef99c068e9a32c",
+  "release": null,
+  "files": 2,
+  "additions": 273,
+  "deletions": 335,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Unify microtask checkpoints, exception reporting and pending-exception checks with libjs",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "Calls that enter JavaScript now end through one shared path. It runs the microtask checkpoint, reports uncaught exceptions at depth 0 and then runs pending finalizers. Coercion, `js_instanceof`, `js_set_prototype` and deferred resolve/reject now count as entering JavaScript. `js_create_date`, `js_create_promise`, `js_resolve_deferred` and `js_reject_deferred` now fail if an exception is pending. Error `code` is defined as an own property instead of being set through a setter. FinalizationRegistry cleanups run in the check phase. `js_is_detachable_arraybuffer` is new.",
+    "why": "To match the behaviour of the reference `libjs` implementation. Many new libjs tests were enabled to cover these cases.",
+    "why_source": "commit-message",
+    "for_app_developers": "Expect microtasks, uncaught-exception callbacks and finalizers to run after more API calls, such as coercion or resolving a deferred. Calls that used to succeed with a pending exception now return an error. Clear pending exceptions before creating dates or promises or concluding deferreds."
+  }
+}

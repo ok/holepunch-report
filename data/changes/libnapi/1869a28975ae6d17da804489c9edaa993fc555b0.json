@@ -1,0 +1,23 @@
+{
+  "repo": "libnapi",
+  "sha": "1869a28975ae6d17da804489c9edaa993fc555b0",
+  "date": "2026-11-09T13:06:34+01:00",
+  "subject": "Check the value type in `napi_get_value_*()` (#10)",
+  "pr": 10,
+  "url": "https://github.com/holepunchto/libnapi/pull/10",
+  "release": null,
+  "files": 6,
+  "additions": 608,
+  "deletions": 1,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Node-API getters and object functions now check value types and return Node-API errors",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "`napi_get_value_*` functions now return `napi_number_expected`, `napi_string_expected`, `napi_boolean_expected` or `napi_bigint_expected` when given the wrong type, and `napi_invalid_arg` for a wrong-typed external or a NULL value. Property, element, prototype, freeze/seal and type-tag functions return `napi_object_expected` for null or undefined, and convert other primitives to objects. `napi_wrap`, `napi_unwrap`, `napi_remove_wrap` and `napi_add_finalizer` reject non-objects with `napi_invalid_arg`. The date, array, arraybuffer, typedarray, buffer and detach functions also check the object type, and `napi_get_arraybuffer_info` now accepts SharedArrayBuffers.",
+    "why": "Without these checks, a wrong-typed value went straight to libjs. The new checks match the error codes that Node-API specifies, as the new type-mismatch tests verify.",
+    "why_source": "tests",
+    "for_app_developers": "Code that passed mismatched types now gets specific error statuses instead of libjs results. Check return codes, and expect primitives such as strings to work as receivers for property access."
+  }
+}

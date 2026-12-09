@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "3ad28fc1888517fb9e883734fdf50aa30bffafcb",
+  "date": "2026-11-20T23:24:43+02:00",
+  "subject": "feat: release service on mirror release keys (#49)",
+  "pr": 49,
+  "url": "https://github.com/holepunchto/gear/pull/49",
+  "release": null,
+  "files": 10,
+  "additions": 633,
+  "deletions": 612,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Release service reads releases as signed tags; rotation now revokes the old key",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The service proposes a tag by the repo length where it first appears, lists a key's releases as the tags in its signed repo, and follows plain git+pear://<release key>/<repo> links. Rotating creates a new, empty key and revokes or retires the old one on this device. Revoked, retired and old-format keys drop out of active keys. Release pages move from /releases/<key>/<index> to /releases/<key>/tag/<tag>.",
+    "why": "This moves the service onto the mirror release-key model from the previous commit.",
+    "why_source": "commit-message",
+    "for_app_developers": "Old index-based release URLs and ?release= share links no longer work. Keys made before this change are listed as 'old' and are not opened, and rotated keys are no longer followed through a signed pointer."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "pear-runtime-updater",
+  "sha": "e498ac97ffbcdf1409375ee1575854eaeda5f9ec",
+  "date": "2026-12-04T19:16:09+01:00",
+  "subject": "patch: pin prefetch checkout (#46)",
+  "pr": 46,
+  "url": "https://github.com/holepunchto/pear-runtime-updater/pull/46",
+  "release": "3.5.0",
+  "files": 1,
+  "additions": 6,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Prefetch now uses the update's pinned checkout and stops the update if prefetch fails",
+    "category": "fix",
+    "impact": "low",
+    "what": "`_prefetchLatest` now downloads from the checkout already pinned for the current update instead of opening a new one at the drive's latest length. If prefetch throws, the updater closes the checkout, emits `error` and stops that update run. Previously it emitted `error` and kept going.",
+    "why": "Inferred from the diff: the prefetch should read the same revision as the rest of the update, consistent with the earlier change that pinned the minver check to the same checkout.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to change in your code. After a prefetch `error` event, that update attempt now ends; the next drive append triggers a new attempt."
+  }
+}

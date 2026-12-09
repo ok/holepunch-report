@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "bdcc23d0f3838ac39d122aa595d833b34addb994",
+  "date": "2026-11-26T11:55:58+01:00",
+  "subject": "Disable the `PartitionAlloc` allocator shim",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/bdcc23d0f3838ac39d122aa595d833b34addb994",
+  "release": null,
+  "files": 1,
+  "additions": 6,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Disable the PartitionAlloc allocator shim",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "Sets `use_allocator_shim = false`. Programs and libraries that link a prebuild no longer have `malloc()` and `operator new` replaced with PartitionAlloc.",
+    "why": "Otherwise memory allocated by a library could be freed with a different allocator by the program that links it.",
+    "why_source": "code-comments",
+    "for_app_developers": "Your program keeps its own allocator after linking V8. This avoids mismatched allocate and free calls across library boundaries."
+  }
+}

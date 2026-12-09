@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "ca74b899ccf2ae47ed23fc5ccb90218717e83c76",
+  "date": "2026-11-24T16:01:54+01:00",
+  "subject": "Reduce CI time (#393)",
+  "pr": 393,
+  "url": "https://github.com/holepunchto/autobee/pull/393",
+  "release": "2.15.0",
+  "files": 11,
+  "additions": 105,
+  "deletions": 431,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Speed up the test suite by polling instead of sleeping and dropping duplicate tests",
+    "category": "internal",
+    "impact": "none",
+    "what": "Test-only changes: fixed sleeps are replaced with a shared waitFor polling helper, duplicate tests are removed, loop counts are reduced, and remap fixtures settle faster.",
+    "why": "To cut CI time and make the timing-sensitive tests more reliable.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed. The library code is unchanged."
+  }
+}

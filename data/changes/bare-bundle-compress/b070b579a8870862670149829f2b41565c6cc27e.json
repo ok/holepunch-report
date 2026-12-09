@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-compress",
+  "sha": "b070b579a8870862670149829f2b41565c6cc27e",
+  "date": "2026-11-16T09:17:26+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-bundle-compress/commit/b070b579a8870862670149829f2b41565c6cc27e",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with the module name and a one-line description.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libmqjs",
+  "sha": "8c210014e96051ac25af6fa79f54376db3e18810",
+  "date": "2026-11-13T16:53:05+01:00",
+  "subject": "Test on Windows ARM",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libmqjs/commit/8c210014e96051ac25af6fa79f54376db3e18810",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: run tests on Windows ARM",
+    "category": "internal",
+    "impact": "none",
+    "what": "Windows arm64 jobs now run on windows-11-arm runners, and tests run on every platform except Android and iOS.",
+    "why": "Extends test coverage to Windows ARM.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

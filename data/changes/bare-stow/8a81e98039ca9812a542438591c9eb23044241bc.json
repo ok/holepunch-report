@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "8a81e98039ca9812a542438591c9eb23044241bc",
+  "date": "2026-11-26T12:25:49+01:00",
+  "subject": "Fix broken fixture",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow/commit/8a81e98039ca9812a542438591c9eb23044241bc",
+  "release": "0.3.10",
+  "files": 2,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix TypeScript test fixture and require bare-pack ^3.2.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "Sets the TypeScript fixture to `type: module` and raises the bare-pack dependency to ^3.2.0.",
+    "why": "Fixes a broken test fixture.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

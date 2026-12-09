@@ -1,0 +1,23 @@
+{
+  "repo": "rabin-native",
+  "sha": "d30a33c317c1c216d93327d93ede7c88bce946bb",
+  "date": "2026-11-26T12:09:40+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/rabin-native/commit/d30a33c317c1c216d93327d93ede7c88bce946bb",
+  "release": null,
+  "files": 2,
+  "additions": 3,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Node build now links libnapish instead of using bare-compat-napi headers",
+    "category": "internal",
+    "impact": "low",
+    "what": "The Node addon build now fetches libnapish and links it statically (napish::static). It no longer includes bare-compat-napi headers or sets NAPI_VERSION=9. The bare-compat-napi and cmake-npm dev dependencies are removed, and cmake-napi is bumped to ^1.5.0.",
+    "why": "The commit message only says \"Use libnapish\". The diff suggests it replaces the hand-written N-API compat setup with a shared library.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The JavaScript API is unchanged. If you build the addon from source for Node, you now need cmake-napi ^1.5.0, and the build fetches libnapish."
+  }
+}

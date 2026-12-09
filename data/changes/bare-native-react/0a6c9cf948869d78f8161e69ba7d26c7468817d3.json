@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-react",
+  "sha": "0a6c9cf948869d78f8161e69ba7d26c7468817d3",
+  "date": "2026-12-04T18:46:44+01:00",
+  "subject": "Provide fast refresh as a preload hook (#13)",
+  "pr": 13,
+  "url": "https://github.com/holepunchto/bare-native-react/pull/13",
+  "release": "0.1.4",
+  "files": 6,
+  "additions": 28,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fast refresh plugin registers itself on load, so it can be preloaded",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Requiring bare-native-react/refresh now calls refresh.use() on itself as it loads, so a bare-refresh development build can just list it in `preload`. The React loader also changes its check: it now reads process.env.NODE_ENV directly and throws only if that fails, so builds that replace it with a literal no longer need a process global. The bare-native requirement rises to ^0.3.10.",
+    "why": "Comments in the code say this is so a development build only has to preload the plugin, and so a build that replaces NODE_ENV with a literal doesn't need a process global.",
+    "why_source": "code-comments",
+    "for_app_developers": "Add 'bare-native-react/refresh' to bare-refresh's `preload` list. Requiring it now registers the plugin automatically, so if you also call refresh.use() on it yourself, it gets registered twice and you should remove the manual call. You can now leave out the process global if your bundler replaces process.env.NODE_ENV, for example with bare-bundle-compress `defines`."
+  }
+}

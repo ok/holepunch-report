@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "de5e50fa3679753028760040a3ff00f97ac06901",
+  "date": "2026-11-19T20:27:04+05:30",
+  "subject": "Show what each float value writes (#207)",
+  "pr": 207,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/207",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 57,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add a table of the bytes each float value writes at both widths",
+    "category": "docs",
+    "impact": "low",
+    "what": "Adds a table of the float32 and float64 bytes for 1, 0.5, -1, ±Infinity, -0 and NaN, and points the float rules at it. A test checks every row against the reference.",
+    "why": "To put the worked examples in one place, checked against the reference.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use the table as a quick reference. The bytes are unchanged."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "93b9f09f67cc7c20529f8805efdc5f0bdcdd7e4d",
+  "date": "2026-12-09T12:06:20+01:00",
+  "subject": "fix: unblock beacon buttons and shrink lwp3 (#117)",
+  "pr": 117,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/117",
+  "release": null,
+  "files": 5,
+  "additions": 25,
+  "deletions": 27,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Keep some Beacon buttons usable while busy and make the LWP3 screen smaller",
+    "category": "fix",
+    "impact": "low",
+    "what": "The Beacon buttons that only open the input panel are no longer disabled while a task is running, and closing the view resets its busy state. The LWP3 view is now a plain View instead of a ScrollView, with smaller controls. The module UI is wrapped in a flex container that clips overflow, and the log panel is limited to 120px high.",
+    "why": "The title says the Beacon buttons were blocked and the LWP3 screen needed to be smaller. The layout changes suggest the module UI did not fit next to the stats and logs.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "This only changes the doctor app's UI. Module screens now get a clipped area that fills the remaining space."
+  }
+}

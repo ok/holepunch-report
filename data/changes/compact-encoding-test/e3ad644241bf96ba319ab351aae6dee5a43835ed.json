@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "e3ad644241bf96ba319ab351aae6dee5a43835ed",
+  "date": "2026-11-20T18:54:19+05:30",
+  "subject": "Test the harness on its own (#220)",
+  "pr": 220,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/220",
+  "release": null,
+  "files": 4,
+  "additions": 33,
+  "deletions": 29,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move the conformance report tests into their own test file",
+    "category": "internal",
+    "impact": "none",
+    "what": "Report accounting tests move from test/document.js to a new test/conformance.js.",
+    "why": "test/document.js is for testing the prose documents.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

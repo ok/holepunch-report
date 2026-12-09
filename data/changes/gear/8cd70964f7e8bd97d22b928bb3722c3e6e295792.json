@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "8cd70964f7e8bd97d22b928bb3722c3e6e295792",
+  "date": "2026-11-20T23:24:29+02:00",
+  "subject": "docs: add the redesign plan (#5)",
+  "pr": 5,
+  "url": "https://github.com/holepunchto/gear/pull/5",
+  "release": null,
+  "files": 1,
+  "additions": 150,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add the redesign plan document",
+    "category": "docs",
+    "impact": "none",
+    "what": "Adds docs/redesign-plan.md, which lays out the UI redesign in phases, one PR per phase.",
+    "why": "To plan how the Gear Refresh mockup comes into the app.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "d26a0e8e68858075d336333a3cff4bd4416d3ae7",
+  "date": "2026-11-24T09:02:28+01:00",
+  "subject": "Reject embedded `NULL` bytes (#279)",
+  "pr": 279,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/279",
+  "release": "1.7.4",
+  "files": 3,
+  "additions": 79,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Throw TypeError when strings passed to native APIs contain null bytes",
+    "category": "security",
+    "impact": "medium",
+    "what": "Strings passed to native code that contain an embedded null byte now throw a TypeError. This covers format and codec names, URLs, dictionary keys and values, option keys and values, filter names and arguments, filter graph descriptions, color and hardware device names, and frame metadata keys. Before, the native code silently cut these strings off at the null byte.",
+    "why": "Silently cutting a string short could change what gets applied. The tests show a value like 'file\\0,http' for protocol_whitelist, which shows how a truncated value can differ from the one the caller passed.",
+    "why_source": "tests",
+    "for_app_developers": "Calls that pass a string containing '\\0' now throw a TypeError instead of quietly using the shortened string. Validate or clean up any untrusted input before passing it in."
+  }
+}

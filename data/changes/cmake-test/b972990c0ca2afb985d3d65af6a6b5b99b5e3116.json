@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-test",
+  "sha": "b972990c0ca2afb985d3d65af6a6b5b99b5e3116",
+  "date": "2026-11-17T13:54:49+01:00",
+  "subject": "Add `EXPORTS`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-test/commit/b972990c0ca2afb985d3d65af6a6b5b99b5e3116",
+  "release": "0.1.7",
+  "files": 2,
+  "additions": 88,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add EXPORTS so libraries loaded at runtime can call back into test executables",
+    "category": "feature",
+    "impact": "medium",
+    "what": "add_test_executable(s) accept `EXPORTS [<symbols>...]`. With a symbol list, only those symbols are exported, through a .def file on Windows, an exported-symbols list on macOS, or `--dynamic-list` elsewhere. A bare `EXPORTS` exports every symbol, including WINDOWS_EXPORT_ALL_SYMBOLS on Windows.",
+    "why": "Lets code the test loads at runtime resolve functions defined in the test.",
+    "why_source": "code-comments",
+    "for_app_developers": "List the callback symbols your dynamically loaded code needs under EXPORTS. Every listed symbol must be defined by the test or linking will fail."
+  }
+}

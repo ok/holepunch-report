@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "e3b1fea388e6de0a915c7ff962dbb5c119b02819",
+  "date": "2026-11-25T13:52:35+01:00",
+  "subject": "Remove the duplicated guard in _updateCanUpgradeAndSync (#956)",
+  "pr": 956,
+  "url": "https://github.com/holepunchto/hypercore/pull/956",
+  "release": "11.40.5",
+  "files": 1,
+  "additions": 0,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove a duplicated guard in `_updateCanUpgradeAndSync`",
+    "category": "internal",
+    "impact": "none",
+    "what": "Deletes an identical guard that appeared twice in the replicator.",
+    "why": "Clean-up after the previous stall fix.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

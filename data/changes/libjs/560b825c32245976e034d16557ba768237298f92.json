@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "560b825c32245976e034d16557ba768237298f92",
+  "date": "2026-11-16T15:11:01+01:00",
+  "subject": "Bail early",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/560b825c32245976e034d16557ba768237298f92",
+  "release": null,
+  "files": 1,
+  "additions": 4,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CMake returns early when a `js` target already exists, before fetching dependencies",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "If a `js` target is already defined, the build now returns before fetching libuv and libutf. It also no longer adds the include directory or the `utf::headers` link to that existing target.",
+    "why": "Not stated. The diff simplifies the path taken when another project defines the target first.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If your project defines its own `js` target, it no longer gets libjs include paths or the libuv/libutf dependencies from this file. Later commits change this behaviour again."
+  }
+}

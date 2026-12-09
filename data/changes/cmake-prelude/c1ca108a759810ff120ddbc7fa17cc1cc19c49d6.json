@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "c1ca108a759810ff120ddbc7fa17cc1cc19c49d6",
+  "date": "2026-11-25T20:54:59+01:00",
+  "subject": "Add package redirects (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/cmake-prelude/pull/25",
+  "release": "0.1.13",
+  "files": 2,
+  "additions": 23,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Packages can be found with find_package() in the build tree",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Writes an empty config file and a version file to CMAKE_FIND_PACKAGE_REDIRECTS_DIR, so find_package(<name>) resolves to the targets already in the build.",
+    "why": "Lets installed packages that depend on it, such as prebuilds, use the copy built from source when the project is added with FetchContent or fetch_package().",
+    "why_source": "commit-message",
+    "for_app_developers": "When a project is added from source, find_package(<name>) in dependents now succeeds and uses the same ^-style version check."
+  }
+}

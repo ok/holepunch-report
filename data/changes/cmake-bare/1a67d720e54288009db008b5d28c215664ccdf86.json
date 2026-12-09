@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-bare",
+  "sha": "1a67d720e54288009db008b5d28c215664ccdf86",
+  "date": "2026-11-11T12:35:50+01:00",
+  "subject": "Add watchOS support (#43)",
+  "pr": 43,
+  "url": "https://github.com/holepunchto/cmake-bare/pull/43",
+  "release": "1.14.0",
+  "files": 1,
+  "additions": 7,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add watchOS support",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`bare_platform` now accepts watchOS, and Watch Simulator sysroots count as simulator builds. Downloads of Bare for watchOS use the `libbare.tbd` import file, as darwin and iOS already did. `bare_arch` now maps `arm64_32` to `arm64-32`. Before this change it was reported as `arm64`.",
+    "why": "The commit adds watchOS as a build target. The commit message gives no other reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can now build addons for watchOS and the Watch Simulator. Builds for `arm64_32` now report the arch as `arm64-32`, which changes the target and prebuild names from `arm64`."
+  }
+}

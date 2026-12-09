@@ -1,0 +1,23 @@
+{
+  "repo": "libcompact",
+  "sha": "795ce71ab7e11011601cc3793171a5187511e7eb",
+  "date": "2026-11-25T15:23:12+05:30",
+  "subject": "compare decoded values with json_equal (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/libcompact/pull/15",
+  "release": null,
+  "files": 1,
+  "additions": 3,
+  "deletions": 37,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use libjson's json_equal in the conformance test",
+    "category": "internal",
+    "impact": "none",
+    "what": "Replaces the test's own value comparison with libjson's json_equal.",
+    "why": "libjson fixed json_equal for arrays and objects.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

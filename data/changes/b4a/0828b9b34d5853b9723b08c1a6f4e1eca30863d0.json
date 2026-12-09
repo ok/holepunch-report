@@ -1,0 +1,23 @@
+{
+  "repo": "b4a",
+  "sha": "0828b9b34d5853b9723b08c1a6f4e1eca30863d0",
+  "date": "2026-12-04T09:20:21+01:00",
+  "subject": "Preserve leading byte order marks in browser UTF-8 decoding (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/b4a/pull/25",
+  "release": "1.9.1",
+  "files": 2,
+  "additions": 14,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Browser UTF-8 decoding now keeps a leading byte order mark (U+FEFF) instead of removing it",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "In the browser build, the UTF-8 TextDecoder is now created with `ignoreBOM: true`. As a result, `b.toString(buf)` and `b.toString(buf, 'utf8')` no longer drop a leading U+FEFF. This also applies when decoding a subrange that starts with a BOM.",
+    "why": "The default TextDecoder silently removed the leading BOM, so decoding did not round-trip with `b.from` and gave different results from Node's Buffer. The new tests check that BOM-prefixed strings round-trip.",
+    "why_source": "tests",
+    "for_app_developers": "In browsers, decoded strings that start with a BOM now keep the leading '﻿', which matches Node. If your code relied on the BOM being removed, strip it yourself."
+  }
+}

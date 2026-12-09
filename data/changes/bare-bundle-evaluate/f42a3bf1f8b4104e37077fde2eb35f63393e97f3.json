@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-evaluate",
+  "sha": "f42a3bf1f8b4104e37077fde2eb35f63393e97f3",
+  "date": "2026-11-11T13:09:52+01:00",
+  "subject": "Update addon fixtures",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-bundle-evaluate/commit/f42a3bf1f8b4104e37077fde2eb35f63393e97f3",
+  "release": "2.0.2",
+  "files": 12,
+  "additions": 0,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rebuild prebuilt addon test fixtures for all platforms",
+    "category": "internal",
+    "impact": "none",
+    "what": "Replaced the prebuilt test addon binaries for every platform.",
+    "why": "Keeps the test fixtures up to date.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

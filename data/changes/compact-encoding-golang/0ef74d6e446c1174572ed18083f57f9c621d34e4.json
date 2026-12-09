@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-golang",
+  "sha": "0ef74d6e446c1174572ed18083f57f9c621d34e4",
+  "date": "2026-11-25T11:38:15+01:00",
+  "subject": "Rework as v2 (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/compact-encoding-golang/pull/2",
+  "release": null,
+  "files": 34,
+  "additions": 1428,
+  "deletions": 2569,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "v2 rework: new /v2 module path, codec values instead of constructors, sentinel errors, new codecs",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The module is now github.com/holepunchto/compact-encoding-golang/v2 and needs Go 1.26. `Encoder[T]` is now `Codec[T]`, and the `NewX()` constructors are gone. You use package-level codec values instead (`Uint`, `String`, `Buffer`, `Array(codec)` and so on). `State` uses `int` fields, and `NewState`/`Rewind` were removed. Errors are now the sentinel values `ErrOutOfBounds`, `ErrArrayTooBig` and the new `ErrOverflow`, replacing the `EncodingError*` types. New codecs: `Float32`/`Float64`, `Frame`, `Record` (keys sorted on encode) and `JSON[T]`. `String` now replaces ill-formed UTF-8 with U+FFFD on both encode and decode. `Marshal` now handles floats and named types (such as `type ID uint32`), and `Unmarshal` rejects arrays longer than `MaxArrayLength`.",
+    "why": "The commit message only says \"Rework as v2\". From the diff, the goals were a simpler, more idiomatic API, more JS codecs ported, and closer match to JS behaviour (UTF-8 handling, sorted records, unescaped JSON).",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Change your import to the /v2 path and swap `NewX()` calls for the codec values. For example, `c.Encode(c.Uint, 42)`, and `state.Start = 0` instead of `Rewind()`. Replace type assertions on `*EncodingErrorOutOfBounds` with `errors.Is(err, c.ErrOutOfBounds)`. Strings containing invalid UTF-8 now round-trip with U+FFFD in place of the bad bytes. On 32-bit platforms, decoding a `Uint`/`Int` that doesn't fit now fails with `ErrOverflow`."
+  }
+}

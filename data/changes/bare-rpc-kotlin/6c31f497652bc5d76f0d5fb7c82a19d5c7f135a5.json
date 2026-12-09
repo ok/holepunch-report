@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-kotlin",
+  "sha": "6c31f497652bc5d76f0d5fb7c82a19d5c7f135a5",
+  "date": "2026-11-10T14:24:05+01:00",
+  "subject": "Add cancellation support (#73)",
+  "pr": 73,
+  "url": "https://github.com/holepunchto/bare-rpc-kotlin/pull/73",
+  "release": "0.6.0",
+  "files": 18,
+  "additions": 920,
+  "deletions": 103,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Cancelling a call now sends a cancel frame to the peer, and the peer's handler is cancelled",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Adds a new wire message, `Message.Cancel` (type 4), and a new `RequestCancelledException`, which is a `CancellationException` carrying `code` and `errno`. When the coroutine of `request()` or a `requestFlow()` collection is cancelled before the answer arrives, the library sends a cancel with code `TIMEOUT` (for `withTimeout`) or `CANCELLED`. This includes a collection that stops early, as `first()` does. Previously it sent a stream close or destroy. On the answering side, a cancel from the peer cancels the handler with `RequestCancelledException`, ends the request body with a `RemoteException`, stops a `Reply.Stream`, and drops the handler's answer. A call made from an already-cancelled coroutine sends nothing, and `close()` now also cancels running event handlers.",
+    "why": "The commit adds request cancellation that matches librpc's wire format, so the peer can stop work that nobody is waiting for any more.",
+    "why_source": "commit-message",
+    "for_app_developers": "Make sure the peer's bare-rpc supports cancel frames. A peer without support fails the whole session with `UnknownMessageException` when it gets one, including after a `first()` on a streamed reply. Exhaustive `when` over `Message` needs a `Cancel` branch. Handlers can catch `RequestCancelledException` to read the peer's code, but should rethrow it."
+  }
+}

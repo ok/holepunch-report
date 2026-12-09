@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-target-pear-runtime",
+  "sha": "0365571ba2d40881f1db5026d0e0b45f40f38014",
+  "date": "2026-11-27T19:01:52+01:00",
+  "subject": "Improve typings",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow-target-pear-runtime/commit/0365571ba2d40881f1db5026d0e0b45f40f38014",
+  "release": "0.4.0",
+  "files": 2,
+  "additions": 12,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "More precise TypeScript typings for the Pear Runtime target",
+    "category": "feature",
+    "impact": "low",
+    "what": "index.d.ts now exports a specific PearRuntimeTarget type with no target options and a typed javascript language, instead of the generic Target type. The bare-stow peer dependency moves from ^0.3.0 to ^0.3.12.",
+    "why": "No reason is given. The diff suggests the goal is stronger type checking using the generic Target and TargetLanguage types that bare-stow exports.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "TypeScript users now get specific types for this target. You need bare-stow 0.3.12 or later to satisfy the peer dependency."
+  }
+}

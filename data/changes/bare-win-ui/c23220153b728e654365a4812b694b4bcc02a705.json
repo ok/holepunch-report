@@ -1,0 +1,23 @@
+{
+  "repo": "bare-win-ui",
+  "sha": "c23220153b728e654365a4812b694b4bcc02a705",
+  "date": "2026-11-19T09:19:00+01:00",
+  "subject": "Match the options of the addon so the precompiled headers can be reused",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-win-ui/commit/c23220153b728e654365a4812b694b4bcc02a705",
+  "release": "0.3.10",
+  "files": 2,
+  "additions": 13,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix precompiled header reuse between the addon and the runtime executable",
+    "category": "internal",
+    "impact": "none",
+    "what": "The runtime executable now uses C++20 and `/GR-` to match the addon, and WindowsAppSDK goes back to requiring C++17.",
+    "why": "The precompiled headers can only be reused when the compiler options match.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

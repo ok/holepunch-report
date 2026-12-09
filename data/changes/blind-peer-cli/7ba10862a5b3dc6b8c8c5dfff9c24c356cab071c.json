@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-cli",
+  "sha": "7ba10862a5b3dc6b8c8c5dfff9c24c356cab071c",
+  "date": "2026-11-17T09:28:48+01:00",
+  "subject": "fix: notification error log (#66)",
+  "pr": 66,
+  "url": "https://github.com/holepunchto/blind-peer-cli/pull/66",
+  "release": "1.16.4",
+  "files": 1,
+  "additions": 16,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Notification logs now print roomDiscoveryKey as hex, and notification-error logging no longer throws",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The whole notification-error handler is now inside a try/catch, so a failure while building the log only logs 'Failed to log notification error' and no longer throws. In the notification error, request-received and sent logs, `roomDiscoveryKey` is now hex-encoded instead of being formatted with idEnc.normalize.",
+    "why": "Logging a notification error could itself fail and break the handler. The commit message calls this a fix for the notification error log and the other places that logged roomDiscoveryKey the same way.",
+    "why_source": "commit-message",
+    "for_app_developers": "The `roomDiscoveryKey` field in notification logs has a new encoding (hex). Update any log queries or parsers that matched the old format."
+  }
+}

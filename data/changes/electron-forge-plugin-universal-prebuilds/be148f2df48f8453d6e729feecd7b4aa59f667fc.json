@@ -1,0 +1,23 @@
+{
+  "repo": "electron-forge-plugin-universal-prebuilds",
+  "sha": "be148f2df48f8453d6e729feecd7b4aa59f667fc",
+  "date": "2026-11-13T09:37:20+01:00",
+  "subject": "Bump electron-forge to v8 (#5)",
+  "pr": 5,
+  "url": "https://github.com/holepunchto/electron-forge-plugin-universal-prebuilds/pull/5",
+  "release": "2.0.0",
+  "files": 3,
+  "additions": 15,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Plugin now targets Electron Forge 8, is ESM-only, and requires Node.js >= 22.13.0",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The package is now ESM (\"type\": \"module\"), exports the plugin class as an ES default export instead of via module.exports, depends on @electron-forge/plugin-base ^8.0.1 instead of ^7.11.1, and declares engines node >=22.13.0. The README usage example now uses `export default`.",
+    "why": "The commit bumps the plugin to Electron Forge 8. The README says the package is ESM-only to match Forge 8.",
+    "why_source": "commit-message",
+    "for_app_developers": "To use this version, upgrade to Electron Forge 8 and Node.js >= 22.13.0, and load the plugin with ESM `import` (for example, from an ESM forge config). `require()` will no longer work the way it did before, so Forge 7 users should stay on the previous release."
+  }
+}

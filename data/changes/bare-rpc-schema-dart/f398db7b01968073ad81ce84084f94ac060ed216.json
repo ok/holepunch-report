@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-dart",
+  "sha": "f398db7b01968073ad81ce84084f94ac060ed216",
+  "date": "2026-12-07T10:47:44+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-dart/commit/f398db7b01968073ad81ce84084f94ac060ed216",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README describing the project",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README naming the project as a Dart code generator for bare-rpc-schema.",
+    "why": "Sets up the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do yet, because the repository has no code so far."
+  }
+}

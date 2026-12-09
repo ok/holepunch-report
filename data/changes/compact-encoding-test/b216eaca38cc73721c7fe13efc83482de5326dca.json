@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "b216eaca38cc73721c7fe13efc83482de5326dca",
+  "date": "2026-11-18T18:27:05+05:30",
+  "subject": "Say what bool reads and what it is handed (#175)",
+  "pr": 175,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/175",
+  "release": "0.3.0",
+  "files": 5,
+  "additions": 17,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "bool: `ff` decodes as false, and encoding a non-boolean is left undefined",
+    "category": "feature",
+    "impact": "low",
+    "what": "The spec clarifies that only `01` reads as true, by exact match, so signedness does not matter. New case `bool-high-byte` decodes `ff` as false. It also states that encoding a value that is not a boolean is outside the spec, and notes the reference uses JavaScript truthiness.",
+    "why": "Finish tests found the non-boolean encode case, signed-byte handling and where the decoder rule lives all unclear.",
+    "why_source": "commit-message",
+    "for_app_developers": "Decode `ff` and every byte other than `01` as false. When writing a native boolean, make sure it is exactly `00` or `01`."
+  }
+}

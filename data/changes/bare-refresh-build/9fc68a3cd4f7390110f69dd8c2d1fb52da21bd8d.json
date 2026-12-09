@@ -1,0 +1,23 @@
+{
+  "repo": "bare-refresh-build",
+  "sha": "9fc68a3cd4f7390110f69dd8c2d1fb52da21bd8d",
+  "date": "2026-12-07T18:32:33+01:00",
+  "subject": "Update `bare-bundle-id`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-refresh-build/commit/9fc68a3cd4f7390110f69dd8c2d1fb52da21bd8d",
+  "release": "0.1.5",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bare-bundle-id to v2",
+    "category": "internal",
+    "impact": "low",
+    "what": "The `bare-bundle-id` dependency moves from ^1.0.2 to ^2.0.0.",
+    "why": "Dependency update. The commit gives no reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No code changes are needed. Bundle ids are computed by this dependency, which is now on a new major version."
+  }
+}

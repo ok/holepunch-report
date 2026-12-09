@@ -1,0 +1,23 @@
+{
+  "repo": "librocksdb",
+  "sha": "6737d2b16f9f486177ecf16bd061d3fa00cfea20",
+  "date": "2026-12-01T10:14:44+01:00",
+  "subject": "Support direct blob writes (#50)",
+  "pr": 50,
+  "url": "https://github.com/holepunchto/librocksdb/pull/50",
+  "release": null,
+  "files": 5,
+  "additions": 188,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Upgrade RocksDB to 11.13.2 and add blob direct writes",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Bumps the bundled RocksDB from 10.5.1 to 11.13.2. Adds enable_blob_direct_write and blob_direct_write_partitions (default 1) to the column family options (version 8). Adds allow_concurrent_memtable_write (default true) to the database options (version 10).",
+    "why": "Blob direct writes put large values into blob files at write time instead of at memtable flush.",
+    "why_source": "code-comments",
+    "for_app_developers": "To use blob direct writes, also enable blob files and set allow_concurrent_memtable_write = false; otherwise the open fails. Retest your app, because this is a major RocksDB version upgrade."
+  }
+}

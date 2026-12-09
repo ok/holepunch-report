@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer",
+  "sha": "5f81979dbb9af52f5b1007fd1145f91a6915c45d",
+  "date": "2026-11-20T11:13:23+01:00",
+  "subject": "label blind_peer_wakeups metric (#254)",
+  "pr": 254,
+  "url": "https://github.com/holepunchto/blind-peer/pull/254",
+  "release": "3.19.0",
+  "files": 3,
+  "additions": 98,
+  "deletions": 41,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "blind_peer_wakeups metric now has source and result labels",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The `blind_peer_wakeups` Prometheus gauge is now exported only with `source` labels (direct, onaddcore, onaddcores) and `result` labels (unknown_topic, stream_closed, stream_exists, added_inactive, added_active). The single unlabeled value is gone. `stats.wakeups` still holds the total.",
+    "why": "Breaks wakeups down by where they came from and how they ended, for better observability.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Dashboards or alerts that query unlabeled `blind_peer_wakeups` must change to `sum(blind_peer_wakeups)` or filter by the new labels."
+  }
+}

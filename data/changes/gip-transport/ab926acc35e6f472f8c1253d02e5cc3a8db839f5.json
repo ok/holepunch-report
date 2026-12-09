@@ -1,0 +1,23 @@
+{
+  "repo": "gip-transport",
+  "sha": "ab926acc35e6f472f8c1253d02e5cc3a8db839f5",
+  "date": "2026-11-25T16:57:51+01:00",
+  "subject": "dep-fix (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/gip-transport/pull/11",
+  "release": "3.2.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use the published gip-remote ^2.4.0 instead of a git branch",
+    "category": "fix",
+    "impact": "low",
+    "what": "The `gip-remote` dependency now points to the npm release `^2.4.0` instead of the `versioned-links` GitHub branch.",
+    "why": "Versioned-link support appears to be published in `gip-remote` 2.4.0, so the temporary git dependency is no longer needed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The package installs from the npm registry again, with no git dependency."
+  }
+}

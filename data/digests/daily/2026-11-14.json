@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-14",
+  "headline": "Quiet day: only internal maintenance, including an update of libqjs to a newer QuickJS revision",
+  "overview": "There were two changes across the organization and both were internal. libqjs moved its bundled QuickJS engine to upstream revision e585640 with no API change, and gear got an empty commit. Application developers don't need to do anything.",
+  "highlights": [],
+  "stats": {
+    "changes": 2,
+    "repos": 2,
+    "by_impact": {
+      "none": 1,
+      "low": 1
+    },
+    "by_category": {
+      "internal": 2
+    }
+  },
+  "model": "opus"
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "ccc8b75346438b3c550fcd04fa2f1447f341fc2a",
+  "date": "2026-11-20T23:24:37+02:00",
+  "subject": "feat: browse the repo at any commit (#32)",
+  "pr": 32,
+  "url": "https://github.com/holepunchto/gear/pull/32",
+  "release": null,
+  "files": 8,
+  "additions": 118,
+  "deletions": 18,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Browse a repo's files at any commit using a full oid or a 7+ character prefix",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The tree, file, raw and commits routes now accept a full commit oid, or a unique prefix of at least 7 characters, wherever a branch or tag name works. Adds `getCommitTarget` and `openDrive`, which serve files from the commit's tree objects. The ref kind can now be 'commit'. At a commit, tree rows show no last-commit attribution, and the commit page gets a \"Browse files at this commit\" link.",
+    "why": "So users can look at the repo as it was at a given commit, served the same way gip-remote serves tags.",
+    "why_source": "commit-message",
+    "for_app_developers": "URLs like `/<repo>/<oid>/` and `/api/raw/<repo>/<oid>/...` now resolve. Code that checks `ref.kind` should handle the new 'commit' value."
+  }
+}

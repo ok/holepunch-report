@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-rust",
+  "sha": "973c5f147418db619cde27c9a3c52099c31163a2",
+  "date": "2026-11-24T14:28:54+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-rust/commit/973c5f147418db619cde27c9a3c52099c31163a2",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README stub",
+    "category": "internal",
+    "impact": "none",
+    "what": "Added a README with the repository name and description.",
+    "why": "Repository setup.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

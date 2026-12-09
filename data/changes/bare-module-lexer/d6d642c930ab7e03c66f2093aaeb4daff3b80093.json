@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module-lexer",
+  "sha": "d6d642c930ab7e03c66f2093aaeb4daff3b80093",
+  "date": "2026-12-09T08:30:40+01:00",
+  "subject": "Support `Object.defineProperty()` (#54)",
+  "pr": 54,
+  "url": "https://github.com/holepunchto/bare-module-lexer/pull/54",
+  "release": "1.9.0",
+  "files": 2,
+  "additions": 81,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Detect `Object.defineProperty(exports, 'name', …)` as an export",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Calls of the form `Object.defineProperty(exports, 'name', …)` or `Object.defineProperty(module.exports, \"name\", …)` now add an export with that name. The position starts at `Object`. Other targets, `a.Object.defineProperty` and `Object.keys(exports)` are ignored.",
+    "why": "Not stated. The diff adds detection for this common CommonJS export pattern, which transpilers often emit.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "CommonJS modules that define exports with `Object.defineProperty` now report those names, so export lists may grow for such code."
+  }
+}

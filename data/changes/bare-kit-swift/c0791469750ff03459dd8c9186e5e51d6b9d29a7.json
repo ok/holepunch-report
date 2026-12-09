@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-swift",
+  "sha": "c0791469750ff03459dd8c9186e5e51d6b9d29a7",
+  "date": "2026-12-01T09:03:14+01:00",
+  "subject": "Add note on entitlement requirement",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-swift/commit/c0791469750ff03459dd8c9186e5e51d6b9d29a7",
+  "release": "2.5.1",
+  "files": 1,
+  "additions": 7,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Document that V8 on iOS devices needs the extended virtual addressing entitlement",
+    "category": "docs",
+    "impact": "medium",
+    "what": "The README now says iOS device apps using V8 must be signed with com.apple.developer.kernel.extended-virtual-addressing, and includes the plist snippet.",
+    "why": "V8 reserves more virtual memory than iOS allows by default, and without the entitlement the app aborts when the first worklet starts.",
+    "why_source": "commit-message",
+    "for_app_developers": "If you ship V8 on iOS devices, add the extended virtual addressing entitlement. You can also switch to the JavaScriptCore trait."
+  }
+}

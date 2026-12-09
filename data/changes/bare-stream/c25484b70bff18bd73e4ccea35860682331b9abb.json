@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stream",
+  "sha": "c25484b70bff18bd73e4ccea35860682331b9abb",
+  "date": "2026-11-28T14:01:52+01:00",
+  "subject": "Run tests in Node.js and fix some issues (#35)",
+  "pr": 35,
+  "url": "https://github.com/holepunchto/bare-stream/pull/35",
+  "release": null,
+  "files": 3,
+  "additions": 13,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "WritableStream close() now runs at end of stream; non-buffer writes no longer break byte-length counting",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "In web.js, the underlying sink's close() for WritableStream used to be called right away when the stream was constructed, and its result was awaited on destroy. Now close() is called from _final, after start() has finished, when the stream ends. In index.js, the writable byte-length function no longer assumes every chunk has a byteLength. Chunks without a numeric byteLength now count as 1024 bytes. Tests now run in both Bare and Node.js.",
+    "why": "The commit message says these issues turned up when the tests were first run under Node.js. Calling close() at construction ran the sink's cleanup too early. Reading chunk.byteLength failed or returned undefined for chunks that aren't buffers.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "WritableStream sinks now get close() once, after start() and after all writes have finished, as the WHATWG spec requires. If your code relied on close() firing early, update it. Writable streams that take strings or objects now count each chunk as 1024 bytes toward the highWaterMark, so backpressure for those streams may change."
+  }
+}

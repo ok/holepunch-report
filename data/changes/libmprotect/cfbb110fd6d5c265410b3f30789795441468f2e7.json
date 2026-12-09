@@ -1,0 +1,23 @@
+{
+  "repo": "libmprotect",
+  "sha": "cfbb110fd6d5c265410b3f30789795441468f2e7",
+  "date": "2026-11-23T12:15:21+01:00",
+  "subject": "bump libsodium to 79a59b7 for clang 22 support on windows (#1)",
+  "pr": 1,
+  "url": "https://github.com/holepunchto/libmprotect/pull/1",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump bundled libsodium to 79a59b7 so Windows builds work with clang 22",
+    "category": "fix",
+    "impact": "low",
+    "what": "The pinned libsodium in CMakeLists.txt moves from e18eee6 to 79a59b7. The new version enables the evex512 target feature only for clang 18-21, not for every clang from 18 up.",
+    "why": "LLVM removed evex512. Because of that, the clang-cl bundled with bare-make drops the whole target attribute, and the AVX512 Argon2 code fails to compile on Windows.",
+    "why_source": "commit-message",
+    "for_app_developers": "If your Windows builds failed under clang 22 (for example the clang-cl that comes with bare-make), they should compile now. You don't need to change any code."
+  }
+}

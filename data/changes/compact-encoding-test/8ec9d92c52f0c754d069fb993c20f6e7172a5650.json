@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "8ec9d92c52f0c754d069fb993c20f6e7172a5650",
+  "date": "2026-11-18T18:37:59+05:30",
+  "subject": "Name what the buffer cases check (#177)",
+  "pr": 177,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/177",
+  "release": "0.3.0",
+  "files": 5,
+  "additions": 17,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Buffer case renamed and new case with a 0xfd-prefixed count",
+    "category": "breaking",
+    "impact": "low",
+    "what": "Renames `buffer-count-past-the-ceiling` to `buffer-count-past-what-the-input-holds` and adds `buffer-count-prefixed`, a 253-byte buffer whose count uses the `fd` form. The spec now says a fixed codec carries the width it was built with.",
+    "why": "The old name implied a ceiling buffers do not have, no buffer case had a count past `0xfd`, and the old width wording did not fit `fixed(3)`, which has no name.",
+    "why_source": "commit-message",
+    "for_app_developers": "Update references to the old case id and make sure your buffer encoder uses the multi-byte uint count."
+  }
+}

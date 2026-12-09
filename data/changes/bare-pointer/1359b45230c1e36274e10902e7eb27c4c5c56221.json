@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pointer",
+  "sha": "1359b45230c1e36274e10902e7eb27c4c5c56221",
+  "date": "2026-12-03T12:48:59+01:00",
+  "subject": "Update `bare-ndk` (#24)",
+  "pr": 24,
+  "url": "https://github.com/holepunchto/bare-pointer/pull/24",
+  "release": "0.2.1",
+  "files": 3,
+  "additions": 23,
+  "deletions": 20,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Android backend now requires bare-ndk 0.4 views",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The bare-ndk dependency moves from ^0.3.4 to ^0.4.0. The Android backend now uses that version's method-style API, including getRootView(), getLocationInWindow(), getWidth()/getHeight(), getResources() and the ACTION_* constants.",
+    "why": "To follow the API changes in bare-ndk 0.4.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "On Android, pass views created with bare-ndk 0.4. Views from bare-ndk 0.3 lack the methods the backend now calls."
+  }
+}

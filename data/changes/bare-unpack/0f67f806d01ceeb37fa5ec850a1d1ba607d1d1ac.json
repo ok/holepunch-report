@@ -1,0 +1,23 @@
+{
+  "repo": "bare-unpack",
+  "sha": "0f67f806d01ceeb37fa5ec850a1d1ba607d1d1ac",
+  "date": "2026-11-26T15:29:09+01:00",
+  "subject": "Preserve `type` for modules (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/bare-unpack/pull/7",
+  "release": "1.2.1",
+  "files": 3,
+  "additions": 16,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Repacked bundles now keep each module's `type`",
+    "category": "fix",
+    "impact": "low",
+    "what": "When `unpack()` rebuilds the result bundle, it now copies each module's `type` (for example 'script') from the source bundle, along with mode and imports. The minimum `bare-bundle` version is now ^1.12.0.",
+    "why": "Module types were lost on repack, so a file marked as 'script' did not keep that type. A test checks that the type is preserved.",
+    "why_source": "tests",
+    "for_app_developers": "The bundle returned by `unpack()` now keeps each module's original type. You no longer need to set types again after unpacking."
+  }
+}

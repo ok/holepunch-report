@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module-traverse",
+  "sha": "736a19d4afdcea7733dc8f4e82d66554818eedd7",
+  "date": "2026-11-26T12:46:39+01:00",
+  "subject": "Fix `patternMatches()` issues and update documentation",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-module-traverse/commit/736a19d4afdcea7733dc8f4e82d66554818eedd7",
+  "release": "2.8.0",
+  "files": 4,
+  "additions": 387,
+  "deletions": 105,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix asset pattern matching: conditions, negation, and resolved listings",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`patternMatches()` was rewritten. A conditional object now applies the first condition that matches (`default` or in `conditions`). If that condition's value is a nested condition object and none of its conditions match, it falls through to the next one. An array of condition sets applies each set. Negation (`!`) now removes the right entry and no longer misbehaves when the URL was never matched or nothing matched. A `listPrefix` result with `resolved = true` skips `resolveModule` for assets. The generator API docs moved from the README to `index.d.ts`, and `patternMatches` now has a type declaration.",
+    "why": "Conditional and negated `assets` patterns in package manifests matched the wrong files, and drivers needed a way to supply URLs that are already resolved.",
+    "why_source": "tests",
+    "for_app_developers": "`package.json#assets` with conditional or negated patterns may now select different files than before, so check your bundled assets. To skip post-resolution, set `resolved = true` on the array that `listPrefix` returns."
+  }
+}

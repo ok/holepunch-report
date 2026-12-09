@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-type-strip",
+  "sha": "e8c8b5934455d4f545e582c601425526ef2389b9",
+  "date": "2026-12-04T15:54:29+01:00",
+  "subject": "Add `/module` subpath (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/bare-bundle-type-strip/pull/2",
+  "release": "0.1.1",
+  "files": 5,
+  "additions": 211,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `bare-bundle-type-strip/module` for stripping one module at a time",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a `/module` subpath export, typeStripModule(url, source, { type }). It returns the stripped source, the extension to store the module under, and a `specifiers` map from each relative or absolute import of a TypeScript file to the URL of its renamed .js/.cjs/.mjs/.jsx file. Specifiers in the source are left unchanged. Package imports, addons and assets are not reported, and non-module files are returned unchanged. Adds a dependency on bare-module-lexer.",
+    "why": "Lets callers strip types from individual modules before a bundle exists and record resolutions for the renamed files themselves.",
+    "why_source": "commit-message",
+    "for_app_developers": "If you build bundles module by module, call typeStripModule on each one, store it under the returned extension, and record `specifiers` as its resolutions. Errors include the module URL."
+  }
+}

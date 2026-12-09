@@ -1,0 +1,23 @@
+{
+  "repo": "libqjsng",
+  "sha": "47be7244a21a5694508a2a50949a7ae0a42bad7c",
+  "date": "2026-11-11T19:50:35+01:00",
+  "subject": "Align with `libjs`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjsng/commit/47be7244a21a5694508a2a50949a7ae0a42bad7c",
+  "release": null,
+  "files": 2,
+  "additions": 238,
+  "deletions": 59,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Align exception, microtask, promise and teardown behaviour with libjs",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "Several calls now fail if an exception is already pending: js_create_date, js_create_promise, js_resolve_deferred, js_reject_deferred, js_queue_microtask and js_queue_microtask_with_callback. Adding the same teardown callback twice, adding one after the queue has drained, or removing one that was never added now throws. js_coerce_to_number, js_coerce_to_string and js_instanceof now run a microtask checkpoint. Unhandled rejections are reported in the order they happened, an exception thrown by the rejection handler stays pending, and checkpoints are skipped while execution is terminating. The error `code` is now set as an own data property. js_fatal_exception does nothing if no handler is set. js_is_detachable_arraybuffer is new.",
+    "why": "To match the behaviour of the reference libjs implementation.",
+    "why_source": "commit-message",
+    "for_app_developers": "Check your teardown add/remove calls and any code that calls these functions while an exception is pending, because they now return errors. Rejection handlers now run in a different order and their exceptions reach the caller."
+  }
+}

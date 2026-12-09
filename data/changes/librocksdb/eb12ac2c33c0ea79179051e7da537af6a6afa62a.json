@@ -1,0 +1,23 @@
+{
+  "repo": "librocksdb",
+  "sha": "eb12ac2c33c0ea79179051e7da537af6a6afa62a",
+  "date": "2026-11-30T13:15:37+01:00",
+  "subject": "Expose synced writes (#49)",
+  "pr": 49,
+  "url": "https://github.com/holepunchto/librocksdb/pull/49",
+  "release": null,
+  "files": 4,
+  "additions": 101,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add a sync option to write options for durable writes",
+    "category": "feature",
+    "impact": "medium",
+    "what": "rocksdb_write_options_t gains a sync field (version 1, default false). When it is true, a write returns only after the WAL has been flushed to disk.",
+    "why": "Lets callers ask for durable writes per batch.",
+    "why_source": "code-comments",
+    "for_app_developers": "Set write_options.sync = true for writes that must survive a crash, at the cost of extra latency. Existing writes are unchanged."
+  }
+}

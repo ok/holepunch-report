@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-napi",
+  "sha": "694ae8b7ff92ebf7154d5133c1ad18d77c72dbc3",
+  "date": "2026-11-12T09:50:35+01:00",
+  "subject": "Add FreeRTOS support (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/cmake-napi/pull/11",
+  "release": "1.4.0",
+  "files": 1,
+  "additions": 17,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add FreeRTOS platform and armv8m/riscv32 architectures",
+    "category": "feature",
+    "impact": "low",
+    "what": "`napi_platform` now recognises `freertos`, and `napi_arch` maps `armv8m` and `riscv32` instead of returning `unknown`. On FreeRTOS hosts, `add_napi_module` turns off position-independent code and returns after setting up the object library, so it creates no shared `_module` library and no install rule.",
+    "why": "FreeRTOS has no dynamic loader, so addons there can only be linked statically from the object library (per code comment).",
+    "why_source": "code-comments",
+    "for_app_developers": "You can now target FreeRTOS. Link the addon's object library statically into your firmware, because no `.node` file is produced. Targets that used to resolve to `-unknown` for armv8m or riscv32 now get a named arch."
+  }
+}

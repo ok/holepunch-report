@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-golang",
+  "sha": "016ed2dd0554cf2ad449b16e268e2f9881d370cd",
+  "date": "2026-11-24T14:20:41+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-golang/commit/016ed2dd0554cf2ad449b16e268e2f9881d370cd",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README stub",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a two-line README.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "a28a5c49b7676d6801c22e3c0c9950dfdc5787ae",
+  "date": "2026-11-17T13:29:53+05:30",
+  "subject": "Record the combinators finish test (#157)",
+  "pr": 157,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/157",
+  "release": "0.3.0",
+  "files": 1,
+  "additions": 24,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Record the combinators finish-test run",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a write-up of the combinators finish test under test/agents.",
+    "why": "To record that the combinators can be implemented from the spec alone.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

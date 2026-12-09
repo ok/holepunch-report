@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "f070fa6b4db902939644713e840b4cc7ea6923e0",
+  "date": "2026-11-20T23:24:29+02:00",
+  "subject": "feat: redesign the app shell (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/gear/pull/7",
+  "release": null,
+  "files": 1,
+  "additions": 175,
+  "deletions": 130,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Redesigned app header, plus a bottom nav bar on phones",
+    "category": "feature",
+    "impact": "low",
+    "what": "The header now has a logo and wordmark, Library/Discover/Settings nav, a search field, a peer pill that glows when peers > 0 and also shows the blind peer count, and the avatar. On phones the hamburger menu is replaced by a floating bottom bar. Content gets padding and safe-area insets so the bar doesn't cover it.",
+    "why": "Phase 2 of the redesign: the app shell from the mockup.",
+    "why_source": "commit-message",
+    "for_app_developers": "The 'Repos' nav item is now 'Library'. Discover and Search currently open the search overlay. The layout reads blindPeers from the global SSE stats."
+  }
+}

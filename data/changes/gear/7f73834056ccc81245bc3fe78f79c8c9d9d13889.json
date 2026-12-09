@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "7f73834056ccc81245bc3fe78f79c8c9d9d13889",
+  "date": "2026-11-20T23:24:32+02:00",
+  "subject": "feat: dedicated Discover page (#20)",
+  "pr": 20,
+  "url": "https://github.com/holepunchto/gear/pull/20",
+  "release": null,
+  "files": 3,
+  "additions": 371,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New /discover page with search and sorting by name or size",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a /discover route that lists the manifest with search on name and description (kept in `?q=`) and sorting by name or size (kept in `?sort=size`). Sizes come from the link's length hint. Each repo shows either 'In library' or an Add button that uses the existing addFromSource action. The library page now shows only 8 discover repos and a 'Show more' link, and the nav points to /discover instead of /#discover.",
+    "why": "Gives the full manifest its own page with search, so the library page stays short.",
+    "why_source": "commit-message",
+    "for_app_developers": "Links to /#discover should now go to /discover. Discover searches can be shared as URLs using `q` and `sort`."
+  }
+}

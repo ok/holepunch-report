@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "96177294d970e38022cae941002e4956c9d54229",
+  "date": "2026-11-11T14:30:25+01:00",
+  "subject": "Use `bare-host-parser` (#274)",
+  "pr": 274,
+  "url": "https://github.com/holepunchto/bare/pull/274",
+  "release": "1.37.1",
+  "files": 3,
+  "additions": 10,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Derive addon resolution conditions from the host with `bare-host-parser`",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Addon resolution conditions now come from `bare-host-parser`'s `conditions(host)` instead of splitting the host string on `-`.",
+    "why": "Splitting on `-` gives wrong conditions for hosts whose architecture contains a dash, such as `arm64-32`.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Hosts with a dash in the architecture, such as `arm64-32`, now get the correct conditions. This code path was later removed together with the deprecated `Addon.resolve`."
+  }
+}

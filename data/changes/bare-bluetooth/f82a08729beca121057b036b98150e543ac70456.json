@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth",
+  "sha": "f82a08729beca121057b036b98150e543ac70456",
+  "date": "2026-11-23T13:11:15+01:00",
+  "subject": "fix: an empty read is an empty buffer (#45)",
+  "pr": 45,
+  "url": "https://github.com/holepunchto/bare-bluetooth/pull/45",
+  "release": "0.6.8",
+  "files": 4,
+  "additions": 30,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Empty characteristic reads and notifications now give an empty Uint8Array, not null",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "On Android, Apple and Linux, `read` and `notify` events now pass a zero-length `Uint8Array` when the native layer returns null or undefined data.",
+    "why": "Android returns a zero-length characteristic value as null. The change gives callers a single value for 'no bytes'.",
+    "why_source": "code-comments",
+    "for_app_developers": "Data in `read` and `notify` events is never null now. Code that checked for null to detect an empty value should check `data.length === 0` instead."
+  }
+}

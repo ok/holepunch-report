@@ -1,0 +1,23 @@
+{
+  "repo": "speedtest-p2p",
+  "sha": "c3a94205a89643165e42dfdc49ec516028e2fceb",
+  "date": "2026-11-26T13:58:33-03:00",
+  "subject": "Pear json (#5)",
+  "pr": 5,
+  "url": "https://github.com/holepunchto/speedtest-p2p/pull/5",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Set the real pear:// upgrade key in package.json",
+    "category": "feature",
+    "impact": "low",
+    "what": "In package.json, the `upgrade` field changed from the placeholder `pear://<YOUR_KEY_HERE>` to `pear://gxznazu98do8tnd438cfswqa61r86afb9mzcn1c9runc4f687ipo`.",
+    "why": "So the app points at its published Pear key for upgrades.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Builds now upgrade from the official key gxznazu98…87ipo. If you fork the app, change this field to your own key."
+  }
+}

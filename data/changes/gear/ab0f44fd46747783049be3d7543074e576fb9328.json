@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "ab0f44fd46747783049be3d7543074e576fb9328",
+  "date": "2026-11-20T23:24:42+02:00",
+  "subject": "fix: say first release, not entry #0 (#46)",
+  "pr": 46,
+  "url": "https://github.com/holepunchto/gear/pull/46",
+  "release": null,
+  "files": 5,
+  "additions": 25,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Release pages say \"first release\" or \"3rd release\" instead of \"entry #0\"",
+    "category": "fix",
+    "impact": "low",
+    "what": "Release pages, the key page, Your releases and the release log now number releases from 1 or as ordinals instead of showing the internal log index. The key page header also drops the signed count, which the seal next to it already shows.",
+    "why": "The release log index is internal and confusing to users.",
+    "why_source": "commit-message",
+    "for_app_developers": "Displayed numbers are now one higher than before. URLs still use the zero-based index."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-obfuscate",
+  "sha": "e1e01af666fa66f7f3e5b28572e7bbbf0443d3a3",
+  "date": "2026-12-04T15:54:23+01:00",
+  "subject": "Add `/module` subpath (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/bare-bundle-obfuscate/pull/2",
+  "release": "0.1.1",
+  "files": 11,
+  "additions": 481,
+  "deletions": 138,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add bare-bundle-obfuscate/module to obfuscate a single module",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The new subpath export obfuscateModule(url, source, opts) takes the same options plus an optional type and returns { source, extension }. The URL seeds the output, so results are deterministic. Files a bundle would leave untouched are returned as they are. Option parsing and error formatting were moved into shared lib files; the behaviour of obfuscate() is unchanged.",
+    "why": "Lets callers obfuscate modules one at a time before a bundle exists.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use require('bare-bundle-obfuscate/module') for per-module pipelines. Syntax errors throw a SyntaxError that gives the url:line:column."
+  }
+}

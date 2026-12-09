@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "ce5cdd579765ac3397326b97f543f2d5b71a901b",
+  "date": "2026-11-11T16:04:34+05:30",
+  "subject": "Move the pin to 3.6.0 (#145)",
+  "pr": 145,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/145",
+  "release": "0.3.0",
+  "files": 10,
+  "additions": 33,
+  "deletions": 27,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Pin compact-encoding 3.6.0: fixed-width integers now refuse values that don't fit instead of truncating",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The rule `fixed-width-truncates-high-bytes` is replaced by `fixed-width-refuses-overflow`, which is marked unrepresentable. `uint8` given 256 and `int8` given 128 or 4503599627370495 now answer `refused` where they used to answer hex `00` or `fe`. Case ids `uint8-truncates` and `int8-truncates` are renamed to `*-past-width`.",
+    "why": "The reference (3.6.0) now refuses an overflowing fixed-width value, so the corpus pin and its answers move with it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Ports that keep the low bytes now fail these cases and must refuse instead. Harnesses that look up cases by id must use the new `*-past-width` ids."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "b7476c15d6968db075a69c6338703c0e3fb8a461",
+  "date": "2026-11-16T09:00:43+01:00",
+  "subject": "Always mark module symbols as exported and visible (#281)",
+  "pr": 281,
+  "url": "https://github.com/holepunchto/bare/pull/281",
+  "release": "1.38.0",
+  "files": 1,
+  "additions": 8,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`BARE_MODULE` always exports its registration symbols",
+    "category": "fix",
+    "impact": "low",
+    "what": "The `BARE_MODULE` macro now marks the generated name and register functions with `__declspec(dllexport)` or default visibility.",
+    "why": "Addons built with hidden visibility by default would otherwise not expose the symbols Bare looks up when loading them.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Addons compiled with `-fvisibility=hidden` or without export flags now load without extra export configuration."
+  }
+}

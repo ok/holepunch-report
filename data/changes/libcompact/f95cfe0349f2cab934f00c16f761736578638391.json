@@ -1,0 +1,23 @@
+{
+  "repo": "libcompact",
+  "sha": "f95cfe0349f2cab934f00c16f761736578638391",
+  "date": "2026-11-25T19:03:03+05:30",
+  "subject": "add a utf8 decoder that replaces ill-formed sequences (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/libcompact/pull/17",
+  "release": null,
+  "files": 5,
+  "additions": 105,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add compact_decode_utf8_with_replacement, which replaces invalid UTF-8 with U+FFFD",
+    "category": "feature",
+    "impact": "medium",
+    "what": "New compact_decode_utf8_with_replacement decodes into a caller-owned utf8_string_t and replaces invalid UTF-8 sequences with U+FFFD. A length that goes past the end of the buffer returns an error. compact_decode_utf8 is unchanged.",
+    "why": "Callers of compact_decode_utf8 have no way to tell that it returned invalid bytes. The new function sits beside the old one so existing callers see no change.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use it when you need valid UTF-8 that does not point into the input buffer. Set up the result with utf8_string_init() before the call and free it with utf8_string_destroy() afterwards."
+  }
+}

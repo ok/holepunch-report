@@ -1,0 +1,23 @@
+{
+  "repo": "pear-install",
+  "sha": "662427d686b6f7986cf92c7b229bfbe143029f94",
+  "date": "2026-11-25T14:20:22+01:00",
+  "subject": "bump v2.0.0 (#48)",
+  "pr": 48,
+  "url": "https://github.com/holepunchto/pear-install/pull/48",
+  "release": "2.1.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump version to 2.0.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Version bumped from 1.6.0 to 2.0.0.",
+    "why": "Release that includes the breaking API change to Install.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed. See the corestore/swarm breaking change in this release."
+  }
+}

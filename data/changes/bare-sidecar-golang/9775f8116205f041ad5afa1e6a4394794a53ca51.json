@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-golang",
+  "sha": "9775f8116205f041ad5afa1e6a4394794a53ca51",
+  "date": "2026-11-30T13:36:16+01:00",
+  "subject": "Update Bare and align with `bare-sidecar`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-golang/commit/9775f8116205f041ad5afa1e6a4394794a53ca51",
+  "release": null,
+  "files": 7,
+  "additions": 113,
+  "deletions": 115,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Sidecar always exits when Bare.IPC closes, including when the host ends its side; Bare 1.39.0",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`Bare.IPC` is now opened with `allowHalfOpen: false` and always calls `Bare.exit()` on 'close'. Before, adding your own 'close' listener turned off the automatic exit. Ending the connection from the Go side now also closes the sidecar's side, so the process exits. The bundled Bare moves from 1.38.0 to 1.39.0. Docs now state that a relative entry point is resolved against the process working directory and that standard I/O left unset goes to the null device.",
+    "why": "To match `bare-sidecar`, and so the process exits when the host goes away without closing the connection.",
+    "why_source": "code-comments",
+    "for_app_developers": "Sidecar scripts can no longer keep running after `Bare.IPC` closes by adding a 'close' listener. Do any final work in `Bare.on('exit')`, and set `Bare.exitCode` to choose the exit code. `Versions()[\"bare\"]` now reports 1.39.0."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libcompact",
+  "sha": "3035cc8337dacb7c3173240e53f10822af0903f7",
+  "date": "2026-11-25T18:58:42+05:30",
+  "subject": "say that the decoded utf8 view is unvalidated (#16)",
+  "pr": 16,
+  "url": "https://github.com/holepunchto/libcompact/pull/16",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Document that compact_decode_utf8 does not check that its bytes are valid UTF-8",
+    "category": "docs",
+    "impact": "low",
+    "what": "A header comment now says the view from compact_decode_utf8 points into the decode buffer and may hold invalid UTF-8.",
+    "why": "The type name utf8_string_view_t suggests validated UTF-8, which the function does not guarantee.",
+    "why_source": "commit-message",
+    "for_app_developers": "If you decode untrusted input, validate the view yourself or use the new decoder that replaces invalid bytes. Keep the input buffer alive while you use the view."
+  }
+}

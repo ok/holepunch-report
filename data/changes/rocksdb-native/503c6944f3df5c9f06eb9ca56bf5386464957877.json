@@ -1,0 +1,23 @@
+{
+  "repo": "rocksdb-native",
+  "sha": "503c6944f3df5c9f06eb9ca56bf5386464957877",
+  "date": "2026-11-26T15:12:56+01:00",
+  "subject": "Add reclaim option to compact and compactRange (#136)",
+  "pr": 136,
+  "url": "https://github.com/holepunchto/rocksdb-native/pull/136",
+  "release": "3.20.0",
+  "files": 3,
+  "additions": 207,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `reclaim` option for `compact()` and `compactRange()` to give disk space back",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Passing `{ reclaim: true }` to `compact()` or `compactRange()` forces bottommost-level compaction and blob garbage collection (FORCE policy, age cutoff 1). If you pass `bottommostLevelCompaction` or the blob GC options explicitly, those still take precedence.",
+    "why": "Default compaction leaves the bottommost level and partly dead blob files alone, so space from deleted data, such as data that was pinned by a snapshot, isn't reclaimed.",
+    "why_source": "commit-message",
+    "for_app_developers": "After a large delete such as `deleteRange`, call `compactRange(start, end, { reclaim: true })` to free disk space. This compaction costs more than a regular one."
+  }
+}

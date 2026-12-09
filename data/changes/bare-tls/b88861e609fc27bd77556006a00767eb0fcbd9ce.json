@@ -1,0 +1,23 @@
+{
+  "repo": "bare-tls",
+  "sha": "b88861e609fc27bd77556006a00767eb0fcbd9ce",
+  "date": "2026-11-09T08:45:49+01:00",
+  "subject": "Use the static Android C++ STL",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-tls/commit/b88861e609fc27bd77556006a00767eb0fcbd9ce",
+  "release": "3.2.1",
+  "files": 2,
+  "additions": 8,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build Android prebuilds with the static C++ STL",
+    "category": "internal",
+    "impact": "low",
+    "what": "Android prebuilds are now compiled with ANDROID_STL=c++_static instead of c++_shared.",
+    "why": "Not stated. The change switches the prebuilds to link the C++ runtime statically instead of sharing it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Android prebuilds no longer link the shared libc++ runtime. Usually no action is needed."
+  }
+}

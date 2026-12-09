@@ -1,0 +1,23 @@
+{
+  "repo": "bare-tls",
+  "sha": "200ba8ed69f0c397588d1c8fba62416344eef0ad",
+  "date": "2026-11-24T08:56:23+01:00",
+  "subject": "Reject embedded `NULL` bytes (#55)",
+  "pr": 55,
+  "url": "https://github.com/holepunchto/bare-tls/pull/55",
+  "release": "4.1.2",
+  "files": 3,
+  "additions": 27,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reject TLS host names that contain null bytes",
+    "category": "security",
+    "impact": "medium",
+    "what": "Creating a TLSSocket with a host that contains '\\0' now throws a TypeError, both in JavaScript and in the native binding.",
+    "why": "Embedded null bytes could truncate the host in C, so a name like 'www.example.com\\0.evil.com' might be checked as a different host.",
+    "why_source": "tests",
+    "for_app_developers": "Hosts that contain null bytes now throw instead of connecting. Validate or clean host input if it can come from untrusted sources."
+  }
+}

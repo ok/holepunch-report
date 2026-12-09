@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-apple",
+  "sha": "3560c50b7a8e8f91bdeb4b29669d8885dd167b2b",
+  "date": "2026-12-01T14:40:20+01:00",
+  "subject": "feat: add argument validation and destroy guards (#104)",
+  "pr": 104,
+  "url": "https://github.com/holepunchto/bare-bluetooth-apple/pull/104",
+  "release": "0.8.3",
+  "files": 14,
+  "additions": 416,
+  "deletions": 21,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Public APIs now validate arguments and throw DESTROYED after destroy",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Central, PeripheralManager, Peripheral, Service and Characteristic now validate their arguments. Bad input throws a TypeError or RangeError: UUIDs must be full 128-bit or short 16-bit strings, data must be a Uint8Array, flags must be booleans, opts must be objects, and psm/result/permissions must be integers within range. Central and PeripheralManager methods now throw a BluetoothError with code DESTROYED after destroy(), and L2CAPChannel's psm and peer getters throw DESTROYED once the channel is destroyed. Argument checks run before the destroyed check.",
+    "why": "Bad input is now rejected early with a clear message, and objects that have been destroyed can no longer be used.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Make sure UUIDs are well-formed strings (malformed values such as '0000-0000-0000-0000' are now rejected), pass payloads as Uint8Array, and pass real booleans rather than truthy values. Expect exceptions instead of silent failures when you call methods after destroy()."
+  }
+}

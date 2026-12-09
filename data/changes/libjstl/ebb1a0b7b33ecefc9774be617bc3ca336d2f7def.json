@@ -1,0 +1,23 @@
+{
+  "repo": "libjstl",
+  "sha": "ebb1a0b7b33ecefc9774be617bc3ca336d2f7def",
+  "date": "2026-12-03T11:07:30+01:00",
+  "subject": "Add `js_data_t<T>`, improve exceptions, add `float` (#23)",
+  "pr": 23,
+  "url": "https://github.com/holepunchto/libjstl/pull/23",
+  "release": null,
+  "files": 10,
+  "additions": 929,
+  "deletions": 62,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Add js_data_t<T>, float, std::variant, public js_check_exception; change exceptions and optional",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Adds js_data_t<T> for passing user data to native functions through js_create_function/js_set_property/js_set_element, a float type mapping, std::variant support, and a public js_check_exception() that replaces js__check_exception. js_exception_t no longer derives from std::runtime_error. The thrown exception now derives from both js_exception_t and std::invalid_argument (TypeError), std::out_of_range (RangeError) or std::runtime_error (anything else). std::optional<T> of string, object or function types now reads null as no value and writes no value as null instead of undefined.",
+    "why": "Native functions need a way to receive bound data. JavaScript errors also needed to reach C++ as standard exception types, and native errors rethrown from C++ now keep their original JavaScript error.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Code that catches js_exception_t and calls what() must now catch std::exception or std::runtime_error, or another std type, to get the message. Callers of js__check_exception should switch to js_check_exception. JavaScript code that expects undefined from a missing std::optional<std::string> or object result will now get null."
+  }
+}

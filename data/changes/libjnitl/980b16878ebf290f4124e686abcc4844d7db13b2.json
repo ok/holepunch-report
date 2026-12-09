@@ -1,0 +1,23 @@
+{
+  "repo": "libjnitl",
+  "sha": "980b16878ebf290f4124e686abcc4844d7db13b2",
+  "date": "2026-12-01T15:59:50+01:00",
+  "subject": "Switch to `cmake-prelude` and support building without a C++ runtime (#18)",
+  "pr": 18,
+  "url": "https://github.com/holepunchto/libjnitl/pull/18",
+  "release": null,
+  "files": 28,
+  "additions": 1408,
+  "deletions": 1113,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Split std support into <jnitl/std.h>, make core header usable without a C++ runtime",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`<jnitl.h>` no longer depends on the C++ standard library and works with `-fno-exceptions -fno-rtti` and no linked C++ runtime. Support for `std::string`, `std::vector`, `std::array`, the `std::pair`-returning `java_vm_t::create`, `std::optional`-returning `get_created`/`get_env` and `java_array_t::slice` moved to the new `<jnitl/std.h>`. New int-returning `create`/`get_created`/`get_env` overloads were added. `java_check_exception` now returns `bool`. When exceptions are disabled, failures leave a Java exception pending and return default values. `java_primitive_array_t` was replaced by `java_array_t<T>` specialisations, with pointer-and-length `copy_to`/`copy_from` and support for `char16_t` arrays. Object arrays get `get`/`set`. The CMake setup now uses cmake-prelude, and tests link `jnitl::headers`. A long API reference was added to the README.",
+    "why": "To let the library be used in builds without a C++ runtime, such as Android with `ANDROID_STL=none`, while keeping standard-library conveniences optional.",
+    "why_source": "commit-message",
+    "for_app_developers": "Include `<jnitl/std.h>` wherever you use `std::string`, `std::vector`, `std::optional` or `auto [vm, env] = java_vm_t::create()`. Update CMake to link the new header target (`jnitl::headers`). Replace `java_primitive_array_t` and `java_array_t<char>` with `java_array_t<T>` (use `char16_t` for Java char arrays)."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libmqjs",
+  "sha": "d427cb7880a431f6ccf49a9b050dbbbb84978fd5",
+  "date": "2026-11-13T08:03:52+01:00",
+  "subject": "Only build shared library when supported",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libmqjs/commit/d427cb7880a431f6ccf49a9b050dbbbb84978fd5",
+  "release": null,
+  "files": 1,
+  "additions": 35,
+  "deletions": 27,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Only build the shared library on platforms that support it",
+    "category": "fix",
+    "impact": "low",
+    "what": "The `js_shared` target is now created and installed only when CMake reports that the target platform supports shared libraries. Position-independent code is enabled only in that case too.",
+    "why": "Builds previously tried to create a shared library on targets that cannot produce one.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "On platforms without shared libraries, link `js_static`, because `js_shared` is no longer defined there."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-host",
+  "sha": "8947a5fe57128722633c7f9bc3de5023c53f3229",
+  "date": "2026-12-07T13:04:40+01:00",
+  "subject": "Test `reload` event",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow-host/commit/8947a5fe57128722633c7f9bc3de5023c53f3229",
+  "release": null,
+  "files": 2,
+  "additions": 14,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Document and test the `reload` event on the host handle",
+    "category": "docs",
+    "impact": "low",
+    "what": "The README now says the host handle emits `reload` when the worker has restarted its bundle in place and is ready, for example after a change during development. A test checks that `host.wrap` emits `reload` when the worker sends a `reload` message.",
+    "why": "To document the `reload` event and cover it with a test so applications know when to set up the state they kept in the worker again.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Listen for `reload` on the handle from `host.wrap` and set up your worker-side state again when it fires. The library code is unchanged."
+  }
+}

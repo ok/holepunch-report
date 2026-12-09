@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "47990fa4d97e1df05e815d47eb30057b4d1f076e",
+  "date": "2026-11-19T12:47:15+01:00",
+  "subject": "support unsigned builds (#147)",
+  "pr": 147,
+  "url": "https://github.com/holepunchto/actions/pull/147",
+  "release": null,
+  "files": 2,
+  "additions": 91,
+  "deletions": 22,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "make-pear-app supports unsigned builds and fails early when signing credentials are missing",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "make-pear-app adds a `signed` input, default true. Setting `signed: false` skips certificate setup and leaves the signing identities, provisioning profile, keychain profile, WINDOWS_CERT_SHA1 and WINDOWS_SIGN_HOOK empty. When signing is on, a new first step fails the run if certificate inputs are missing: on macOS when none of the three certificates is given, on Windows when the input needed by the signing method is empty. The README now uses `cert_sha1`/`cert_pfx` as signing method values instead of `windows_cert_sha1`/`windows_cert_pfx`.",
+    "why": "To allow unsigned macOS and Windows builds and to give a clear error when credentials are missing.",
+    "why_source": "commit-message",
+    "for_app_developers": "Workflows on macOS or Windows that ran without certificate inputs now fail early unless you set `signed: false`. Your app's build config must also skip signing when the identity or hook is empty. Use `cert_sha1` or `cert_pfx` for `windows_signing_method`."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gpu-info",
+  "sha": "cfb9c530322fc2682c8daafe62197bcbf30c3c1f",
+  "date": "2026-11-20T09:16:55+01:00",
+  "subject": "Update `cmake-bare`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-gpu-info/commit/cfb9c530322fc2682c8daafe62197bcbf30c3c1f",
+  "release": "0.1.4",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to ^1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Raised the cmake-bare devDependency from ^1.1.6 to ^1.18.0.",
+    "why": "Keeps the build tooling up to date. The commit doesn't give a reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. This only changes a build-time dev dependency."
+  }
+}

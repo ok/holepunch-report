@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "8dd5a94e4c640601520406cfc2150e25b1b86560",
+  "date": "2026-11-17T15:01:13+05:30",
+  "subject": "Record the strings finish test (#161)",
+  "pr": 161,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/161",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 32,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Record the strings finish-test run",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds the strings (utf8) finish-test write-up and four TODO entries.",
+    "why": "To record gaps in the spec that the utf8 run found.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

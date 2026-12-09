@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-swift",
+  "sha": "f074e0663de6d598fea1a4b4bf8fb723d9b2b7a2",
+  "date": "2026-11-11T18:46:10+01:00",
+  "subject": "Update Bare Kit to v3.1.0 (#13)",
+  "pr": 13,
+  "url": "https://github.com/holepunchto/bare-kit-swift/pull/13",
+  "release": "2.3.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled Bare Kit to v3.1.0",
+    "category": "feature",
+    "impact": "low",
+    "what": "The framework is now built from Bare Kit v3.1.0 instead of v3.0.1.",
+    "why": "Routine dependency update; the commit gives no further reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Builds of the framework pick up Bare Kit 3.1.0 changes. Check the Bare Kit release notes for details."
+  }
+}

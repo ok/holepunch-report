@@ -1,0 +1,23 @@
+{
+  "repo": "libjerry",
+  "sha": "807963388af85107b05052a4584a4d7082c44998",
+  "date": "2026-11-26T18:56:21+01:00",
+  "subject": "Align with `libjs`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjerry/commit/807963388af85107b05052a4584a4d7082c44998",
+  "release": null,
+  "files": 1,
+  "additions": 38,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Code cache and snapshot APIs now return releasable handles",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`js_create_script_code_cache`, `js_create_function_code_cache` and `js_create_module_code_cache` now take `const void **data` plus a `js_code_cache_t **result`. The buffer must be freed with the new `js_release_code_cache`. `js_take_snapshot` gained a `js_snapshot_t **result` parameter, and `js_release_snapshot` was added.",
+    "why": "Aligns the signatures and ownership with libjs.",
+    "why_source": "commit-message",
+    "for_app_developers": "Update your call sites. Release code caches with `js_release_code_cache` instead of calling `free()` on the data."
+  }
+}

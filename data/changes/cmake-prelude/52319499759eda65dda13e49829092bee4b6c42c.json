@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "52319499759eda65dda13e49829092bee4b6c42c",
+  "date": "2026-11-16T12:11:02+01:00",
+  "subject": "Match `^`-range syntax for version resolution (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/cmake-prelude/pull/2",
+  "release": "0.1.1",
+  "files": 2,
+  "additions": 76,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Installed packages now match versions like npm's ^ range",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Replaces the SameMinorVersion check with a custom version file. A requested version accepts newer versions until its first non-zero component changes, version ranges are applied as given, and library packages built for a different pointer size are marked unsuitable.",
+    "why": "Makes CMake version resolution follow the npm `^` semantics that Holepunch packages use.",
+    "why_source": "commit-message",
+    "for_app_developers": "A `find_package(foo 1.2)` call now accepts any 1.x at or above 1.2, not only 1.2.x. A 0.x request locks the minor version. A package built for another architecture's pointer size is rejected."
+  }
+}

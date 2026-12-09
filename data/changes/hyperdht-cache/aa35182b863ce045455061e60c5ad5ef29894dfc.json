@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht-cache",
+  "sha": "aa35182b863ce045455061e60c5ad5ef29894dfc",
+  "date": "2026-12-02T20:33:14+01:00",
+  "subject": "first commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hyperdht-cache/commit/aa35182b863ce045455061e60c5ad5ef29894dfc",
+  "release": "1.0.0",
+  "files": 21,
+  "additions": 1557,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First implementation of HyperDHTCache, a HyperDB-backed closest-peers cache for dht-rpc",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the HyperDHTCache class with getClosestPeers, setClosestPeers, flush, close and a dirty count. It also ships a bundled HyperDB definition, the COLLECTION constant, and a `hyperdht-cache/build` helper that registers the struct and collection in your own schema. New writes are held in memory and written in batches once flushThreshold (default 128) is reached or flush() is called. Reads check unflushed writes first, then an Xache read cache, then the db. Entries older than maxAge (default 21 days) are not returned. Flush skips entries whose peers are unchanged and whose timestamp is within timestampSlack (default 2 hours) of the stored one.",
+    "why": "Gives dht-rpc's `cache` option a persistent store for closest peers that doesn't touch the db on every query.",
+    "why_source": "commit-message",
+    "for_app_developers": "Create a db with `HyperDB.rocks(path, HyperDHTCache.definition)`, pass `new HyperDHTCache(db)` as dht-rpc's `cache`, and on shutdown call `cache.close()` and then close the db yourself. To keep the cache in your own db, use `hyperdht-cache/build` and pass `collection`."
+  }
+}

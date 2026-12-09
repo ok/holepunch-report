@@ -1,0 +1,23 @@
+{
+  "repo": "localdrive",
+  "sha": "0cca3440b271b437455c8f486f487bb393dc3549",
+  "date": "2026-11-25T13:38:05+01:00",
+  "subject": "fix symlinks (#50)",
+  "pr": 50,
+  "url": "https://github.com/holepunchto/localdrive/pull/50",
+  "release": "2.2.2",
+  "files": 3,
+  "additions": 309,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Symlinks and file operations can no longer escape the drive root",
+    "category": "security",
+    "impact": "high",
+    "what": "symlink() now rejects targets that resolve outside the root, including relative paths like '../outside' and Windows drive-absolute paths. Writes, deletes, entry lookups and createReadStream check the real path of the parent directory and throw 'Path escapes root' if it leads outside the root, unless the drive was created with followLinks. Writing to a key that is a symlink now replaces the link instead of writing through it, and atomic temp files that are symlinks get unlinked first.",
+    "why": "Symlinks or junctions inside the drive could be used to read, write or delete files outside the root, including links that were swapped after they were created.",
+    "why_source": "tests",
+    "for_app_developers": "Code that relied on symlinks or junctions pointing outside the root will now throw 'escapes root' errors, unless the drive was created with followLinks: true. put() on a symlinked key now overwrites the link itself instead of changing the file it points to."
+  }
+}

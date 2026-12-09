@@ -1,0 +1,23 @@
+{
+  "repo": "bare-refresh",
+  "sha": "f42ede5751c819f0a8e43f99f144bcdad3162b10",
+  "date": "2026-12-04T15:32:31+01:00",
+  "subject": "Handle reload after syntax errors (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/bare-refresh/pull/15",
+  "release": "0.1.4",
+  "files": 3,
+  "additions": 24,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "An edit after a failed reload now rebuilds the app",
+    "category": "fix",
+    "impact": "medium",
+    "what": "If a reload failed (for example on a syntax error) and left nothing running, `update()` now does a full reload instead of trying to patch a graph that no longer exists. The next good edit starts a new graph and increments `generation`.",
+    "why": "A failed reload has already torn down the old graph, so there is nothing to patch and a new graph has to be built.",
+    "why_source": "code-comments",
+    "for_app_developers": "After a syntax error that stops the app, fixing the file now brings the app back without a restart. Expect the next update to be a full reload, not a hot patch."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "2e02992614ee8c05e3859dbc8c5a0bbe4700b015",
+  "date": "2026-11-24T14:41:04+01:00",
+  "subject": "Add a Dart problem matcher (#151)",
+  "pr": 151,
+  "url": "https://github.com/holepunchto/actions/pull/151",
+  "release": null,
+  "files": 1,
+  "additions": 3,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "setup-dart registers its own Dart analyzer problem matcher",
+    "category": "feature",
+    "impact": "low",
+    "what": "setup-dart now turns off the problem matcher of the upstream setup-dart action and registers dart-analyzer.json from this repository instead. That file was missing in this commit and was added in #152.",
+    "why": "To annotate dart analyze output with a custom matcher.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Analyzer errors and warnings show up as annotations in workflows. Use a version that also includes #152."
+  }
+}

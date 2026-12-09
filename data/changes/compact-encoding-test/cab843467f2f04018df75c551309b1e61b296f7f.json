@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "cab843467f2f04018df75c551309b1e61b296f7f",
+  "date": "2026-11-11T16:09:04+05:30",
+  "subject": "State what a decode mutant read (#146)",
+  "pr": 146,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/146",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 20,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Decode mutants must now state how many bytes they read",
+    "category": "internal",
+    "impact": "none",
+    "what": "The mutant check now requires a non-negative integer `read` next to `decodes`, and seven mutants gained one.",
+    "why": "Without `read`, a mutant could be reported killed even when it matched the committed answer.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

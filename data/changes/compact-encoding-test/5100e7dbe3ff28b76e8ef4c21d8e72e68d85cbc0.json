@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "5100e7dbe3ff28b76e8ef4c21d8e72e68d85cbc0",
+  "date": "2026-11-18T20:10:40+05:30",
+  "subject": "Say what read counts (#187)",
+  "pr": 187,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/187",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 1,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Spec says `read` counts from the first byte and includes length prefixes",
+    "category": "docs",
+    "impact": "low",
+    "what": "CODECS.md now says that `read` in a `decodes` answer counts bytes from the first byte the decoder was given. It covers the whole form, length or prefix bytes included, which is why an overlong form reads longer than its value.",
+    "why": "Without this, a decoder that counted only the value's bytes would give a different answer on every overlong form. A finish test found the gap.",
+    "why_source": "commit-message",
+    "for_app_developers": "Report `read` as the total bytes consumed, prefix included. A port that counts only payload bytes will fail the overlong-form cases."
+  }
+}

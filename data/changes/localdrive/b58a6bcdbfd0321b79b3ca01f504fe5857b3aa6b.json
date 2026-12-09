@@ -1,0 +1,23 @@
+{
+  "repo": "localdrive",
+  "sha": "b58a6bcdbfd0321b79b3ca01f504fe5857b3aa6b",
+  "date": "2026-11-25T14:08:32+01:00",
+  "subject": "added publish workflow (#53)",
+  "pr": 53,
+  "url": "https://github.com/holepunchto/localdrive/pull/53",
+  "release": "2.2.2",
+  "files": 1,
+  "additions": 17,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add GitHub workflow to publish to npm on version tags",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a CI workflow that publishes the package to npm when a v* tag is pushed.",
+    "why": "Automates releases.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

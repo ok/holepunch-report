@@ -1,0 +1,23 @@
+{
+  "repo": "bark",
+  "sha": "02af0e5caae8d0d181129bf616c731a374dc50a2",
+  "date": "2026-12-09T04:38:26+01:00",
+  "subject": "Expose commands (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/bark/pull/11",
+  "release": null,
+  "files": 29,
+  "additions": 982,
+  "deletions": 216,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Commands exported as event-yielding async generators, plus `bark/config` with types and ESM config support",
+    "category": "feature",
+    "impact": "high",
+    "what": "Each command can now be imported from `bark/commands/<name>` (create, dev, run, build, test, devices, doctor, clean). Each one is an async generator that yields typed events instead of printing. `dev` and `run` take an `AbortSignal` that closes the app when aborted. The new `bark/config` export provides `resolve(base, context)` and a `Config` type for annotating configs. `bark.config.js` can now be an ES module when `package.json` sets `\"type\": \"module\"`. The config is also reloaded from disk whenever the file changes. `dev` now throws if the port is not an integer from 1 to 65535. Arguments after `--` are now parsed with paparam's `rest`.",
+    "why": "So other tools can build on Bark's commands. The `bark` CLI becomes a thin layer that prints the events.",
+    "why_source": "commit-message",
+    "for_app_developers": "Tools can now call commands with `for await (const event of run({ platform, signal }))` and handle the events themselves. Errors are thrown from the loop, and `test` still writes its TAP output to stdout. You can add `/** @type {import('bark/config').Config} */` to `bark.config.js` for type checking, and ESM configs now work."
+  }
+}

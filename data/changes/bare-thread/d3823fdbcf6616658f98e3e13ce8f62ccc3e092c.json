@@ -1,0 +1,23 @@
+{
+  "repo": "bare-thread",
+  "sha": "d3823fdbcf6616658f98e3e13ce8f62ccc3e092c",
+  "date": "2026-12-02T21:01:23+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-thread/commit/d3823fdbcf6616658f98e3e13ce8f62ccc3e092c",
+  "release": "1.4.1",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI prebuild and publish workflows now run on macOS 15",
+    "category": "internal",
+    "impact": "none",
+    "what": "The darwin and iOS CI jobs moved from macos-14 to macos-15 runners.",
+    "why": "The commit message gives no reason beyond switching to macOS 15.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "cable",
+  "sha": "4cd2cdc28e860ebc90ab018fa7ae0bfc2be8c628",
+  "date": "2026-12-07T12:04:45+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cable/commit/4cd2cdc28e860ebc90ab018fa7ae0bfc2be8c628",
+  "release": "2.0.0-0",
+  "files": 54,
+  "additions": 4424,
+  "deletions": 1,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "First release of the Cable CLI for building Bare cores and wiring them into apps",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the `cable` CLI with the commands create, init, add, dev, run, call, build, test, inspect, doctor and clean. Projects are configured in `cable.config.js`. Cores are built with bare-stow for ios, macos, android, jvm, react-native, pear, python, node, electron and bare, then wired into the app through package.json, Package.swift or Gradle scripts. The commit also adds hot reload in `cable dev`, a `cable/test` helper for starting a core inside tests, and `cable/hot` refresh hooks.",
+    "why": "Gives apps one tool to build Bare cores and link them into native and JavaScript apps.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Install with `npm i cable`, run `npx cable init` and `npx cable build`, and commit the `cable` directory. Run `cable build` again after a fresh clone and in CI."
+  }
+}

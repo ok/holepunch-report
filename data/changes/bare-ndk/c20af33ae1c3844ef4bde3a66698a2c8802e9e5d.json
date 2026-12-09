@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "c20af33ae1c3844ef4bde3a66698a2c8802e9e5d",
+  "date": "2026-11-23T08:48:39+01:00",
+  "subject": "Rename addon JAR and DEX files as well",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-ndk/commit/c20af33ae1c3844ef4bde3a66698a2c8802e9e5d",
+  "release": "0.3.8",
+  "files": 1,
+  "additions": 12,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Install the runtime and addon DEX/JAR files as classes.dex and classes.jar",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "At install time, the runtime DEX is renamed to `bare/classes.dex`. The addon's JAR and DEX are renamed to `classes.jar` and `classes.dex` in the module's directory. The earlier `OUTPUT_NAME` is removed.",
+    "why": "Not stated. The change gives the prebuild layout fixed file names.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Tooling that reads the prebuild directories will find files named `classes.dex` and `classes.jar` instead of target-derived names."
+  }
+}

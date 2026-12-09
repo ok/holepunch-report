@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema",
+  "sha": "eae85780162ae6674e6389baea6f41f628673285",
+  "date": "2026-12-07T10:46:25+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema/commit/eae85780162ae6674e6389baea6f41f628673285",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README stub",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with the project name and a one-line description.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

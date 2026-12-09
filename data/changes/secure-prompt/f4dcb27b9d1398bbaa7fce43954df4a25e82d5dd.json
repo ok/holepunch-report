@@ -1,0 +1,23 @@
+{
+  "repo": "secure-prompt",
+  "sha": "f4dcb27b9d1398bbaa7fce43954df4a25e82d5dd",
+  "date": "2026-11-19T14:41:05+01:00",
+  "subject": "bump sodium (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/secure-prompt/pull/9",
+  "release": "1.4.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Upgrade sodium-native dependency from v4 to v5",
+    "category": "internal",
+    "impact": "low",
+    "what": "The sodium-native dependency range changes from ^4.0.8 to ^5.2.2, a major version bump. No source code changes are included.",
+    "why": "The commit message only says \"bump sodium\". The likely reason is to stay on the current sodium-native major version.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "secure-prompt's API doesn't change. If your app also depends on sodium-native, align it with v5 so you don't install two copies of the native addon."
+  }
+}

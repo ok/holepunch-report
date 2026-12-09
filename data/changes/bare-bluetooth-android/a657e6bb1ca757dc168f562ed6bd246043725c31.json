@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-android",
+  "sha": "a657e6bb1ca757dc168f562ed6bd246043725c31",
+  "date": "2026-12-03T17:34:00+01:00",
+  "subject": "fix: update libjstl (#122)",
+  "pr": 122,
+  "url": "https://github.com/holepunchto/bare-bluetooth-android/pull/122",
+  "release": "0.11.11",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump pinned libjstl version",
+    "category": "internal",
+    "impact": "none",
+    "what": "The pinned libjstl version moves from 37ceb9a to d38e6bb.",
+    "why": "Brings in a newer libjstl.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

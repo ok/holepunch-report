@@ -1,0 +1,23 @@
+{
+  "repo": "bare-events",
+  "sha": "f1c1a7d956944fa1d5425b2b3c2b5ac7c6cb266b",
+  "date": "2026-11-30T10:11:40+01:00",
+  "subject": "Add internal event map symbol for type inference",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-events/commit/f1c1a7d956944fa1d5425b2b3c2b5ac7c6cb266b",
+  "release": "2.10.2",
+  "files": 1,
+  "additions": 5,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "TypeScript: add a type-only event map property for inference",
+    "category": "feature",
+    "impact": "low",
+    "what": "The `EventEmitter` interface gains an optional readonly property, keyed by an internal `unique symbol`, that holds the event map `M`. It exists only in the types, never at runtime.",
+    "why": "The commit title says it lets TypeScript infer an emitter's event map from its type.",
+    "why_source": "commit-message",
+    "for_app_developers": "Type utilities can now infer an emitter's event map from its type. Nothing changes at runtime."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "udx-native",
+  "sha": "a47f232bbdd2857ab047b8f0194f4e3e738152cb",
+  "date": "2026-11-18T11:43:22+01:00",
+  "subject": "Use `macos-15` for prebuilds (#116)",
+  "pr": 116,
+  "url": "https://github.com/holepunchto/udx-native/pull/116",
+  "release": "1.22.2",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build macOS and iOS prebuilds on macos-15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now use macos-15 runners instead of macos-14 for the darwin and iOS targets.",
+    "why": "Not stated. This is a CI runner update.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

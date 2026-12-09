@@ -1,0 +1,23 @@
+{
+  "repo": "hyperscion",
+  "sha": "110e86149222a9c50724a9741775fe8a0e117fc0",
+  "date": "2026-11-25T12:16:48-06:00",
+  "subject": "hyperscion (hs): peer-to-peer source control for agent teams (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/hyperscion/pull/2",
+  "release": null,
+  "files": 380,
+  "additions": 57171,
+  "deletions": 1,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "First release of hyperscion (hs): peer-to-peer source control for agent teams",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the standalone `hs` Bare binary, built on hyperbee2, autobee, hyperdrive and blind peers. Workspaces fork main in O(1), commits cost O(change), and lands are lock-free with rebase and retry. It includes task and review coordination, finality through a hub (`hs seed`), hub homes that serve many repos from one process (`hs hubs`), repo-declared checks (`/.hschecks`, `hs check`), git import and export, a terminal UI (`hs ui`) and an agent playbook (`hs agents`).",
+    "why": "To see how far source control for agent-scale change volume can get without a central server, using the ideas behind Anthropic's Scion.",
+    "why_source": "commit-message",
+    "for_app_developers": "Install `hs` with the Pear CLI or build it from source. Start with docs/trial.md to try it next to an existing git repo. It is an experimental Pear Labs project, so use it only on non-sensitive code."
+  }
+}

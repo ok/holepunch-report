@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-10",
+  "headline": "bare-rpc 2.0 adds request cancellation with a new CANCEL wire message, and the Kotlin, Python, Swift and bare-stow bindings now use it",
+  "overview": "The main change today is request cancellation in bare-rpc. It adds timeouts, AbortSignal support and a new CANCEL wire message, and the Kotlin, Python and Swift ports and bare-stow's generated modules all picked it up. Peers on older versions fail the whole session when they receive a cancel, so upgrade both ends together. Bare 1.37 removes non-standard napi helper exports and adds watchOS/arm64-32 identifiers, with matching cmake toolchains and a new bare-host-parser. Other changes: chromium-prebuilds now uses a single per-target gn import and builds only V8, pear-make's production channel moved to a new key, and there are fixes in blind-push and new options in autobee.",
+  "highlights": [
+    {
+      "repo": "bare-rpc",
+      "sha": "4782ed0de49f923126bd69a19af2ad9d27dbb719",
+      "reason": "bare-rpc 2.0 adds req.cancel(), timeouts and AbortSignal support, plus a new CANCEL wire message that makes older peers fail the session with UNKNOWN_MESSAGE."
+    },
+    {
+      "repo": "bare-stow",
+      "sha": "dcd2ca2935969b3b06134e9777a41d3670a7f49e",
+      "reason": "Generated modules now need bare-rpc ^2 and bare-abort-controller as dependencies of the package that contains your bundle entry."
+    },
+    {
+      "repo": "bare-rpc-kotlin",
+      "sha": "6c31f497652bc5d76f0d5fb7c82a19d5c7f135a5",
+      "reason": "Cancelling a call now sends a cancel frame that breaks sessions with older peers, and an exhaustive `when` over Message needs a new Cancel branch."
+    },
+    {
+      "repo": "bare-rpc-swift",
+      "sha": "10c176c0a5c8d780e0a0f3aabb633c2cf943a633",
+      "reason": "RPCError gains a .timeout case, cancelled tasks send cancel frames, and handlers may now see CancellationError."
+    },
+    {
+      "repo": "bare-rpc-python",
+      "sha": "4d881208c232c0b48a7b6c328a724d3ca1d0d46a",
+      "reason": "Cancelling a task now sends a cancel frame to the peer, and handlers now get asyncio.CancelledError when the peer cancels or the session closes."
+    },
+    {
+      "repo": "chromium-prebuilds",
+      "sha": "e6ec08453bb44495dc0a553f905a24e9de7d1336",
+      "reason": "Builds must replace the three separate gn imports with a single per-target .gni file, content/webrtc is gone, and iOS prebuilds need rebuilding."
+    },
+    {
+      "repo": "bare",
+      "sha": "a6cc81f98f79777fd1cfc9f4507fe7ed29b3276e",
+      "reason": "Bare 1.37.0 stops exporting the non-standard napi_convert_* and *_last_error_info helpers, so addons that link them will break."
+    },
+    {
+      "repo": "pear-make",
+      "sha": "59b9f2acdc24cb57709b5638fb6b692a19c1715d",
+      "reason": "The production update channel moved to a new pear:// key, so installs from the old link need to reinstall to keep getting updates."
+    }
+  ],
+  "stats": {
+    "changes": 27,
+    "repos": 18,
+    "by_impact": {
+      "none": 5,
+      "medium": 7,
+      "low": 9,
+      "high": 6
+    },
+    "by_category": {
+      "internal": 5,
+      "feature": 9,
+      "breaking": 5,
+      "behaviour-change": 4,
+      "fix": 2,
+      "docs": 2
+    }
+  },
+  "model": "opus"
+}

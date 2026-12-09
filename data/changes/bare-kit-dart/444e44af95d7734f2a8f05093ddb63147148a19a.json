@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-dart",
+  "sha": "444e44af95d7734f2a8f05093ddb63147148a19a",
+  "date": "2026-11-25T10:14:38+01:00",
+  "subject": "Add `GH_DEBUG`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-dart/commit/444e44af95d7734f2a8f05093ddb63147148a19a",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Turn on GitHub CLI API debugging in the release job",
+    "category": "internal",
+    "impact": "none",
+    "what": "Sets `GH_DEBUG=api` in the prebuild release job.",
+    "why": "Probably to debug the release step.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

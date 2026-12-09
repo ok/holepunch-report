@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "904fa0bee6c20ee38b8924b2950c789d9c2205af",
+  "date": "2026-11-26T12:00:51+01:00",
+  "subject": "Fix library prefixes on Windows",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/904fa0bee6c20ee38b8924b2950c789d9c2205af",
+  "release": null,
+  "files": 3,
+  "additions": 20,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix static library file names in CMake packages on Windows",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The CMake configs now refer to the actual library file names: `c++.lib`/`v8.lib` on Windows, and `libc++.a`/`libv8.a` elsewhere.",
+    "why": "The configs assumed a `lib` prefix, which is wrong for Windows `.lib` files.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "`find_package(v8)` and `find_package(c++)` now find the libraries on Windows."
+  }
+}

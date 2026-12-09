@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "28eb2cb5f115d3d2f19d8ac0353d6ef30e68dfd0",
+  "date": "2026-11-18T16:43:14+05:30",
+  "subject": "Say where the hex in a fixture lives (#168)",
+  "pr": 168,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/168",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 54,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Lowercase rule extended to hex carried as a buffer value or decoded value",
+    "category": "docs",
+    "impact": "low",
+    "what": "The spec now also requires lowercase for a `value` or `decodes` that carries hex digits. The test now walks the parsed cases, answers, alternatives and mutants instead of using a regex on the raw files.",
+    "why": "So the rule covers every place a fixture holds hex.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Expect buffer values and decoded buffers in lowercase hex too."
+  }
+}

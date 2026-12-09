@@ -1,0 +1,23 @@
+{
+  "repo": "rocksdb-native",
+  "sha": "a3a77d32d092afc603725258b06dd5c4dcb4bda2",
+  "date": "2026-12-01T13:33:01+01:00",
+  "subject": "Update `librocksdb` (#142)",
+  "pr": 142,
+  "url": "https://github.com/holepunchto/rocksdb-native/pull/142",
+  "release": "3.21.0",
+  "files": 2,
+  "additions": 53,
+  "deletions": 55,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Updates librocksdb and its native options API",
+    "category": "internal",
+    "impact": "low",
+    "what": "Bumps librocksdb and adapts the binding to its versionless `*_options_init` functions. Options are now set field by field instead of with positional struct initialisers.",
+    "why": "Required to match the updated librocksdb API.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The JavaScript API doesn't change."
+  }
+}

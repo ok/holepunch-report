@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "78196a255ea75c3100983b90ab2306b218a1aca4",
+  "date": "2026-11-11T19:49:22+01:00",
+  "subject": "Add a few more tests and rewrite existing ones as ES5",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/78196a255ea75c3100983b90ab2306b218a1aca4",
+  "release": null,
+  "files": 8,
+  "additions": 209,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add teardown callback tests and rewrite test scripts as ES5",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds tests for duplicate, removed-twice and late (after teardown starts) teardown registrations, and rewrites inline test scripts in ES5.",
+    "why": "Adds test coverage, and ES5 scripts presumably let the tests run on engines without newer syntax.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

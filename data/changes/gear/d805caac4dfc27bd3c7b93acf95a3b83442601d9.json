@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "d805caac4dfc27bd3c7b93acf95a3b83442601d9",
+  "date": "2026-11-20T23:24:32+02:00",
+  "subject": "feat: colour issue refs in commit messages (#18)",
+  "pr": 18,
+  "url": "https://github.com/holepunchto/gear/pull/18",
+  "release": null,
+  "files": 2,
+  "additions": 29,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Issue refs like #23 are coloured in commit subjects; URL fragments and hex colours stay plain",
+    "category": "feature",
+    "impact": "low",
+    "what": "CommitMessage now colours standalone `#123` refs in the subject line. CommitBody's ref regex is tightened the same way: a ref must follow the start of the text, whitespace or an opening bracket, and no word character can follow it.",
+    "why": "To highlight issue/PR refs without matching URL fragments or hex colours.",
+    "why_source": "code-comments",
+    "for_app_developers": "Commit bodies no longer highlight `#123` when it appears inside URLs or hex colours."
+  }
+}

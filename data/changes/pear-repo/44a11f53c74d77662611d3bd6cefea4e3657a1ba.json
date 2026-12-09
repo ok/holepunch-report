@@ -1,0 +1,23 @@
+{
+  "repo": "pear-repo",
+  "sha": "44a11f53c74d77662611d3bd6cefea4e3657a1ba",
+  "date": "2026-12-02T18:36:19+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/pear-repo/commit/44a11f53c74d77662611d3bd6cefea4e3657a1ba",
+  "release": "0.0.1",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README stub",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a two-line README.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

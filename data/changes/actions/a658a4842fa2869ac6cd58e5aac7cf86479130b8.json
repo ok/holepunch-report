@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "a658a4842fa2869ac6cd58e5aac7cf86479130b8",
+  "date": "2026-11-10T16:57:43+01:00",
+  "subject": "Add Dart, Flutter, .NET, Go, and Rust actions (#142)",
+  "pr": 142,
+  "url": "https://github.com/holepunchto/actions/pull/142",
+  "release": null,
+  "files": 14,
+  "additions": 342,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add setup, base and publish actions for Dart, Flutter, .NET, Go and Rust",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds setup-dart, setup-flutter, setup-dotnet, setup-go and setup-rust, plus matching *-base actions that check out the repo and set up the toolchain. Also adds publish-crates, publish-go, publish-nuget and publish-pub-dev. Most publish actions can either create a GitHub release, or check that listed draft-release assets have their SHA-256 checksums declared in a file before publishing the draft and the package.",
+    "why": "To give projects in these languages the same shared CI building blocks that JS, Swift and Kotlin projects already have.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use e.g. holepunchto/actions/rust-base@v1 and publish-crates@v1 in your workflows. Publishing uses trusted publishing / OIDC, so jobs need the id-token permission. publish-nuget needs a `user` input."
+  }
+}

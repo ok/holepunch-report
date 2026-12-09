@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-muxer",
+  "sha": "2d1b78ed2fa744e62acece2f8dc3da562d8b0358",
+  "date": "2026-11-20T16:20:47+01:00",
+  "subject": "Fix: improve the request and response api for push notifications (#21)",
+  "pr": 21,
+  "url": "https://github.com/holepunchto/blind-peer-muxer/pull/21",
+  "release": "1.9.0",
+  "files": 3,
+  "additions": 18,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Push notification requests now return a response object, and notifications carry an `upgrade` range",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The notification response encoding changed from `c.none` to blind-push's `BlindPeerResponse`. `requestSendNotification` now resolves with whatever the peer's `onnotification` handler returns, such as `{ length: 8 }`, where it used to resolve with `null`. Notifications now use `block.upgrade` (`null` or `{ start, length }`), and the old `upgradeLength` field is deprecated but still decodes, as 0 when unset. The blind-push dependency moves from ^1.0.1 to ^1.3.0.",
+    "why": "The commit title gives the reason as improving the request and response API for push notifications. The first squashed commit adds forwarding of the last push notification length over the wire.",
+    "why_source": "commit-message",
+    "for_app_developers": "Make `onnotification` handlers return a response object such as `{ length }`, and stop treating a `null` result from `requestSendNotification` as the only outcome. Set `block.upgrade` instead of `upgradeLength`. The response wire encoding changed, so peers running older versions may not interoperate on notification responses."
+  }
+}

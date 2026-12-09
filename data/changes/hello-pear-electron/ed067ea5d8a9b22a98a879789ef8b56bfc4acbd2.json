@@ -1,0 +1,23 @@
+{
+  "repo": "hello-pear-electron",
+  "sha": "ed067ea5d8a9b22a98a879789ef8b56bfc4acbd2",
+  "date": "2026-11-17T22:45:23+01:00",
+  "subject": "update electron-forge dependencies (#99)",
+  "pr": 99,
+  "url": "https://github.com/holepunchto/hello-pear-electron/pull/99",
+  "release": null,
+  "files": 3,
+  "additions": 4177,
+  "deletions": 9237,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Upgrade to Electron Forge 8 and matching makers/plugins; drop deb, rpm and zip makers",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Electron Forge CLI and makers move from 7.x to 8.0.1. The prune/universal prebuilds plugins move to 2.x, and the appimage, flatpak and snap makers get new major versions. The deb, rpm and zip makers are removed. The git-pinned @electron/node-gyp is replaced by node-gyp ^12.4.0 from npm, so CI no longer passes allow-git. The CI release step now expects the MSIX file to be named <package-name>-win32-x64-<version>.msix.",
+    "why": "The commit message only says it updates the electron-forge dependencies. Switching to npm's node-gyp removes the git dependency, which is why allow-git could be dropped from CI. The new MSIX filename presumably matches how Forge 8 names its output.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If your app is based on this template, update to the Forge 8 toolchain. Remove any references to maker-deb, maker-rpm or maker-zip from your forge config, and update any scripts that use the old <package-name>.msix filename."
+  }
+}

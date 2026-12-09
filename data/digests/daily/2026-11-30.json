@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-30",
+  "headline": "bare-sidecar 1.0 ties IPC to process lifetime across all language hosts; bare-bundle-id switches to SHA-256; bare-encoding drops stream classes",
+  "overview": "It was a heavy day for breaking changes. bare-sidecar 1.0 and its .NET, Go, Python, Rust and Swift hosts now always exit the sidecar when Bare.IPC closes. bare-stow got an API overhaul to match. bare-bundle-id 2.0 changes every bundle ID, bare-encoding removes TextEncoderStream/TextDecoderStream, and libbase64, libhex and libz32 are now header-only. The image codecs (bmp, gif, jpeg, png, tiff, webp, image-resample) now accept wider TypedArray views. rocksdb-native adds durable sync writes, periodic compaction and a shared block cache.",
+  "highlights": [
+    {
+      "repo": "bare-sidecar",
+      "sha": "a708ac4452e9b34d7106166703947862a07ad029",
+      "reason": "In 1.0, sidecars exit when IPC closes and stdio is inherited by default, so code that reads stdout/stderr or writes stdin must pass stdio: 'pipe'. The same exit-on-close change is in the .NET, Go, Python, Rust and Swift hosts."
+    },
+    {
+      "repo": "bare-bundle-id",
+      "sha": "73973c39545d3f280d37f60ce8c57c8b5f322a9a",
+      "reason": "Bundle IDs now use SHA-256 instead of BLAKE2b, so the same contents get a new ID. Any stored IDs and caches keyed on them need to be recomputed, and the `out` buffer argument is gone."
+    },
+    {
+      "repo": "bare-encoding",
+      "sha": "f24ce377fe2a4c25fd99dc99eb092d51e7529a13",
+      "reason": "TextEncoderStream and TextDecoderStream are removed, and UTF-8 decoding now drops a leading BOM unless you pass ignoreBOM: true."
+    },
+    {
+      "repo": "bare-stow",
+      "sha": "dfea3ad755b0d0e4926d270f6043ff007f5e49b8",
+      "reason": "The API was overhauled: start() now passes { ipc } to entry modules, provider resolvers are removed, and the target profile and context fields are renamed, so entry modules and custom targets need updating."
+    },
+    {
+      "repo": "bare-events",
+      "sha": "d6a0b6dabb9b32ae651ba19c6c86d7df86a28f77",
+      "reason": "Listeners are now stored under a private symbol, so code that reads or modifies emitter._events directly will stop working."
+    },
+    {
+      "repo": "libbase64",
+      "sha": "eaf08406ed774197557dcf9a15542a6c635b915b",
+      "reason": "libbase64 is now header-only and needs C11, so link base64::headers instead of the old libraries. Decoding now rejects misplaced or wrong-length padding that used to be accepted. libhex and libz32 got the same header-only change."
+    },
+    {
+      "repo": "bare-rpc",
+      "sha": "99817cbb290cf60450e2258e04aa98d313d618d1",
+      "reason": "req.signal and event.signal are now always AbortSignal objects, and you no longer pass an AbortController option to new RPC()."
+    },
+    {
+      "repo": "rocksdb-native",
+      "sha": "244fe8a447daa23aac56fafb9979d2e4bf9dbe97",
+      "reason": "The new sync option makes writes wait for the WAL to reach disk so they survive a crash, at the cost of much slower writes. The same release adds periodicCompactionSeconds and a shared blockCache option."
+    }
+  ],
+  "stats": {
+    "changes": 62,
+    "repos": 38,
+    "by_impact": {
+      "low": 17,
+      "high": 9,
+      "medium": 22,
+      "none": 14
+    },
+    "by_category": {
+      "breaking": 11,
+      "fix": 10,
+      "internal": 17,
+      "behaviour-change": 13,
+      "feature": 11
+    }
+  },
+  "model": "opus"
+}

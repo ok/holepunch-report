@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module",
+  "sha": "4ad80a6b91f1a5e13734aa8ba8f2f878fcaf48d7",
+  "date": "2026-11-11T12:37:48+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-module/commit/4ad80a6b91f1a5e13734aa8ba8f2f878fcaf48d7",
+  "release": "7.5.1",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now run on macos-15 instead of macos-14.",
+    "why": "Keeps the CI runners up to date.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

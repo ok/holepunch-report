@@ -1,0 +1,23 @@
+{
+  "repo": "pear-docker",
+  "sha": "cb9841a407c40d5935134781670c63595937d905",
+  "date": "2026-12-01T13:27:21-06:00",
+  "subject": "3.8.0 - and print version in build (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/pear-docker/pull/7",
+  "release": null,
+  "files": 2,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump image version to 3.8.0 and print the Pear version during the Docker build",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "VERSION.txt goes from 3.2.0 to 3.8.0. The Dockerfile now runs `pear -v` right after the Pear install script, so the build log shows which Pear version was installed.",
+    "why": "The commit title says it is a version bump and a way to show the Pear version in build output. The installer always fetches whatever Pear is current, so printing it records what actually went into the image.",
+    "why_source": "commit-message",
+    "for_app_developers": "Images built from this commit are versioned 3.8.0. Check the build log for the installed Pear version. The Dockerfile has a comment saying not to run Pear during the build, and `pear -v` now runs at build time. If the image starts up with odd sidecar state, look at that step first."
+  }
+}

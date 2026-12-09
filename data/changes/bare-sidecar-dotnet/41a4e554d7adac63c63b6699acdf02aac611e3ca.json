@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-dotnet",
+  "sha": "41a4e554d7adac63c63b6699acdf02aac611e3ca",
+  "date": "2026-11-25T13:41:42+01:00",
+  "subject": "Fix publish user",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-dotnet/commit/41a4e554d7adac63c63b6699acdf02aac611e3ca",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix NuGet publish user in CI",
+    "category": "internal",
+    "impact": "none",
+    "what": "Changes the NuGet user in the publish workflow from `holepunch` to `mafintosh`.",
+    "why": "The publish workflow had the wrong user.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

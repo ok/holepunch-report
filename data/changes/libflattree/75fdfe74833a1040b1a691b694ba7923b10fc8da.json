@@ -1,0 +1,23 @@
+{
+  "repo": "libflattree",
+  "sha": "75fdfe74833a1040b1a691b694ba7923b10fc8da",
+  "date": "2026-12-07T09:19:24+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libflattree/commit/75fdfe74833a1040b1a691b694ba7923b10fc8da",
+  "release": null,
+  "files": 20,
+  "additions": 117,
+  "deletions": 177,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build moves to cmake-prelude and cmake-test; library becomes header-only with no compiled shared or static lib",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The CMake setup now uses cmake-prelude's `add_library_targets` with `SOURCES NONE` and cmake-test's `add_test_executables`, and the minimum CMake version goes from 3.25 to 4.0. `src/flattree.c` is deleted. It held the extern definitions of the inline functions, so the `flattree_shared`/`flattree_static` libraries and their exported symbols are no longer built or installed. Tests now link `flattree::headers` and include `<flattree.h>`. The header changes are formatting only, and CI adds a lint job plus Android and iOS build targets.",
+    "why": "The commit message gives no reason beyond the tooling switch. The diff suggests the goal is to standardise on the shared Holepunch CMake tooling, since every function was already `static inline` in the header.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Stop linking the old `flattree`, `flattree_shared` or `flattree_static` targets. Link the header target this commit's tests use (`flattree::headers`) and use CMake 4.0 or newer. If you loaded `libflattree` as a compiled library or through FFI, include `flattree.h` instead, because the library no longer exports these symbols."
+  }
+}

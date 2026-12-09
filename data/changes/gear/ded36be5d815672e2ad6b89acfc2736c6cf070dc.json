@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "ded36be5d815672e2ad6b89acfc2736c6cf070dc",
+  "date": "2026-11-20T23:24:44+02:00",
+  "subject": "feat: publish a release when its last signature lands (#53)",
+  "pr": 53,
+  "url": "https://github.com/holepunchto/gear/pull/53",
+  "release": null,
+  "files": 7,
+  "additions": 224,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Releases publish on their own once the last signature lands",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Each proposal now has a \"Publish when signed\" setting, on by default and stored on this device. When signing or adding a response reaches the quorum, publishing starts in the background. Only one publish runs per proposal, and calling commit() again joins the one already running. A published proposal is now kept with a `published` record instead of being deleted. The propose actions wait until the release is appended on this device before they return.",
+    "why": "So a release goes out as soon as it has enough signatures, and the flow page can show it as done afterwards.",
+    "why_source": "commit-message",
+    "for_app_developers": "Expect quorum-1 keys to publish right when you propose. Published proposals now stay in the store. If you need the old manual step, turn auto-publish off with setAutoPublish(key, id, false)."
+  }
+}

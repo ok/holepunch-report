@@ -1,0 +1,23 @@
+{
+  "repo": "bare-win-ui",
+  "sha": "f596a915905c59a1412009426e76962fb72790e0",
+  "date": "2026-12-03T18:43:32+01:00",
+  "subject": "Break cyclic test dependency",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-win-ui/commit/f596a915905c59a1412009426e76962fb72790e0",
+  "release": "0.4.1",
+  "files": 6,
+  "additions": 160,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Tests no longer depend on packages that depend on bare-win-ui",
+    "category": "internal",
+    "impact": "none",
+    "what": "Animation-frame and pointer helpers are now implemented in the test helpers using `bare-user32`. This replaces the `bare-animation-frame`, `bare-pointer` and self-referencing `bare-win-ui` dev dependencies.",
+    "why": "To break a cyclic dependency in the test setup.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

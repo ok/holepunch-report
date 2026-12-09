@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "9c992dd64df88a65042d19f39ca6492bc44fb1ab",
+  "date": "2026-11-17T10:55:39+01:00",
+  "subject": "Update `cmake-prelude`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/9c992dd64df88a65042d19f39ca6492bc44fb1ab",
+  "release": null,
+  "files": 2,
+  "additions": 7,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-prelude to ^0.1.3 and simplify the link declarations",
+    "category": "internal",
+    "impact": "low",
+    "what": "The build now uses cmake-prelude's newer syntax: V8 is linked privately, and libuv is linked as `uv_a` (static) or `uv` (shared). The manual V8 include and define lines were removed.",
+    "why": "The newer cmake-prelude version supports per-type and private links.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No source changes needed. V8 is now linked privately and is no longer passed on to consumers through the link interface."
+  }
+}

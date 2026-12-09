@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-fuzz",
+  "sha": "db0528201e1aedb23daefeedd20ddae2c7d2728f",
+  "date": "2026-11-16T11:22:05+01:00",
+  "subject": "Align with `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-fuzz/commit/db0528201e1aedb23daefeedd20ddae2c7d2728f",
+  "release": "0.2.0",
+  "files": 2,
+  "additions": 106,
+  "deletions": 33,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rename add_fuzzer to add_fuzz_executable and add add_fuzz_executables, matching cmake-test",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`add_fuzzer` was removed and replaced by `add_fuzz_executable`, which adds `LINK`, `LABELS` and `PROPERTIES` options. A new `add_fuzz_executables` creates one fuzzer per source file, with an optional `PREFIX`, and names each target from its path relative to the current source directory. `CORPUS` and `CRASHES` now accept a `<TARGET>` placeholder, and relative paths are resolved against the current source directory. Fuzzers are compiled with `-UNDEBUG` so `assert()` stays active. On Windows, fuzz tests get their runtime DLL directories added to PATH.",
+    "why": "To match the API of `cmake-test`. A code comment says `-UNDEBUG` was added because fuzzers check their results with `assert()`, and `NDEBUG` would compile those checks out.",
+    "why_source": "commit-message",
+    "for_app_developers": "Replace `add_fuzzer(...)` calls with `add_fuzz_executable(...)`, and link libraries with `LINK` instead of a separate `target_link_libraries` call. Check any custom `CORPUS`/`CRASHES` paths, because relative paths are now resolved against the source directory. Also check any code that relies on `NDEBUG` being defined in fuzzers, since it is now undefined."
+  }
+}

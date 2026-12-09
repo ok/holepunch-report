@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-obfuscate",
+  "sha": "5c4bf64c02281ab9463655bf2e3a2b1d4ba2aa4b",
+  "date": "2026-11-28T12:32:38+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-bundle-obfuscate/commit/5c4bf64c02281ab9463655bf2e3a2b1d4ba2aa4b",
+  "release": "0.1.0",
+  "files": 29,
+  "additions": 3202,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add obfuscate(bundle, opts) with level presets, per-pass toggles and a seed",
+    "category": "feature",
+    "impact": "high",
+    "what": "First release. obfuscate() takes a Bare bundle or buffer and returns a new bundle. A native Rust addon processes the script and module files. Options are a level preset ('low', 'medium' by default, 'high'), per-pass switches and a seed. JSON files have their whitespace removed. Assets and other file types are left unchanged.",
+    "why": "To make bundled app code harder to read casually at build time. The README states that this does not keep anything secret.",
+    "why_source": "commit-message",
+    "for_app_developers": "Call it between bundling and writing or compiling the bundle. Parse failures throw a SyntaxError with a diagnostics array. 'high' adds runtime overhead and size."
+  }
+}

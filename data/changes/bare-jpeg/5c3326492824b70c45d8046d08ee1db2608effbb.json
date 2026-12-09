@@ -1,0 +1,23 @@
+{
+  "repo": "bare-jpeg",
+  "sha": "5c3326492824b70c45d8046d08ee1db2608effbb",
+  "date": "2026-11-19T17:39:33+01:00",
+  "subject": "ci: bump macOS runner to 15 (#24)",
+  "pr": 24,
+  "url": "https://github.com/holepunchto/bare-jpeg/pull/24",
+  "release": "1.2.1",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: build macOS and iOS prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now use macos-15 runners instead of macos-14 for Darwin and iOS targets.",
+    "why": "Routine CI runner update.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

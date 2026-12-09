@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "6da8424e75ff0e031e44ec06de3195073d3fcfd9",
+  "date": "2026-11-26T16:07:36+01:00",
+  "subject": "Support nested target and language options (#61)",
+  "pr": 61,
+  "url": "https://github.com/holepunchto/bare-stow/pull/61",
+  "release": "0.3.11",
+  "files": 2,
+  "additions": 22,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CLI: dotted keys in --target-option/--language-option set nested options",
+    "category": "feature",
+    "impact": "low",
+    "what": "A key such as `ios.engine=javascriptcore` now sets `{ ios: { engine: ... } }`. Empty key segments and keys set more than once now throw errors. Option objects have no prototype.",
+    "why": "Allows nested options from the command line and treats keys like `__proto__` as plain options.",
+    "why_source": "code-comments",
+    "for_app_developers": "Dotted keys are now nested rather than literal. Use this for targets that take nested options."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "1a789ab1c78360c468abb5553358b68f6a851c8e",
+  "date": "2026-11-24T15:02:41Z",
+  "subject": "Cache anchored results and parallelize loading (#360)",
+  "pr": 360,
+  "url": "https://github.com/holepunchto/autobee/pull/360",
+  "release": "2.15.0",
+  "files": 3,
+  "additions": 209,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Promotions cache each pending writer's anchored level instead of re-reading it every flush",
+    "category": "performance",
+    "impact": "low",
+    "what": "Pending promotion entries now store their anchored level in memory. The level is read from the grant hint once, on a cold load or after a reset. Later flushes read only writers that have no entry yet. The cold fill reads hints one at a time, not in parallel.",
+    "why": "Previously each flushPending re-read the hint of every pending writer. Caching removes those repeated bee reads.",
+    "why_source": "tests",
+    "for_app_developers": "Nothing to change. System flushes with many pending promotions should do fewer reads, and the promotion digest results stay the same."
+  }
+}

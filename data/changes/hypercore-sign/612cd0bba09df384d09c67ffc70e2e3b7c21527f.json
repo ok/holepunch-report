@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore-sign",
+  "sha": "612cd0bba09df384d09c67ffc70e2e3b7c21527f",
+  "date": "2026-11-24T12:35:41Z",
+  "subject": "display quorum in signing message and fix empty known keys dir (#50)",
+  "pr": 50,
+  "url": "https://github.com/holepunchto/hypercore-sign/pull/50",
+  "release": "5.0.0",
+  "files": 5,
+  "additions": 93,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Signing prompt now shows quorum and namespace; verify fixed for an empty known-peers directory",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The sign confirmation for hypercore and hyperdrive requests now shows the manifest quorum as 'N / total signers'. It also shows the signer namespace: one 'namespace' line if every signer uses the same one, or a 'namespaces' list if they differ. When verify is given a key directory with no matching key, it now resets the public key to null, so it exits with 'No corresponding public key could be found'.",
+    "why": "Quorum and namespace are signed through the manifest hash, so signers need to see them to check them. In verify, an empty known-peers directory did not produce the expected 'No corresponding public key could be found' error.",
+    "why_source": "code-comments",
+    "for_app_developers": "Check quorum and namespace before you confirm a signature. If you script against the CLI's confirmation output, expect the new lines. Verify now gives a clear error when the known-peers directory has no matching key."
+  }
+}

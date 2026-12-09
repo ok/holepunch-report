@@ -1,0 +1,23 @@
+{
+  "repo": "bare-link",
+  "sha": "3d0850c4f8d6ca3e50ec84c8d5418555d0ca96f4",
+  "date": "2026-11-11T13:09:37+01:00",
+  "subject": "Use `bare-host-parser` (#33)",
+  "pr": 33,
+  "url": "https://github.com/holepunchto/bare-link/pull/33",
+  "release": "4.3.0",
+  "files": 2,
+  "additions": 3,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Read the platform from host strings with `bare-host-parser`",
+    "category": "internal",
+    "impact": "none",
+    "what": "When reading library references, the platform is now taken from `bare-host-parser` instead of splitting the host string on '-'. This adds `bare-host-parser` as a dependency.",
+    "why": "The commit message doesn't say. It most likely centralises host parsing, which the watchOS support in the next commit also uses.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "346119671690818b8bef45db6e795c9e08620b90",
+  "date": "2026-12-04T21:47:23+01:00",
+  "subject": "bump deps (#1283)",
+  "pr": 1283,
+  "url": "https://github.com/holepunchto/pear/pull/1283",
+  "release": null,
+  "files": 2,
+  "additions": 169,
+  "deletions": 162,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove unused imports from the test script",
+    "category": "internal",
+    "impact": "none",
+    "what": "Removes unused `arch` and `platform` imports from scripts/test.mjs.",
+    "why": "Cleanup.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "protomux-wakeup",
+  "sha": "9c00396c23e70d1debd20d60f2bf4ca9cdfecce9",
+  "date": "2026-11-12T17:10:40-06:00",
+  "subject": "Fix: session calls onopen for each muxer only when active (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/protomux-wakeup/pull/15",
+  "release": "2.9.1",
+  "files": 2,
+  "additions": 123,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Passive sessions no longer open wakeup channels on already-connected muxers",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "When a session creates a new topic, `session()` now opens channels on existing muxers only if the session is active. Before, it opened them for every new topic, including ones created with `{ active: false }`. A passive session still answers channels the remote opens, and it opens channels on existing muxers once `active()` is called.",
+    "why": "Passive sessions should not start wakeup channels on their own. Before this fix, a passive session created after streams were connected still opened channels and triggered the remote's `onwakeup`.",
+    "why_source": "tests",
+    "for_app_developers": "Passive sessions (`active: false`) created on already-connected streams no longer open channels or trigger the remote `onwakeup` until you call `active()`. If your app relied on those channels opening right away, call `active()` or create the session as active."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-swift",
+  "sha": "5e304d609109e74531d58f26ec1619cf921929eb",
+  "date": "2026-11-25T18:44:19+05:30",
+  "subject": "Say how this tracker works (#28)",
+  "pr": 28,
+  "url": "https://github.com/holepunchto/compact-encoding-swift/pull/28",
+  "release": null,
+  "files": 1,
+  "additions": 10,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Explain how the TODO.md tracker works",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a description of the TODO.md entry format and roles.",
+    "why": "To explain how tasks are tracked in this repo.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing changes for apps."
+  }
+}

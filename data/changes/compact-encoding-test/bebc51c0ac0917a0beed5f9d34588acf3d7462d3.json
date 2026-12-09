@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "bebc51c0ac0917a0beed5f9d34588acf3d7462d3",
+  "date": "2026-11-18T19:33:05+05:30",
+  "subject": "Close the quoting entry (#184)",
+  "pr": 184,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/184",
+  "release": "0.3.0",
+  "files": 1,
+  "additions": 0,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove the CODECS.md quoting item from TODO.md",
+    "category": "internal",
+    "impact": "none",
+    "what": "Removes the TODO entry about CODECS.md quoting case answers that the corpus also commits.",
+    "why": "The commit title says it closes the quoting entry.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do. Only the repository's task list changed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "34ba98fc209682213661a4f5cb70d8b7ec860d7b",
+  "date": "2026-12-07T11:51:20+01:00",
+  "subject": "fix(build): format the keystore password (#105)",
+  "pr": 105,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/105",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix Android keystore signing by prefixing the password with 'pass:'",
+    "category": "internal",
+    "impact": "none",
+    "what": "bark.config.js now passes the keystore password as 'pass:<password>'.",
+    "why": "The signing tool expects that format.",
+    "why_source": "commit-message",
+    "for_app_developers": "No impact."
+  }
+}

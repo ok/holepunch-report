@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-dotnet",
+  "sha": "b0175411a12447adafe8bf363e35ec0bf5243bdb",
+  "date": "2026-11-25T12:35:38+01:00",
+  "subject": "Align termination exit code",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-dotnet/commit/b0175411a12447adafe8bf363e35ec0bf5243bdb",
+  "release": null,
+  "files": 2,
+  "additions": 17,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Terminate() on Windows now ends the process with exit code 1",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "On Windows, `Sidecar.Terminate()` now calls `TerminateProcess` with exit code 1 instead of using `Process.Kill()`, which gives -1. It does nothing if the process has already exited.",
+    "why": "Makes the exit code match the other Bare sidecar hosts.",
+    "why_source": "code-comments",
+    "for_app_developers": "On Windows, a terminated sidecar now reports ExitCode 1 instead of -1. Update any code that checks for -1."
+  }
+}

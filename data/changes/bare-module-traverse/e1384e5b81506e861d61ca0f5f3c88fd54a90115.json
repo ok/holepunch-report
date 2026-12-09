@@ -1,0 +1,23 @@
+{
+  "repo": "bare-module-traverse",
+  "sha": "e1384e5b81506e861d61ca0f5f3c88fd54a90115",
+  "date": "2026-12-09T11:46:56+01:00",
+  "subject": "Detect module type when undeclared (#85)",
+  "pr": 85,
+  "url": "https://github.com/holepunchto/bare-module-traverse/pull/85",
+  "release": "2.10.0",
+  "files": 3,
+  "additions": 109,
+  "deletions": 27,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Detect ES module syntax in `.js`/`.ts`/`.jsx`/`.tsx` files when the package declares no type",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "If the package has no `type` field (or there is no package.json) and `defaultType` isn't MODULE, a `.js`, `.ts`, `.jsx` or `.tsx` file containing syntax only an ES module can have is now typed MODULE. Before, it was SCRIPT. An explicit `\"type\": \"commonjs\"` still forces SCRIPT. Each source is now lexed only once. `bare-module-lexer` must be ^1.9.0.",
+    "why": "To match Node.js, which treats untyped files with ESM-only syntax as ES modules.",
+    "why_source": "code-comments",
+    "for_app_developers": "Files using `import`/`export` or `import.meta` in untyped packages now come out with `type` and `naturalType` set to MODULE. Check any code that relied on them being SCRIPT, and add `\"type\": \"commonjs\"` to keep the old behaviour."
+  }
+}

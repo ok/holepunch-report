@@ -1,0 +1,23 @@
+{
+  "repo": "pear-repo",
+  "sha": "10f5bea9517e11cf2c5c5ab0e6085cd9fafbbb22",
+  "date": "2026-12-08T00:55:14+01:00",
+  "subject": "disambiguation: target -> to (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/pear-repo/pull/9",
+  "release": "0.0.3",
+  "files": 3,
+  "additions": 50,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`release.target` renamed to `release.to`; release() without hosts collects every built host",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The `release.target` option is now `release.to`, and it is resolved relative to the project root. When `release()` is called without `hosts` or `paths`, it collects every host directory under `<out>/make`, filtered by `opts.hosts`, instead of only the current host. If none are built, it errors with 'holds no built host'. Install from source still defaults to the current host.",
+    "why": "The commit title says the option was renamed to remove ambiguity. Collecting all built hosts is not explained, but the tests check that every built host is released, not just this one.",
+    "why_source": "commit-message",
+    "for_app_developers": "Rename `release.target` to `release.to` in your config; the old key is silently ignored. Pass `hosts` to `release()` if you want only the current host."
+  }
+}

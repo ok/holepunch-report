@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "bef3b7b55b81003a1864f8ee61e123c136ddfdaf",
+  "date": "2026-12-08T00:39:41+01:00",
+  "subject": "pear seed: add --tail to seed only the latest version (#1284)",
+  "pr": 1284,
+  "url": "https://github.com/holepunchto/pear/pull/1284",
+  "release": null,
+  "files": 4,
+  "additions": 219,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `pear seed --tail` seeds only the latest version, a path, or a pinned version",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a `--tail` flag. By default seed downloads the full blobs history. With `--tail` it downloads only the current version and follows updates. A path in the link (`pear://<key>/path`) limits seeding to that path. A verlink (`pear://<fork>.<length>.<key>`) seeds exactly that version and reports its package version. `--tail` cannot be combined with `--until-sync` or `--blind-peer`.",
+    "why": "To let seeders avoid storing the full history.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use `--tail` to cut disk and bandwidth use when seeding. Seeding without the flag is unchanged and still downloads the full history."
+  }
+}

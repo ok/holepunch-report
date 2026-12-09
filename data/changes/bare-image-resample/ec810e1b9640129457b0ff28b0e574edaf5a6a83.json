@@ -1,0 +1,23 @@
+{
+  "repo": "bare-image-resample",
+  "sha": "ec810e1b9640129457b0ff28b0e574edaf5a6a83",
+  "date": "2026-11-30T10:35:07+01:00",
+  "subject": "Handle wider `TypedArray` views (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/bare-image-resample/pull/14",
+  "release": null,
+  "files": 2,
+  "additions": 37,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "resize() measures source data in bytes, so non-Uint8Array typed arrays now work",
+    "category": "fix",
+    "impact": "low",
+    "what": "The native binding now multiplies the source typed array's element count by its element size. This gives the real byte length, so `data` can be any typed array, such as a Uint32Array, viewing the same pixel bytes. A new test checks that a Uint32Array source gives the same result as the equivalent Uint8Array.",
+    "why": "The binding used the element count as the byte length. A wider typed array therefore looked smaller than the image dimensions and was wrongly rejected, or only partly counted.",
+    "why_source": "tests",
+    "for_app_developers": "You can now pass pixel data to resize() in a Uint32Array or another wider typed array without converting it to a Uint8Array first. Calls that used to fail the buffer-size check now succeed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "4866c1d25d73b16b7f7c3548fe96288009876b1f",
+  "date": "2026-11-19T15:47:46+05:30",
+  "subject": "Cover the big-endian twins (#199)",
+  "pr": 199,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/199",
+  "release": "0.3.0",
+  "files": 8,
+  "additions": 81,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `uint-big-endian-twin` rule and cases for uintbe and intbe",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds the rule `uint-big-endian-twin`: `uintbe` and `intbe` write the `uint` and `int` forms with the same prefix byte but the payload most significant byte first. `uint-little-endian` now excludes them. Encode and decode cases and mutants are added, so 253 is `fd00fd`.",
+    "why": "`uint-little-endian` wrongly said every prefixed payload is little-endian, which the reference's `uintbe` contradicts.",
+    "why_source": "commit-message",
+    "for_app_developers": "Ports implementing uintbe and intbe must keep the `fd`/`fe`/`ff` prefix and write the payload big-endian. They now face two cases each."
+  }
+}

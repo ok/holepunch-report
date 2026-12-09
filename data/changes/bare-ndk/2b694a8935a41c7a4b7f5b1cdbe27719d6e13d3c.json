@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "2b694a8935a41c7a4b7f5b1cdbe27719d6e13d3c",
+  "date": "2026-12-07T14:29:03+01:00",
+  "subject": "Support populating `Bare.argv` (#38)",
+  "pr": 38,
+  "url": "https://github.com/holepunchto/bare-ndk/pull/38",
+  "release": "0.4.3",
+  "files": 3,
+  "additions": 62,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fill Bare.argv from the launching intent",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`Bare.argv[0]` is now the executable path. Any JSON array of strings in the intent's string extra `to.holepunch.bare.extra.ARGS` (`Activity.EXTRA_ARGS`) is appended after it. A value that is not a JSON array of strings throws `IllegalArgumentException` during `onCreate`.",
+    "why": "`am start` cannot pass every array of strings as an array extra, so arguments are passed as a JSON string.",
+    "why_source": "code-comments",
+    "for_app_developers": "Pass arguments with `adb shell am start ... --es to.holepunch.bare.extra.ARGS '[\"--verbose\"]'`. `Bare.argv` is no longer empty, because `argv[0]` is always set."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "kademlia-routing-table",
+  "sha": "e3375ed190b12e8c9be0ef5e6f85efeb42d07a44",
+  "date": "2026-12-01T15:16:49+01:00",
+  "subject": "add missing files (#12)",
+  "pr": 12,
+  "url": "https://github.com/holepunchto/kademlia-routing-table/pull/12",
+  "release": "1.0.7",
+  "files": 3,
+  "additions": 3,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add .gitattributes and .prettierrc, and ignore package-lock.json",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds repository config files that were missing.",
+    "why": "Completes the formatting setup.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

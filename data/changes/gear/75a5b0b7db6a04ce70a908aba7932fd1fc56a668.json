@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "75a5b0b7db6a04ce70a908aba7932fd1fc56a668",
+  "date": "2026-11-20T23:24:34+02:00",
+  "subject": "feat: read pasted proposals and responses offline (#22)",
+  "pr": 22,
+  "url": "https://github.com/holepunchto/gear/pull/22",
+  "release": null,
+  "files": 5,
+  "additions": 112,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Release proposals now carry the namespace; add offline describe and verify helpers",
+    "category": "feature",
+    "impact": "low",
+    "what": "The Proposal envelope now includes the namespace string, so it's incompatible with envelopes made before this change. Adds `ReleaseKey.describe(proposal)`, which returns the key, source, signers, quorum, namespace and length, and rejects a namespace that doesn't hash to the one in the manifest. Adds `ReleaseKey.verify(proposal, response)`, which checks a response offline and returns the signer's public key.",
+    "why": "So a signer who has never seen a release key can open it from a pasted proposal, and responses can be checked before anyone commits.",
+    "why_source": "commit-message",
+    "for_app_developers": "Proposals made before this change no longer decode. The module isn't wired into the app yet."
+  }
+}

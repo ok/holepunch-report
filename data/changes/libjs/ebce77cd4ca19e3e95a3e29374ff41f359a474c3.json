@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "ebce77cd4ca19e3e95a3e29374ff41f359a474c3",
+  "date": "2026-11-09T12:47:37+01:00",
+  "subject": "Move microtask and external string allocations to `js_allocations_s` (#83)",
+  "pr": 83,
+  "url": "https://github.com/holepunchto/libjs/pull/83",
+  "release": null,
+  "files": 5,
+  "additions": 465,
+  "deletions": 82,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "External string finalizers now run after GC on the environment's thread; empty strings finalize immediately",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "When V8 releases an external Latin-1 or UTF-16LE string, its finalizer is queued and runs at the end of the next full collection on the environment's thread, where it can call into libjs. Creating an external string of length 0 returns the empty string and calls the finalizer immediately. Queued microtasks and external string resources now live in the environment's allocations, and live external strings are finalized when the environment is torn down.",
+    "why": "V8 may release these strings on a worker thread or while garbage collection is held off, and libjs cannot be called from either.",
+    "why_source": "code-comments",
+    "for_app_developers": "External string finalizers may run later than before, but always on the environment's thread and may now call libjs. Zero-length external strings get their finalizer called during the create call."
+  }
+}

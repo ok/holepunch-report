@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pack",
+  "sha": "bcb34590116a9b329eb6957c93528129fa13fa96",
+  "date": "2026-11-28T19:54:45+01:00",
+  "subject": "Add inline `Semaphore`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-pack/commit/bcb34590116a9b329eb6957c93528129fa13fa96",
+  "release": "3.2.2",
+  "files": 3,
+  "additions": 25,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Replace the promaphore dependency with a small built-in semaphore",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds `lib/semaphore.js` and drops the `promaphore` dependency.",
+    "why": "Not stated. The change removes an external dependency.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

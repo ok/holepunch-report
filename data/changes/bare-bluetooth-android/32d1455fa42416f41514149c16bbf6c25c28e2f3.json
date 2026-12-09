@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-android",
+  "sha": "32d1455fa42416f41514149c16bbf6c25c28e2f3",
+  "date": "2026-11-20T09:40:27+01:00",
+  "subject": "Handle `env` being absent in thread-safe function calls (#116)",
+  "pr": 116,
+  "url": "https://github.com/holepunchto/bare-bluetooth-android/pull/116",
+  "release": "0.11.9",
+  "files": 1,
+  "additions": 38,
+  "deletions": 30,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Ignore native callbacks that arrive after the JS environment has gone away",
+    "category": "fix",
+    "impact": "low",
+    "what": "Every thread-safe function callback for central, peripheral, server and L2CAP channel events now checks whether `env` is null. If it is, the callback drops the event instead of calling into JavaScript.",
+    "why": "Callbacks can run without an environment while the runtime shuts down, and calling into JavaScript then would crash.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Shutting down the runtime while Bluetooth handles are still active should no longer crash. Events that arrive during teardown are dropped."
+  }
+}

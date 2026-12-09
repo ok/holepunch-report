@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gtk",
+  "sha": "556ffd273e5c64aac6b64c0ac53b90dc0ebe6f5c",
+  "date": "2026-11-19T08:47:54+01:00",
+  "subject": "Update Bare and switch to `cmake-prelude`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-gtk/commit/556ffd273e5c64aac6b64c0ac53b90dc0ebe6f5c",
+  "release": "0.4.5",
+  "files": 2,
+  "additions": 27,
+  "deletions": 47,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Runtime now built against Bare 1.38.0 and uses cmake-prelude helpers",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The bundled `bare` runtime executable is now built against Bare 1.38.0 instead of 1.35.1, and libpath is pinned to a68d099. The CMake build uses `cmake-prelude`'s `add_executable_target` and newer `cmake-bare`/`cmake-fetch`. The hand-written rpath settings, including the explicit `-Wl,--disable-new-dtags` flag, are replaced by the helper's `RPATH ../lib` option. The runtime also explicitly exports `bare_gtk_app`.",
+    "why": "Not stated beyond the title. The diff suggests the goal was to pick up a newer Bare and simplify the build with shared CMake helpers.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Apps that run on the bare-gtk runtime will run on Bare 1.38.0. If you rely on native addons loading from `../lib` next to the runtime, check they still resolve, because the explicit RPATH-over-RUNPATH flag was removed."
+  }
+}

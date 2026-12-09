@@ -1,0 +1,23 @@
+{
+  "repo": "dht-rpc",
+  "sha": "d22ed92f533b719db0ee9efab5a7799b37181960",
+  "date": "2026-12-02T12:15:57+01:00",
+  "subject": "Add async external cache for closest peers (#146)",
+  "pr": 146,
+  "url": "https://github.com/holepunchto/dht-rpc/pull/146",
+  "release": "6.31.0",
+  "files": 4,
+  "additions": 124,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add an optional async cache of closest peers to seed queries",
+    "category": "feature",
+    "impact": "medium",
+    "what": "A new constructor option, cache, takes getClosestPeers(target) and setClosestPeers(target, peers). Queries without explicit nodes or replies are seeded from the cache. When a query finishes with replies, its closest nodes are written back, including for queries started with explicit nodes. Background and bootstrap/health queries bypass the cache. A query can opt out with { cache: false }. Errors from the cache are ignored.",
+    "why": "Queries for the same target can start from the closest nodes found last time.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass opts.cache to reuse closest-peer results across queries. Expire entries yourself, because the cache does not check freshness and dead peers slow queries down."
+  }
+}

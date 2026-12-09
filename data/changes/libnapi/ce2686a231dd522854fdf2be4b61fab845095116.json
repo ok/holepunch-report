@@ -1,0 +1,23 @@
+{
+  "repo": "libnapi",
+  "sha": "ce2686a231dd522854fdf2be4b61fab845095116",
+  "date": "2026-11-26T13:20:07+01:00",
+  "subject": "Add exported symbols",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libnapi/commit/ce2686a231dd522854fdf2be4b61fab845095116",
+  "release": null,
+  "files": 3,
+  "additions": 171,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Explicit export list added; threadsafe functions now return precise statuses",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Adds `src/exports.json`, which lists the exported Node-API symbols. libjs errors now map to Node-API statuses: `js_closing` to `napi_closing`, `js_queue_full` to `napi_queue_full`, `js_invalid_state` to `napi_invalid_arg`. `napi_call_threadsafe_function`, `napi_acquire_threadsafe_function` and `napi_release_threadsafe_function` return these mapped statuses instead of always returning `napi_invalid_arg` on failure.",
+    "why": "Defines the exported symbol set for the library build. The status mapping makes threadsafe function failures distinguishable.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Handle `napi_queue_full` and `napi_closing` from threadsafe function calls. Code that treated any failure as `napi_invalid_arg` may need updating."
+  }
+}

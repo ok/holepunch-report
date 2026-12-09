@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-swift",
+  "sha": "93d34a663e5dc5389bf4b1302681431037db6ddb",
+  "date": "2026-11-12T19:58:51+01:00",
+  "subject": "Add JavaScriptCore variant (#12)",
+  "pr": 12,
+  "url": "https://github.com/holepunchto/bare-kit-swift/pull/12",
+  "release": "2.4.0",
+  "files": 7,
+  "additions": 93,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add a JavaScriptCore engine variant selected through SwiftPM traits; require Swift tools 6.1",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Package.swift now needs swift-tools-version 6.1 and defines two traits: `V8` (the default) and `JavaScriptCore`. Each trait links its own BareKit binary framework, and the new one is published as BareKit.JavaScriptCore.xcframework.zip. CMake gains a `BARE_KIT_SWIFT_ENGINE` option (v8 or javascriptcore), and CI builds and tests both engines.",
+    "why": "The JavaScriptCore variant runs worklets on the system's JavaScriptCore, so V8 is left out of the application.",
+    "why_source": "commit-message",
+    "for_app_developers": "You need a Swift 6.1 toolchain to resolve the package. To use JavaScriptCore, pass `traits: [\"JavaScriptCore\"]` on the package dependency. Every package in the app must use the same engine, and enabling both traits breaks the build. The JavaScriptCore binary target's checksum in this commit is still a placeholder of all zeros."
+  }
+}

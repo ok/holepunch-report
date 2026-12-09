@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "14f0d0a18c511a4291ef0d78c402d22786b6f0f1",
+  "date": "2026-11-10T16:57:12+01:00",
+  "subject": "Correctly pin external actions (#143)",
+  "pr": 143,
+  "url": "https://github.com/holepunchto/actions/pull/143",
+  "release": null,
+  "files": 2,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Correct version comment on pinned create-pull-request action",
+    "category": "internal",
+    "impact": "none",
+    "what": "The version comment on the pinned peter-evans/create-pull-request SHA now says v8.1.1 instead of v8. The SHA did not change.",
+    "why": "So the comment matches the exact release the SHA points to.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

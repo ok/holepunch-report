@@ -1,0 +1,23 @@
+{
+  "repo": "libjerry",
+  "sha": "b39588422cea0543a009d1cdcc947446e7adbaac",
+  "date": "2026-11-16T16:02:55+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#23)",
+  "pr": 23,
+  "url": "https://github.com/holepunchto/libjerry/pull/23",
+  "release": null,
+  "files": 3,
+  "additions": 54,
+  "deletions": 100,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Switch build to cmake-prelude and cmake-test",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The hand-written js/js_shared/js_static CMake targets were replaced with `add_library_targets` from cmake-prelude, and tests use cmake-test. The project now declares version 0.0.0. cmake-prelude and cmake-test were added as dev dependencies.",
+    "why": "Standardises the build on shared CMake tooling.",
+    "why_source": "commit-message",
+    "for_app_developers": "CMake consumers need cmake-prelude and cmake-test installed in node_modules. Check that your link targets still resolve; the tests now link `js::static`."
+  }
+}

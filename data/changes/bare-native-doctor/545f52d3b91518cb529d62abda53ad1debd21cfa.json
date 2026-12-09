@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "545f52d3b91518cb529d62abda53ad1debd21cfa",
+  "date": "2026-11-26T16:36:56+01:00",
+  "subject": "feat(bluetooth): scan and advertise (#98)",
+  "pr": 98,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/98",
+  "release": null,
+  "files": 4,
+  "additions": 137,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add Bluetooth scan and advertise modes to the native app",
+    "category": "internal",
+    "impact": "none",
+    "what": "Scan mode finds peers advertising a custom service UUID. Advertise mode publishes an L2CAP channel and serves its PSM through a readable characteristic. Also adds an Android manifest with BLE permissions and grants permissions on install.",
+    "why": "To test BLE discovery between devices.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No impact."
+  }
+}

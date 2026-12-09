@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "dd5bad5cee040178a5cc585e214cf95fdc002628",
+  "date": "2026-12-09T18:30:31+01:00",
+  "subject": "fix: find the macos identity without a profile (#119)",
+  "pr": 119,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/119",
+  "release": null,
+  "files": 1,
+  "additions": 13,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Pick the macOS signing identity from the keychain without a provisioning profile",
+    "category": "fix",
+    "impact": "low",
+    "what": "The darwin build now sets applicationIdentity to the first 'Apple Development' or 'Developer ID Application' code-signing identity found in the keychain. If none is found it throws 'No signing identity in the keychain'.",
+    "why": "The commit title says the macOS build needs to find a signing identity without a provisioning profile.",
+    "why_source": "commit-message",
+    "for_app_developers": "macOS builds need a matching code-signing certificate in the keychain, or the build fails with an error."
+  }
+}

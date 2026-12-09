@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "ccd7b4c2d7aea4a266c0da9ad85221ccfe18fbac",
+  "date": "2026-11-19T12:30:31+01:00",
+  "subject": "Update Chromium to 158.0.8127.37",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/ccd7b4c2d7aea4a266c0da9ad85221ccfe18fbac",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update Chromium to 158.0.8127.37",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Changes the pinned Chromium version in DEPS from 157.0.8103.26 to 158.0.8127.37, which brings in a newer V8.",
+    "why": "Routine update to a newer Chromium release.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Expect the V8 API and behaviour of Chromium 158. Rebuild and check your embedder code against it."
+  }
+}

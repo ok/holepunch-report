@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pack",
+  "sha": "d5ffff30173d289de280bf613de2f703a3f7c79c",
+  "date": "2026-12-02T18:27:57+01:00",
+  "subject": "Add `root()` and pass entry module through resolver",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-pack/commit/d5ffff30173d289de280bf613de2f703a3f7c79c",
+  "release": "3.4.0",
+  "files": 4,
+  "additions": 113,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Run the entry and base through resolveModule, widen base to fit, and add pack.root()",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The entry URL and `base` now go through the `resolveModule` callback, and `base` always gets a trailing slash. After traversal, `base` is widened to the deepest directory that holds every `file:` module, so no bundle key climbs out of it. A new `pack.root(urls[, base])` export returns that directory for any set of URLs.",
+    "why": "So that the entry and base sit where the modules they lead to actually are. A module reached through a symlink can be outside `base`, which the bundle would otherwise have to climb out of.",
+    "why_source": "code-comments",
+    "for_app_developers": "With a symlink-resolving `resolveModule` (e.g. pnpm setups), `bundle.main` and bundle keys now use real paths. Keys can also be relative to a wider directory than the `base` you passed. Use `pack.root()` to find the common root of a bundle packed without a `base`."
+  }
+}

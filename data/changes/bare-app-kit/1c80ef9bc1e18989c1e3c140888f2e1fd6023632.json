@@ -1,0 +1,23 @@
+{
+  "repo": "bare-app-kit",
+  "sha": "1c80ef9bc1e18989c1e3c140888f2e1fd6023632",
+  "date": "2026-12-02T20:08:07+01:00",
+  "subject": "Add `placeholderAttributedString` (#34)",
+  "pr": 34,
+  "url": "https://github.com/holepunchto/bare-app-kit/pull/34",
+  "release": "0.3.7",
+  "files": 5,
+  "additions": 62,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `placeholderAttributedString` to TextField",
+    "category": "feature",
+    "impact": "low",
+    "what": "`TextField` gains a `placeholderAttributedString` getter and setter. The getter returns an `AttributedString` or null; the setter accepts an AttributedString wrapper or null. TypeScript types are updated.",
+    "why": "Lets apps style placeholder text, for example with a custom foreground colour, which the plain `placeholderString` cannot do.",
+    "why_source": "tests",
+    "for_app_developers": "Set `field.placeholderAttributedString = new AttributedString({ string, attributes })` to style a text field's placeholder."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-win-ui",
+  "sha": "f99b646dba2ef34763eea5a06dc5202703e8d1e1",
+  "date": "2026-12-03T19:05:52+01:00",
+  "subject": "Run tests",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-win-ui/commit/f99b646dba2ef34763eea5a06dc5202703e8d1e1",
+  "release": "0.4.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: run tests again",
+    "category": "internal",
+    "impact": "none",
+    "what": "The `npm test` step is restored in the CI workflow.",
+    "why": "Undoes the temporary skip from commit e648be4.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

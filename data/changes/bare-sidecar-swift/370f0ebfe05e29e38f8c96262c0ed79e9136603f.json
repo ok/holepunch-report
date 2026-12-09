@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-swift",
+  "sha": "370f0ebfe05e29e38f8c96262c0ed79e9136603f",
+  "date": "2026-11-11T14:26:12+01:00",
+  "subject": "Use `assets` input",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-swift/commit/370f0ebfe05e29e38f8c96262c0ed79e9136603f",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Publish workflow uses the `assets` input instead of `asset`",
+    "category": "internal",
+    "impact": "none",
+    "what": "The publish workflow now passes the artifact bundle through the `assets` input of the publish action.",
+    "why": "Not stated. The diff suggests it matches the action's renamed input.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

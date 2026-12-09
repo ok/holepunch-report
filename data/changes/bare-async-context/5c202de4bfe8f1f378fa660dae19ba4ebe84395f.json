@@ -1,0 +1,23 @@
+{
+  "repo": "bare-async-context",
+  "sha": "5c202de4bfe8f1f378fa660dae19ba4ebe84395f",
+  "date": "2026-11-11T09:31:24+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-async-context/commit/5c202de4bfe8f1f378fa660dae19ba4ebe84395f",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with placeholder README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with only the module name and a one-line description.",
+    "why": "Sets up the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do yet because the repository has no code."
+  }
+}

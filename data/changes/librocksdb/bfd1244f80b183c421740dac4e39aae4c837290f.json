@@ -1,0 +1,23 @@
+{
+  "repo": "librocksdb",
+  "sha": "bfd1244f80b183c421740dac4e39aae4c837290f",
+  "date": "2026-12-01T12:55:02+01:00",
+  "subject": "Remove options versioning (#52)",
+  "pr": 52,
+  "url": "https://github.com/holepunchto/librocksdb/pull/52",
+  "release": null,
+  "files": 30,
+  "additions": 209,
+  "deletions": 735,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Remove options versioning, change init and flush signatures",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The version field and @since tracking are removed from every options struct, and all *_options_init functions now take only the struct pointer. rocksdb_flush_options_t is removed, and rocksdb_flush no longer takes an options argument. Options passed to open, column family descriptors and other calls are now copied whole instead of only up to the declared version.",
+    "why": "Simplifies the API by dropping per-version struct sizing and fallback handling.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Drop the version argument from init calls and the options argument from rocksdb_flush. Always initialise options structs with the matching *_init function: a struct filled only with designated fields now sends zeros instead of the defaults for every field you leave out."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libhc",
+  "sha": "8ac84c5daf1ce9d962c0f33290cc04a273e9da92",
+  "date": "2026-12-07T15:56:06+01:00",
+  "subject": "Convert `keys.c` to Rust (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/libhc/pull/17",
+  "release": null,
+  "files": 8,
+  "additions": 234,
+  "deletions": 599,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Storage key encoding moved to Rust; liblexkey dependency dropped",
+    "category": "internal",
+    "impact": "low",
+    "what": "The `hc_key_*` functions are now implemented in Rust with their own lexkey uint encoder. The private `src/encodings/keys.{c,h}` preencode/encode helpers and the liblexkey dependency are removed. A new test checks the exact bytes produced for each key.",
+    "why": "Continues moving code to Rust. The new tests check that the key bytes keep the expected lexkey layout.",
+    "why_source": "tests",
+    "for_app_developers": "The public `hc_key_*` API and the expected key bytes stay the same. You no longer need liblexkey to build."
+  }
+}

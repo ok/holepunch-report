@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gtk",
+  "sha": "1d31b0fa7a2a67a679c6bbba7a93c20cd4edbfa5",
+  "date": "2026-12-03T18:43:23+01:00",
+  "subject": "Break cyclic test dependency",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-gtk/commit/1d31b0fa7a2a67a679c6bbba7a93c20cd4edbfa5",
+  "release": "0.5.1",
+  "files": 4,
+  "additions": 201,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Tests no longer depend on bare-gtk itself through other packages",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test helpers now implement frame waiting and a simulated XTest pointer themselves. This replaces the `bare-animation-frame`, `bare-pointer` and self-referencing `bare-gtk` dev dependencies.",
+    "why": "To break a cyclic dev dependency on bare-gtk.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

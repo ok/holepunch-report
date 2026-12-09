@@ -1,0 +1,23 @@
+{
+  "repo": "libutf",
+  "sha": "b22ffb0b8f044dc57f0d7fc6cd1ee362ea67605d",
+  "date": "2026-11-16T11:53:00+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/libutf/pull/17",
+  "release": null,
+  "files": 46,
+  "additions": 263,
+  "deletions": 331,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Build moved to cmake-prelude and cmake-test; public functions marked with a new UTF_EXPORT macro",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The hand-written object, shared and static targets and install rules were replaced by `add_library_targets` from cmake-prelude. Consumers now link `utf::shared` or `utf::static`, the C standard moved from C99 to C11, and the project is versioned 0.0.0. Every public function in `utf.h` and `utf/string.h` is now marked `UTF_EXPORT`, which means dllexport/dllimport on Windows and default visibility on GCC/Clang.",
+    "why": "Inferred: to share build, test and symbol-export setup across Holepunch C libraries and to make shared-library exports explicit.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Check your CMake setup: link against `utf::static` or `utf::shared` instead of the old targets, and build with a C11 compiler. If you include the headers in a Windows DLL consumer outside CMake, define `UTF_SHARED` to get dllimport."
+  }
+}

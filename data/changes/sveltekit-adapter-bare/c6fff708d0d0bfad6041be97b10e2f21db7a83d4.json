@@ -1,0 +1,23 @@
+{
+  "repo": "sveltekit-adapter-bare",
+  "sha": "c6fff708d0d0bfad6041be97b10e2f21db7a83d4",
+  "date": "2026-11-21T10:16:22+02:00",
+  "subject": "feat: run on bare-native 0.3 (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/sveltekit-adapter-bare/pull/4",
+  "release": "2.0.0",
+  "files": 3,
+  "additions": 18,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Generated app now targets bare-native 0.3 instead of 0.1",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "Both the adapter and the generated app's package.json now depend on bare-native ^0.3.8 instead of ^0.1.2. The generated entry point uses the 0.3 API: it sets the webView.url and webView.inspectable properties, puts the WebView inside a root View, calls show() on the window, uses win.native instead of win._native, and listens for 'willClose' instead of 'will-close'. The Android back-button handler now injects its script by setting webView.url.",
+    "why": "bare-native 0.3 removed loadURL() and inspectable(), requires show() on the window and renamed will-close to willClose. On macOS a web view can no longer be a window's content directly, so a root view has to host it.",
+    "why_source": "commit-message",
+    "for_app_developers": "Rebuild with this version so the output installs bare-native 0.3. Any custom code or patches that call the bare-native 0.1 API (loadURL, inspectable(), _native, 'will-close') need updating to the 0.3 API."
+  }
+}

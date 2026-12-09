@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "853ff358886fb49bb51dfd1c2b697e6a502d3a24",
+  "date": "2026-11-24T09:27:37+01:00",
+  "subject": "Reject embedded `NULL` bytes (#287)",
+  "pr": 287,
+  "url": "https://github.com/holepunchto/bare/pull/287",
+  "release": "1.39.0",
+  "files": 4,
+  "additions": 25,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reject strings with embedded NUL bytes passed to native paths and `Thread`",
+    "category": "security",
+    "impact": "low",
+    "what": "Strings passed to native bindings, such as addon specifiers, file system module paths, thread filename and mount, now throw `TypeError` if they contain `\\0`. `new Thread()` also throws if `filename` contains a NUL byte.",
+    "why": "A NUL byte would silently truncate the string at the C level, so the path used would differ from the one given.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Paths or filenames with embedded `\\0` now throw instead of being truncated."
+  }
+}

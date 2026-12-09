@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pipe",
+  "sha": "29adc477fc16df5cd50fc4fe8fdb30d3df23d9db",
+  "date": "2026-11-25T14:38:40+01:00",
+  "subject": "Support environments that limit `getsockname()` and `getsockopt()` (#44)",
+  "pr": 44,
+  "url": "https://github.com/holepunchto/bare-pipe/pull/44",
+  "release": "4.4.1",
+  "files": 1,
+  "additions": 51,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Opening a pipe from an fd works in sandboxes that limit getsockname()/getsockopt(); other fd types are rejected",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Opening a pipe from a file descriptor now succeeds for any fd libuv reports as a named pipe. It also succeeds for an fd libuv can't identify if fstat shows it is a socket and SO_TYPE/SO_DOMAIN checks don't rule out a Unix stream socket. If getsockopt itself fails, the fd is assumed to be a Unix stream socket. Every other fd type now fails with EINVAL. Before, only files and unidentified handles were rejected.",
+    "why": "Some sandboxes block getsockname() or getsockopt(). There, libuv can't identify a Unix socket, so valid pipe fds used to be rejected.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can now open pipes from inherited Unix socket fds in restricted environments. Opening a TTY, TCP or UDP fd as a Pipe now throws EINVAL, where before it was not rejected."
+  }
+}

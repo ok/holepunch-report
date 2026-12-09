@@ -1,0 +1,23 @@
+{
+  "repo": "brittle",
+  "sha": "a6f80f4b41c5363e88084b7284d6f2fd4e3b1668",
+  "date": "2026-11-20T18:13:49+08:00",
+  "subject": "Prevent new threads from starting after bailout (#135)",
+  "pr": 135,
+  "url": "https://github.com/holepunchto/brittle/pull/135",
+  "release": "4.6.0",
+  "files": 4,
+  "additions": 86,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "No new test files start in threaded --jobs mode after a bailout",
+    "category": "fix",
+    "impact": "medium",
+    "what": "When a thread bails out with --jobs, brittle now records which file bailed and stops starting files queued after it. Files that are already running keep going. A thread that exits without reporting results also counts as a bailout. On shutdown, brittle waits for each thread to end before joining it.",
+    "why": "Before this fix, queued test files could still start after a bailout, and the runner could get stuck joining threads that hadn't finished.",
+    "why_source": "commit-message",
+    "for_app_developers": "With --jobs and a bailout, test files queued after the bailing one no longer run, so you'll see less output after `Bail out!`. Files loaded before the bailing one still run."
+  }
+}

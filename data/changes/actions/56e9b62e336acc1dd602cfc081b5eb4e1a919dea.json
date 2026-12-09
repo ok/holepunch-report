@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "56e9b62e336acc1dd602cfc081b5eb4e1a919dea",
+  "date": "2026-12-03T17:30:51+01:00",
+  "subject": "download artifact by runid (#157)",
+  "pr": 157,
+  "url": "https://github.com/holepunchto/actions/pull/157",
+  "release": null,
+  "files": 1,
+  "additions": 12,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "download-artifact can download from another workflow run or repository",
+    "category": "feature",
+    "impact": "low",
+    "what": "download-artifact gains `github-token`, `repository` and `run-id` inputs and passes them to actions/download-artifact. `repository` and `run-id` default to the current repository and run.",
+    "why": "To download artifacts produced by a different workflow run.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass `github-token` and `run-id` (and `repository` if needed) to fetch artifacts from another run."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "pear-ci",
+  "sha": "584d166a658ede54cee3e35ca43ae08dbe7c542f",
+  "date": "2026-12-03T12:49:11+01:00",
+  "subject": "support min-peers argument (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/pear-ci/pull/9",
+  "release": null,
+  "files": 4,
+  "additions": 46,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add --min-peers option; dry runs no longer wait for sync or emit 'synced'",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Adds a `--min-peers` CLI flag and a `minPeers` constructor option (default 1). `stage()` now uses hyper-upload-progress to wait until that many peers have synced the drive. Previously it polled `remoteContiguousLength` on the db and blobs cores. With `dryRun` set, `stage()` now skips the sync wait completely and does not emit `'synced'`.",
+    "why": "The commit message only says it adds min-peers support. The diff suggests the goal is to let staging wait until several peers have the full drive, not just one.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Pass `--min-peers N` or `{ minPeers: N }` to wait until N peers have synced before staging finishes. If your code listens for `'synced'` during dry runs, change it, because that event no longer fires there."
+  }
+}

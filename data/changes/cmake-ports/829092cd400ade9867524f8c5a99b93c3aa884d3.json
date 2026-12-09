@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-ports",
+  "sha": "829092cd400ade9867524f8c5a99b93c3aa884d3",
+  "date": "2026-12-07T10:13:55+01:00",
+  "subject": "Add `OVERLAY` (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/cmake-ports/pull/25",
+  "release": "1.13.0",
+  "files": 31,
+  "additions": 347,
+  "deletions": 188,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add OVERLAY option to declare_port for copying extra files into the fetched source",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`declare_port` now takes `OVERLAY <path...>`. The listed files, given relative to the port, are copied into the root of the fetched source after patching and before configure. The port is configured again when an overlay file changes. The WRAPS step now uses a shared `copy.cmake` script in place of the removed `wrap.cmake`, and it runs after `patch_disconnected` rather than `patch`. The cmake-fetch dependency now requires ^1.6.0. The tests were rewritten as brittle/bare-make builds of offline Git-bundle fixtures, and a lint job was added.",
+    "why": "The README says this lets a port add files the source lacks, such as a `CMakeLists.txt` for a project that has no CMake build of its own.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use `OVERLAY CMakeLists.txt` (or other files) in a port to add build files to upstream sources without writing a patch. Existing WRAPS ports should work as before. Anything that referenced `wrap.cmake` directly must switch to `copy.cmake`, which takes `-DFILES=` in place of `-DWRAPS=`."
+  }
+}

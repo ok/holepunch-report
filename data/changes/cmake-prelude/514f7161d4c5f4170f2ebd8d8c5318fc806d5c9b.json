@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "514f7161d4c5f4170f2ebd8d8c5318fc806d5c9b",
+  "date": "2026-11-26T14:41:45+01:00",
+  "subject": "Mark exported symbols `--undefined` on ELF platforms",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-prelude/commit/514f7161d4c5f4170f2ebd8d8c5318fc806d5c9b",
+  "release": "0.1.15",
+  "files": 2,
+  "additions": 34,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Exported symbols are always linked in from static libraries",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "On ELF platforms, each exported symbol is marked undefined, so the objects that define it are pulled out of static libraries even when nothing references them. Apple's export option is also passed in a form that handles paths containing commas.",
+    "why": "Unlike other platforms, ELF linkers don't pull in objects for symbols named only in a version script or dynamic list.",
+    "why_source": "code-comments",
+    "for_app_developers": "Symbols listed in EXPORTS are now present in Linux binaries even when they come from otherwise unreferenced static libraries. Binaries may be larger as a result."
+  }
+}

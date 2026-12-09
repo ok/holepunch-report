@@ -1,0 +1,23 @@
+{
+  "repo": "bare-dns",
+  "sha": "504556b6ea4b6abf3d44fcff34439e58640cd028",
+  "date": "2026-11-23T13:21:12+01:00",
+  "subject": "Add more string validation (#21)",
+  "pr": 21,
+  "url": "https://github.com/holepunchto/bare-dns/pull/21",
+  "release": "2.3.5",
+  "files": 3,
+  "additions": 66,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reject hostnames, servers and local addresses that contain NUL bytes or commas",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Lookups and queries now throw `INVALID_HOSTNAME` when the name contains a NUL byte. `Resolver.setServers` throws `INVALID_IP_ADDRESS` when any entry contains a comma or a NUL, and it leaves the existing servers unchanged. `setLocalAddress` now rejects addresses that contain a NUL or are too long for an IP address string, and it throws 'Invalid IPv4/IPv6 address'.",
+    "why": "Strings are passed to C as NUL-terminated strings, and the servers are joined into one comma-separated string. Before this change, a NUL cut the value short without any error, and a comma inside one entry added another server.",
+    "why_source": "code-comments",
+    "for_app_developers": "Inputs that used to be silently truncated or split now throw. If you pass untrusted or concatenated strings, make sure each server is a separate array entry and add handling for the new errors."
+  }
+}

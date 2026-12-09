@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "8a5b3883c351aec3260d5f96926aa9e6b2c8ccc0",
+  "date": "2026-11-16T19:21:44+01:00",
+  "subject": "Add tests",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/8a5b3883c351aec3260d5f96926aa9e6b2c8ccc0",
+  "release": null,
+  "files": 6,
+  "additions": 447,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Docs: JS cannot catch a termination from `js_terminate_execution`, and the env can run JS again afterwards",
+    "category": "docs",
+    "impact": "low",
+    "what": "The `js_terminate_execution` docs now say JavaScript cannot catch the termination and the environment can run JavaScript again afterwards. New tests check this, check that API calls stay safe after a termination request, and check that finalizers run after `js_destroy_context`.",
+    "why": "The commit documents and tests termination semantics and API safety after termination, as described in the test comments.",
+    "why_source": "tests",
+    "for_app_developers": "After a termination, your code can keep using the same environment to run scripts. JavaScript `try`/`catch` will not catch the termination."
+  }
+}

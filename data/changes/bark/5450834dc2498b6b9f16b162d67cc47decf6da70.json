@@ -1,0 +1,23 @@
+{
+  "repo": "bark",
+  "sha": "5450834dc2498b6b9f16b162d67cc47decf6da70",
+  "date": "2026-12-03T20:40:21+01:00",
+  "subject": "Update dependencies",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bark/commit/5450834dc2498b6b9f16b162d67cc47decf6da70",
+  "release": "0.2.0",
+  "files": 1,
+  "additions": 9,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update dependencies, including bare-build 2 and bare-pointer 0.2",
+    "category": "internal",
+    "impact": "low",
+    "what": "Bumps several dependencies, including major-range jumps to bare-build ^2.0.0, bare-native-test ^0.2.0 and bare-pointer ^0.2.2.",
+    "why": "Keeps the dependencies current.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Options passed through `build` in `bark.config.js` now go to bare-build 2, so check them against its documentation."
+  }
+}

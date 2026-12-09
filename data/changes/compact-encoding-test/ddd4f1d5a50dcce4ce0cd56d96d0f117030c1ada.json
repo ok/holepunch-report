@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "ddd4f1d5a50dcce4ce0cd56d96d0f117030c1ada",
+  "date": "2026-11-11T16:07:46+05:30",
+  "subject": "Take the non-integer rules now that the reference refuses one (#147)",
+  "pr": 147,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/147",
+  "release": "0.3.0",
+  "files": 11,
+  "additions": 55,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Spec now requires integer codecs to refuse fractions such as 1.5 instead of truncating them",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Adds the rule `integer-refuses-a-fraction` to CODECS.md and marks it unrepresentable. It comes with refusal cases for `uint` (varint), `uint8` (fixed width) and `int` (signed), plus a mutant that catches the old zigzag-then-truncate output `03`. This replaces the paragraph that left non-integer input undefined. Input that is not a number at all is still undefined and tracked in #57.",
+    "why": "compact-encoding 3.6.0 (holepunchto/compact-encoding#75) now checks `Number.isInteger` in `validateUint` and `validateInt`. The earlier reason for leaving this undefined, that pinning it would make the fix a breaking change, no longer applies.",
+    "why_source": "commit-message",
+    "for_app_developers": "Implementations that truncate fractions in integer codecs will now fail these conformance cases and must refuse the value instead. A signed codec must refuse before zigzag encoding. Languages whose integer types can't hold 1.5 can skip these cases."
+  }
+}

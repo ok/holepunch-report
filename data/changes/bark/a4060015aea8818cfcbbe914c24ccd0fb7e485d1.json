@@ -1,0 +1,23 @@
+{
+  "repo": "bark",
+  "sha": "a4060015aea8818cfcbbe914c24ccd0fb7e485d1",
+  "date": "2026-12-03T21:04:52+01:00",
+  "subject": "Fix fast refresh and some broken calls",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bark/commit/a4060015aea8818cfcbbe914c24ccd0fb7e485d1",
+  "release": "0.2.1",
+  "files": 4,
+  "additions": 28,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix fast refresh in `bark dev` and broken calls in `bark doctor` and `bark test`",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Development entries now load the React Refresh setup before the app's modules. `bark doctor` calls the renamed bare-build signing-identity function. `bark test` passes options in the shape bare-native-test now expects and sets exit code 1 when tests fail.",
+    "why": "Fast refresh was not set up before the renderer loaded, and the other calls no longer matched the updated dependencies.",
+    "why_source": "code-comments",
+    "for_app_developers": "Component edits should now refresh in place under `bark dev`, and `bark test` exits with code 1 when any test fails."
+  }
+}

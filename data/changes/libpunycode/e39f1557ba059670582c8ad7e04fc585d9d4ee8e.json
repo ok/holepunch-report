@@ -1,0 +1,23 @@
+{
+  "repo": "libpunycode",
+  "sha": "e39f1557ba059670582c8ad7e04fc585d9d4ee8e",
+  "date": "2026-11-16T12:01:44+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/libpunycode/pull/4",
+  "release": null,
+  "files": 15,
+  "additions": 66,
+  "deletions": 130,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build moved to cmake-prelude: namespaced CMake targets and exported-symbol macros",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The hand-written object, shared and static targets and install rules are replaced by `add_library_targets` from `cmake-prelude`. The library now links `utf::headers` rather than `utf_shared` or `utf_static`. The repo's own bench, test and fuzz targets now link `punycode::static` or `punycode::shared`, and the tests also link `utf::static` explicitly. Public functions in `punycode.h` are now marked with a new `PUNYCODE_EXPORT` macro: dllexport/dllimport on Windows and default visibility on GCC/Clang.",
+    "why": "To use the shared `cmake-prelude` and `cmake-test` helpers instead of custom CMake code. Inferred: the explicit export macro replaces `WINDOWS_EXPORT_ALL_SYMBOLS`.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you consume this from CMake, link the namespaced `punycode::static` or `punycode::shared` targets. You may need to link libutf yourself (for example `utf::static`), since the tests now do. On Windows, code using the DLL needs `PUNYCODE_SHARED` defined to get dllimport."
+  }
+}

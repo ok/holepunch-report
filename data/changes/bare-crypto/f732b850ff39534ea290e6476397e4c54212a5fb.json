@@ -1,0 +1,23 @@
+{
+  "repo": "bare-crypto",
+  "sha": "f732b850ff39534ea290e6476397e4c54212a5fb",
+  "date": "2026-12-09T12:41:08+01:00",
+  "subject": "Make some checks more strict (#57)",
+  "pr": 57,
+  "url": "https://github.com/holepunchto/bare-crypto/pull/57",
+  "release": "1.17.0",
+  "files": 9,
+  "additions": 60,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reject unknown numeric algorithm constants and non-integer lengths",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Numeric hash, cipher and key-type arguments must now match a value in constants, or the call throws UNKNOWN_HASH, UNKNOWN_CIPHER or UNKNOWN_KEY_TYPE. pbkdf2 iterations and pbkdf2/hkdf keylen must be integers, or a RangeError is thrown. The commit also adds a missing semicolon in the binding's hkdf export.",
+    "why": "Tighten argument validation (the commit title is 'Make some checks more strict').",
+    "why_source": "commit-message",
+    "for_app_developers": "Code that passed raw numbers which are not in constants.hash, constants.cipher or constants.keyType, or fractional iterations or key lengths, will now throw. Use the provided constants and integer values."
+  }
+}

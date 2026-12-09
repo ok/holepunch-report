@@ -1,0 +1,23 @@
+{
+  "repo": "libudx",
+  "sha": "5d2e5888d435e288308f0f9556f653f523f4abcd",
+  "date": "2026-11-27T04:04:16-05:00",
+  "subject": "QOL: speed up the receive window / zwp test (#337)",
+  "pr": 337,
+  "url": "https://github.com/holepunchto/libudx/pull/337",
+  "release": null,
+  "files": 1,
+  "additions": 18,
+  "deletions": 11,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Speed up the receive window / zero-window probe test",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test sends less data and stops when EOF arrives, cutting its runtime from about 19s to about 7s.",
+    "why": "To make the test suite faster.",
+    "why_source": "commit-message",
+    "for_app_developers": "No effect; test-only change."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-url",
+  "sha": "427b8d11da0e3b48c5c51582680a55aeb7dafa10",
+  "date": "2026-11-16T20:00:55+01:00",
+  "subject": "Update dependencies",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-url/commit/427b8d11da0e3b48c5c51582680a55aeb7dafa10",
+  "release": "2.5.8",
+  "files": 1,
+  "additions": 5,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update native URL/IDNA library pins again",
+    "category": "internal",
+    "impact": "low",
+    "what": "Moves the pinned commits of libutf, libpunycode, libnormalize, libidna and liburl forward again.",
+    "why": "Routine dependency update. The commit gives no reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API changes. The bundled native parsing libraries are newer."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "librocksdb",
+  "sha": "918a4ebd7ed1c0571bec5779c10f1bceb623544a",
+  "date": "2026-11-23T13:54:18+01:00",
+  "subject": "Rejects paths that don't fit the request size (#46)",
+  "pr": 46,
+  "url": "https://github.com/holepunchto/librocksdb/pull/46",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "rocksdb_open returns UV_ENAMETOOLONG for paths too long for the request",
+    "category": "fix",
+    "impact": "low",
+    "what": "rocksdb_open now checks the path length against the fixed-size path buffer in the request. If the path does not fit, it returns UV_ENAMETOOLONG before doing anything else.",
+    "why": "Paths that did not fit the request's path buffer were not rejected before, which risked overflow or truncation.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Very long database paths now fail synchronously with UV_ENAMETOOLONG. Handle this return code from rocksdb_open."
+  }
+}

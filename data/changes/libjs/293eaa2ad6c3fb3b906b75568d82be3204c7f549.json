@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "293eaa2ad6c3fb3b906b75568d82be3204c7f549",
+  "date": "2026-11-09T13:18:14+01:00",
+  "subject": "Add `js_is_detachable_arraybuffer()` (#84)",
+  "pr": 84,
+  "url": "https://github.com/holepunchto/libjs/pull/84",
+  "release": null,
+  "files": 5,
+  "additions": 156,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add js_is_detachable_arraybuffer()",
+    "category": "feature",
+    "impact": "medium",
+    "what": "New `js_is_detachable_arraybuffer()` reports whether a value is an `ArrayBuffer` that `js_detach_arraybuffer()` can detach. It returns false for non-buffers, `SharedArrayBuffer`s and `WebAssembly.Memory` buffers, and true for buffers that are already detached. It works while an exception is pending.",
+    "why": "Detaching a non-detachable buffer is undefined behaviour, and callers had no way to check beforehand.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Call this before `js_detach_arraybuffer()` on buffers you don't control, such as WebAssembly memory, to avoid undefined behaviour."
+  }
+}

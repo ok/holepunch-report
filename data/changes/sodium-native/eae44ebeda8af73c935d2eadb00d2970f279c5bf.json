@@ -1,0 +1,23 @@
+{
+  "repo": "sodium-native",
+  "sha": "eae44ebeda8af73c935d2eadb00d2970f279c5bf",
+  "date": "2026-11-30T08:28:03+01:00",
+  "subject": "Drop `which-runtime` as a production dependency (#258)",
+  "pr": 258,
+  "url": "https://github.com/holepunchto/sodium-native/pull/258",
+  "release": null,
+  "files": 2,
+  "additions": 5,
+  "deletions": 18,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "crypto_generichash_batch always uses the native batch call; which-runtime is now dev-only",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "crypto_generichash_batch now always calls the native batch binding. Before, on non-Node runtimes with 4 or more inputs, it used a JavaScript init/update/final loop. which-runtime moves from dependencies to devDependencies.",
+    "why": "Taking out the runtime-specific branch drops which-runtime as a production dependency.",
+    "why_source": "commit-message",
+    "for_app_developers": "Hash output should be unchanged. On Bare, large batches now go through the native binding, and installs have one fewer production dependency."
+  }
+}

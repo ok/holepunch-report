@@ -1,0 +1,23 @@
+{
+  "repo": "rocksdb-native",
+  "sha": "246ef1e38a2e323b04562878afd8db9d92a73a85",
+  "date": "2026-11-12T08:38:13+01:00",
+  "subject": "Remove note on `libatomic`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/rocksdb-native/commit/246ef1e38a2e323b04562878afd8db9d92a73a85",
+  "release": "3.19.4",
+  "files": 1,
+  "additions": 0,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "README no longer says libatomic must be installed on Linux",
+    "category": "docs",
+    "impact": "low",
+    "what": "Removed the README note saying `libatomic` must be installed on Linux.",
+    "why": "The commit doesn't say. Presumably the dependency is no longer needed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You may no longer need to install `libatomic` on Linux to use this module."
+  }
+}

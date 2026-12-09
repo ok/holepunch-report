@@ -1,0 +1,23 @@
+{
+  "repo": "quickbit-native",
+  "sha": "8c3660dbe9341bd7b250f2153a761856fa8c79bf",
+  "date": "2026-11-24T19:57:11+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/quickbit-native/commit/8c3660dbe9341bd7b250f2153a761856fa8c79bf",
+  "release": null,
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI builds for macOS and iOS now run on macOS 15",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now use macOS 15 runners instead of macOS 14 for darwin and iOS builds.",
+    "why": "Moves the CI runner image to a newer macOS version.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

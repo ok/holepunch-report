@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-cargo",
+  "sha": "354f0151b8e517a2c73570f4e30f5a1ae0f1f47f",
+  "date": "2026-11-16T11:19:44+01:00",
+  "subject": "Use the correct linker for the host (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/cmake-cargo/pull/6",
+  "release": "0.1.2",
+  "files": 1,
+  "additions": 52,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Cargo now links with the CMake C compiler on non-Apple, non-MSVC Clang toolchains",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "When the C compiler is Clang and the platform is not Apple or MSVC, add_crate passes `--config target.<triple>.linker=<CMAKE_C_COMPILER>` to Cargo. It also passes `target.<triple>.rustflags` with link args for the C target, the sysroot, CMAKE_C_FLAGS and CMAKE_SHARED_LINKER_FLAGS. The cargo build command is now VERBATIM.",
+    "why": "The code comments say Rust drives the Apple and MSVC linkers itself but links every other target with the host C compiler unless told otherwise. That breaks cross-compiles.",
+    "why_source": "code-comments",
+    "for_app_developers": "Cross-compiled Linux and Android builds with Clang should now link with the configured toolchain and sysroot. If you set target rustflags in your own Cargo config, check that this injected setting doesn't conflict with them."
+  }
+}

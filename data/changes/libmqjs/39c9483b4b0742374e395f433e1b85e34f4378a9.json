@@ -1,0 +1,23 @@
+{
+  "repo": "libmqjs",
+  "sha": "39c9483b4b0742374e395f433e1b85e34f4378a9",
+  "date": "2026-12-03T14:16:14+01:00",
+  "subject": "Add `js_on_stack_emptied()`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libmqjs/commit/39c9483b4b0742374e395f433e1b85e34f4378a9",
+  "release": null,
+  "files": 2,
+  "additions": 102,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `js_on_stack_emptied()` callback",
+    "category": "feature",
+    "impact": "medium",
+    "what": "A new `js_on_stack_emptied` registers a callback. It runs when the outermost API call into JS returns, including after an uncaught exception has been reported. Covered calls include running scripts, calling functions, `js_new_instance`, property and element access, wrap and type-tag operations. It is not called while execution is terminating.",
+    "why": "Adds the stack-emptied hook from libjs. Promise and deferred paths are not covered, as the skipped tests show.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Register the callback to run work after each top-level call into JS returns. Do not expect it after promise resolution in this engine."
+  }
+}

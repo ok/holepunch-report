@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema",
+  "sha": "13332bdeb41bbd838456c0a3eaac6f473dc98fbb",
+  "date": "2026-12-07T13:52:47+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema/commit/13332bdeb41bbd838456c0a3eaac6f473dc98fbb",
+  "release": "0.1.0",
+  "files": 20,
+  "additions": 3561,
+  "deletions": 1,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "First release: schema API, JSON Schema import and JavaScript code generator for bare-rpc",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the Schema class, which declares two roles plus structs, enums, variants, unions, requests and events, and resolves them with toJSON(). It also adds fromJSONSchema(), which imports JSON Schema such as Zod's output, and the bare-rpc-schema/javascript generator, which produces CJS or ESM modules, TypeScript declarations and a class for each role. Invalid schemas throw a SchemaError with a code, and the README documents the wire encoding.",
+    "why": "Lets both sides of a bare-rpc session be generated from one typed schema, so their encodings always match.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Declare types and commands with the Schema class, then run bare-rpc-schema/javascript to get role classes such as Host and Bundle that you construct with a stream and handlers. Generate both sides from the same schema, because schemas have no versions and command ids follow the sorted command names."
+  }
+}

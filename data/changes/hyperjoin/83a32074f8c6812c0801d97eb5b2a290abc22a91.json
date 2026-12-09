@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "83a32074f8c6812c0801d97eb5b2a290abc22a91",
+  "date": "2026-11-26T00:43:32+01:00",
+  "subject": "Fix connection churn (#117)",
+  "pr": 117,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/117",
+  "release": "1.5.0",
+  "files": 10,
+  "additions": 137,
+  "deletions": 80,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "minPeers/maxPeers replaced by minConnections/maxConnections, and outbound dialing stops at the minimum",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The `minPeers`/`maxPeers` options are now `minConnections` (default 30) and `maxConnections` (default 40). The dialer now only dials out until `minConnections` is reached (previously up to the max). `maxConnections` still limits inbound and drives GC. The constructor throws if maxConnections < minConnections.",
+    "why": "Dialing up to the max while GC trimmed to the max caused connection churn.",
+    "why_source": "commit-message",
+    "for_app_developers": "Rename `minPeers`/`maxPeers` to `minConnections`/`maxConnections`; the old names are ignored without any error. Make sure the max is not lower than the min, and expect fewer outbound connections."
+  }
+}

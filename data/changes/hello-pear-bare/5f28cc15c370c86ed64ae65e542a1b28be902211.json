@@ -1,0 +1,23 @@
+{
+  "repo": "hello-pear-bare",
+  "sha": "5f28cc15c370c86ed64ae65e542a1b28be902211",
+  "date": "2026-11-25T16:20:58+01:00",
+  "subject": "add pear.json (#60)",
+  "pr": 60,
+  "url": "https://github.com/holepunchto/hello-pear-bare/pull/60",
+  "release": null,
+  "files": 1,
+  "additions": 7,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add pear.json template with a 2-of-3 multisig config",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a pear.json file with a multisig section. It has three placeholder public keys, the namespace \"holepunchto/hello-pear-bare\" and a quorum of 2.",
+    "why": "No reason is given. The diff suggests it is a template for setting up multisig signing of releases.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you copy this example, put your own signer public keys in place of the <PUBKEY_HERE> placeholders and set your own namespace before using multisig."
+  }
+}

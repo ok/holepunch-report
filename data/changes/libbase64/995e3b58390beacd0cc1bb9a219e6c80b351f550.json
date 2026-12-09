@@ -1,0 +1,23 @@
+{
+  "repo": "libbase64",
+  "sha": "995e3b58390beacd0cc1bb9a219e6c80b351f550",
+  "date": "2026-11-30T08:39:08+01:00",
+  "subject": "Switch back to C linker only",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libbase64/commit/995e3b58390beacd0cc1bb9a219e6c80b351f550",
+  "release": null,
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "The C++ header test goes back to linking with the C linker",
+    "category": "internal",
+    "impact": "none",
+    "what": "Reverted to setting `LINKER_LANGUAGE C` on the `cxx` test target.",
+    "why": "The `-nostdlib++` approach was dropped.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

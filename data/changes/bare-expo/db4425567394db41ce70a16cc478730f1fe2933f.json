@@ -1,0 +1,23 @@
+{
+  "repo": "bare-expo",
+  "sha": "db4425567394db41ce70a16cc478730f1fe2933f",
+  "date": "2026-11-18T11:55:22+01:00",
+  "subject": "Terminate the example worklet when the effect cleans up (#22)",
+  "pr": 22,
+  "url": "https://github.com/holepunchto/bare-expo/pull/22",
+  "release": null,
+  "files": 1,
+  "additions": 4,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Example app now terminates its Bare worklet when the component unmounts",
+    "category": "fix",
+    "impact": "low",
+    "what": "The useEffect in app/index.tsx now returns a cleanup function that calls worklet.terminate(). Before this, the worklet kept running after the effect was cleaned up.",
+    "why": "Not stated in the commit. Judging from the diff, it stops the worklet from leaking or running twice when the component unmounts or the effect runs again.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you based your app on this example, return a cleanup from your effect that calls worklet.terminate(), so the Bare worklet stops when the component unmounts."
+  }
+}

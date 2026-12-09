@@ -1,0 +1,23 @@
+{
+  "repo": "bare-subprocess",
+  "sha": "88e9512faec6f637eb6121f4cb31ab003d1a57a2",
+  "date": "2026-11-23T14:42:44+01:00",
+  "subject": "Reject embedded `NULL` characters (#26)",
+  "pr": 26,
+  "url": "https://github.com/holepunchto/bare-subprocess/pull/26",
+  "release": "6.2.3",
+  "files": 3,
+  "additions": 119,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "spawn and spawnSync throw a TypeError when any argument contains a NUL character",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`spawn` and `spawnSync` now check `file`, each entry in `args`, `options.cwd`, every `options.env` key and value, and a string `options.shell`. If any of them contains `\\0`, they throw a TypeError synchronously. The native binding runs the same check and throws a TypeError of its own.",
+    "why": "These values are passed to native code as C strings, so an embedded NUL used to cut them short without any error.",
+    "why_source": "code-comments",
+    "for_app_developers": "Calls that used to run with silently shortened strings now throw a TypeError, which `spawnSync` also throws rather than returning an error result. Check or clean user-supplied arguments and environment values before spawning."
+  }
+}

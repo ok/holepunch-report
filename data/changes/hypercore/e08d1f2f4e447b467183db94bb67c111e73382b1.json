@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "e08d1f2f4e447b467183db94bb67c111e73382b1",
+  "date": "2026-11-12T11:42:44-06:00",
+  "subject": "Expose encode/decode for fully remote proofs and add encode option to proof (#950)",
+  "pr": 950,
+  "url": "https://github.com/holepunchto/hypercore/pull/950",
+  "release": "11.40.4",
+  "files": 1,
+  "additions": 31,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fully remote proofs: export encode/decode and add an `encode` option to `proof()`",
+    "category": "feature",
+    "impact": "low",
+    "what": "lib/fully-remote-proof.js now exports `encode` and `decode` next to `verify` and `proof`. `proof()` takes a new `encode` option (default true). With `encode: false` it returns `{ discoveryKey, proof }` instead of a buffer.",
+    "why": "Inferred: callers can inspect or change a proof before serialising it, or decode one without running full verification.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you build fully remote proofs, you can pass `encode: false` to get the raw object, then use `encode`/`decode` to convert it yourself. Default output is unchanged."
+  }
+}

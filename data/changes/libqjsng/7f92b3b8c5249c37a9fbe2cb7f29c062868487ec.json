@@ -1,0 +1,23 @@
+{
+  "repo": "libqjsng",
+  "sha": "7f92b3b8c5249c37a9fbe2cb7f29c062868487ec",
+  "date": "2026-11-17T13:22:59+01:00",
+  "subject": "Update `cmake-prelude` and `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjsng/commit/7f92b3b8c5249c37a9fbe2cb7f29c062868487ec",
+  "release": null,
+  "files": 3,
+  "additions": 460,
+  "deletions": 492,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Update cmake-prelude and cmake-test",
+    "category": "internal",
+    "impact": "none",
+    "what": "The dependencies are bumped, QuickJS is embedded using EMBED, and the test list is rewritten as add_test_executables.",
+    "why": "Build tooling update.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

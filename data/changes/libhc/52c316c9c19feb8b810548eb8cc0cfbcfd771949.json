@@ -1,0 +1,23 @@
+{
+  "repo": "libhc",
+  "sha": "52c316c9c19feb8b810548eb8cc0cfbcfd771949",
+  "date": "2026-12-07T18:22:49+01:00",
+  "subject": "Convert remaining C to Rust (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/libhc/pull/19",
+  "release": null,
+  "files": 32,
+  "additions": 984,
+  "deletions": 1465,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rest of the library rewritten in Rust; source builds need libclang; loading fails if a root node is missing",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "All remaining C sources (core, store, db, hashes, init, manifest) were rewritten in Rust. Rust bindings to the public headers, the schema, rocksdb and sodium are now generated with bindgen, and the libflattree dependency was dropped. A core is now loaded only after every root tree node is read: `hc_store_get` fails if a root node is missing, where before the missing node was silently skipped. The 64-root limit check on append was also removed.",
+    "why": "To finish moving the implementation to Rust and stop copying C struct layouts by hand.",
+    "why_source": "commit-message",
+    "for_app_developers": "The public C API is unchanged. Building from source needs libclang and should go through bare-make, which sets `BINDGEN_EXTRA_CLANG_ARGS` for bindgen; running cargo directly needs that variable set by hand. Expect `hc_store_get` to return an error for a core whose stored root nodes are incomplete."
+  }
+}

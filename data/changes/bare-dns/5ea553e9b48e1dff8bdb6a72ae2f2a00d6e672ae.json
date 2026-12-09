@@ -1,0 +1,23 @@
+{
+  "repo": "bare-dns",
+  "sha": "5ea553e9b48e1dff8bdb6a72ae2f2a00d6e672ae",
+  "date": "2026-11-18T16:32:41+01:00",
+  "subject": "Update `cmake-bare`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-dns/commit/5ea553e9b48e1dff8bdb6a72ae2f2a00d6e672ae",
+  "release": "2.3.4",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to ^1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "The cmake-bare devDependency changed from ^1.1.6 to ^1.18.0.",
+    "why": "Routine tooling update.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

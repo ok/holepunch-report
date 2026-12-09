@@ -1,0 +1,23 @@
+{
+  "repo": "bare-tls",
+  "sha": "fa813b65ed7a621aac99d7126a4823bb800d273a",
+  "date": "2026-11-13T11:11:29+01:00",
+  "subject": "Emit `secureConnect` and `secureConnection` events to align with Node.js (#50)",
+  "pr": 50,
+  "url": "https://github.com/holepunchto/bare-tls/pull/50",
+  "release": "4.0.0",
+  "files": 6,
+  "additions": 186,
+  "deletions": 62,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rename handshake events to secureConnect/secureConnection and add tlsClientError, matching Node.js",
+    "category": "breaking",
+    "impact": "high",
+    "what": "TLSSocket now emits 'secureConnect' when the handshake completes, not 'connect'. Sockets from createConnection emit 'connect' when TCP opens. The server's 'connection' event now gets the raw TCP socket; the TLS socket arrives via the new 'secureConnection' event, and failed handshakes emit 'tlsClientError'. createServer no longer accepts eagerOpen, and a socket that ends or closes before the handshake now fails with an ECONNRESET TLSError.",
+    "why": "To align events with Node.js's tls module.",
+    "why_source": "commit-message",
+    "for_app_developers": "Replace 'connect' listeners on TLS sockets with 'secureConnect', and server 'connection' handlers with 'secureConnection' (or the createServer callback). Handle 'tlsClientError' and ECONNRESET errors for handshake failures."
+  }
+}

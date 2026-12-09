@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "2d49633c4bf8d1992566d764d364657dbcc950d1",
+  "date": "2026-11-19T19:03:06+05:30",
+  "subject": "Check what a reason claims (#203)",
+  "pr": 203,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/203",
+  "release": "0.3.0",
+  "files": 1,
+  "additions": 18,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Test that a zero-case reason doesn't claim the reference lacks a codec it has",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a coverage test that fails when a zero-case codec's reason says the reference lacks a codec the reference actually exports.",
+    "why": "To stop false reasons like the old big-endian ones from coming back.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

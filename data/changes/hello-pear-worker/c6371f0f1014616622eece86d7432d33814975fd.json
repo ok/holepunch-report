@@ -1,0 +1,23 @@
+{
+  "repo": "hello-pear-worker",
+  "sha": "c6371f0f1014616622eece86d7432d33814975fd",
+  "date": "2026-11-11T19:11:46+01:00",
+  "subject": "Add link to other templates (#12)",
+  "pr": 12,
+  "url": "https://github.com/holepunchto/hello-pear-worker/pull/12",
+  "release": null,
+  "files": 1,
+  "additions": 6,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "README links to the docs page that compares Pear's official templates",
+    "category": "docs",
+    "impact": "low",
+    "what": "Adds a Related Repositories section to the README and its table of contents. The section links to the 'Start from a template' docs page, which covers the desktop, terminal, short-lived CLI and mobile templates.",
+    "why": "So readers can find the other official templates and choose the one that fits their app.",
+    "why_source": "commit-message",
+    "for_app_developers": "No code changes. To pick a starting template, see the linked docs page."
+  }
+}

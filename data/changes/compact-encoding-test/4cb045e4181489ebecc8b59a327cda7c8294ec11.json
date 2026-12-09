@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "4cb045e4181489ebecc8b59a327cda7c8294ec11",
+  "date": "2026-11-18T18:58:43+05:30",
+  "subject": "Write down how to run a finish test (#179)",
+  "pr": 179,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/179",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 27,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add instructions for running a finish test",
+    "category": "docs",
+    "impact": "none",
+    "what": "Adds test/agents/README.md, which describes how to prepare, prompt and record a finish test.",
+    "why": "So spec-validation runs are repeatable and not steered.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

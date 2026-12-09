@@ -1,0 +1,23 @@
+{
+  "repo": "bare-unpack",
+  "sha": "9189a6025c81d651e88f89214e92d419b8800b0e",
+  "date": "2026-11-23T11:35:25+01:00",
+  "subject": "Refuse writes outside `--out` by default (#5)",
+  "pr": 5,
+  "url": "https://github.com/holepunchto/bare-unpack/pull/5",
+  "release": "1.2.0",
+  "files": 2,
+  "additions": 20,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CLI refuses to unpack files outside `--out` unless `--allow-escape` is passed",
+    "category": "security",
+    "impact": "medium",
+    "what": "Before writing anything, the `bare-unpack` CLI now checks every bundle key. If any key would resolve to a path outside `--out`, for example through `..` segments, it throws and writes nothing. A new `--allow-escape` flag restores the old behaviour. The programmatic `unpack()` API is unchanged.",
+    "why": "This stops untrusted bundles from writing files outside the chosen output directory (path traversal). The reason is inferred from the diff and README.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Scripts that use the CLI on bundles that write outside `--out` will now fail. Add `--allow-escape` if you need that. If you call `unpack()` directly with your own writeFile callback, you still have to check paths yourself."
+  }
+}

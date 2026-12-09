@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-22",
+  "headline": "libjstl moves its build to cmake-prelude and appears to rename its CMake target to jstl::headers; pear-install 2.1.0 now succeeds when Pear is already installed",
+  "overview": "It was a quiet day with three changes. libjstl changed its build system, and the exported CMake target name appears to have changed. pear-install 2.1.0 changed how its install scripts exit when Pear is already present. In gear, several Hypercore packages moved from devDependencies to dependencies, which only affects packaging.",
+  "highlights": [
+    {
+      "repo": "libjstl",
+      "sha": "b8a3bf17bc2b526230591bc2cf739f61b9d0fdbc",
+      "reason": "The build now uses cmake-prelude/cmake-test, and the library target appears to be jstl::headers, so CMake projects that link the old `jstl` target should check the exported target names."
+    },
+    {
+      "repo": "pear-install",
+      "sha": "16acef9e3fdbc8da1c94433ca086dc6269761295",
+      "reason": "In 2.1.0, pear.sh and pear.ps1 succeed when Pear is already installed, so scripts that relied on a non-zero exit to detect an existing install need updating."
+    }
+  ],
+  "stats": {
+    "changes": 3,
+    "repos": 3,
+    "by_impact": {
+      "low": 1,
+      "medium": 2
+    },
+    "by_category": {
+      "internal": 1,
+      "breaking": 1,
+      "behaviour-change": 1
+    }
+  },
+  "model": "opus"
+}

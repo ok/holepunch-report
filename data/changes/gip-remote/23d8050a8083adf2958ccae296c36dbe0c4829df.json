@@ -1,0 +1,23 @@
+{
+  "repo": "gip-remote",
+  "sha": "23d8050a8083adf2958ccae296c36dbe0c4829df",
+  "date": "2026-11-17T16:23:39+01:00",
+  "subject": "Compress objects at rest, negotiate thin pushes, walk reachability at fetch (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/gip-remote/pull/4",
+  "release": "2.3.0",
+  "files": 9,
+  "additions": 646,
+  "deletions": 89,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Objects compressed at rest, thin pushes accepted, fetch walks the object graph (2.0.0)",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Object payloads are now stored zlib-deflated (raw deflate, only when that makes them smaller). Large chunked objects deflate each chunk and mark the stub row with a one-byte sentinel. push() accepts a thin object set and looks up missing tips, tag targets and unchanged sub-trees in the store. Branch and tag records no longer store reachable-object lists; getRefObjects walks tag→commit→tree→parents from the tip and takes an optional opts.seen Set to skip objects already returned. Tags are no longer written to the file index, and toDrive serves them through a new lazy TreeDrive.",
+    "why": "Storing inflated objects and denormalised per-ref object lists made stores 5–20x larger and made tag pushes O(tags × files). The commit reports a hypercore repo going from 204 MB to 48 MB, and tag pushes from about 4 minutes to 6.5 s.",
+    "why_source": "commit-message",
+    "for_app_developers": "Upgrade every reader before any writer: 1.x readers return deflated bytes as-is, which corrupts the data. Stores written by older versions still read back correctly. Don't expect @gip/files rows under tags/<name> for new tags; use toDrive. For multi-ref fetches, pass a shared opts.seen to getRefObjects."
+  }
+}

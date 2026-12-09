@@ -1,0 +1,23 @@
+{
+  "repo": "libjson",
+  "sha": "a7d68a465a4854a27a7d73a68e411d73ef163c12",
+  "date": "2026-11-23T18:23:15+01:00",
+  "subject": "Handle cross-encoding string comparisons",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjson/commit/a7d68a465a4854a27a7d73a68e411d73ef163c12",
+  "release": null,
+  "files": 3,
+  "additions": 149,
+  "deletions": 68,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Strings compare by code point across UTF-8 and UTF-16LE",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "json_equal and json_compare now compare a UTF-8 string and a UTF-16LE string by their code points. Before, they were never equal and were ordered by encoding. UTF-16 strings are also now ordered by code point rather than by code unit. As a result, json_object_get matches keys across encodings.",
+    "why": "Strings with the same text should be equal no matter how they are stored, and their order should match code point order.",
+    "why_source": "tests",
+    "for_app_developers": "You can look up keys in a UTF-16-decoded object with UTF-8 literals, and the other way round. Sort order of UTF-16 strings containing surrogates relative to U+E000–U+FFFF has changed."
+  }
+}

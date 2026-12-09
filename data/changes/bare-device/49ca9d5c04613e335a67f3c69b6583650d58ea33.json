@@ -1,0 +1,23 @@
+{
+  "repo": "bare-device",
+  "sha": "49ca9d5c04613e335a67f3c69b6583650d58ea33",
+  "date": "2026-12-07T14:24:33+01:00",
+  "subject": "Match by device ID as well (#38)",
+  "pr": 38,
+  "url": "https://github.com/holepunchto/bare-device/pull/38",
+  "release": "0.1.16",
+  "files": 4,
+  "additions": 11,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "find() matches `name` against device IDs before device names",
+    "category": "feature",
+    "impact": "low",
+    "what": "`find({ name })` first looks for a device whose `id` matches `name` (ignoring case), then for an exact name match, then for a partial name match.",
+    "why": "It lets callers tell apart devices that share a name, for example by using the serial number that `adb devices` lists.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can pass a device ID, such as an adb serial, as `name`. If a name you search for is also some device's ID, the device with that ID is now picked first."
+  }
+}

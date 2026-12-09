@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-query",
+  "sha": "92574a2077f2f68a47f90ff56de6516e0ea5fda7",
+  "date": "2026-12-02T13:48:10+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-native-query/commit/92574a2077f2f68a47f90ff56de6516e0ea5fda7",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README stub",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with only the name and description.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

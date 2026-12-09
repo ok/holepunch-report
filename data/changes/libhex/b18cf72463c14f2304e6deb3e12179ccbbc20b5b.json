@@ -1,0 +1,23 @@
+{
+  "repo": "libhex",
+  "sha": "b18cf72463c14f2304e6deb3e12179ccbbc20b5b",
+  "date": "2026-11-30T08:29:11+01:00",
+  "subject": "Rework as header-only library",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libhex/commit/b18cf72463c14f2304e6deb3e12179ccbbc20b5b",
+  "release": null,
+  "files": 6,
+  "additions": 30,
+  "deletions": 60,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "libhex is now header-only: no compiled library, functions are `static inline`",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`src/hex.c` is removed and no compiled library is built any more; the only target is `hex::headers`. `hex_encode_utf8`, `hex_decode_utf8`, `hex_encode_utf16le` and `hex_decode_utf16le` are now `static inline` in `hex.h`. The `HEX_EXPORT` macro and the internal `hex__*` helpers are gone. The required C standard goes from C99 to C11. A test checks that the header compiles as C++.",
+    "why": "The commit title says the library is being reworked as header-only.",
+    "why_source": "commit-message",
+    "for_app_developers": "Link `hex::headers` and include `hex.h`; the old shared and static libraries, and their exported symbols, no longer exist. Your code must compile as C11 or later, and anything that called the `hex__*` helpers must switch to the public names."
+  }
+}

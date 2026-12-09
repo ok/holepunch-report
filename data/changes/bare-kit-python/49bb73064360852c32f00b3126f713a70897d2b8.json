@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-python",
+  "sha": "49bb73064360852c32f00b3126f713a70897d2b8",
+  "date": "2026-11-18T11:41:19+01:00",
+  "subject": "Update Bare Kit to v3.2.1 (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/bare-kit-python/pull/11",
+  "release": "0.2.2",
+  "files": 4,
+  "additions": 8,
+  "deletions": 79,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundle Bare Kit v3.2.1 and update the build for its renamed CMake target",
+    "category": "feature",
+    "impact": "low",
+    "what": "Bare Kit goes from 3.1.0 to 3.2.1. The CMake build now depends on the renamed `bare_kit::shared` target and installs its library file directly. The cmake-bare and cmake-fetch dev dependencies are bumped, and package-lock.json is now gitignored.",
+    "why": "Bare Kit 3.2.1 renamed its shared library target, so the build had to change to match. The commit message gives no further reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "New builds ship the Bare Kit 3.2.1 native library and the Python API is unchanged. If you build from source, use cmake-bare ^1.17.0 and cmake-fetch ^1.5.5."
+  }
+}

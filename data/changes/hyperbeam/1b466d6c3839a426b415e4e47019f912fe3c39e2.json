@@ -1,0 +1,23 @@
+{
+  "repo": "hyperbeam",
+  "sha": "1b466d6c3839a426b415e4e47019f912fe3c39e2",
+  "date": "2026-11-27T09:45:13+01:00",
+  "subject": "(breaking) Cleanup api + move to z32 (#28)",
+  "pr": 28,
+  "url": "https://github.com/holepunchto/hyperbeam/pull/28",
+  "release": "4.0.1",
+  "files": 5,
+  "additions": 100,
+  "deletions": 57,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Constructor now requires a HyperDHT instance, and keys switch to z32 encoding",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The constructor is now `new Hyperbeam(dht, [key], [options])`. The beam no longer creates or destroys its own DHT, and `options.dht` is gone. Generated keys are now z32 via hypercore-id-encoding instead of RFC4648 base32, and passed keys can be z32, hex or a buffer. The `options` boolean shorthand for announce is removed, invalid keys now throw an error from hypercore-id-encoding instead of `PassphraseError`, and the beam now destroys its outgoing connection when it is destroyed.",
+    "why": "The commit describes this as an API cleanup and a move to z32 encoding. Making the DHT a required argument means the caller owns its lifecycle and can share one DHT across beams.",
+    "why_source": "commit-message",
+    "for_app_developers": "Create a HyperDHT yourself, pass it as the first argument, and destroy it after the beam closes. v4 keys are not compatible with v3 peers, so upgrade both sides together and stop catching `PassphraseError`."
+  }
+}

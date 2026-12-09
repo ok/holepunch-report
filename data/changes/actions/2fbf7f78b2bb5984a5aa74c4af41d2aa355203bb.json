@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "2fbf7f78b2bb5984a5aa74c4af41d2aa355203bb",
+  "date": "2026-11-13T14:19:29+01:00",
+  "subject": "Add `picolibc` input to `setup-bare-make` (#146)",
+  "pr": 146,
+  "url": "https://github.com/holepunchto/actions/pull/146",
+  "release": null,
+  "files": 2,
+  "additions": 10,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `picolibc` input in setup-bare-make and compile-prebuilds",
+    "category": "feature",
+    "impact": "low",
+    "what": "Both setup-bare-make and compile-prebuilds gain a `picolibc` input. When it is set to true, the picolibc-sysroot npm package is installed alongside bare-make.",
+    "why": "To support compiling prebuilds for FreeRTOS.",
+    "why_source": "commit-message",
+    "for_app_developers": "Set `picolibc: true` when building for FreeRTOS. The default is false."
+  }
+}

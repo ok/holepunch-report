@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "52e7615424d6d7d0dc5d89c91c1959c4fd438b96",
+  "date": "2026-11-20T23:24:33+02:00",
+  "subject": "feat: open a repo's page as soon as it's added (#21)",
+  "pr": 21,
+  "url": "https://github.com/holepunchto/gear/pull/21",
+  "release": null,
+  "files": 10,
+  "additions": 450,
+  "deletions": 34,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Adding a repo redirects right away and the sync runs in the background with live progress",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The add and addFromSource actions no longer wait for openRemote to download every block. They start the add through a new pending registry and redirect to the repo page straight away. That page shows live block count, peers, activity and a 64-slice strip of the whole core, then switches to the files when the add finishes. A failed add, a stall of 60s with no new blocks, or an add that finds no peers shows an error on the page with a Dismiss action. Repo stats gain `held` and `buckets`, the per-repo SSE stream sends `ready` and `failed` events, and add failures now return HTTP 400 instead of 500.",
+    "why": "The old add made the user wait for the whole download before seeing anything.",
+    "why_source": "commit-message",
+    "for_app_developers": "A redirect after an add no longer means the repo is fully synced: wait for the `ready` event on /api/events/[repo]. Error handling that checked for a 500 status now gets 400. A repo added with no reachable peers is deleted and reported as failed instead of being recorded as empty."
+  }
+}

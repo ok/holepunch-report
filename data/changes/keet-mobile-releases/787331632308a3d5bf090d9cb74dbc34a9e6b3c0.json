@@ -1,0 +1,23 @@
+{
+  "repo": "keet-mobile-releases",
+  "sha": "787331632308a3d5bf090d9cb74dbc34a9e6b3c0",
+  "date": "2026-11-16T19:37:51+02:00",
+  "subject": "Update CHANGELOG.md",
+  "pr": null,
+  "url": "https://github.com/holepunchto/keet-mobile-releases/commit/787331632308a3d5bf090d9cb74dbc34a9e6b3c0",
+  "release": null,
+  "files": 1,
+  "additions": 42,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Changelog adds Keet mobile 4.26.0 release notes",
+    "category": "docs",
+    "impact": "none",
+    "what": "Adds the 4.26.0 section to CHANGELOG.md. It lists a new onboarding flow, a hint when you speak while muted, in-app store update checks, a new emoji picker for reactions, media viewer improvements and about 20 UI fixes.",
+    "why": "To document what the 4.26.0 Keet mobile release changed for users.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. This only documents the end-user app and changes no API or module."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-meshtastic",
+  "sha": "f1c868d66b38387fad51612ffcdf947fb96a9ad7",
+  "date": "2026-11-24T11:51:56+01:00",
+  "subject": "feat: meshtastic codec and client (#1)",
+  "pr": 1,
+  "url": "https://github.com/holepunchto/bare-meshtastic/pull/1",
+  "release": "0.0.1",
+  "files": 21,
+  "additions": 3313,
+  "deletions": 1,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "First release of the Meshtastic codec, Client, and Framed/Mailbox transport adapters",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds a protobuf codec for Meshtastic messages: encoders for text messages, want_config and admin get/set channel, and decoders for FromRadio frames, routing acks, position, telemetry and node info. Adds a `Client` that handles config sync, the node database, channel slots and acks. Adds `Framed`, which applies the 0x94 0xC3 length-prefix framing for serial and TCP, and `Mailbox`, which wraps a BLE GATT peripheral. Unknown fields are skipped based on their wire type, and truncated input throws.",
+    "why": "The README says Meshtastic uses the same framing and exchanges over BLE, serial and TCP, so the module handles the state machine and leaves the transport to the caller.",
+    "why_source": "commit-message",
+    "for_app_developers": "Wrap serial or TCP links in `Framed` and BLE peripherals in `Mailbox`, pass the result to `new Client(stream)`, then call `sync()` and wait for `ready`. You must subscribe to FROM_NUM yourself. The README marks the module experimental and says the API may change at any time."
+  }
+}

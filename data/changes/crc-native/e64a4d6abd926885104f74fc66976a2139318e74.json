@@ -1,0 +1,23 @@
+{
+  "repo": "crc-native",
+  "sha": "e64a4d6abd926885104f74fc66976a2139318e74",
+  "date": "2026-11-26T12:08:59+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/crc-native/commit/e64a4d6abd926885104f74fc66976a2139318e74",
+  "release": null,
+  "files": 2,
+  "additions": 4,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build the Node addon against libnapish and require CMake 4.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "The Node.js build now statically links `libnapish` (fetched at commit 8cbfe78) in place of the `bare-compat-napi` headers and the explicit `NAPI_VERSION=9` define. The minimum CMake version goes from 3.25 to 4.0. The `bare-compat-napi` and `cmake-npm` dev dependencies are removed, and `cmake-napi` is bumped to ^1.5.0.",
+    "why": "The commit message only says \"Use `libnapish`\". Judging from the diff, the goal is to replace the header-only compat layer with a single linked N-API shim library.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The JavaScript API stays the same. If you build crc-native from source, you now need CMake 4.0 or newer."
+  }
+}

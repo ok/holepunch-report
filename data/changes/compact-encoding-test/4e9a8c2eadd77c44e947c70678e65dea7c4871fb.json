@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "4e9a8c2eadd77c44e947c70678e65dea7c4871fb",
+  "date": "2026-11-20T15:04:10+05:30",
+  "subject": "Say what a first run reports (#212)",
+  "pr": 212,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/212",
+  "release": "0.3.1",
+  "files": 2,
+  "additions": 25,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CONFORMANCE.md now states what a first run against the reference reports",
+    "category": "docs",
+    "impact": "low",
+    "what": "Adds a section saying the reference matches 220 of 233 cases and diverges on 13, all citing encode-ceiling, decode-ceiling or signed-range. A test checks these numbers against an actual run.",
+    "why": "So a port author knows which divergences are the reference's known limit and which are real findings.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "A port with 64-bit integers should match those 13 cases. Diverging on them is a real finding, not the known gap."
+  }
+}

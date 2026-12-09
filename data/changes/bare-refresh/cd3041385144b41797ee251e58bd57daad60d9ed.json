@@ -1,0 +1,23 @@
+{
+  "repo": "bare-refresh",
+  "sha": "cd3041385144b41797ee251e58bd57daad60d9ed",
+  "date": "2026-12-02T20:24:31+01:00",
+  "subject": "Add retries to `boot()` (#13)",
+  "pr": 13,
+  "url": "https://github.com/holepunchto/bare-refresh/pull/13",
+  "release": "0.1.3",
+  "files": 4,
+  "additions": 117,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`boot()` now reconnects to the server after a failed or closed connection",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`boot()` now calls `connect(options)` again after a new `retry` delay (default 1000 ms) whenever the stream closes or can't connect. It keeps doing this for the life of the app. If the same error message repeats across attempts, it is reported only once. `Refresh` now clears its RPC when the stream closes, and keeps reports made while disconnected until the next connection.",
+    "why": "The server may be out of reach when the app starts, for example while iOS asks for local network permission. It can also go away and come back.",
+    "why_source": "code-comments",
+    "for_app_developers": "A dev build that uses `boot()` now keeps trying to reach the server instead of giving up after one attempt. Set `retry` to change the delay, and expect `connect` to be called many times. Errors reported while offline reach the server once it connects."
+  }
+}

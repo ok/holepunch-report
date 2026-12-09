@@ -1,0 +1,23 @@
+{
+  "repo": "gip-remote",
+  "sha": "5e022f5cf12cd97ae0c6fbc8210365f795a04d2e",
+  "date": "2026-11-18T23:12:11+01:00",
+  "subject": "Fix storage bugs found by model, crash and replication testing (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/gip-remote/pull/7",
+  "release": "2.3.0",
+  "files": 27,
+  "additions": 3847,
+  "deletions": 536,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Add pushRef/deleteRef with expect checks and streaming refObjects; rewrite toDisk without rebuild-git",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "New methods: pushRef/deleteRef, which take full ref names and opts.expect, and refObjects(), an async iterator in which blobs over 8 MiB arrive as chunks. Pushes now fail with STALE_REF, UNSUPPORTED_REF or MISSING_OBJECTS; the last rejects objects that link to oids missing from both the push and the store, such as pushes from a shallow clone. Tags can point at any object type, getAllRefs adds peeled for annotated tags, and toDrive accepts full ref names. Pushes of main (else master) take over a default head, and deleteRef won't delete the head branch. Objects are written in bounded batches before the ref moves, and large file indexes are written in steps. toDisk now writes directly into the given git dir (bare repos, .git files and linked worktrees work), writes files atomically, packs 100+ objects, and accepts streams. It also includes fixes for tree mode parsing, unsafe names, and drive listings with non-BMP names.",
+    "why": "Model-based, crash and replication testing found storage bugs. Large pushes and clones used too much memory, and an early break in getRefObjects destroyed reads on replicas.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pushes that used to succeed may now reject with MISSING_OBJECTS, so send complete closures. Use pushRef with opts.expect for compare-and-swap updates. Use refObjects to stream fetches into toDisk or pushRef. Requires hyperbee2 ^2.22. The rebuild-git dependency is removed."
+  }
+}

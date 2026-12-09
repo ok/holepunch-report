@@ -1,0 +1,23 @@
+{
+  "repo": "bare-lief",
+  "sha": "2eeaf1e9cc33cd5f3f341aa77952ce5264675d61",
+  "date": "2026-12-03T14:42:38+01:00",
+  "subject": "Add `RPath` (#23)",
+  "pr": 23,
+  "url": "https://github.com/holepunchto/bare-lief/pull/23",
+  "release": "0.2.13",
+  "files": 5,
+  "additions": 97,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add ELF `DynamicEntry.RPath` for reading and writing DT_RPATH entries",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds the `ELF.DynamicEntry.RPath` class with an `rpath` getter and setter, plus `ELF.DynamicEntry.TAG.RPATH`. `getDynamicEntry` now returns an `RPath` instance for DT_RPATH entries.",
+    "why": "Before this, DT_RPATH entries could not be created or edited. Only RUNPATH was supported.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use `new ELF.DynamicEntry.RPath(path)` with `addDynamicEntry`, or `getDynamicEntry(TAG.RPATH).rpath`, to read and change the legacy rpath. DT_RPATH entries that previously came back as a different entry type now come back as `RPath`."
+  }
+}

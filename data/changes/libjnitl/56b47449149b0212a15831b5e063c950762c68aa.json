@@ -1,0 +1,23 @@
+{
+  "repo": "libjnitl",
+  "sha": "56b47449149b0212a15831b5e063c950762c68aa",
+  "date": "2026-12-03T11:07:25+01:00",
+  "subject": "Improve exceptions and add `std::optional<T>` (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/libjnitl/pull/19",
+  "release": null,
+  "files": 9,
+  "additions": 163,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Java exceptions now map to std exception types; add std::optional and explicit object casts",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`java_exception_t` no longer derives from `std::runtime_error`. Java exceptions are now thrown as a type that derives from both `java_exception_t` and a standard exception picked by Java class: `std::invalid_argument` for IllegalArgument/NullPointer/ClassCast/NoSuchField/NoSuchMethod, `std::out_of_range` for IndexOutOfBounds, and `std::runtime_error` otherwise. `<jnitl/std.h>` adds `std::optional<T>` marshalling for reference types, and `java_object_t<N>` can now be explicitly converted to `java_object_t<M>`.",
+    "why": "Inferred from the README and tests: so callers can handle Java errors with standard C++ exception types, mirroring the existing native-to-Java mapping.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "`catch (const std::runtime_error &)` no longer catches exceptions like NumberFormatException or NoSuchMethodError. Catch `java_exception_t`, `std::exception` or the specific std type instead. `java_exception_t` itself no longer has `what()`. Use `std::optional<std::string>` and similar types for nullable Java arguments and results."
+  }
+}

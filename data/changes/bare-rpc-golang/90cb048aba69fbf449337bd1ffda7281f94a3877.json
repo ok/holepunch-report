@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-golang",
+  "sha": "90cb048aba69fbf449337bd1ffda7281f94a3877",
+  "date": "2026-11-25T12:06:08+01:00",
+  "subject": "Rework as v2 (#1)",
+  "pr": 1,
+  "url": "https://github.com/holepunchto/bare-rpc-golang/pull/1",
+  "release": null,
+  "files": 42,
+  "additions": 2940,
+  "deletions": 3106,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "v2 rewrite: new module path, context-based API, Router handlers, request cancellation",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The module path is now github.com/holepunchto/bare-rpc-golang/v2 and the package is now named barerpc. NewRPC plus Listen is replaced by New(transport io.ReadWriteCloser, *Options), which reads and writes the transport on its own goroutines. Request, NewRequest and Event now take a context.Context, and handlers are set through a Handler interface or the new Router (OnRequest/OnEvent). RPCError is renamed to Error, and ReplyContext, Send(*Message), the exported message types and stream flags, and the ipc package are removed. New features: CANCEL messages, CANCELLED and TIMEOUT error codes, Options.MaxFrameSize and Options.MaxBufferedBytes, a Wait() method, IncomingStream.ReadChunk, and stricter checks on frames from the peer. Stream-creating methods now return (stream, error).",
+    "why": "The commit message only says \"Rework as v2\". Judging from the diff, the rework gives the library an idiomatic Go API with context-based cancellation and command routing. It also adds the cancel message so it can interoperate with bare-rpc's cancellation, and it hardens the session against untrusted peers.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Switch your imports to /v2 and rewrite your setup with barerpc.New and a Router or your own Handler. Pass contexts to Request, NewRequest and Event, replace RPCError with *Error, and handle the error that CreateRequestStream and CreateResponseStream now return. A peer that does not support cancel fails the session with UNKNOWN_MESSAGE when it receives one. Anyone who used the ipc package must now handle socketpairs, inherited fds and dial retries themselves."
+  }
+}

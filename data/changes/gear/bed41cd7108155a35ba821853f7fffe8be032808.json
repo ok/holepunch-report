@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "bed41cd7108155a35ba821853f7fffe8be032808",
+  "date": "2026-12-08T00:51:45+01:00",
+  "subject": "pear deployment: P2P OTA build-from-git-source updates + pear install… (#85)",
+  "pr": 85,
+  "url": "https://github.com/holepunchto/gear/pull/85",
+  "release": null,
+  "files": 34,
+  "additions": 3007,
+  "deletions": 491,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Add P2P over-the-air updates that rebuild from git+pear source, and replace the build and release scripts",
+    "category": "feature",
+    "impact": "high",
+    "what": "Packaged Gear builds now watch the package.json#upgrade git+pear:// link through pear-repo, using the app's existing swarm and corestore. When a newer release tag appears, the Settings page offers an update. Clicking it clones and rebuilds the app with the steps in pear.json#make.lifecycle, swaps it in and can restart the app. Live progress and build output reach the page through the event stream. The old bare-based scripts/release.js is gone. `npm run make` (scripts/make.js) now builds one host into out/make/<host>/, including signing, macOS notarization and a self-signed Windows certificate. `npm run release` now uses pear-repo to collect the built hosts into a deployment folder. The gip CLI is now installed from a pear:// link with pear-repo instead of `npm install -g gip-transport`.",
+    "why": "The commit title gives the goal: P2P OTA updates built from git source, plus installing via `pear install git+pear://`. Code comments say pear-repo was chosen over pear-runtime because pear-runtime can't read git+pear links and crashes the packaged app at boot.",
+    "why_source": "code-comments",
+    "for_app_developers": "Run `npm run make -- --host <host>` and then `npm run release`; the old `--darwin-arm64`, `--android-arm64` and `--unsigned` flags are gone. `release` now refuses to run if any dependency uses a local `file:` spec, unless GEAR_LOCAL_DEPS is set. CliStatus now reports `pear` instead of `npm`, and installCli() is now async. Set GEAR_NO_UPDATES to turn the updater off."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libhc",
+  "sha": "17bc1abe3685d4280f667a30716834d17c4f1ee6",
+  "date": "2026-11-13T15:54:23+01:00",
+  "subject": "Fix license text",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libhc/commit/17bc1abe3685d4280f667a30716834d17c4f1ee6",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix wording in the Apache license text",
+    "category": "docs",
+    "impact": "none",
+    "what": "Fixes two wording differences in LICENSE so it matches the standard Apache 2.0 text.",
+    "why": "To match the official license wording.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

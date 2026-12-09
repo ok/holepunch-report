@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "a4ea0a97c74a14728edc7eb5180ec4e8bcfd6290",
+  "date": "2026-11-26T12:22:51+01:00",
+  "subject": "Add bundle compression and syntax lowering",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow/commit/a4ea0a97c74a14728edc7eb5180ec4e8bcfd6290",
+  "release": "0.3.10",
+  "files": 10,
+  "additions": 67,
+  "deletions": 20,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Compress bundles by default and lower syntax for engines that need it",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "`stow()` now compresses bundle modules with bare-bundle-compress unless you pass `compress: false` or `--no-compress`. Targets gain an optional `syntax` property (default `'esnext'`). The bundle is lowered with bare-bundle-lower when `syntax` is set lower, and bare-kit with a non-V8 engine lowers to ES5. The RPC server is now documented as generated with `{ module: 'cjs' }`.",
+    "why": "Makes bundles smaller and lets them run on engines with older syntax support.",
+    "why_source": "commit-message",
+    "for_app_developers": "Bundle contents now differ from your source by default (for example, comments are stripped). Pass `compress: false` if you need the modules unchanged. Custom targets can set `syntax`."
+  }
+}

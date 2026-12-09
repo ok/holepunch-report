@@ -1,0 +1,23 @@
+{
+  "repo": "libjerry",
+  "sha": "f03485671ab86a96bdd68ba6c0d92bb8ddb7ccf8",
+  "date": "2026-11-12T08:47:06+01:00",
+  "subject": "Add continuation frame APIs (#22)",
+  "pr": 22,
+  "url": "https://github.com/holepunchto/libjerry/pull/22",
+  "release": null,
+  "files": 2,
+  "additions": 224,
+  "deletions": 23,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add continuation snapshot, variable and scope APIs",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `js_get_continuation_snapshot`, `js_get_continuation_variable`, `js_open_continuation_scope`, `js_open_continuation_variable_scope` and `js_close_continuation_scope`. Unhandled-rejection callbacks run with the snapshot that was current when the promise was rejected. Finalizers run with an empty snapshot.",
+    "why": "Adds continuation frame support that matches the libjs API.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can now carry context variables across native calls. Continuation scopes must be closed in LIFO order (it is asserted). Propagation through promise reactions is not supported; that test is skipped."
+  }
+}

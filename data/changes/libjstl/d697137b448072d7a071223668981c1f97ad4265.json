@@ -1,0 +1,23 @@
+{
+  "repo": "libjstl",
+  "sha": "d697137b448072d7a071223668981c1f97ad4265",
+  "date": "2026-11-26T19:06:32+01:00",
+  "subject": "Add workflow",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjstl/commit/d697137b448072d7a071223668981c1f97ad4265",
+  "release": null,
+  "files": 1,
+  "additions": 74,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add CI workflow",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a GitHub Actions workflow that builds on Linux, Android, macOS, iOS and Windows, and runs tests on Linux, macOS and Windows.",
+    "why": "Continuous integration.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

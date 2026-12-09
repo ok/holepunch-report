@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht-cache",
+  "sha": "5203e6637cb9b3c03335787358b31d80df52ff3e",
+  "date": "2026-12-02T20:43:52+01:00",
+  "subject": "Add lint and format scripts",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hyperdht-cache/commit/5203e6637cb9b3c03335787358b31d80df52ff3e",
+  "release": "1.0.1",
+  "files": 1,
+  "additions": 4,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add lint and format npm scripts",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds `lint` (prettier check plus lunte) and `format` scripts, and lunte as a dev dependency.",
+    "why": "The CI lint job runs `npm run lint`.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

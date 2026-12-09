@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "7b58f7969d3f07225f6d6abd95f204ade3b2e54a",
+  "date": "2026-11-23T19:57:00+03:00",
+  "subject": "fix: synchronize overlapping landing test on acceptance (#397)",
+  "pr": 397,
+  "url": "https://github.com/holepunchto/autobee/pull/397",
+  "release": "2.15.0",
+  "files": 1,
+  "additions": 19,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix flaky overlapping-landing remap test",
+    "category": "internal",
+    "impact": "none",
+    "what": "The test now waits for the second landing to be accepted instead of polling for a fixed number of iterations.",
+    "why": "Fixes a timing race in the test.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "None."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "0069ea48e38a3c52511c58ff6413af889cd28426",
+  "date": "2026-11-18T18:13:05+05:30",
+  "subject": "Make a byte that begins nothing a run of one (#172)",
+  "pr": 172,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/172",
+  "release": "0.3.0",
+  "files": 5,
+  "additions": 14,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "A byte that cannot begin a UTF-8 sequence becomes one replacement",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`utf8-maximal-subpart` now says a byte that can begin nothing is a run of one byte, and several in a row become one replacement each. New case `utf8-stranded-continuations` decodes `03808041` to two replacements followed by `A`.",
+    "why": "As written, the rule gave such a byte an empty run, which would leave a decoder making no progress.",
+    "why_source": "commit-message",
+    "for_app_developers": "A UTF-8 decoder must emit one U+FFFD for each stray continuation byte. Check your port against the new case."
+  }
+}

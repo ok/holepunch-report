@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "0c2b0d82170b7351faf8f75257f816612368f6d0",
+  "date": "2026-11-20T23:24:38+02:00",
+  "subject": "fix: show short repos honestly in the block strip (#35)",
+  "pr": 35,
+  "url": "https://github.com/holepunchto/gear/pull/35",
+  "release": null,
+  "files": 1,
+  "additions": 7,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Block strip shows short repos accurately instead of padding them with fake blocks",
+    "category": "fix",
+    "impact": "low",
+    "what": "The replication block strip is now right-aligned. A repo shorter than 64 blocks leaves the unused slots at the start empty instead of drawing cells that looked like remote-only blocks.",
+    "why": "Short repos looked like they were missing blocks, and on phones, which show only the newest 32 slots, their blocks fell in the hidden half.",
+    "why_source": "commit-message",
+    "for_app_developers": "No API change. The block strip now shows short repos correctly."
+  }
+}

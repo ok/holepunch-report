@@ -1,0 +1,23 @@
+{
+  "repo": "bare-string-decoder",
+  "sha": "ee43a3f5ab89583ad99ce1c0be9e6f722c8ffb96",
+  "date": "2026-12-01T15:11:11+01:00",
+  "subject": "Use `bare-encoding`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-string-decoder/commit/ee43a3f5ab89583ad99ce1c0be9e6f722c8ffb96",
+  "release": "1.1.0",
+  "files": 4,
+  "additions": 60,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "StringDecoder now uses bare-encoding's TextDecoder; encoding and end() argument are optional",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "StringDecoder is now a wrapper around `TextDecoder` from `bare-encoding` instead of a re-export of `text-decoder`, which is no longer a dependency. The encoding defaults to `'utf8'`, `end()` works without an argument, a leading byte order mark is kept, and string inputs are returned unchanged. New tests cover utf16le surrogate pairs and base64 groups split across writes, and check that `end()` flushes an incomplete sequence as a replacement character.",
+    "why": "The commit message only says \"Use `bare-encoding`\". A code comment says the BOM is kept to match Node.js, and the tests check that other edge cases also behave like Node.js's `string_decoder`.",
+    "why_source": "code-comments",
+    "for_app_developers": "Decoded output may change in edge cases. For example, a leading BOM now stays in the string, and `end()` turns leftover partial bytes into U+FFFD. You can now call `new StringDecoder()` and `decoder.end()` without arguments."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-device",
+  "sha": "9b9eb0364c13b346baa31c84b4ea05b3a626f419",
+  "date": "2026-12-04T18:24:33+01:00",
+  "subject": "fix(ios): list devices without reality (#34)",
+  "pr": 34,
+  "url": "https://github.com/holepunchto/bare-device/pull/34",
+  "release": "0.1.14",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "iOS device listing no longer requires the 'reality' field to be 'physical'",
+    "category": "fix",
+    "impact": "low",
+    "what": "Paired iOS devices are now listed unless devicectl reports `reality` as `simulated`, rather than only when it reports `physical`.",
+    "why": "Per the title, some devices are reported without a `reality` value, so they were missing from the list.",
+    "why_source": "commit-message",
+    "for_app_developers": "Paired iPhones that devicectl reports without a `reality` value now show up in `devices()` and can be chosen by `find()`."
+  }
+}

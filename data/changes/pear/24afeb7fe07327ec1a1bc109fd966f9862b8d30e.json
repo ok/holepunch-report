@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "24afeb7fe07327ec1a1bc109fd966f9862b8d30e",
+  "date": "2026-11-26T13:19:13+01:00",
+  "subject": "pear install in sidecar (#1269)",
+  "pr": 1269,
+  "url": "https://github.com/holepunchto/pear/pull/1269",
+  "release": null,
+  "files": 7,
+  "additions": 338,
+  "deletions": 259,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`pear install` now runs inside the sidecar",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`pear install` now sends an IPC `install` op to the sidecar, which runs pear-install with the sidecar's corestore and swarm. It accepts `--arch`, `--only`, `--to` and `--timeout` (default 30s). Before, the pear-install CLI runner ran in-process. `pear make` installs pear-make the same way, and the commit fixes the `json` flag it passes. Bumps pear-install to ^2.0.0.",
+    "why": "To share the sidecar's storage and networking for installs.",
+    "why_source": "commit-message",
+    "for_app_developers": "Install now needs a running sidecar and reuses its corestore. Check scripts that relied on `pear install` running standalone."
+  }
+}

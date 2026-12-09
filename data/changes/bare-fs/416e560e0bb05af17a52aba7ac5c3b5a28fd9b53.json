@@ -1,0 +1,23 @@
+{
+  "repo": "bare-fs",
+  "sha": "416e560e0bb05af17a52aba7ac5c3b5a28fd9b53",
+  "date": "2026-11-19T17:37:58+01:00",
+  "subject": "ci: bump macOS runner to 15 (#60)",
+  "pr": 60,
+  "url": "https://github.com/holepunchto/bare-fs/pull/60",
+  "release": "4.8.5",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: move macOS and iOS prebuild jobs to macos-15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "Prebuild and publish workflows now run on macos-15 instead of macos-14.",
+    "why": "Updates the CI runner image.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

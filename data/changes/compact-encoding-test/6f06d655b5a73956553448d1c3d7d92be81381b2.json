@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "6f06d655b5a73956553448d1c3d7d92be81381b2",
+  "date": "2026-11-17T13:42:16+05:30",
+  "subject": "Record the booleans finish test (#159)",
+  "pr": 159,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/159",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 32,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Record the booleans finish-test run",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds the booleans finish-test write-up and five TODO entries.",
+    "why": "To record gaps in the spec that the bool run found.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

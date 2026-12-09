@@ -1,0 +1,23 @@
+{
+  "repo": "libqjsng",
+  "sha": "0344dc669b629798e4937a806508bc7d2ac3c8db",
+  "date": "2026-11-19T14:50:55+01:00",
+  "subject": "Align with `libjs` (#5)",
+  "pr": 5,
+  "url": "https://github.com/holepunchto/libqjsng/pull/5",
+  "release": null,
+  "files": 2,
+  "additions": 327,
+  "deletions": 114,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rework thread-safe functions and add stubs for unsupported snapshot APIs",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "Thread-safe functions now apply queue_limit: blocking calls wait for space and non-blocking calls return js_queue_full. Errors now return js_closing or js_invalid_state instead of -1. Destroying an env closes its thread-safe functions, and items still queued are handed to cb with a NULL env. Creating a thread-safe function while the env is closing throws. The snapshot, external-reference and rebind-handler functions return js_unsupported, and js_get_script_by_id and js_get_module_by_id throw. js_finish_deferred_teardown_callback returns js_invalid_state on failure.",
+    "why": "To match libjs semantics and lifetimes for thread-safe functions.",
+    "why_source": "commit-message",
+    "for_app_developers": "Check thread-safe function return codes against the new error values, and handle callbacks that receive a NULL env for items dropped at close. If you set a queue limit, expect blocking calls to wait for space."
+  }
+}

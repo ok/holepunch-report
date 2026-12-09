@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "33771dbef4851330afe0050e9b31eb9b737c1788",
+  "date": "2026-11-23T13:07:35+01:00",
+  "subject": "Delay load `user32.dll` on Windows (#286)",
+  "pr": 286,
+  "url": "https://github.com/holepunchto/bare/pull/286",
+  "release": "1.39.0",
+  "files": 1,
+  "additions": 20,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Delay-load `user32`, `shell32` and `ole32` on Windows",
+    "category": "performance",
+    "impact": "low",
+    "what": "The shared library and the executable now link `delayimp` and delay-load `user32.dll`, `shell32.dll` and `ole32.dll`.",
+    "why": "Not stated. Likely to avoid loading these DLLs at startup unless they are actually used.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No code changes needed. Startup on Windows may load fewer DLLs."
+  }
+}

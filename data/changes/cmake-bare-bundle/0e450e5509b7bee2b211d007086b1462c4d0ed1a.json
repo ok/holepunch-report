@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-bare-bundle",
+  "sha": "0e450e5509b7bee2b211d007086b1462c4d0ed1a",
+  "date": "2026-11-12T11:45:35+01:00",
+  "subject": "Make bundled C data `const` (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/cmake-bare-bundle/pull/6",
+  "release": "3.1.0",
+  "files": 2,
+  "additions": 23,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Generated C headers now declare bundle data as `const`",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`bundle.h` and `js.h` outputs are now produced by a built-in generator instead of `include-static`. The header includes `<stddef.h>` and declares `const unsigned char <name>[]` and `const size_t <name>_len`. The `include-static` dependency was removed.",
+    "why": "Making the data `const` keeps it in read-only memory, such as microcontroller flash, so it is not copied into RAM.",
+    "why_source": "code-comments",
+    "for_app_developers": "Any C/C++ code that declares or uses these symbols must now treat them as `const`. Update `extern` declarations and any code that writes to the buffer or passes it to non-const parameters."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-events",
+  "sha": "4961578fb54f0eb012dc77d7f9e797334e19d75e",
+  "date": "2026-11-30T11:23:05+01:00",
+  "subject": "Move back to an unexported symbol",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-events/commit/4961578fb54f0eb012dc77d7f9e797334e19d75e",
+  "release": "2.10.3",
+  "files": 2,
+  "additions": 4,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Revert the `eventMap` export and go back to an unexported type-only symbol",
+    "category": "internal",
+    "impact": "none",
+    "what": "Removed the runtime `eventMap` export and its namespace type, restoring the unexported `unique symbol` key from f1c1a7d.",
+    "why": "The commit title says it moves back to an unexported symbol but gives no reason.",
+    "why_source": "commit-message",
+    "for_app_developers": "There is no `eventMap` export to use. The type-only inference property is still there."
+  }
+}

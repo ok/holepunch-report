@@ -1,0 +1,23 @@
+{
+  "repo": "bare-directory",
+  "sha": "29612bbf88ce41e19f690071fcc05c854bec7dd1",
+  "date": "2026-11-16T20:02:55+01:00",
+  "subject": "Update dependencies",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-directory/commit/29612bbf88ce41e19f690071fcc05c854bec7dd1",
+  "release": "0.1.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump libutf to b22ffb0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Moved the libutf pin to b22ffb0.",
+    "why": "Routine dependency update.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "dbbd1a3a23e7c1184ebcfc88204e489b41ad75e8",
+  "date": "2026-11-16T08:51:23+01:00",
+  "subject": "Support disabling dynamic addons, file system modules, and the CLI (#280)",
+  "pr": 280,
+  "url": "https://github.com/holepunchto/bare/pull/280",
+  "release": "1.38.0",
+  "files": 7,
+  "additions": 213,
+  "deletions": 83,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add build options to disable dynamic addons, file system modules and the CLI",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds the `BARE_DYNAMIC_ADDONS`, `BARE_FILE_SYSTEM_MODULES` and `BARE_CLI` compile options. They default to OFF on FreeRTOS, and disabled features throw `ENOSYS`. `BARE_ENGINE_SHARED` is removed, and `bare_shared` is only built where shared libraries are supported. Native string arguments are no longer capped at 4096 bytes and no longer throw `ENAMETOOLONG`; long values are heap-allocated. Abort messages are no longer truncated at 1024 bytes.",
+    "why": "Allows Bare to build for hosts without a dynamic loader, file system or shell, such as microcontrollers. Embedded `source` may also live in read-only memory.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Embedders on constrained targets can turn these features off. Builds that set `BARE_ENGINE_SHARED` must stop. Very long paths that used to throw `ENAMETOOLONG` are now accepted."
+  }
+}

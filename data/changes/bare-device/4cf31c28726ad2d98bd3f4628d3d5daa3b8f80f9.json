@@ -1,0 +1,23 @@
+{
+  "repo": "bare-device",
+  "sha": "4cf31c28726ad2d98bd3f4628d3d5daa3b8f80f9",
+  "date": "2026-12-02T20:24:26+01:00",
+  "subject": "Address from `reverse()`, `requirements()`, accept device in `find()` (#30)",
+  "pr": 30,
+  "url": "https://github.com/holepunchto/bare-device/pull/30",
+  "release": "0.1.12",
+  "files": 12,
+  "additions": 292,
+  "deletions": 45,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "reverse() returns an address, new requirements(), find() accepts a device, launch() gets an ignore option",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`reverse(port)` now resolves with the address the device uses to reach this machine: `127.0.0.1` for local, simulator and Android devices, and this machine's local network address on iOS devices, where it used to reject. A new `requirements()` function reports whether Xcode, adb, bare-apk and a display or Xvfb are available. `find({ name })` returns a device object passed as `name` unchanged, and `launch()` takes `ignore: RegExp[]` to drop matching output lines. On Android, common platform log noise such as GC messages is now always filtered out.",
+    "why": "The commit message gives no reason. From the README and code: apps need to know which address reaches the host, iPhones can only reach it over the LAN, and modules need a way to check the machine's setup and to accept a device or a name from their caller.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use the address that `reverse()` resolves with instead of hard-coding `127.0.0.1`. On iOS it no longer rejects, but the iPhone and this machine must be on the same network. On Android, some platform log lines no longer appear in app output."
+  }
+}

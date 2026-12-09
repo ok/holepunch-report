@@ -1,0 +1,23 @@
+{
+  "repo": "libidna",
+  "sha": "071a5453dcd76904363a6c4eb1e0f8803ff94950",
+  "date": "2026-11-13T08:05:15+01:00",
+  "subject": "Only build shared library when supported",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libidna/commit/071a5453dcd76904363a6c4eb1e0f8803ff94950",
+  "release": null,
+  "files": 1,
+  "additions": 27,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build the shared library only on platforms that support shared libraries",
+    "category": "fix",
+    "impact": "low",
+    "what": "CMake now checks TARGET_SUPPORTS_SHARED_LIBS. It defines and installs `idna_shared` only when that is true, and it ties position-independent code on the object library to the same setting. The static library is always built and installed.",
+    "why": "Inferred: so the project can be configured on targets without shared library support. The next commit adds FreeRTOS to CI.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "On platforms without shared libraries, such as embedded or FreeRTOS, libidna now builds and you link the static library. Elsewhere nothing changes."
+  }
+}

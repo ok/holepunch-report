@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc",
+  "sha": "da360f4e604a7423b1557352bc2daa539f560c38",
+  "date": "2026-12-07T08:52:24+01:00",
+  "subject": "Add `router.route()` (#58)",
+  "pr": 58,
+  "url": "https://github.com/holepunchto/bare-rpc/pull/58",
+  "release": "2.2.0",
+  "files": 7,
+  "additions": 116,
+  "deletions": 40,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add public `router.route(req)`; streams you write now close without an error when their request ends",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`CommandRouter` now exposes `route(req)`, which replaces the private `_onrequest`, so your own `onrequest` function can dispatch to a router. Outgoing (writable) streams are now destroyed without an error when their request is cancelled, the session ends, or the handler throws. The peer is still sent the error, and readable streams are still destroyed with it.",
+    "why": "The reply, the response stream or `req.signal` already reports the error, so the writable stream no longer reports it a second time. `route()` lets apps pick between several routers from their own function.",
+    "why_source": "code-comments",
+    "for_app_developers": "Use `(req) => router.route(req)` to swap or pick routers at runtime. Code that listened for 'error' on a request stream or a handler-side response stream to detect teardown or cancel must now use `reply()` or `req.signal`, because those streams just close without an error."
+  }
+}

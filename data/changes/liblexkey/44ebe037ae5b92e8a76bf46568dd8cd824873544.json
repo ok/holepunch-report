@@ -1,0 +1,23 @@
+{
+  "repo": "liblexkey",
+  "sha": "44ebe037ae5b92e8a76bf46568dd8cd824873544",
+  "date": "2026-12-07T09:18:48+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/liblexkey/commit/44ebe037ae5b92e8a76bf46568dd8cd824873544",
+  "release": null,
+  "files": 19,
+  "additions": 145,
+  "deletions": 124,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build moves to cmake-prelude: target is now lexkey::headers, libcompact must be linked separately",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The `lexkey` INTERFACE target, which linked `compact_static`, is replaced by targets created with `add_library_targets`. Consumers now link `lexkey::headers`, which only pulls in libcompact's headers (`compact::headers`). The minimum CMake version goes from 3.25 to 4.0. The C API in `lexkey.h` is the same; only whitespace changed.",
+    "why": "The commit moves the build to the shared `cmake-prelude` and `cmake-test` tooling. It also adds CI lint and Android/iOS build jobs.",
+    "why_source": "commit-message",
+    "for_app_developers": "Link `lexkey::headers` instead of `lexkey`, link a libcompact target yourself (for example `compact::static` or `compact::shared`), and build with CMake 4.0 or newer. No source changes are needed."
+  }
+}

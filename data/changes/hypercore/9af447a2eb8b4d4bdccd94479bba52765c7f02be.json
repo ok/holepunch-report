@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "9af447a2eb8b4d4bdccd94479bba52765c7f02be",
+  "date": "2026-12-09T09:59:06-06:00",
+  "subject": "adding tailContigLength and test for it (#948)",
+  "pr": 948,
+  "url": "https://github.com/holepunchto/hypercore/pull/948",
+  "release": null,
+  "files": 9,
+  "additions": 539,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `core.tailContiguousLength`",
+    "category": "feature",
+    "impact": "low",
+    "what": "New getter that counts how many blocks are present locally, going backward from the end of the shared default core, until the first missing block. It returns 0 before `ready` or when the last block is missing. The value is cached on the core and updated on bitfield changes, truncations and reorgs.",
+    "why": "Gives apps a cheap way to tell how much of the recent end of a log is available locally.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Read `core.tailContiguousLength` to check recent-block availability. Like `contiguousLength`, it describes the default core, not a named session or snapshot."
+  }
+}

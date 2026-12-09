@@ -1,0 +1,23 @@
+{
+  "repo": "libqjs",
+  "sha": "09d63827c5e27c07a8417597d81a26cc6e8928d4",
+  "date": "2026-11-17T13:22:46+01:00",
+  "subject": "Update `cmake-prelude` and `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjs/commit/09d63827c5e27c07a8417597d81a26cc6e8928d4",
+  "release": null,
+  "files": 3,
+  "additions": 486,
+  "deletions": 512,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Update cmake-prelude and cmake-test, simplify test list",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps the tooling, embeds `qjs` through `EMBED` and moves the test list to `add_test_executables`.",
+    "why": "Build tooling update.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

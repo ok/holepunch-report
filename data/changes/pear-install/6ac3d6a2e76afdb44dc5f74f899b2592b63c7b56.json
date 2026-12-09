@@ -1,0 +1,23 @@
+{
+  "repo": "pear-install",
+  "sha": "6ac3d6a2e76afdb44dc5f74f899b2592b63c7b56",
+  "date": "2026-11-25T13:53:09+01:00",
+  "subject": "retain installer discovery swarm session (#45)",
+  "pr": 45,
+  "url": "https://github.com/holepunchto/pear-install/pull/45",
+  "release": "2.1.0",
+  "files": 6,
+  "additions": 91,
+  "deletions": 53,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Breaking: Install now requires you to pass in a corestore and swarm and join discovery yourself",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`Install` now throws if `corestore` or `swarm` is missing. The `bootstrap` option is gone, and `Install` no longer joins the drive's discovery topic or connects swarm connections to corestore replication. Temporary files now go under `os.tmpdir()/pear-install-*` instead of the Pear `gc` dir. App installs now use `_move`, which copies recursively and keeps symlinks when moving across devices. The CLI (`InstallCmd.runner`) still creates and cleans up its own corestore and swarm.",
+    "why": "So the caller owns the discovery swarm session and it stays alive for the whole install. The constructor now enforces that the corestore and swarm are always supplied.",
+    "why_source": "commit-message",
+    "for_app_developers": "When using the `Install` API, create a Corestore and a Hyperswarm. Wire `swarm.on('connection', c => corestore.replicate(c))` and call `swarm.join(discoveryKey(drive.key), { server: false, client: true })` before `install.ready()`. You are responsible for destroying the swarm and closing the corestore. Remove any `bootstrap` option and pass it to your Hyperswarm instead."
+  }
+}

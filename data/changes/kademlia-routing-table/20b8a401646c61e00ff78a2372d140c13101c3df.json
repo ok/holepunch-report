@@ -1,0 +1,23 @@
+{
+  "repo": "kademlia-routing-table",
+  "sha": "20b8a401646c61e00ff78a2372d140c13101c3df",
+  "date": "2026-12-01T16:10:40+01:00",
+  "subject": "set read-only token permissions in integrate workflow (#18)",
+  "pr": 18,
+  "url": "https://github.com/holepunchto/kademlia-routing-table/pull/18",
+  "release": null,
+  "files": 1,
+  "additions": 7,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Make CI token permissions read-only and add a security job",
+    "category": "internal",
+    "impact": "none",
+    "what": "The integrate workflow now uses read-only contents permissions and adds a security job.",
+    "why": "Tightens CI security.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

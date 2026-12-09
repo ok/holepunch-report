@@ -1,0 +1,23 @@
+{
+  "repo": "hyperannounce",
+  "sha": "abec6a3c970a1aa688f97dd3d25b132e9f099225",
+  "date": "2026-11-12T10:09:41-06:00",
+  "subject": "rename module, add OIDC workflows (#24)",
+  "pr": 24,
+  "url": "https://github.com/holepunchto/hyperannounce/pull/24",
+  "release": null,
+  "files": 6,
+  "additions": 35,
+  "deletions": 28,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Package renamed from replicator-discovery to hyperannounce; destroyed error message changed",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The npm package name changed from `replicator-discovery` to `hyperannounce`, and the README now calls the class `Topic` and its second argument `discoveryKey`. After destroy, `refresh()` now throws `Error('Topic is destroyed')` instead of `'PeerDiscovery is destroyed'`. CI also gained a security job, and publish permissions now apply only to the publish job, for OIDC publishing.",
+    "why": "The commit renames the module to reflect its purpose as a stateful hyperdht topic and adds OIDC-based publishing workflows.",
+    "why_source": "commit-message",
+    "for_app_developers": "Change your dependency and `require` calls to `hyperannounce`. Update any code that checks for the old 'PeerDiscovery is destroyed' error message."
+  }
+}

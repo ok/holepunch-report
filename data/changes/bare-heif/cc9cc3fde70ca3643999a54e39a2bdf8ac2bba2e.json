@@ -1,0 +1,23 @@
+{
+  "repo": "bare-heif",
+  "sha": "cc9cc3fde70ca3643999a54e39a2bdf8ac2bba2e",
+  "date": "2026-11-19T17:38:39+01:00",
+  "subject": "ci: bump macOS runner to 15 (#29)",
+  "pr": 29,
+  "url": "https://github.com/holepunchto/bare-heif/pull/29",
+  "release": "1.2.2",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: build macOS and iOS prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now use macos-15 runners instead of macos-14 for darwin and iOS targets.",
+    "why": "Moves CI to a newer runner image.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

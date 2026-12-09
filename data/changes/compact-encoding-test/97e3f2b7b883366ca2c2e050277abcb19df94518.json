@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "97e3f2b7b883366ca2c2e050277abcb19df94518",
+  "date": "2026-11-18T18:28:37+05:30",
+  "subject": "Say what the utf8 rules leave open (#174)",
+  "pr": 174,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/174",
+  "release": "0.3.0",
+  "files": 5,
+  "additions": 29,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "utf8: the byte count limits replacement scanning and has no ceiling",
+    "category": "feature",
+    "impact": "medium",
+    "what": "A UTF-8 sequence cut off by the count ends at the count, so `02 e1 80 61` decodes to one replacement and leaves `61` unread. A count of 2^53 with no bytes behind it is rejected as short input. Two new cases cover these. Encoding code points above U+10FFFF is declared outside the spec.",
+    "why": "Finish tests found that scanning past the count and the count ceiling were unstated.",
+    "why_source": "commit-message",
+    "for_app_developers": "Never let replacement scanning read past the announced count. Reject an oversized count because the input is too short, not because of a ceiling."
+  }
+}

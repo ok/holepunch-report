@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-toolchains",
+  "sha": "ab75537e1b4a6dee63907d069bae7f53e3369a4d",
+  "date": "2026-11-13T18:15:19+01:00",
+  "subject": "Stop leaking temporary variables",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-toolchains/commit/ab75537e1b4a6dee63907d069bae7f53e3369a4d",
+  "release": "2.4.1",
+  "files": 37,
+  "additions": 202,
+  "deletions": 235,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Toolchain files no longer set temporary variables such as `target` in the caller's scope",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The toolchains no longer set a `target` variable. They set `CMAKE_C_COMPILER_TARGET` directly and copy it to the other languages. `host_platform`, `host_arch`, `lto_flags` and the Android NDK lookup variables are now scoped inside `block()`. `ANDROID_HOME` and `ANDROID_NDK` are still propagated.",
+    "why": "To stop helper variables leaking into projects that use the toolchains.",
+    "why_source": "commit-message",
+    "for_app_developers": "If your CMake code read `${target}`, `${host_platform}`, `${host_arch}` or `ANDROID_NDK_VERSION` after loading a toolchain, read `CMAKE_C_COMPILER_TARGET` (or compute the others yourself) instead."
+  }
+}

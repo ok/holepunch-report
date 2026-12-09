@@ -1,0 +1,23 @@
+{
+  "repo": "bare-build",
+  "sha": "16d1bede9a8486dd4d76a50f73535b20814f297d",
+  "date": "2026-11-30T09:43:19+01:00",
+  "subject": "Switch to `cmake-prelude` (#85)",
+  "pr": 85,
+  "url": "https://github.com/holepunchto/bare-build/pull/85",
+  "release": "2.0.0",
+  "files": 3,
+  "additions": 189,
+  "deletions": 204,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Runtime build switched to cmake-prelude and Bare 1.38.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "CMakeLists.txt now defines the runtime executable with cmake-prelude's add_executable_target and links builtin modules from lib/builtins.json. The runtime moves to Bare 1.38.0 and bare-bundle-id goes to ^2.0.0.",
+    "why": "Not stated; it simplifies the CMake setup and updates dependencies.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API change. The shipped runtime now uses Bare 1.38.0."
+  }
+}

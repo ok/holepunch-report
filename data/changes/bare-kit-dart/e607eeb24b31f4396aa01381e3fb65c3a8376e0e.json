@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-dart",
+  "sha": "e607eeb24b31f4396aa01381e3fb65c3a8376e0e",
+  "date": "2026-11-24T20:17:58+01:00",
+  "subject": "Don't publish `src/`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-dart/commit/e607eeb24b31f4396aa01381e3fb65c3a8376e0e",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Exclude `src/` from the pub.dev package, which also dropped `lib/src/` by mistake",
+    "category": "internal",
+    "impact": "low",
+    "what": "Adds `src/` to `.pubignore`. That pattern matches any directory named `src`, so it would also have excluded `lib/src/` from the published package.",
+    "why": "The native shim sources in the root `src/` folder are not needed in the published package.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Do not use a package published between this commit and e9ad025, as it would be missing `lib/src/`."
+  }
+}

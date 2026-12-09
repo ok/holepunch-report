@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "5a81addb7f996652d473f9d52cbfea7fb0f96ae3",
+  "date": "2026-12-02T19:42:48+01:00",
+  "subject": "Add `js_on_stack_emptied()` (#92)",
+  "pr": 92,
+  "url": "https://github.com/holepunchto/libjs/pull/92",
+  "release": null,
+  "files": 9,
+  "additions": 449,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `js_on_stack_emptied()` callback for when the JavaScript stack unwinds",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The new `js_on_stack_emptied(env, cb, data)` registers a callback that runs when the JavaScript stack empties after JavaScript ran. Triggers include a native call into JS returning, a microtask checkpoint run from native code (for example `js_resolve_deferred`) finishing, and an inspector message dispatch ending. It runs after microtasks, does not fire for nested calls or while execution is terminating, and may fire more than once per call into JavaScript.",
+    "why": "Lets embedders account for work that JavaScript scheduled in the meantime, such as timers, once control returns to native code.",
+    "why_source": "code-comments",
+    "for_app_developers": "Register a callback to check for newly scheduled work, such as timers, after JavaScript runs. Don't call into JavaScript from the callback, and expect it to fire more than once per call into JavaScript."
+  }
+}

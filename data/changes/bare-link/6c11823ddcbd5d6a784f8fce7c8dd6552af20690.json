@@ -1,0 +1,23 @@
+{
+  "repo": "bare-link",
+  "sha": "6c11823ddcbd5d6a784f8fce7c8dd6552af20690",
+  "date": "2026-11-27T16:07:19+01:00",
+  "subject": "Add `link.packages()` (#38)",
+  "pr": 38,
+  "url": "https://github.com/holepunchto/bare-link/pull/38",
+  "release": "4.5.0",
+  "files": 6,
+  "additions": 115,
+  "deletions": 39,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `link.packages()` to link addons from known package directories",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`link.packages(dir | dirs, opts)` links the addons in the given package directories without traversing a module graph. It also links the addons that their prebuilds load. Each addon is linked once, and a package that isn't an addon links nothing.",
+    "why": "For cases where the addons are already known, such as those a bundle loads.",
+    "why_source": "commit-message",
+    "for_app_developers": "If you already know your addon package directories, for example from a bundle, use `link.packages()` instead of passing entry files."
+  }
+}

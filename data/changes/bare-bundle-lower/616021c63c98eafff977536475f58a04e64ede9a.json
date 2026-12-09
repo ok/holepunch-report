@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-lower",
+  "sha": "616021c63c98eafff977536475f58a04e64ede9a",
+  "date": "2026-11-26T15:16:14+01:00",
+  "subject": "Add `format` (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/bare-bundle-lower/pull/2",
+  "release": "0.1.1",
+  "files": 10,
+  "additions": 371,
+  "deletions": 38,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `format` option (`esm`/`cjs`) to control conversion to CommonJS separately from the target",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds a `format` option. It defaults to `cjs` for `es5` and to `esm` for every other target, and `es5` with `esm` throws a TypeError. With `cjs`, ES modules become CommonJS, `import()` becomes `Promise.resolve().then(() => require(...))` in every module including CommonJS ones, every lowered module is recorded as type `script`, and import attributes are passed to `require()` as `{ with }`. The `esnext` target now skips the syntax transform.",
+    "why": "Supports engines that handle modern syntax but not ES modules, such as JavaScriptCore.framework.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use `{ target: 'esnext', format: 'cjs' }` to convert only module syntax. Calls without `format` behave as before. Unknown formats throw a TypeError."
+  }
+}

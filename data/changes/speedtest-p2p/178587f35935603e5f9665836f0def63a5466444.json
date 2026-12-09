@@ -1,0 +1,23 @@
+{
+  "repo": "speedtest-p2p",
+  "sha": "178587f35935603e5f9665836f0def63a5466444",
+  "date": "2026-11-27T15:42:58-03:00",
+  "subject": "Update README.md (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/speedtest-p2p/pull/7",
+  "release": null,
+  "files": 1,
+  "additions": 33,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "README: add macOS/Linux and Windows install steps",
+    "category": "docs",
+    "impact": "low",
+    "what": "Split the install instructions into macOS/Linux and Windows PowerShell sections, each with a one-liner and separate steps. The Windows one-liner uses a different key (gipjk71…a4ob6o) from every other command. The separate macOS/Linux 'Install Pear' step leaves out `| sh`.",
+    "why": "To document installation on each platform.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Install with the gxznazu98…87ipo key, which matches package.json. The Windows one-liner's key differs, and the separate 'Install Pear' curl step only downloads the script without running it."
+  }
+}

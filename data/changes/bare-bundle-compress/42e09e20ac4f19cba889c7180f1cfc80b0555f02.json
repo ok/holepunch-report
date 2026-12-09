@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-compress",
+  "sha": "42e09e20ac4f19cba889c7180f1cfc80b0555f02",
+  "date": "2026-11-16T11:08:27+01:00",
+  "subject": "Install Rust targets",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-bundle-compress/commit/42e09e20ac4f19cba889c7180f1cfc80b0555f02",
+  "release": "0.1.0",
+  "files": 2,
+  "additions": 24,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Install Rust cross-compilation targets in the prebuild CI",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now install the Rust target each platform needs.",
+    "why": "So the Rust crate can be cross-compiled for every prebuild platform.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

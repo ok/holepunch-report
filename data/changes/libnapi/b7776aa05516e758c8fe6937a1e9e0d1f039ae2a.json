@@ -1,0 +1,23 @@
+{
+  "repo": "libnapi",
+  "sha": "b7776aa05516e758c8fe6937a1e9e0d1f039ae2a",
+  "date": "2026-11-13T08:04:04+01:00",
+  "subject": "Only build shared library when supported",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libnapi/commit/b7776aa05516e758c8fe6937a1e9e0d1f039ae2a",
+  "release": null,
+  "files": 1,
+  "additions": 27,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build the shared library only where supported; CMake 4.0 now required",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The `napi_shared` target is created and installed only when the platform supports shared libraries, and position-independent code follows the same setting. The minimum CMake version went from 3.22 to 4.0.",
+    "why": "Lets the library build on targets that don't support shared libraries.",
+    "why_source": "commit-message",
+    "for_app_developers": "Upgrade to CMake 4.0 or newer. On platforms without shared library support, link `napi_static`."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-link",
+  "sha": "aa0df5988fd117b625159809cfa046b20de72526",
+  "date": "2026-12-03T15:12:31+01:00",
+  "subject": "Rework options handling and remove presets (#40)",
+  "pr": 40,
+  "url": "https://github.com/holepunchto/bare-link/pull/40",
+  "release": "5.0.0",
+  "files": 49,
+  "additions": 771,
+  "deletions": 535,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove presets, yield typed resources and move to per-platform options",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Presets (`preset` option, `bare-link/preset` exports, `--preset`) and `alwaysMultiHost` are removed. The generator now yields `{ type, path }` objects instead of strings, with type `file`, `framework`, `xcframework` or `library`. Apple hosts from more than one operating system now throw unless `xcframework: true` is set. Linux and Windows accept only one host at a time and no longer use per-architecture directories. `identity`, `keychain`, `subjectName` and `thumbprint` move into `darwin`/`ios`/`watchos`/`win32` option objects, which can also set `sign` and, for Apple, `minimumVersion`. `hosts` defaults to the current host. The CLI flags change to match, for example `--xcframework` and `--darwin-identity`, and `--defer` and `--defer-unresolved` are added. An XCFramework fails to sign if its platforms disagree on `sign`, `identity` or `keychain`. Linux RPATH is now also rewritten to `$ORIGIN`, and a missing signing tool gives a clear error.",
+    "why": "The commit title says the goal is to rework options handling and remove presets. The diff suggests the aim is per-platform settings, such as signing identity and minimum OS version, and an output layout that doesn't depend on the number of hosts.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Read `resource.path` instead of using the yielded value as a path, and list hosts explicitly instead of using presets. Set `xcframework: true`, which replaces `alwaysMultiHost`, for multi-OS Apple builds, and run one Linux or Windows host per call. Move signing options into `darwin`/`ios`/`watchos`/`win32` objects and update CLI flags, for example `--identity` becomes `--darwin-identity`."
+  }
+}

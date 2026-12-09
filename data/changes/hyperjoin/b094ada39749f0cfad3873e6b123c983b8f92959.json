@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "b094ada39749f0cfad3873e6b123c983b8f92959",
+  "date": "2026-11-13T02:31:30+01:00",
+  "subject": "GC: Keep scanned connections (#97)",
+  "pr": 97,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/97",
+  "release": "1.3.1",
+  "files": 10,
+  "additions": 231,
+  "deletions": 36,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Connection GC keeps recently scanned peers and ignores connections already closing",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "When GC has to evict over-cap connections, a new heuristic in lib/heuristics.js ranks them. Peers seen by a discovering session in the last 60s are kept first, then established connections, then recently active ones, then the oldest. Connections that are already closing no longer count toward the cap, so overlapping GC runs stop over-evicting. `Connection` gains a `destroyed` promise and a `destroying` getter.",
+    "why": "To protect connections to explicitly scanned peers and to fix eviction counts when GC runs overlap with closing connections.",
+    "why_source": "commit-message",
+    "for_app_developers": "When over the cap, connections to peers found by a discovering session in the last minute are now less likely to be evicted, and GC stops evicting more connections than needed."
+  }
+}

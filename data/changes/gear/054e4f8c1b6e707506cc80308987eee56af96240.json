@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "054e4f8c1b6e707506cc80308987eee56af96240",
+  "date": "2026-11-20T23:24:29+02:00",
+  "subject": "feat: redesign tokens and self-hosted fonts (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/gear/pull/6",
+  "release": null,
+  "files": 5,
+  "additions": 179,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New colour tokens, self-hosted fonts and a reduced-motion reset",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds surface, text and line colour tokens, re-tints the neutral-* scale and adds glow utilities. Bundles Inter, Space Grotesk and JetBrains Mono as Latin-subset woff2 files (OFL licence). h1–h3 now use the display font, and a prefers-reduced-motion reset turns off animations and transitions.",
+    "why": "First phase of bringing the mockup's design language into the app. The fonts are self-hosted because the app runs offline.",
+    "why_source": "commit-message",
+    "for_app_developers": "Existing neutral-* classes now render in the new green-tinted palette. The embedded assets bundle grows by about 100 KB of fonts."
+  }
+}

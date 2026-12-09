@@ -1,0 +1,23 @@
+{
+  "repo": "libqjs",
+  "sha": "0d915c45eba165c02d02d7e327ce20d7d692beec",
+  "date": "2026-11-16T16:02:43+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#39)",
+  "pr": 39,
+  "url": "https://github.com/holepunchto/libqjs/pull/39",
+  "release": null,
+  "files": 3,
+  "additions": 51,
+  "deletions": 93,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move build to cmake-prelude and cmake-test",
+    "category": "internal",
+    "impact": "low",
+    "what": "Library targets are now generated with `add_library_targets`, and tests with `add_test_executable`. Tests link `js::static`. cmake-prelude and cmake-test are new devDependencies.",
+    "why": "To use the shared CMake tooling.",
+    "why_source": "commit-message",
+    "for_app_developers": "If you consume libqjs through CMake, check your target names and the new `node_modules` CMake dependencies."
+  }
+}

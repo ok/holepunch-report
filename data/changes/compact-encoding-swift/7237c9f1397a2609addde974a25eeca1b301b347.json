@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-swift",
+  "sha": "7237c9f1397a2609addde974a25eeca1b301b347",
+  "date": "2026-11-27T21:29:04+05:30",
+  "subject": "add the fixed, raw and optional buffer codecs (#29)",
+  "pr": 29,
+  "url": "https://github.com/holepunchto/compact-encoding-swift/pull/29",
+  "release": null,
+  "files": 7,
+  "additions": 126,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add Fixed, Raw and OptionalBuffer codecs and a new EncodingError.invalidSize case",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds three codecs. `Primitive.Fixed(size)` reads and writes exactly `size` bytes with no length prefix and throws `EncodingError.invalidSize` if the value is the wrong length. `Primitive.Raw` writes bytes with no length prefix and decodes everything that is left. `Primitive.OptionalBuffer` encodes `nil` as an empty buffer and decodes an empty buffer as `nil`.",
+    "why": "These codecs are in the shared corpus but were missing from this package.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can now use `Fixed`, `Raw` and `OptionalBuffer` for byte-compatible formats. With `OptionalBuffer`, an empty `Data` decodes as `nil`. Code that switches over every `EncodingError` case without a `default` needs a branch for `.invalidSize`."
+  }
+}

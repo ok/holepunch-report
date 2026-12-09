@@ -1,0 +1,23 @@
+{
+  "repo": "bare-inspect",
+  "sha": "ae553e9a1fc463d1b723ae4b049127aade224574",
+  "date": "2026-11-13T16:39:36+01:00",
+  "subject": "Fix detection of classes (#26)",
+  "pr": 26,
+  "url": "https://github.com/holepunchto/bare-inspect/pull/26",
+  "release": "3.1.11",
+  "files": 2,
+  "additions": 22,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Classes and built-in constructors are now detected by their read-only prototype",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "`inspect()` no longer decides whether a function is a class by checking if its `toString()` output starts with `class`. It now treats a function as a class when its own `prototype` property is read-only. As a result, built-in constructors such as `Map` now print as `[class Map]`, and a class with a static `toString()` override is still shown as a class. Tests cover derived classes, built-in constructors and classes that override `toString`.",
+    "why": "The `toString()` check could be fooled by classes that override `toString`, and it did not treat built-in constructors as classes. A code comment says the prototype of a class or built-in constructor is read-only, while an ordinary function's prototype is writable.",
+    "why_source": "code-comments",
+    "for_app_developers": "Debug output for built-in constructors such as `Map` now reads `[class Map]` instead of the function format. Update any snapshots or string checks that depend on the old output."
+  }
+}

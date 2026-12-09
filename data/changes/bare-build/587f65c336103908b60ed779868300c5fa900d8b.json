@@ -1,0 +1,23 @@
+{
+  "repo": "bare-build",
+  "sha": "587f65c336103908b60ed779868300c5fa900d8b",
+  "date": "2026-11-16T08:32:35+01:00",
+  "subject": "Update Bare to v1.37.1 (#82)",
+  "pr": 82,
+  "url": "https://github.com/holepunchto/bare-build/pull/82",
+  "release": "1.7.0",
+  "files": 6,
+  "additions": 208,
+  "deletions": 143,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Portable runtimes updated to Bare 1.37.1, with more builtins and stripped release binaries",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The bundled runtime is built against Bare 1.37.1. bare-buffer, bare-hrtime, bare-sleep and bare-type are added to the runtime builtins. Release builds are dead-stripped and symbol-stripped on Apple, Linux and Android. bare-pack goes from ^2 to ^3.1.",
+    "why": "The commit message gives no reason beyond updating Bare. The stripping flags suggest the goal is smaller runtime binaries.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Apps built with the portable runtimes run on Bare 1.37.1 and can use the added builtin addons. The runtime executables may be smaller."
+  }
+}

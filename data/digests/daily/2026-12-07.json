@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-07",
+  "headline": "Breaking changes in bark 0.2.4, libhc, pear-repo and cable; bare-rpc 2.2.0 changes how streams close; native libraries move to cmake-prelude and CMake 4.0",
+  "overview": "bark changed where builds go and how modules are compiled. libhc moved its crypto, merkle tree and storage to Rust, and parent and tree hashes now match JS hypercore, so data saved earlier no longer verifies. libcompact, libflattree, liblexkey, libhc and hyperschema-c moved to cmake-prelude targets, so their target names changed. New tooling also shipped: Cable, expo-cable and bare-rpc-schema had first releases, and launch arguments can now be passed across bark, bare-ndk, bare-device, bare-native-test and bare-refresh-loop. The bare-stow hosts can report in-place worker reloads, and hypercore sends explicit get() requests to a second idle peer right away.",
+  "highlights": [
+    {
+      "repo": "bark",
+      "sha": "f5dd9941b93a3de01389cb71dc2d95d989c3ea3b",
+      "reason": "Breaking: build output moves to .cache/bark and out/<platform>, the global `process` is gone at runtime except `process.env.NODE_ENV`, and custom transforms now get compiled JavaScript."
+    },
+    {
+      "repo": "libhc",
+      "sha": "5a9a769e30512cfe8bcea6b875dd87f7b915b677",
+      "reason": "Parent and tree hashes now match hypercore-crypto, so data saved before this change will not verify and must be regenerated."
+    },
+    {
+      "repo": "libhc",
+      "sha": "6adb7ecfcd1422dab7411135c7dce6a16e4516e4",
+      "reason": "Breaking C API: store and core are now opaque handles. Create cores with hc_store_create or hc_store_get, and read state through getters instead of struct fields."
+    },
+    {
+      "repo": "pear-repo",
+      "sha": "10f5bea9517e11cf2c5c5ab0e6085cd9fafbbb22",
+      "reason": "Rename `release.target` to `release.to`, because the old key is silently ignored. release() without `hosts` now collects every built host."
+    },
+    {
+      "repo": "bare-rpc",
+      "sha": "da360f4e604a7423b1557352bc2daa539f560c38",
+      "reason": "Request and response streams now close without an error when their request ends, so detect cancellation with reply() or req.signal. This release also adds a public router.route(req)."
+    },
+    {
+      "repo": "cable",
+      "sha": "93aa93d9cfbcbfe25b230e3a304d3a15280ab540",
+      "reason": "Breaking config change: rename `options.package` to `options.identifier` for android, jvm and react-native targets. This change also adds an Expo target and a JS API."
+    },
+    {
+      "repo": "hyperschema-c",
+      "sha": "eb32af19519a32c6b3de5ddf808c0af2b5c1a80f",
+      "reason": "Generated CMake now needs cmake-prelude and libcompact's compact:: targets. Link the generated target's prelude variants, such as <target>::shared, instead of the old OBJECT target."
+    },
+    {
+      "repo": "bare-stow-runtime",
+      "sha": "af683c0cae1dd4dd2aecac90c0e2887b4ead7fba",
+      "reason": "If a bundle handles uncaught errors itself, the worker no longer shuts down or reports them to the host, so the bundle's handler must deal with them, including any shutdown."
+    }
+  ],
+  "stats": {
+    "changes": 74,
+    "repos": 48,
+    "by_impact": {
+      "low": 11,
+      "medium": 20,
+      "none": 29,
+      "high": 14
+    },
+    "by_category": {
+      "feature": 20,
+      "behaviour-change": 6,
+      "performance": 2,
+      "internal": 31,
+      "fix": 2,
+      "docs": 3,
+      "breaking": 10
+    }
+  },
+  "model": "opus"
+}

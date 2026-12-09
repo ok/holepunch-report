@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-target-react-native",
+  "sha": "853e2a97d4358bf00d21499307e55fc251460f9e",
+  "date": "2026-11-27T19:02:06+01:00",
+  "subject": "Improve typings",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow-target-react-native/commit/853e2a97d4358bf00d21499307e55fc251460f9e",
+  "release": "0.4.0",
+  "files": 2,
+  "additions": 17,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add precise TypeScript types for the target and its resolved options",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds the `ReactNativeResolvedOptions` and `ReactNativeTarget` types. The `options()` method and the javascript language are now typed. The bare-stow peer dependency is raised to ^0.3.12.",
+    "why": "Gives TypeScript users accurate types for the target's options and methods. The commit message only says \"Improve typings\".",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "TypeScript users get stricter typing on the target and can import `ReactNativeResolvedOptions`. You need bare-stow 0.3.12 or later."
+  }
+}

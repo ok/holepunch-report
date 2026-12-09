@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "6536ea03d3b33366c6a9d1dd9f1e0a328b1cfe8d",
+  "date": "2026-11-11T15:36:37+01:00",
+  "subject": "Handle `arm64-32` in `create-xcframework` (#144)",
+  "pr": 144,
+  "url": "https://github.com/holepunchto/actions/pull/144",
+  "release": null,
+  "files": 1,
+  "additions": 4,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "create-xcframework handles arm64-32 targets",
+    "category": "fix",
+    "impact": "low",
+    "what": "When create-xcframework groups targets by platform, it now also strips an `-arm64-32` suffix, as it already did for `-arm64` and `-x64`.",
+    "why": "arm64-32 targets such as watchOS were not grouped correctly with the other architectures of the same platform.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "XCFrameworks that include arm64-32 prebuilds now merge them with the other architectures of the same platform."
+  }
+}

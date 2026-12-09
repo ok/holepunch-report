@@ -1,0 +1,23 @@
+{
+  "repo": "libhermes",
+  "sha": "03f8a57f32eeaed4efc74eb5e7525325e5f538c3",
+  "date": "2026-11-11T19:50:57+01:00",
+  "subject": "Align with `libjs`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libhermes/commit/03f8a57f32eeaed4efc74eb5e7525325e5f538c3",
+  "release": null,
+  "files": 2,
+  "additions": 141,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Stricter exception, microtask and teardown-callback behaviour to match libjs",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Several calls now fail if an exception is already pending: js_create_date, js_create_promise, js_resolve_deferred, js_reject_deferred, js_queue_microtask and js_queue_microtask_with_callback. Queued microtasks now run straight away when no JavaScript is executing. Teardown-callback APIs now raise errors in three cases: adding a duplicate, adding after the teardown queue has drained, and removing a callback that was never registered. Previously the remove call returned 0. Error `code` is now set as an own data property, so setters on the prototype don't run. Also: js_fatal_exception does nothing if no uncaught-exception handler is set, and the new js_is_detachable_arraybuffer always returns false.",
+    "why": "To match libjs behaviour so the two libraries stay ABI and behaviour compatible.",
+    "why_source": "commit-message",
+    "for_app_developers": "Check return values where you add or remove teardown callbacks or create promises and dates. These calls can now fail with a pending error. Calling js_remove_teardown_callback for a callback that isn't registered now throws."
+  }
+}

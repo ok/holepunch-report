@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "b548b4f29c4fb2d4d907b751f6f66f5af3b349e4",
+  "date": "2026-11-18T18:29:58+05:30",
+  "subject": "Name the record cases for what they check (#176)",
+  "pr": 176,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/176",
+  "release": "0.3.0",
+  "files": 5,
+  "additions": 6,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Record case renamed to `record-utf8-uint-count-past-what-the-input-holds`",
+    "category": "breaking",
+    "impact": "low",
+    "what": "Renames case `record-utf8-uint-count-past-the-ceiling` and updates its note. The answer is unchanged. Also rewords the `record-utf8-uint-two-pairs` note and clarifies in `uint-uint64-prefix` that the format goes beyond the reference's bound.",
+    "why": "The old name implied a ceiling that records do not have.",
+    "why_source": "commit-message",
+    "for_app_developers": "Update any skip lists or expectations that refer to the old case id."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-test",
+  "sha": "45b05a139d117bf6d215918fedeff2883f1bf815",
+  "date": "2026-12-07T15:10:45+01:00",
+  "subject": "Write entry as .cjs (#27)",
+  "pr": 27,
+  "url": "https://github.com/holepunchto/bare-native-test/pull/27",
+  "release": "0.2.2",
+  "files": 2,
+  "additions": 14,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix runs in ESM packages by writing the generated entry as .cjs",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The generated wrapper entry is now `entry.cjs` instead of `entry.js`.",
+    "why": "In a package with `\"type\": \"module\"`, the CommonJS wrapper was loaded as ESM. The new test runs a fixture inside such a package.",
+    "why_source": "tests",
+    "for_app_developers": "Tests now run in projects whose package.json sets `\"type\": \"module\"`."
+  }
+}

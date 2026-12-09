@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "1b66eb87efccedab3361f3773a00593fd9f5427b",
+  "date": "2026-11-17T19:53:11+01:00",
+  "subject": "Put linker options in a file to avoid blowing the command line length",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-prelude/commit/1b66eb87efccedab3361f3773a00593fd9f5427b",
+  "release": "0.1.8",
+  "files": 1,
+  "additions": 10,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Pass Windows executable exports via a response file",
+    "category": "fix",
+    "impact": "low",
+    "what": "The `/EXPORT:` options are written to a .rsp file and passed with `@file`.",
+    "why": "Avoids exceeding the command line length limit when there are many symbols.",
+    "why_source": "commit-message",
+    "for_app_developers": "Builds with large export lists on Windows no longer fail because of command line length."
+  }
+}

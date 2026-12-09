@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-test",
+  "sha": "95edd28df4b91ab5cc039439d2ed9e80636ab300",
+  "date": "2026-11-16T11:21:22+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-test/commit/95edd28df4b91ab5cc039439d2ed9e80636ab300",
+  "release": "0.1.0",
+  "files": 8,
+  "additions": 387,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release of the CMake test helpers",
+    "category": "feature",
+    "impact": "high",
+    "what": "Publishes the package, installed from npm and loaded with find_package, with add_test_executable, add_test_executables and add_test_subdirectory. Tests are built with NDEBUG undefined so assert() works. They default to a 30-second timeout (the TEST_TIMEOUT cache variable), the label `unit` and the project source directory as working directory. On Windows, runtime DLL directories are added to PATH.",
+    "why": "Gives CMake projects one shared way to define and register C/C++ tests.",
+    "why_source": "code-comments",
+    "for_app_developers": "Install with `npm i cmake-test`, call `find_package(cmake-test REQUIRED PATHS node_modules/cmake-test)`, then define tests with add_test_executable(s). Wrap the test directory in add_test_subdirectory so tests only build when your project is the top-level project."
+  }
+}

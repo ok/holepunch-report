@@ -1,0 +1,23 @@
+{
+  "repo": "libjsc",
+  "sha": "1cf3d7d990f5f86d916311c07921bf11bcefb47b",
+  "date": "2026-11-19T14:51:12+01:00",
+  "subject": "Align with `libjs` (#37)",
+  "pr": 37,
+  "url": "https://github.com/holepunchto/libjsc/pull/37",
+  "release": null,
+  "files": 2,
+  "additions": 373,
+  "deletions": 121,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rewrite thread-safe functions with queue limits and new return codes; add unsupported snapshot stubs",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "Thread-safe functions now enforce `queue_limit`: blocking calls wait, and non-blocking calls return `js_queue_full`. Calls and acquires after closing return `js_closing`. Releasing with a zero thread count returns `js_invalid_state`. Items still queued at close are passed to the callback with a NULL env. Destroying the env closes its thread-safe functions, and creating one during destruction throws. Backing stores that outlive their env become empty. The snapshot, external-reference, rebind-handler and get-script/module-by-id APIs were added and return unsupported.",
+    "why": "To match libjs semantics and make thread-safe function lifetime safe across threads and env teardown.",
+    "why_source": "code-comments",
+    "for_app_developers": "Handle `js_queue_full`, `js_closing` and `js_invalid_state` from thread-safe function calls. Make your callback accept a NULL env for items still queued at close."
+  }
+}

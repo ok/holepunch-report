@@ -1,0 +1,23 @@
+{
+  "repo": "pear-runtime-updater",
+  "sha": "82686573f2a28b7626f40d9d81e13ca46e190229",
+  "date": "2026-12-04T18:57:20+01:00",
+  "subject": "tie minver check to current drive checkout (#45)",
+  "pr": 45,
+  "url": "https://github.com/holepunchto/pear-runtime-updater/pull/45",
+  "release": "3.5.0",
+  "files": 3,
+  "additions": 105,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Updates now skipped by default when the app version is below the update's minver",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Adds `opts.checkMinVersion`, which is on by default. Before fetching an update's payload, the updater reads `updates.minver` from `pear.json` in the same pinned checkout. If `opts.version` is lower, it skips that revision and emits `minver-required` with `{ minver, version }`. A missing or unparseable minver allows the update.",
+    "why": "Tying the minver check to the checkout being applied means a drive append in the middle of an update can't let an incompatible payload through. Tests show the incompatible payload is never downloaded.",
+    "why_source": "tests",
+    "for_app_developers": "Updates whose `pear.json` minver is higher than your `opts.version` will no longer apply. Listen for `minver-required` to prompt users for a full reinstall, or pass `checkMinVersion: false` to keep the old behaviour."
+  }
+}

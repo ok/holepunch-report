@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "ae9e0c3de32dfa6a1696345205de597d59dbecc2",
+  "date": "2026-11-19T14:26:54+01:00",
+  "subject": "Rework thread-safe functions to align with Node-API (#91)",
+  "pr": 91,
+  "url": "https://github.com/holepunchto/libjs/pull/91",
+  "release": null,
+  "files": 16,
+  "additions": 1100,
+  "deletions": 286,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rework threadsafe functions to follow Node-API semantics and add specific error codes",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Adds the status codes `js_closing`, `js_queue_full`, `js_unsupported`, `js_invalid_state` and `js_out_of_memory`. Threadsafe call, acquire and release now return these codes instead of -1. A call that fails with `js_closing` lets go of the handle for the calling thread. When the env is destroyed, calls still queued are passed to `cb` with a NULL env and NULL function, and then `finalize_cb` runs. Creating a threadsafe function while the env is being torn down now throws. The queue limit is now exact, where before it was rounded up to a power of two.",
+    "why": "Brings the lifetime and error semantics of threadsafe functions in line with Node-API, and makes them safe when the env is destroyed while threads still hold them.",
+    "why_source": "commit-message",
+    "for_app_developers": "Check for specific codes instead of any negative value. Make `cb` handle a NULL env so it can free the data of discarded calls. Don't make blocking calls from the loop thread, and stop using the handle after your thread has released it or a call has returned `js_closing`."
+  }
+}

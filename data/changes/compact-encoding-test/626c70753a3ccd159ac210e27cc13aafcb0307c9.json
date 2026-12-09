@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "626c70753a3ccd159ac210e27cc13aafcb0307c9",
+  "date": "2026-11-11T16:55:59+05:30",
+  "subject": "Check the reference against the answers (#149)",
+  "pr": 149,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/149",
+  "release": "0.3.0",
+  "files": 8,
+  "additions": 230,
+  "deletions": 118,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Committed answers are the authority: the reference is checked against them, with divergences declared",
+    "category": "feature",
+    "impact": "low",
+    "what": "Answer generation moved to `lib/answers.js`. The generator now refuses to write when the reference disagrees with a committed answer. A new published file, `fixtures/divergences.json` (empty today), records known reference bugs by case id, with the upstream issue and what the reference answers instead.",
+    "why": "Before this, a JavaScript bug could be 'fixed' by regenerating the answers, which wrote the bug into the corpus.",
+    "why_source": "commit-message",
+    "for_app_developers": "Treat the committed answers as normative even when the JS reference differs. `divergences.json` lists any such cases. None exist with 3.6.0."
+  }
+}

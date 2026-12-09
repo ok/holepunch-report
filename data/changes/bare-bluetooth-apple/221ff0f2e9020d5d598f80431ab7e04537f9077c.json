@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-apple",
+  "sha": "221ff0f2e9020d5d598f80431ab7e04537f9077c",
+  "date": "2026-11-18T11:33:26+01:00",
+  "subject": "feat(central): expose service uuids (#96)",
+  "pr": 96,
+  "url": "https://github.com/holepunchto/bare-bluetooth-apple/pull/96",
+  "release": "0.8.1",
+  "files": 4,
+  "additions": 24,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Discovered peripherals now include the advertised service UUIDs",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Discovered peripheral objects now have a `serviceUUIDs` string array, taken from the most recent advertisement. It is empty when the peripheral advertised no service UUIDs. UUIDs use CoreBluetooth's spelling, so 16-bit UUIDs stay short and uppercase.",
+    "why": "Apps can now see which services a peripheral advertises before connecting to it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Read `peripheral.serviceUUIDs` during a scan to filter devices by service. When comparing, match CoreBluetooth's format: short, uppercase 16-bit UUIDs such as '180D'."
+  }
+}

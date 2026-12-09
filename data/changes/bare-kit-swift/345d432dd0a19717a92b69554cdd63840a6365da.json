@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-swift",
+  "sha": "345d432dd0a19717a92b69554cdd63840a6365da",
+  "date": "2026-12-04T09:38:14+01:00",
+  "subject": "Update Bare Kit to v3.5.0 (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/bare-kit-swift/pull/25",
+  "release": "2.6.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update Bare Kit to v3.5.0",
+    "category": "feature",
+    "impact": "low",
+    "what": "Bare Kit moves from v3.4.0 to v3.5.0, and the JavaScriptCore engine pin moves to libjsc 1ef8bf3.",
+    "why": "Routine dependency update; the commit gives no further reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Builds pick up Bare Kit 3.5.0. Check its release notes for changes."
+  }
+}

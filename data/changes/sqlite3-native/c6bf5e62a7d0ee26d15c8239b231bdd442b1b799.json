@@ -1,0 +1,23 @@
+{
+  "repo": "sqlite3-native",
+  "sha": "c6bf5e62a7d0ee26d15c8239b231bdd442b1b799",
+  "date": "2026-11-24T08:56:34+01:00",
+  "subject": "Reject embedded `NULL` bytes (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/sqlite3-native/pull/19",
+  "release": "0.1.3",
+  "files": 3,
+  "additions": 59,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reject NUL bytes in database name and extension path/entry",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "new SQLite3({ name }) now throws a TypeError if the name contains a NUL byte. loadExtension(path, entry) rejects with a TypeError if path or entry contains one. The native open also throws ENAMETOOLONG for names that don't fit the internal path buffer, instead of silently cutting them short.",
+    "why": "These values are passed on as C strings, so an embedded NUL would silently cut them short and point at a different database or extension than intended.",
+    "why_source": "code-comments",
+    "for_app_developers": "Names or paths with \\0 used to be silently truncated and now throw. Overly long database names now make opening fail with ENAMETOOLONG instead of being cut off, so check for these errors if you build names from untrusted input."
+  }
+}

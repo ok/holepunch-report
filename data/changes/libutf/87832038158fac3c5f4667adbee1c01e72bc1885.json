@@ -1,0 +1,23 @@
+{
+  "repo": "libutf",
+  "sha": "87832038158fac3c5f4667adbee1c01e72bc1885",
+  "date": "2026-11-25T13:36:48+01:00",
+  "subject": "replace ill-formed UTF-8 with U+FFFD (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/libutf/pull/19",
+  "release": null,
+  "files": 7,
+  "additions": 189,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add utf8_with_replacement to replace ill-formed UTF-8 with U+FFFD",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Two new functions were added: `utf8_length_with_replacement` and `utf8_with_replacement`. They copy well-formed UTF-8 unchanged and write one U+FFFD for each maximal ill-formed subpart, such as overlong forms, surrogates, code points above U+10FFFF, stray continuation bytes and truncated sequences, as described in Unicode section 3.9.",
+    "why": "Inferred: to give callers a standard way to turn untrusted bytes into valid UTF-8.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Call `utf8_length_with_replacement` to size the buffer, then `utf8_with_replacement` to fill it. The result always passes `utf8_validate`. In the worst case the output is 3 times the input size."
+  }
+}

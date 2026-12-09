@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "2af378e4102f6972671d42c43aebaa0e58e2ccf6",
+  "date": "2026-11-11T14:04:37+01:00",
+  "subject": "Support multiple assets for Swift and Kotlin actions (#140)",
+  "pr": 140,
+  "url": "https://github.com/holepunchto/actions/pull/140",
+  "release": null,
+  "files": 6,
+  "additions": 87,
+  "deletions": 34,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "create-archive, publish-swift and publish-jitpack inputs renamed to support multiple files",
+    "category": "breaking",
+    "impact": "high",
+    "what": "create-archive replaces the `path` input with `paths`, which takes globs separated by spaces. It also gains a `name` input (required when archiving more than one path) and a `format` input (zip or tar.gz). publish-swift and publish-jitpack rename `asset` to `assets`, which also takes globs separated by spaces, and every downloaded asset must have its checksum declared. download-prebuilds gains a `pattern` input.",
+    "why": "So Swift and Kotlin packages can ship more than one binary asset.",
+    "why_source": "commit-message",
+    "for_app_developers": "Rename `path:` to `paths:` when calling create-archive, and `asset:` to `assets:` when calling publish-swift or publish-jitpack. Callers using the old names will no longer get the archive or checksum check. Package.swift or gradle.properties must declare the checksum of every asset matched."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libmqjs",
+  "sha": "caa44139b01fca428cd0b189a8d5de0732c8b700",
+  "date": "2026-11-16T16:02:33+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#22)",
+  "pr": 22,
+  "url": "https://github.com/holepunchto/libmqjs/pull/22",
+  "release": null,
+  "files": 3,
+  "additions": 49,
+  "deletions": 97,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build: switch to cmake-prelude and cmake-test",
+    "category": "internal",
+    "impact": "low",
+    "what": "The library targets are now declared with `add_library_targets` from cmake-prelude, and the libjs headers are exposed through a header file set. Tests now use `add_test_executable` and link `js::static`.",
+    "why": "Replaces hand-written CMake target and test setup with shared helpers.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you embed this project with CMake, check the target names and how headers and dependencies are exposed after this restructure."
+  }
+}

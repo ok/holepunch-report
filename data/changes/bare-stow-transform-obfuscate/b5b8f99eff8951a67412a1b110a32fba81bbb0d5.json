@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-transform-obfuscate",
+  "sha": "b5b8f99eff8951a67412a1b110a32fba81bbb0d5",
+  "date": "2026-11-28T12:42:42+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow-transform-obfuscate/commit/b5b8f99eff8951a67412a1b110a32fba81bbb0d5",
+  "release": "0.1.0",
+  "files": 13,
+  "additions": 500,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release of the obfuscate transform for bare-stow",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds a bare-stow transform named 'obfuscate' that runs the bundle through bare-bundle-obfuscate. It also adds an options() normaliser that turns command-line strings into the right types (seed to a number, boolean flags from 'true') and throws on unknown keys. Includes TypeScript types, a README, tests and CI.",
+    "why": "Lets bare-stow users obfuscate the modules of a stowed bundle, from code or with --transform obfuscate on the command line.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Add the transform to `transforms` in stow()/link(), with options under `transformOptions.obfuscate`. Compression runs after transforms and mostly cancels the deadCode pass, so pass `compress: false` if you need it."
+  }
+}

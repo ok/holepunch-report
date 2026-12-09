@@ -1,0 +1,23 @@
+{
+  "repo": "bare-build",
+  "sha": "e48d32199db86bd1cc44653a66ff8afdca087cd0",
+  "date": "2026-12-04T12:28:36+01:00",
+  "subject": "Forward module hooks to `bare-pack` and `bare-link` (#90)",
+  "pr": 90,
+  "url": "https://github.com/holepunchto/bare-build/pull/90",
+  "release": "2.2.0",
+  "files": 11,
+  "additions": 75,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `readModule`, `listPrefix` and `resolveModule` options to customise module reading",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`build()` and `executable()` accept `readModule`, `listPrefix` and `resolveModule` and pass them to bare-pack and bare-link. When not set, modules are read from the file system.",
+    "why": "Lets you build entry points that are never written to disk, such as source held in memory. A test checks that such an entry still gets its addons linked.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass custom module hooks to build from virtual or in-memory sources. Fall back to `bare-pack/fs` for files that exist on disk."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "8c104c8222baae0db37c2d932eb582a145e24145",
+  "date": "2026-11-19T12:18:23+01:00",
+  "subject": "Add `js_create_snapshot()` and `js_take_snapshot()` (#39)",
+  "pr": 39,
+  "url": "https://github.com/holepunchto/libjs/pull/39",
+  "release": null,
+  "files": 23,
+  "additions": 3134,
+  "deletions": 68,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Add startup snapshots: js_create_snapshot(), js_take_snapshot() and booting an env from a blob",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds `js_create_snapshot()` to create an env you can warm up, and `js_take_snapshot()` to serialize it into a blob. `js_env_options_t` moves to version 1 with `snapshot`, `snapshot_len`, `external_references` and `rebind_handlers` so `js_create_env()` can boot from a blob. New APIs cover external references, rebind handlers, `js_get_script_by_id()` and `js_get_module_by_id()`. Threadsafe functions that are still open are now closed, and their finalizers run, when the env is destroyed.",
+    "why": "Lets an embedder serialize a warmed-up heap, including native functions, wraps, delegates, prepared scripts and evaluated modules, then restore it quickly in another process.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Every native callback reachable from the snapshot must be registered as an external reference, using the same list when producing and when booting. Use rebind handlers to re-supply per-instance `data` after restore. The snapshot env has no `WebAssembly` or `Error.stackTraceLimit`, and creating an inspector on it throws."
+  }
+}

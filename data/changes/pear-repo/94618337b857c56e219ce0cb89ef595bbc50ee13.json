@@ -1,0 +1,23 @@
+{
+  "repo": "pear-repo",
+  "sha": "94618337b857c56e219ce0cb89ef595bbc50ee13",
+  "date": "2026-12-08T00:19:01+01:00",
+  "subject": "missing hosts (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/pear-repo/pull/8",
+  "release": "0.0.3",
+  "files": 2,
+  "additions": 8,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add android-arm, android-ia32 and android-x64 as supported hosts",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds three Android hosts to the HOSTS table, so `assertHost()` accepts them.",
+    "why": "So that every host bare-build can build for is accepted, whatever pear-build can collect (per the test).",
+    "why_source": "tests",
+    "for_app_developers": "These Android hosts are no longer rejected as 'Unsupported host'."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bark",
+  "sha": "1fff64472b8a3ec1bb6899dd5622ad10ae808a37",
+  "date": "2026-12-07T16:31:16+01:00",
+  "subject": "Add argument forwarding (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/bark/pull/9",
+  "release": "0.2.5",
+  "files": 8,
+  "additions": 62,
+  "deletions": 21,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Pass arguments after `--` to the app, and choose devices by ID",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`bark dev`, `run` and `test` launch the app with the arguments after `--`, which it reads from `Bare.argv`. `--device` accepts a device ID as well as a name. `bark devices` adds an ID column to its table. On macOS, `bark test` also launches with `-ApplePersistenceIgnoreState YES`.",
+    "why": "Lets apps take launch arguments and tells apart devices that share a name.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use `bark dev -- --verbose` and read the arguments from `Bare.argv.slice(1)`. Scripts that parse the `bark devices` table must allow for the new ID column, or use `--json`."
+  }
+}

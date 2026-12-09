@@ -1,0 +1,23 @@
+{
+  "repo": "pear-repo",
+  "sha": "bfaf0bad717080696a175b8e53e6d3e26c02363b",
+  "date": "2026-12-02T18:49:06+01:00",
+  "subject": "🍐🗃️ (#1)",
+  "pr": 1,
+  "url": "https://github.com/holepunchto/pear-repo/pull/1",
+  "release": "0.0.1",
+  "files": 39,
+  "additions": 6514,
+  "deletions": 1,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "First pear-repo implementation: build, install and OTA-update apps from git+pear:// sources",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the `Repo` class (a ReadyResource) with `resolve`, `make`, `release`, `install` and `remote`. Each operation returns a pear-opstream of `{ tag, data }` ops. Also adds `Repo.Updater`, which watches a `git+pear://` repo for newer semver tags and builds and swaps in updates. Includes toolchain range checks, a dependency survey for pure git+pear trees, a configurable lifecycle (resolve/make/release/resolveMet/resolveUnmet), confirmation prompts for spawned commands through `approve` ops or `opts.ask`, re-entry detection through `PEAR_REPO_STEP` env vars, and platform-specific install with PATH updates. It also ships error codes `ERR_DECLINED`, `ERR_UNSATISFIED`, `ERR_STEP_MISSING` and `ERR_STEP_REENTERED`, plus tests and CI.",
+    "why": "Provides a git-source-driven equivalent of pear-runtime, so apps can be built, installed and updated peer-to-peer from source.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can use `new Repo(opts)` with `repo.make(link, { install: true })` to build and install, and `new Repo.Updater({ repo, dir, upgrade, name, ... })` for OTA updates. Whoever reads a stream must answer `approve` ops, or pass `confirm: false`. Close both the repo and the updater yourself."
+  }
+}

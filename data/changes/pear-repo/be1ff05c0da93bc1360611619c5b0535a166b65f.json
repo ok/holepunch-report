@@ -1,0 +1,23 @@
+{
+  "repo": "pear-repo",
+  "sha": "be1ff05c0da93bc1360611619c5b0535a166b65f",
+  "date": "2026-12-07T20:56:56+01:00",
+  "subject": "<link>#<commit-sha> support (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/pear-repo/pull/7",
+  "release": "0.0.3",
+  "files": 5,
+  "additions": 121,
+  "deletions": 26,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Links can now point at a commit id, e.g. `<link>#<sha>`",
+    "category": "feature",
+    "impact": "medium",
+    "what": "A ref that matches no branch or tag is now accepted if it looks like a commit id (7–40 hex characters). A full sha is identified by its first 12 characters, and an abbreviated one by itself. Branch and tag names are still checked before commit ids. Clones now run `git clone` followed by `git checkout <ref>`, instead of `git clone --branch`, so `output` ops can also come from `git checkout`. The error for an unknown ref now reads 'no branch, tag or commit named ...'.",
+    "why": "To support installing and building from a specific commit.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can install from `git+pear://.../repo#<sha>`. If you match on the old 'no branch or tag named' error text, update it to the new wording."
+  }
+}

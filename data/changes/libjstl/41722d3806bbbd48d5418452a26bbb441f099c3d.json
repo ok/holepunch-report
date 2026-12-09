@@ -1,0 +1,23 @@
+{
+  "repo": "libjstl",
+  "sha": "41722d3806bbbd48d5418452a26bbb441f099c3d",
+  "date": "2026-11-09T08:43:32+01:00",
+  "subject": "Fix creating arrays from a `std::vector` (#20)",
+  "pr": 20,
+  "url": "https://github.com/holepunchto/libjstl/pull/20",
+  "release": null,
+  "files": 4,
+  "additions": 120,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix creating JS arrays from a std::vector of handles or tuples",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The `js_set_array_elements` overload for `std::vector<T>` now copies each element into a local before marshalling. It also passes the marshalled handles to the C API using the correct pointer type. New tests cover `js_create_array` with `std::vector<js_object_t>` and `std::vector<std::tuple<...>>`.",
+    "why": "Inferred from the diff and tests: building an array from a vector of these element types did not work, apparently because of how elements were passed to `marshall` and a wrong `const_cast`.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "`js_create_array(env, vector, array)` now works for vectors of handle types such as `js_object_t` and for vectors of tuples. No code changes are needed."
+  }
+}

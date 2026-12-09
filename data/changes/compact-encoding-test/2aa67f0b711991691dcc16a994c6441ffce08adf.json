@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "2aa67f0b711991691dcc16a994c6441ffce08adf",
+  "date": "2026-11-20T18:49:15+05:30",
+  "subject": "Show what a divergence holds (#219)",
+  "pr": 219,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/219",
+  "release": null,
+  "files": 2,
+  "additions": 9,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CONFORMANCE.md example shows what a divergence entry contains",
+    "category": "docs",
+    "impact": "low",
+    "what": "The example `diverged` entry now shows a real committed answer next to the port's answer, with a paragraph explaining the `corpus` and `port` fields.",
+    "why": "The previous example used empty objects and showed nothing about the contents.",
+    "why_source": "commit-message",
+    "for_app_developers": "A diverged entry holds both answers in the same shape the case-running section describes."
+  }
+}

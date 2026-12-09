@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "745b6fb47ac9d8fef016f887193b787234b86d63",
+  "date": "2026-11-20T23:24:52+02:00",
+  "subject": "feat: the Clone button for a signed release is a purple outline (#73)",
+  "pr": 73,
+  "url": "https://github.com/holepunchto/gear/pull/73",
+  "release": null,
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "The Clone button for a signed release is now a purple outline",
+    "category": "internal",
+    "impact": "none",
+    "what": "Changed the Clone button styling when the repo has a signed release.",
+    "why": "Visual restyle.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

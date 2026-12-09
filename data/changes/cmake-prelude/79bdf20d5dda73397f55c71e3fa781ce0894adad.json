@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "79bdf20d5dda73397f55c71e3fa781ce0894adad",
+  "date": "2026-11-17T11:27:04+01:00",
+  "subject": "Add `EMBED` and `EXPORTS` for library targets (#10)",
+  "pr": 10,
+  "url": "https://github.com/holepunchto/cmake-prelude/pull/10",
+  "release": "0.1.4",
+  "files": 2,
+  "additions": 199,
+  "deletions": 21,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add EMBED link scope and EXPORTS/EXPORTS_FILE for libraries",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The `EMBED` LINK scope builds the objects of other targets into the libraries and carries over their link dependencies. Libraries accept EXPORTS/EXPORTS_FILE to limit what the shared library exports, and these create a `<name>::exports` target that consumers can link. EXPORTS_FILE now also accepts a JSON array.",
+    "why": "Supports bundling internal targets and controlling the exported symbol set.",
+    "why_source": "commit-message",
+    "for_app_developers": "Embedded targets must exist before the call and are not added as package dependencies. Link `<name>::exports` from executables or shared libraries that embed the static library so they export the same symbols."
+  }
+}

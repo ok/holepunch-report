@@ -1,0 +1,23 @@
+{
+  "repo": "libqjsng",
+  "sha": "3e3dfa2adc0c7c722e510210098845493aaf75eb",
+  "date": "2026-11-13T16:52:16+01:00",
+  "subject": "Test on Windows ARM",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjsng/commit/3e3dfa2adc0c7c722e510210098845493aaf75eb",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Run tests on Windows ARM runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "CI runs win32-arm64 on windows-11-arm runners and runs tests there.",
+    "why": "Adds test coverage for Windows ARM.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

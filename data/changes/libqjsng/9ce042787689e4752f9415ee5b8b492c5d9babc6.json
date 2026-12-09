@@ -1,0 +1,23 @@
+{
+  "repo": "libqjsng",
+  "sha": "9ce042787689e4752f9415ee5b8b492c5d9babc6",
+  "date": "2026-11-16T16:02:38+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/libqjsng/pull/4",
+  "release": null,
+  "files": 3,
+  "additions": 49,
+  "deletions": 102,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Switch the build to cmake-prelude and cmake-test",
+    "category": "internal",
+    "impact": "low",
+    "what": "Library targets are now created with add_library_targets and tests with add_test_executable. js.h is exported through a header file set.",
+    "why": "Build system cleanup.",
+    "why_source": "commit-message",
+    "for_app_developers": "If you embed this project with CMake, check that your target names (such as js::static) still resolve."
+  }
+}

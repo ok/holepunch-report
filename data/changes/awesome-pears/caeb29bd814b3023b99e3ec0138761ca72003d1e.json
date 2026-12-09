@@ -1,0 +1,23 @@
+{
+  "repo": "awesome-pears",
+  "sha": "caeb29bd814b3023b99e3ec0138761ca72003d1e",
+  "date": "2026-11-25T17:24:05+01:00",
+  "subject": "Add Capy to Community Deployments (#13)",
+  "pr": 13,
+  "url": "https://github.com/holepunchto/awesome-pears/pull/13",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add Capy to Community Deployments",
+    "category": "docs",
+    "impact": "low",
+    "what": "Adds Capy to the Community Deployments list, linking to its site and its releases and issues repo.",
+    "why": "To list another community app deployed with Pear.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed. This adds one more community example."
+  }
+}

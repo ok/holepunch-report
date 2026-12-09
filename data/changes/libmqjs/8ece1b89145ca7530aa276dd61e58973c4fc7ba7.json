@@ -1,0 +1,23 @@
+{
+  "repo": "libmqjs",
+  "sha": "8ece1b89145ca7530aa276dd61e58973c4fc7ba7",
+  "date": "2026-11-11T22:31:52+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libmqjs/commit/8ece1b89145ca7530aa276dd61e58973c4fc7ba7",
+  "release": null,
+  "files": 1,
+  "additions": 5,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: run macOS and iOS jobs on macOS 15",
+    "category": "internal",
+    "impact": "none",
+    "what": "The CI matrix moves from macos-14 runners to macos-15.",
+    "why": "Housekeeping for the CI runners.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

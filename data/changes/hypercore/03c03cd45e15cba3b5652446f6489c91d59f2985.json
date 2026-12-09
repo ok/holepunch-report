@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "03c03cd45e15cba3b5652446f6489c91d59f2985",
+  "date": "2026-12-07T13:16:36-06:00",
+  "subject": "Eager hotswap high prio (#964)",
+  "pr": 964,
+  "url": "https://github.com/holepunchto/hypercore/pull/964",
+  "release": "11.41.2",
+  "files": 3,
+  "additions": 135,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Explicit `get()` requests are sent to a second idle peer right away",
+    "category": "performance",
+    "impact": "medium",
+    "what": "High-priority blocks with one request in flight, such as those from `get()`, go into a new eager hotswap queue. A second idle peer is asked for them on the next tick. A range request that later gets a `get()` for the same block is moved to the higher priority. The queue's random shuffle no longer skips blocks, and peers that are not uploading are no longer used for hotswaps.",
+    "why": "To cut latency for explicit reads, and to fix a shuffle bug and wasted requests to peers that will never answer.",
+    "why_source": "commit-message",
+    "for_app_developers": "With more than one peer, `get()` should be faster, but it may send a duplicate request for the same block and use more bandwidth. `stats.hotswaps` will go up."
+  }
+}

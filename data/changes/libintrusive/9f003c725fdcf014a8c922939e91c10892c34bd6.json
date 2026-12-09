@@ -1,0 +1,23 @@
+{
+  "repo": "libintrusive",
+  "sha": "9f003c725fdcf014a8c922939e91c10892c34bd6",
+  "date": "2026-11-16T15:14:06+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/libintrusive/pull/2",
+  "release": null,
+  "files": 17,
+  "additions": 141,
+  "deletions": 152,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build moves to cmake-prelude and cmake-test; CMake 4.0 now required",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "CMakeLists.txt now needs CMake 4.0 and loads cmake-prelude and cmake-test from node_modules. The header-only library is now declared with add_library_targets instead of a hand-written INTERFACE target and install rules, and the tests link against intrusive::headers. The header changes only reformat code: they remove the space before function parentheses and do not change the API. CI now covers Android, iOS and FreeRTOS (riscv32, armv8m) and runs a Prettier lint.",
+    "why": "The commit message gives no reason. From the diff, the build now uses the shared Holepunch CMake tooling, which shortens the build and test setup.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you build libintrusive with CMake, you need CMake 4.0 or later and must install its npm dev dependencies (cmake-prelude, cmake-test) first. The tests link the intrusive::headers target, so check that your target_link_libraries still resolves and switch from intrusive to intrusive::headers if it doesn't. C code that includes the headers needs no changes."
+  }
+}

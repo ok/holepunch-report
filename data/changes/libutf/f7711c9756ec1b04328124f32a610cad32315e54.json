@@ -1,0 +1,23 @@
+{
+  "repo": "libutf",
+  "sha": "f7711c9756ec1b04328124f32a610cad32315e54",
+  "date": "2026-11-29T10:46:43+01:00",
+  "subject": "Avoid static-in-inline warnings",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libutf/commit/f7711c9756ec1b04328124f32a610cad32315e54",
+  "release": null,
+  "files": 2,
+  "additions": 8,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix static-in-inline compiler warnings in utf/string.h",
+    "category": "fix",
+    "impact": "low",
+    "what": "The internal helpers `utf32__string_literal_length` and `utf32__string_compare` changed from `static inline` to `inline`, with external definitions added in `src/utf32/string.c`.",
+    "why": "Calling `static inline` functions from the header's non-static inline functions triggers compiler warnings.",
+    "why_source": "commit-message",
+    "for_app_developers": "Including `utf/string.h` should no longer produce static-in-inline warnings. The two internal helpers are now exported symbols, so don't define functions with the same names."
+  }
+}

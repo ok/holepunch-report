@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "4867be0d1d53bedce5f33ce94b5240398e5007ab",
+  "date": "2026-12-01T10:08:47+01:00",
+  "subject": "Run `apt update` before installing Swift (#156)",
+  "pr": 156,
+  "url": "https://github.com/holepunchto/actions/pull/156",
+  "release": null,
+  "files": 1,
+  "additions": 4,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "setup-swift runs apt-get update before installing Swift system dependencies",
+    "category": "fix",
+    "impact": "low",
+    "what": "setup-swift now runs `apt-get update` before the swiftly post-install script that installs system packages.",
+    "why": "Package installs can fail when the apt package lists are stale.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Swift setup on Linux should be more reliable. Nothing to change."
+  }
+}

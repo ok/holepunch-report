@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bundle-compress",
+  "sha": "d56d2a5a501bcf1c290527809073ec6f7549ed68",
+  "date": "2026-11-26T15:33:17+01:00",
+  "subject": "Add `target` (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/bare-bundle-compress/pull/2",
+  "release": "0.1.1",
+  "files": 7,
+  "additions": 95,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add a `target` option to cap the ECMAScript syntax that compression produces",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a `target` option from 'es2015' to 'esnext' (the default). Compression won't introduce syntax newer than the target, such as `??` when the target is es2019. Unknown targets throw a TypeError. The `CompressTarget` type is exported.",
+    "why": "The minifier uses newer syntax to make output smaller, which can break engines that don't support it.",
+    "why_source": "commit-message",
+    "for_app_developers": "If your engine lacks recent syntax, set `target` to the newest version it supports. Syntax your source already uses is not lowered, so run bare-bundle-lower first for that."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-runtime",
+  "sha": "114b9ddd84c9f6be53172961f773d7a6e12d0f78",
+  "date": "2026-11-10T11:02:36+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-runtime/commit/114b9ddd84c9f6be53172961f773d7a6e12d0f78",
+  "release": "1.37.0",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build macOS and iOS prebuilds on macOS 15 CI runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now build the darwin and iOS targets on macos-15 runners instead of macos-14.",
+    "why": "Not stated; the commit moves CI to the newer macOS runner image.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. Published macOS and iOS binaries are now built on macOS 15 runners."
+  }
+}

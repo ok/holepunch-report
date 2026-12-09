@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "1f7a7bc736743aa082c6479fecdeacfc48cae062",
+  "date": "2026-11-26T09:48:20+01:00",
+  "subject": "Support long addon paths on Windows (#288)",
+  "pr": 288,
+  "url": "https://github.com/holepunchto/bare/pull/288",
+  "release": "1.39.0",
+  "files": 3,
+  "additions": 35,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Load addons from paths longer than `MAX_PATH` on Windows",
+    "category": "fix",
+    "impact": "low",
+    "what": "`file:` addon URLs are now converted with `path.toNamespacedPath()` in both `new Addon()` and `Addon.loaded()`.",
+    "why": "Addons in paths over the 260-character Windows limit failed to load.",
+    "why_source": "tests",
+    "for_app_developers": "Addons in deeply nested directories on Windows now load. Nothing to change."
+  }
+}

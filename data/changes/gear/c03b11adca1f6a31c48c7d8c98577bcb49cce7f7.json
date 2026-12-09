@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "c03b11adca1f6a31c48c7d8c98577bcb49cce7f7",
+  "date": "2026-11-20T23:24:46+02:00",
+  "subject": "fix: purple copy buttons for a signed release (#56)",
+  "pr": 56,
+  "url": "https://github.com/holepunchto/gear/pull/56",
+  "release": null,
+  "files": 3,
+  "additions": 17,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Copy buttons for signed releases use the purple seal colours",
+    "category": "fix",
+    "impact": "low",
+    "what": "CopyField gains an optional `seal` prop, and the install copy buttons now use the seal colours. The flow page's share link uses the seal style.",
+    "why": "So anything that belongs to a signed release looks the same everywhere.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Visual change only. Pass `seal` to CopyField for values that belong to a signed release."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bitarray-native",
+  "sha": "5bd1d795b554b384374da213beb9fbdd80f8aecf",
+  "date": "2026-11-26T12:08:49+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bitarray-native/commit/5bd1d795b554b384374da213beb9fbdd80f8aecf",
+  "release": null,
+  "files": 2,
+  "additions": 4,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build the Node addon with libnapish instead of bare-compat-napi; CMake 4.0 now required",
+    "category": "internal",
+    "impact": "low",
+    "what": "The native build now fetches libnapish and links it statically into the Node addon, replacing the bare-compat-napi headers and the cmake-npm package. The minimum CMake version goes up from 3.25 to 4.0, and cmake-napi now needs ^1.5.0.",
+    "why": "The commit message only says to use libnapish. The diff shows it replaces the old compat-header approach for the Node build.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The JavaScript API is unchanged. If you build the addon from source, you now need CMake 4.0 or later."
+  }
+}

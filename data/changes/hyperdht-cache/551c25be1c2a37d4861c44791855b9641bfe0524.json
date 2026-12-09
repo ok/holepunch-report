@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht-cache",
+  "sha": "551c25be1c2a37d4861c44791855b9641bfe0524",
+  "date": "2026-12-02T16:13:39+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hyperdht-cache/commit/551c25be1c2a37d4861c44791855b9641bfe0524",
+  "release": "1.0.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial repository commit with a README stub",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a two-line README.",
+    "why": "Sets up the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

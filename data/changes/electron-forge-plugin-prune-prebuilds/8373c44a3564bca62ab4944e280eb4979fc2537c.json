@@ -1,0 +1,23 @@
+{
+  "repo": "electron-forge-plugin-prune-prebuilds",
+  "sha": "8373c44a3564bca62ab4944e280eb4979fc2537c",
+  "date": "2026-11-13T09:37:27+01:00",
+  "subject": "Bump electron-forge to v8 (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/electron-forge-plugin-prune-prebuilds/pull/7",
+  "release": "2.0.0",
+  "files": 3,
+  "additions": 15,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Switch to Electron Forge 8, make the package ESM-only and require Node.js >= 22.13.0",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The plugin now depends on @electron-forge/plugin-base ^8.0.1 and is ESM-only: package.json sets \"type\": \"module\" and index.js uses `export default` instead of `module.exports`. It also adds an engines field requiring Node.js >= 22.13.0, and the README example config now uses `export default`.",
+    "why": "The commit message says it bumps electron-forge to v8, and the README says the package is ESM-only to match Forge 8.",
+    "why_source": "commit-message",
+    "for_app_developers": "To upgrade, move to Electron Forge 8 and Node.js >= 22.13.0, and load the plugin through ESM `import` (or the default export). If you use `require()`, it will now get an ES module, not the class directly. Projects still on Forge 7 should stay on the previous version of this plugin."
+  }
+}

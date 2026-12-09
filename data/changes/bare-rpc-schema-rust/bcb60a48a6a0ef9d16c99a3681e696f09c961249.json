@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-rust",
+  "sha": "bcb60a48a6a0ef9d16c99a3681e696f09c961249",
+  "date": "2026-12-07T10:50:54+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-rust/commit/bcb60a48a6a0ef9d16c99a3681e696f09c961249",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README naming the project",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a two-line README with the project name and a link to bare-rpc-schema.",
+    "why": "Sets up the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do yet because the repository has no code."
+  }
+}

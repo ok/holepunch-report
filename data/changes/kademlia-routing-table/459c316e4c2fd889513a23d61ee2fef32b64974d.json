@@ -1,0 +1,23 @@
+{
+  "repo": "kademlia-routing-table",
+  "sha": "459c316e4c2fd889513a23d61ee2fef32b64974d",
+  "date": "2026-12-01T15:15:09+01:00",
+  "subject": "Format (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/kademlia-routing-table/pull/11",
+  "release": "1.0.7",
+  "files": 7,
+  "additions": 87,
+  "deletions": 54,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Switch to prettier and lunte formatting and new CI workflows",
+    "category": "internal",
+    "impact": "none",
+    "what": "Reformats the code with prettier, replaces standard with prettier and lunte, updates brittle, and replaces the CI workflow with integrate and publish workflows.",
+    "why": "Moves the repo to Holepunch tooling and fixes the CI scripts.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

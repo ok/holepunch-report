@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "56ffefc6454f104d405ff8abadcc6295155e38d2",
+  "date": "2026-11-25T16:26:10+01:00",
+  "subject": "ci(android): build (#93)",
+  "pr": 93,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/93",
+  "release": null,
+  "files": 2,
+  "additions": 34,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add a CI workflow that builds Android APKs",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a manually triggered workflow that builds APKs for four Android hosts and uploads them as artifacts.",
+    "why": "To produce Android builds in CI.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No impact."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar",
+  "sha": "a708ac4452e9b34d7106166703947862a07ad029",
+  "date": "2026-11-30T13:40:18+01:00",
+  "subject": "Lock the IPC lifecycle to the process lifecycle (#55)",
+  "pr": 55,
+  "url": "https://github.com/holepunchto/bare-sidecar/pull/55",
+  "release": "1.0.0",
+  "files": 11,
+  "additions": 161,
+  "deletions": 98,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Tie IPC to the sidecar process lifetime and inherit stdio by default",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The default stdio changes from 'pipe' to 'inherit', so stdin, stdout and stderr are null unless you ask for pipes. Calling end() on the Sidecar ends the IPC connection, and the sidecar exits once Bare.IPC closes, even if it has its own 'close' listener on Bare.IPC. IPC reads now respect backpressure, unread data stays readable after the process exits, and destroy() only kills the process if the IPC is not already fully closed. The TypeScript types for stdin, stdout and stderr change from Pipe to Writable/Readable.",
+    "why": "To tie the IPC lifetime to the process lifetime, so the sidecar exits when either side ends the connection or the host goes away, and no data is lost.",
+    "why_source": "commit-message",
+    "for_app_developers": "If you read sidecar.stdout or stderr, or write to stdin, pass stdio: 'pipe' explicitly. Sidecar entries can no longer stay alive after IPC closes by adding a Bare.IPC 'close' listener; use Bare 'exit' handlers for cleanup instead."
+  }
+}

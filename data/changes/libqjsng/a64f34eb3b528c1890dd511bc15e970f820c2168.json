@@ -1,0 +1,23 @@
+{
+  "repo": "libqjsng",
+  "sha": "a64f34eb3b528c1890dd511bc15e970f820c2168",
+  "date": "2026-11-13T16:48:29+01:00",
+  "subject": "Use shared actions",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjsng/commit/a64f34eb3b528c1890dd511bc15e970f820c2168",
+  "release": null,
+  "files": 1,
+  "additions": 7,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI uses the shared holepunchto actions",
+    "category": "internal",
+    "impact": "none",
+    "what": "The workflow was renamed to Integrate and now uses the shared build actions.",
+    "why": "CI maintenance.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

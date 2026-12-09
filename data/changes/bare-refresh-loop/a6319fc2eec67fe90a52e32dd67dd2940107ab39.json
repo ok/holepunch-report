@@ -1,0 +1,23 @@
+{
+  "repo": "bare-refresh-loop",
+  "sha": "a6319fc2eec67fe90a52e32dd67dd2940107ab39",
+  "date": "2026-12-04T21:12:48+01:00",
+  "subject": "Forward module hooks (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/bare-refresh-loop/pull/11",
+  "release": "0.1.4",
+  "files": 3,
+  "additions": 50,
+  "deletions": 34,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add readModule, listPrefix, resolveModule, aliases and preload options",
+    "category": "feature",
+    "impact": "medium",
+    "what": "New `readModule`, `listPrefix`, `resolveModule` and `aliases` options are passed both to packing and to the app build. A new `preload` option lists modules to run before the entry. App output is now read from `stdout`/`stderr` events on the process instead of from streams. The minimum versions are now bare-device ^0.1.14 and bare-refresh-build ^0.1.4.",
+    "why": "These hooks let apps use virtual or aliased modules (for example `.jsx`) and preload a refresh runtime. The app is built with the same module hooks as the bundle so the two match.",
+    "why_source": "code-comments",
+    "for_app_developers": "Use the new options for in-memory entries, custom extensions or preloaded runtimes. If a custom `launch` returns its own process object, it must now emit `stdout` and `stderr` line events, because the loop no longer reads `.stdout` or `.stderr` streams."
+  }
+}

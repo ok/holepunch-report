@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "28ac5b147be0b799dc5210335d9af7a46324deee",
+  "date": "2026-11-20T23:24:45+02:00",
+  "subject": "feat: the Releases tab and key page sum a release up (#55)",
+  "pr": 55,
+  "url": "https://github.com/holepunchto/gear/pull/55",
+  "release": null,
+  "files": 8,
+  "additions": 166,
+  "deletions": 322,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Releases tab and key page show a summary; old signing actions on the key page removed",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The sign, respond, commit and withdraw form actions on /releases/<key> are gone, along with the CollectSignatures component, and details() no longer returns `responses`. The Releases tab now shows the latest release, a one-line card for a release in progress, or \"Release a new version\". On a key you sign alone, that action becomes \"Sign & release <tag>\" and opens the flow page. Share links only appear after the first release.",
+    "why": "The flow page now handles signing and publishing, so the tab and key page only need to summarise.",
+    "why_source": "commit-message",
+    "for_app_developers": "Anything that posted to the removed key-page actions has to use the flow page's actions at /releases/<key>/<id> instead."
+  }
+}

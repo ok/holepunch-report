@@ -1,0 +1,23 @@
+{
+  "repo": "libjsc",
+  "sha": "fe991e61a90e44c574047f2860b40bc79e4fb8a8",
+  "date": "2026-11-11T19:50:20+01:00",
+  "subject": "Align with `libjs`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjsc/commit/fe991e61a90e44c574047f2860b40bc79e4fb8a8",
+  "release": null,
+  "files": 2,
+  "additions": 291,
+  "deletions": 185,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Stricter exception handling, teardown callback checks and microtask error reporting to match libjs",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "These calls now return an error if an exception is already pending: `js_create_date`, `js_create_promise`, `js_resolve_deferred`/`js_reject_deferred`, `js_queue_microtask` and `js_queue_microtask_with_callback`. Adding the same teardown callback twice, adding one after the queue has drained, or removing one that was never registered now throws. Exceptions thrown inside native microtasks are reported as uncaught. `js_fatal_exception` does nothing when no uncaught-exception handler is set. `js_is_detachable_arraybuffer` was added and always returns false.",
+    "why": "To make libjsc behave like libjs, including the edge cases covered by the new shared tests. The code comments explain the JavaScriptCore quirks this works around, such as when the microtask queue is drained and the engine discarding exceptions from the rejection callback.",
+    "why_source": "code-comments",
+    "for_app_developers": "Check return codes from promise and microtask calls made while an exception may be pending. Stop removing teardown callbacks that were never registered, because that is now an error."
+  }
+}

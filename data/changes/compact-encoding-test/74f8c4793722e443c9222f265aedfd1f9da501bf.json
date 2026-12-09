@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "74f8c4793722e443c9222f265aedfd1f9da501bf",
+  "date": "2026-11-20T15:39:31+05:30",
+  "subject": "Count what a port never ran (#215)",
+  "pr": 215,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/215",
+  "release": "0.3.1",
+  "files": 4,
+  "additions": 70,
+  "deletions": 50,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Report adds an `unrun` list; `run()` now returns case ids instead of counts",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The report gains an `unrun` list and `summary.unrun`, so cases of codecs the implementation lacks are no longer counted as matched. In `run()`, `matched` changes from a number to a list of case ids, each entry gains `unrun`, and both `run` and `report` accept an implementation argument. The text output now also prints not-run and uncovered counts.",
+    "why": "Unrun cases were being reported as matched, which made a partial port look like a passing one.",
+    "why_source": "commit-message",
+    "for_app_developers": "Code reading `run()` must switch from treating `matched` as a count to using `matched.length`. A harness must put each case in exactly one of `matched`, `diverged` or `unrun`."
+  }
+}

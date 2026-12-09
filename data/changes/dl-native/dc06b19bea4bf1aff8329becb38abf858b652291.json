@@ -1,0 +1,23 @@
+{
+  "repo": "dl-native",
+  "sha": "dc06b19bea4bf1aff8329becb38abf858b652291",
+  "date": "2026-11-26T12:09:10+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/dl-native/commit/dc06b19bea4bf1aff8329becb38abf858b652291",
+  "release": null,
+  "files": 2,
+  "additions": 7,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Node addon build now links the fetched libnapish instead of bare-compat-napi headers",
+    "category": "internal",
+    "impact": "low",
+    "what": "The Node.js target now links `napish::static`, fetched with cmake-fetch from holepunchto/libnapish. Before, it used the bare-compat-napi include headers and set `NAPI_VERSION=9`. The bare-compat-napi devDependency is removed, cmake-fetch is added, and cmake-napi is bumped to ^1.5.0.",
+    "why": "The commit message only says \"Use `libnapish`\". The diff shows the Node build switching its N-API compatibility layer from bare-compat-napi to libnapish.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The JS API does not change. If you build from source, the build now fetches libnapish and needs cmake-fetch, which is listed in devDependencies."
+  }
+}

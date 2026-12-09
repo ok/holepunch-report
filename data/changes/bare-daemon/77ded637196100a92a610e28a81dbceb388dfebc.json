@@ -1,0 +1,23 @@
+{
+  "repo": "bare-daemon",
+  "sha": "77ded637196100a92a610e28a81dbceb388dfebc",
+  "date": "2026-11-23T14:42:51+01:00",
+  "subject": "Reject embedded `NULL` characters (#5)",
+  "pr": 5,
+  "url": "https://github.com/holepunchto/bare-daemon/pull/5",
+  "release": "1.2.6",
+  "files": 3,
+  "additions": 61,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "spawn() throws TypeError when file, args, cwd or env contain NUL characters",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "spawn() now checks `file`, each entry in `args`, `options.cwd`, and every `options.env` key and value. If any of them contains '\\0', it throws a TypeError before spawning. The native binding runs the same check and throws 'Arguments must not contain null bytes'.",
+    "why": "The arguments are passed to the OS as C strings, so a NUL would silently cut them short.",
+    "why_source": "code-comments",
+    "for_app_developers": "Calls that used to spawn silently with NUL-truncated values now throw a TypeError. Remove NUL characters from these inputs before calling spawn(), or catch the error."
+  }
+}

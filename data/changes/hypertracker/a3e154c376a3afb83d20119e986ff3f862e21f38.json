@@ -1,0 +1,23 @@
+{
+  "repo": "hypertracker",
+  "sha": "a3e154c376a3afb83d20119e986ff3f862e21f38",
+  "date": "2026-11-09T10:31:30+01:00",
+  "subject": "fix state and pending exceptions (#43)",
+  "pr": 43,
+  "url": "https://github.com/holepunchto/hypertracker/pull/43",
+  "release": "2.4.4",
+  "files": 2,
+  "additions": 134,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Client keeps one connection across suspend/resume and rejects bad announces while reconnecting",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Calling suspend() then resume() while the client is connecting or waiting to retry no longer opens an extra connection. _reconnect now returns early if a healthy channel is already open, and connect() and resume() rely on that check. Announces queued while there is no channel are now encoded before they are stored, so invalid data throws to the caller right away. The client also stores its own copy of the public key.",
+    "why": "Before this change, suspending during a connect or a retry could leave connection state out of sync and open extra connections to the tracker. Invalid announce data queued during a reconnect could also fail later as an unhandled exception instead of failing at the call site.",
+    "why_source": "tests",
+    "for_app_developers": "You can now call suspend() and resume() in quick succession without opening duplicate tracker connections. announce() with invalid data now throws synchronously even while the client is reconnecting, so wrap it in try/catch if your input may be malformed."
+  }
+}

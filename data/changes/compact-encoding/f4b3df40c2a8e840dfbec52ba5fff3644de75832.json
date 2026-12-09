@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding",
+  "sha": "f4b3df40c2a8e840dfbec52ba5fff3644de75832",
+  "date": "2026-11-23T16:02:46+01:00",
+  "subject": "Only preallocate small arrays on decode (#106)",
+  "pr": 106,
+  "url": "https://github.com/holepunchto/compact-encoding/pull/106",
+  "release": "3.7.1",
+  "files": 2,
+  "additions": 34,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Array decode no longer preallocates large arrays based on an untrusted length prefix",
+    "category": "security",
+    "impact": "low",
+    "what": "array(enc).decode preallocates only when the length prefix is 2048 or less. Longer arrays grow as each element decodes. The 0x100000 length cap still applies.",
+    "why": "A length prefix that the buffer does not actually contain could force an allocation of up to about 1M slots before the first element failed to decode.",
+    "why_source": "commit-message",
+    "for_app_developers": "Decoded results are the same. Malformed input with a large length prefix now fails without the big upfront allocation."
+  }
+}

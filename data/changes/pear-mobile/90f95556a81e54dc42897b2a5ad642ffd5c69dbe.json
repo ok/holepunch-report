@@ -1,0 +1,23 @@
+{
+  "repo": "pear-mobile",
+  "sha": "90f95556a81e54dc42897b2a5ad642ffd5c69dbe",
+  "date": "2026-11-18T14:49:43+01:00",
+  "subject": "Add clear drive (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/pear-mobile/pull/14",
+  "release": "4.4.0",
+  "files": 3,
+  "additions": 39,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add pear.clearUpgradeDrive() to free disk space used by cached update content",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a new async method, clearUpgradeDrive(). It waits for the runtime to be ready, then calls clearAll() on the updater's Hyperdrive. Cached file content is removed and drive metadata is kept. The README and tests are updated to match.",
+    "why": "Cached upgrade content builds up over many updates. This method lets apps reclaim that disk space.",
+    "why_source": "commit-message",
+    "for_app_developers": "Call await pear.clearUpgradeDrive() only while the updater is idle. Afterwards, the next update is downloaded in full instead of as a diff."
+  }
+}

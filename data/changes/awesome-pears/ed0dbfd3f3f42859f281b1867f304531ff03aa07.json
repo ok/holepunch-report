@@ -1,0 +1,23 @@
+{
+  "repo": "awesome-pears",
+  "sha": "ed0dbfd3f3f42859f281b1867f304531ff03aa07",
+  "date": "2026-11-25T17:26:09+01:00",
+  "subject": "Add Mirall to community deployments (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/awesome-pears/pull/11",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add Mirall to Community Deployments",
+    "category": "docs",
+    "impact": "low",
+    "what": "Adds Mirall to the Community Deployments list. Mirall is a desktop app for sending large files peer to peer with end-to-end encryption, and the entry links to its site and desktop repo.",
+    "why": "The commit message says Mirall is built on Hyperswarm, Hypercore and Hyperbee with a Bare worker. It is deployed with pear stage/provision and updated over the air through pear-runtime.",
+    "why_source": "commit-message",
+    "for_app_developers": "Mirall's repo is a reference for desktop apps that use pear stage/provision and pear-runtime over-the-air updates. No code changes are needed."
+  }
+}

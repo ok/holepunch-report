@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "4746c8dc671f3aa2a4afef92575ffb87c1ab1f9e",
+  "date": "2026-11-20T23:24:37+02:00",
+  "subject": "feat: a release page you can go somewhere from (#33)",
+  "pr": 33,
+  "url": "https://github.com/holepunchto/gear/pull/33",
+  "release": null,
+  "files": 9,
+  "additions": 360,
+  "deletions": 23,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Release pages now show what changed, a checkout snippet and links to the code",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The release page now shows: buttons to browse files at the signed commit, a clone-and-checkout snippet, the commits since the previous release (capped at 100), the signers, and previous/next links. Adds `Releases.changes()`. `getCommitHistory` gains an optional `stop` set. The newest entry in the release log shows the commit count and its first three commits. If the repo isn't in the library, the page offers Add repo instead.",
+    "why": "So a release page shows what the release contains and links on to its files, commits and neighbouring releases.",
+    "why_source": "commit-message",
+    "for_app_developers": "`getCommitHistory(remote, head, limit, stop)` can now stop walking at known commits. The Tag and Tree hash rows on a release page now link to the commit's files instead of the tag name."
+  }
+}

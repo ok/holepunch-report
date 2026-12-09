@@ -1,0 +1,23 @@
+{
+  "repo": "blind-push",
+  "sha": "b7db2b8e7fd9c688111b2c0a6a15e1076c311254",
+  "date": "2026-11-13T10:37:08+01:00",
+  "subject": "fix flaky test (#28)",
+  "pr": 28,
+  "url": "https://github.com/holepunchto/blind-push/pull/28",
+  "release": "1.3.0",
+  "files": 1,
+  "additions": 9,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix flaky sad-path replication test",
+    "category": "internal",
+    "impact": "none",
+    "what": "The sad-path test now makes the blind peer stop at the wrong length, so the test can prove that length.",
+    "why": "If the blind peer skipped that length, the test fell back to a full upgrade and failed intermittently.",
+    "why_source": "code-comments",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "llvm-runtime",
+  "sha": "306b3732935d612c9ec7c19302564a8457573f50",
+  "date": "2026-11-09T18:12:31+01:00",
+  "subject": "Add bare-metal runtime libraries (#27)",
+  "pr": 27,
+  "url": "https://github.com/holepunchto/llvm-runtime/pull/27",
+  "release": "23.1.6-1",
+  "files": 4,
+  "additions": 54,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Toolchains now ship compiler-rt builtins for bare-metal RISC-V 32 and Armv8-M (Cortex-M33) targets",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The macOS, Linux and Windows toolchains now build the compiler-rt builtins for riscv32-unknown-none-elf and thumbv8m.main-unknown-none-eabihf, in freestanding mode. The Armv8-M builtins use -mfpu=fpv5-sp-d16, a single-precision FPU, in place of the driver's default double-precision FPU.",
+    "why": "This lets any host toolchain target these bare-metal platforms. The libc for them is built separately against these builtins (picolibc-sysroot). The single-precision FPU setting matches the Cortex-M33, and the comments say code built this way also runs on later cores.",
+    "why_source": "code-comments",
+    "for_app_developers": "You can now compile and link for riscv32 and Armv8-M Mainline bare-metal targets with the prebuilt clang. The toolchain only provides the builtins, so you still need a libc such as the picolibc sysroot."
+  }
+}

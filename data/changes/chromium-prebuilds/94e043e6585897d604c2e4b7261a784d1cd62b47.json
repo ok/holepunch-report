@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "94e043e6585897d604c2e4b7261a784d1cd62b47",
+  "date": "2026-11-26T16:26:18+01:00",
+  "subject": "Add `NOMINMAX` and `SYSTEM OFF` on Windows",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/94e043e6585897d604c2e4b7261a784d1cd62b47",
+  "release": null,
+  "files": 2,
+  "additions": 17,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Define NOMINMAX for V8 consumers and stop treating libc++ headers as system includes on Windows",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "On Windows, `v8::headers` now adds `NOMINMAX` to consumers' compile definitions, and `c++::headers` is marked `SYSTEM OFF`.",
+    "why": "The V8 headers break if `<windows.h>` defines `min`/`max` macros first. clang-cl only searches the libc++ headers before the compiler's own when they are not system include directories.",
+    "why_source": "code-comments",
+    "for_app_developers": "On Windows, code that links `v8::headers` gets `NOMINMAX` defined, so it cannot use the `min`/`max` macros from `<windows.h>`."
+  }
+}

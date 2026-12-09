@@ -1,0 +1,23 @@
+{
+  "repo": "bare-path",
+  "sha": "78535fd9d84b6bf7bb1be0a0aa265cd547bac349",
+  "date": "2026-11-12T10:43:19+01:00",
+  "subject": "Reduce size of stack buffers (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/bare-path/pull/17",
+  "release": "3.1.3",
+  "files": 1,
+  "additions": 33,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Native cwd lookup uses smaller stack buffers and switches to the heap for long paths",
+    "category": "performance",
+    "impact": "low",
+    "what": "The native cwd binding now uses a 256-byte stack buffer instead of 4096 bytes. This applies to both the Windows per-drive `=X:` environment variable and `uv_cwd`. If the value doesn't fit, libuv returns `UV_ENOBUFS`, and the binding allocates a buffer of the reported size, reads the value again, then frees the buffer.",
+    "why": "The commit title says the goal is smaller stack buffers. A code comment says the stack buffer only needs to fit the common case, and longer values are read again into a buffer that fits.",
+    "why_source": "code-comments",
+    "for_app_developers": "Nothing changes for normal paths. A working directory or Windows drive path longer than the old 4096-byte buffer should now be returned instead of failing with `ENOBUFS`. The binding still throws on other errors."
+  }
+}

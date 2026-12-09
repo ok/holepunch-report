@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "68be4664f978f837e40a1118ba0da433862dbd27",
+  "date": "2026-11-20T23:24:47+02:00",
+  "subject": "fix: publishes resume on start and the status says what is running (#60)",
+  "pr": 60,
+  "url": "https://github.com/holepunchto/gear/pull/60",
+  "release": null,
+  "files": 11,
+  "additions": 191,
+  "deletions": 83,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Publishes resume at startup; opening the flow page no longer publishes; revoked keys blocked",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Publishes that were due when Gear stopped now restart when it opens, and loading the flow page no longer starts one. A timed-out commit keeps running until it settles, so Try again joins it instead of committing twice. The release is recorded as published once it is appended on this device. Revoked keys refuse to publish or take responses, and withdrawing during a publish is now an error. commit() no longer returns `{length, mirrored}`.",
+    "why": "To stop releases being committed twice, and pages starting publishes as a side effect, and to keep revoked keys from releasing.",
+    "why_source": "commit-message",
+    "for_app_developers": "Don't rely on commit()'s return value. Expect errors from addResponse on revoked keys and from withdraw while a publish is running."
+  }
+}

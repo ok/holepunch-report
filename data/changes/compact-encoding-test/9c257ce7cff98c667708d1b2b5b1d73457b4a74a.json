@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "9c257ce7cff98c667708d1b2b5b1d73457b4a74a",
+  "date": "2026-11-20T16:43:52+05:30",
+  "subject": "Name the codecs a port lacks (#216)",
+  "pr": 216,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/216",
+  "release": "0.3.1",
+  "files": 3,
+  "additions": 7,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Report's `unsupported` field is now a sorted list of codec names",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "`unsupported` changes from an object mapping each codec to a fixed sentence to a sorted list of codec names. CONFORMANCE.md is updated to match.",
+    "why": "Every value was the same sentence, so a list carries the same information.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Readers of the JSON report should treat `unsupported` as a list, not an object. Port harnesses should emit it the same way."
+  }
+}

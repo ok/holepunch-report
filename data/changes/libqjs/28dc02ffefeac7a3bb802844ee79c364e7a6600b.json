@@ -1,0 +1,23 @@
+{
+  "repo": "libqjs",
+  "sha": "28dc02ffefeac7a3bb802844ee79c364e7a6600b",
+  "date": "2026-11-14T12:44:12+01:00",
+  "subject": "Update QuickJS",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libqjs/commit/28dc02ffefeac7a3bb802844ee79c364e7a6600b",
+  "release": null,
+  "files": 16,
+  "additions": 59,
+  "deletions": 59,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled QuickJS to e585640",
+    "category": "internal",
+    "impact": "low",
+    "what": "Moves the QuickJS dependency from 092277a to e585640 and rebases the local patches. The patches only change by offsets and index hashes.",
+    "why": "To keep up with upstream QuickJS.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API change. Engine behaviour follows the newer upstream QuickJS revision."
+  }
+}

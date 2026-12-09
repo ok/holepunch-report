@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-kotlin",
+  "sha": "0979a6b6b717334b6f6f458d4848a700617bd1ec",
+  "date": "2026-12-07T09:58:15+01:00",
+  "subject": "Add more codecs (#59)",
+  "pr": 59,
+  "url": "https://github.com/holepunchto/compact-encoding-kotlin/pull/59",
+  "release": "0.3.1",
+  "files": 8,
+  "additions": 285,
+  "deletions": 11,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add uint8, int8–int64, float32/float64, array and record codecs",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds the fixed-width codecs uint8, int8, int16, int32 and int64, which zigzag their values over the unsigned fixed-width codecs. It also adds float32 and float64, which use little-endian IEEE 754, plus two generic codecs: array(codec), which maps a List, and record(keys, values), which maps a Map. Both generic codecs write a uint count first. When decoding, they check the count against the bytes that remain before reading any element. record keeps entry order, and when a key repeats, the last value wins. float32 decodes a NaN with its quiet bit set.",
+    "why": "The commit ports more compact-encoding types with the same ABI as the JS module. The new codecs are taken off the corpus test's 'not ported yet' list and checked against the shared corpus.",
+    "why_source": "tests",
+    "for_app_developers": "You can now encode and decode fixed-width signed integers, floats, lists and maps so they match JS compact-encoding. A signaling-NaN float32 decodes as a quiet NaN, which matches the JS implementation."
+  }
+}

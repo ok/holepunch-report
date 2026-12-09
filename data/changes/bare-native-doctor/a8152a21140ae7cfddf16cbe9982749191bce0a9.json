@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "a8152a21140ae7cfddf16cbe9982749191bce0a9",
+  "date": "2026-11-26T15:53:59+01:00",
+  "subject": "fix(ui): keep the picker menu in the layout (#97)",
+  "pr": 97,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/97",
+  "release": null,
+  "files": 3,
+  "additions": 2,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix the native picker menu by keeping it in normal layout",
+    "category": "internal",
+    "impact": "none",
+    "what": "Removes the picker menu's anchor and absolute positioning, so the menu now sits in normal flow under the trigger. OS is the default module again.",
+    "why": "The absolutely positioned menu did not lay out correctly.",
+    "why_source": "commit-message",
+    "for_app_developers": "No impact."
+  }
+}

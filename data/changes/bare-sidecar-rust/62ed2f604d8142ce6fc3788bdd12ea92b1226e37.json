@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-rust",
+  "sha": "62ed2f604d8142ce6fc3788bdd12ea92b1226e37",
+  "date": "2026-11-30T13:36:41+01:00",
+  "subject": "Update Bare and align with `bare-sidecar`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-rust/commit/62ed2f604d8142ce6fc3788bdd12ea92b1226e37",
+  "release": null,
+  "files": 8,
+  "additions": 116,
+  "deletions": 119,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bare 1.39.0; sidecar now always exits when Bare.IPC closes, even with a close listener",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The bundled Bare moves from 1.38.0 to 1.39.0. `Bare.IPC` is now opened with `allowHalfOpen: false` and always calls `Bare.exit()` on close. Before, adding a 'close' listener stopped the automatic exit. Docs now say a relative entry path resolves against the process working directory.",
+    "why": "Aligns with `bare-sidecar`. The code comments say that ending the sidecar's side once the host ends theirs lets the connection close, and the process exit, when the host goes away without closing it.",
+    "why_source": "code-comments",
+    "for_app_developers": "Sidecar scripts that added a `Bare.IPC.on('close')` listener to keep running after the connection closed will now exit. Move cleanup into `Bare.on('exit')` and set `Bare.exitCode` there if you need a specific exit code. `versions()` now reports Bare 1.39.0."
+  }
+}

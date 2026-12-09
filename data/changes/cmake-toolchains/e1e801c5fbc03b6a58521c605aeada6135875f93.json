@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-toolchains",
+  "sha": "e1e801c5fbc03b6a58521c605aeada6135875f93",
+  "date": "2026-11-10T09:26:05+01:00",
+  "subject": "Add README",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cmake-toolchains/commit/e1e801c5fbc03b6a58521c605aeada6135875f93",
+  "release": "2.3.0",
+  "files": 1,
+  "additions": 66,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add README with usage, the list of toolchains and requirements",
+    "category": "docs",
+    "impact": "low",
+    "what": "Adds a README. It covers how to use the toolchain paths, the `CMAKE_HOST_TOOLCHAIN_FILE` host toolchain lookup, the table of supported toolchains, and the required peer dependencies.",
+    "why": "The repository had no user-facing documentation.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "See the README for which peer dependency each target needs, such as musl-sysroot, wasi-sysroot or picolibc-sysroot."
+  }
+}

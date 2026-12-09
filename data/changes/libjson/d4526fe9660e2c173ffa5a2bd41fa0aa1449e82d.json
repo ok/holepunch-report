@@ -1,0 +1,23 @@
+{
+  "repo": "libjson",
+  "sha": "d4526fe9660e2c173ffa5a2bd41fa0aa1449e82d",
+  "date": "2026-11-23T16:30:14+01:00",
+  "subject": "Implement remaining stubs",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjson/commit/d4526fe9660e2c173ffa5a2bd41fa0aa1449e82d",
+  "release": null,
+  "files": 7,
+  "additions": 663,
+  "deletions": 554,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Implement UTF-16LE decoding/encoding and converting encodes across string encodings",
+    "category": "feature",
+    "impact": "high",
+    "what": "The UTF-8 and UTF-16LE encoders and decoders are merged into one implementation. UTF-16LE encoding of numbers, which used to return -1, now works, and json_decode_utf16le is implemented. Strings are converted when encoded to the other encoding: unpaired surrogates become U+FFFD in UTF-8 but are kept as-is in UTF-16.",
+    "why": "Not stated beyond the title. The diff replaces stubs and functions that returned -1 with working code paths.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can now decode and encode UTF-16LE documents, and encode a tree that mixes UTF-8 and UTF-16 strings to either output format."
+  }
+}

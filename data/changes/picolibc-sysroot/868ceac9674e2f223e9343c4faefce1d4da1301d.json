@@ -1,0 +1,23 @@
+{
+  "repo": "picolibc-sysroot",
+  "sha": "868ceac9674e2f223e9343c4faefce1d4da1301d",
+  "date": "2026-11-09T09:58:47+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/picolibc-sysroot/commit/868ceac9674e2f223e9343c4faefce1d4da1301d",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with the repository name and description.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

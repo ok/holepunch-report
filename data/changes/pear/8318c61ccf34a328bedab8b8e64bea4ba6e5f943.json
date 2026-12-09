@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "8318c61ccf34a328bedab8b8e64bea4ba6e5f943",
+  "date": "2026-12-02T16:07:09+01:00",
+  "subject": "Bump version 3.9 rc.0 (#1280)",
+  "pr": 1280,
+  "url": "https://github.com/holepunchto/pear/pull/1280",
+  "release": null,
+  "files": 3,
+  "additions": 18,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Version bumped to 3.9.0-rc.0 and changelog updated",
+    "category": "docs",
+    "impact": "low",
+    "what": "Adds a v3.8.0 changelog section covering the recent changes and sets package.json version to 3.9.0-rc.0.",
+    "why": "Release preparation.",
+    "why_source": "commit-message",
+    "for_app_developers": "See CHANGELOG.md for a summary of these changes."
+  }
+}

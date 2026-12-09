@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "984b60042c3c4b34aadd73bd96fc62e101fb6a8b",
+  "date": "2026-11-16T14:47:44+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#90)",
+  "pr": 90,
+  "url": "https://github.com/holepunchto/libjs/pull/90",
+  "release": null,
+  "files": 407,
+  "additions": 1172,
+  "deletions": 1214,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Build switched to cmake-prelude/cmake-test with new target layout and exported API symbols",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The CMake build now uses cmake-prelude's `add_library_targets` instead of the hand-written OBJECT library and `js_shared`/`js_static` targets. Usage requirements moved to a `js_headers` target, tests now link `js::shared` or `js::static`, the MSVC-only options now apply on all WIN32 builds, and the old explicit install rules were removed. Every public function in the visible part of `js.h` is now marked with a new `JS_EXPORT` macro: dllexport/dllimport on Windows and default visibility on GCC/Clang.",
+    "why": "The commit moves the build onto the shared cmake-prelude and cmake-test tooling. The diff gives no further reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If your CMake project links `js`, `js_shared` or `js_static` by name, check it against the new targets (`js::shared`, `js::static`, `js_headers`). On Windows, define `JS_SHARED` when you consume the DLL so symbols are imported correctly."
+  }
+}

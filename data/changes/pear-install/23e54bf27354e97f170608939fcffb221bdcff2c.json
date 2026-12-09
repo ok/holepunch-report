@@ -1,0 +1,23 @@
+{
+  "repo": "pear-install",
+  "sha": "23e54bf27354e97f170608939fcffb221bdcff2c",
+  "date": "2026-12-03T11:10:44+01:00",
+  "subject": "--too creates directory (#51)",
+  "pr": 51,
+  "url": "https://github.com/holepunchto/pear-install/pull/51",
+  "release": "2.2.0",
+  "files": 3,
+  "additions": 22,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "--to now creates a missing target directory; runtime dependencies fixed",
+    "category": "fix",
+    "impact": "low",
+    "what": "Bin and app installs now always create the destination's parent directory, including when `--to`/`to` is set. Before, a missing `--to` directory made the install fail. `msix-manager`, `ready-resource` and `which-runtime` are now listed as runtime dependencies, and the unused `pear-opwait` and `streamx` were removed.",
+    "why": "So `--to` works with a target directory that doesn't exist yet, as the new test checks. The commit doesn't say why the dependencies changed. The code needs them at runtime, so installs without them may have failed.",
+    "why_source": "tests",
+    "for_app_developers": "You no longer need to create the `--to` directory before installing. Upgrading should also fix missing-module errors from `which-runtime` or `ready-resource`."
+  }
+}

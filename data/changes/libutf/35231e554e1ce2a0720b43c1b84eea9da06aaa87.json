@@ -1,0 +1,23 @@
+{
+  "repo": "libutf",
+  "sha": "35231e554e1ce2a0720b43c1b84eea9da06aaa87",
+  "date": "2026-11-17T13:31:50+01:00",
+  "subject": "Update `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libutf/commit/35231e554e1ce2a0720b43c1b84eea9da06aaa87",
+  "release": null,
+  "files": 2,
+  "additions": 2,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update cmake-test and simplify linking of test executables",
+    "category": "internal",
+    "impact": "none",
+    "what": "cmake-test was bumped to ^0.1.6, and tests now link `utf::<TYPE>` instead of choosing between shared and static by hand.",
+    "why": "The newer cmake-test chooses the library type itself.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

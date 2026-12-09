@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-golang",
+  "sha": "df33843a6e547dfd7cc99ac1f78cacff31901985",
+  "date": "2026-11-24T14:28:38+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-golang/commit/df33843a6e547dfd7cc99ac1f78cacff31901985",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README stub",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a two-line README.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

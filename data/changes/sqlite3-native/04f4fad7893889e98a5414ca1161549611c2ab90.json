@@ -1,0 +1,23 @@
+{
+  "repo": "sqlite3-native",
+  "sha": "04f4fad7893889e98a5414ca1161549611c2ab90",
+  "date": "2026-11-19T14:30:37+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/sqlite3-native/commit/04f4fad7893889e98a5414ca1161549611c2ab90",
+  "release": "0.1.2",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build macOS and iOS prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish CI workflows now use macos-15 runners instead of macos-14.",
+    "why": "Not stated; it keeps the CI runner image current.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libhex",
+  "sha": "4fabb38abc442b39fea6c068f0751cd8ff0ecb2c",
+  "date": "2026-11-17T13:32:46+01:00",
+  "subject": "Update `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libhex/commit/4fabb38abc442b39fea6c068f0751cd8ff0ecb2c",
+  "release": null,
+  "files": 2,
+  "additions": 2,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update cmake-test and simplify how tests pick a library",
+    "category": "internal",
+    "impact": "none",
+    "what": "cmake-test goes to ^0.1.6, and tests link `hex::<TYPE>` instead of choosing shared or static by hand.",
+    "why": "The newer cmake-test chooses the library type itself.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

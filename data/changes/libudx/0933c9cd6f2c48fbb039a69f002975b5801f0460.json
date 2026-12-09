@@ -1,0 +1,23 @@
+{
+  "repo": "libudx",
+  "sha": "0933c9cd6f2c48fbb039a69f002975b5801f0460",
+  "date": "2026-11-16T15:40:16-06:00",
+  "subject": "Delayed Ack (#335)",
+  "pr": 335,
+  "url": "https://github.com/holepunchto/libudx/pull/335",
+  "release": null,
+  "files": 5,
+  "additions": 338,
+  "deletions": 21,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Receivers now delay acks and ack every second data packet, with pending acks sent later in the same loop tick",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "When a data packet arrives, the stream now waits to ack it until a second one arrives or until libuv's check phase in the same loop iteration. A pending ack is dropped when an outgoing data packet already carries it, unless that packet goes to a different remote or is an MTU probe. Streams that are ending still ack right away. The old uv_prepare handle for partial packets is replaced by a uv_check and uv_idle pair, so each stream now holds 4 libuv handles instead of 3. The TLP timeout now always adds 2ms of ack delay. Destroying, relaying or changing the remote of a stream flushes or cancels any pending ack or packet.",
+    "why": "Delaying acks cuts down the number of ack packets sent. The idle handle keeps the loop timeout at zero while work is pending, so hosts that call uv_run(UV_RUN_NOWAIT), such as bare_poll and Electron, don't stall. Acks are not delayed while a stream is ending because the user only gets EOF after the final ack is sent.",
+    "why_source": "commit-message",
+    "for_app_developers": "Acks and timing on the wire will look different, and udx_stream_t's layout changed: pending_packet_prepare is gone and deferred_check, deferred_idle, pending_acks and pending_packet are new. Rebuild anything that depends on the struct layout or counts the stream's libuv handles."
+  }
+}

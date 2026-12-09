@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht-cache",
+  "sha": "b5ee51c868d1c81c8119344fac4b0d2a24975e0c",
+  "date": "2026-12-02T20:43:52+01:00",
+  "subject": "Make setClosestPeers non-async",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hyperdht-cache/commit/b5ee51c868d1c81c8119344fac4b0d2a24975e0c",
+  "release": "1.0.1",
+  "files": 1,
+  "additions": 3,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "setClosestPeers is no longer an async function but still returns a resolved promise",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "setClosestPeers is now a plain method that returns `Promise.resolve()` instead of an async function. Errors in the method body, such as a `peers` argument that isn't an array, now throw synchronously instead of returning a rejected promise.",
+    "why": "Inferred: the method never awaits anything, so it doesn't need to be async. A code comment says dht-rpc awaits this call before finishing a query, so it should never wait on the db.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Awaiting the result works as before. If you call it directly with possibly invalid input, catch errors synchronously instead of relying on a rejected promise."
+  }
+}

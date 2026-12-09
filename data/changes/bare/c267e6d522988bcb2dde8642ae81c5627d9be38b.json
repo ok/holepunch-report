@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "c267e6d522988bcb2dde8642ae81c5627d9be38b",
+  "date": "2026-11-26T18:54:09+01:00",
+  "subject": "Update dependencies and drop existing V8 prebuild setup (#289)",
+  "pr": 289,
+  "url": "https://github.com/holepunchto/bare/pull/289",
+  "release": "1.39.0",
+  "files": 5,
+  "additions": 148,
+  "deletions": 1641,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Drop the in-tree V8 prebuild setup and the `BARE_PREBUILDS` option",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Bare no longer downloads V8 and libc++ prebuilds itself; libjs now handles that. The `BARE_PREBUILDS` option and the `cmake-drive` dependency are removed. js/napi symbol exports now come from the libjs/libnapi targets instead of `exports.json`. The README explains how to use a custom V8 build via `GN_DIR`/`GN_OUT_DIR`.",
+    "why": "Moves prebuild handling into libjs and updates dependencies.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Builds passing `--define BARE_PREBUILDS=OFF` should drop it. Use `GN_DIR`/`GN_OUT_DIR` to point at your own V8 build."
+  }
+}

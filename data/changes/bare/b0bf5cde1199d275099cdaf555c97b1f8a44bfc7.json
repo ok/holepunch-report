@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "b0bf5cde1199d275099cdaf555c97b1f8a44bfc7",
+  "date": "2026-11-12T15:08:49+01:00",
+  "subject": "Remove deprecated APIs (#174)",
+  "pr": 174,
+  "url": "https://github.com/holepunchto/bare/pull/174",
+  "release": "1.38.0",
+  "files": 11,
+  "additions": 4,
+  "deletions": 284,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove deprecated APIs: `Bare.simulator`, `Addon.load/resolve/cache`, legacy `Thread` forms",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Removes `Bare.simulator`, `Addon.cache`, `Addon.load()`, `Addon.resolve()` and `Thread.create()`. Also removes the `Thread` constructor forms that took a callback, omitted `filename`, or passed `source` in options. The constructor is now only `new Thread(filename, source, opts)`. The internal `getStaticAddons`/`getDynamicAddons` bindings and the `bare-addon-resolve` dependency are dropped.",
+    "why": "These APIs were already marked deprecated.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Switch to `new Thread(filename, source, opts)` with string or Buffer source, and use `bare-thread` for callback-style threads. Resolve addons yourself and use `new Addon(url)`. Remove any use of `Bare.simulator`."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-bare",
+  "sha": "8754000f870bd3661687005be64e1395067f0c23",
+  "date": "2026-11-18T15:02:22+01:00",
+  "subject": "Add `STRIP` (#57)",
+  "pr": 57,
+  "url": "https://github.com/holepunchto/cmake-bare/pull/57",
+  "release": "1.18.0",
+  "files": 21,
+  "additions": 230,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Release builds dead-strip and strip addons by default; add STRIP option",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "Release and MinSizeRel builds on non-Windows platforms now remove unreachable code (`-dead_strip` or `--gc-sections`). Unless `STRIP OFF` is passed, they also strip symbols that aren't exported. Stripping is off by default only with a lone `EXPORTS`. The export list linker options now handle build paths that contain commas.",
+    "why": "This makes release addon binaries smaller. The linker options were changed because passing a path through `-Wl,` splits it at commas.",
+    "why_source": "code-comments",
+    "for_app_developers": "Release prebuilds will be smaller and lose symbols that aren't exported. Pass `STRIP OFF` if debuggers or crash reporters need those symbols."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hyperschema-c",
+  "sha": "eb32af19519a32c6b3de5ddf808c0af2b5c1a80f",
+  "date": "2026-12-07T10:38:50+01:00",
+  "subject": "Generate `cmake-prelude` library targets (#43)",
+  "pr": 43,
+  "url": "https://github.com/holepunchto/hyperschema-c/pull/43",
+  "release": "0.5.0",
+  "files": 4,
+  "additions": 90,
+  "deletions": 70,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Generated CMake now uses cmake-prelude library targets, and the generated headers export the codec functions",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The generated CMakeLists.txt now calls find_package(cmake-prelude) from node_modules/cmake-prelude and uses add_library_targets in place of a plain OBJECT library. The library links compact::<TYPE> rather than a `compact` target. The generated header now defines a <TARGET>_EXPORT macro that adds dllexport/dllimport or default visibility, and marks every preencode/encode/decode/destroy function with it. Dependency versions were also bumped.",
+    "why": "The schema can now be built as a proper static or shared library, with the codec functions exported. The test helper links the `::shared` target to confirm that every function it calls is exported.",
+    "why_source": "tests",
+    "for_app_developers": "Install cmake-prelude in node_modules and get libcompact as a package that provides compact:: targets. Then link the generated target's prelude variants (for example <target>::shared) instead of the old OBJECT target. On Windows, define <TARGET>_SHARED when you consume the DLL."
+  }
+}

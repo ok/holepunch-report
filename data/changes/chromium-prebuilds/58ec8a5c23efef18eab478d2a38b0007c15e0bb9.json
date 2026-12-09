@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "58ec8a5c23efef18eab478d2a38b0007c15e0bb9",
+  "date": "2026-11-24T12:10:45+01:00",
+  "subject": "Package for CMake consumption (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/pull/17",
+  "release": null,
+  "files": 9,
+  "additions": 995,
+  "deletions": 99,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Package V8 and libc++ prebuilds as CMake packages and publish them as GitHub releases",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The build now writes `package/v8` and `package/c++` prefixes containing headers, the static library, a CMake config (`v8::static`/`v8::headers`, `c++::static`/`c++::headers`) and license files. The libraries are no longer written to `obj/prebuilds`. CI uploads `tar.xz` archives with SHA256SUMS and attestations to a draft release tagged `v<chromium version>`. Uninstrumented builds disable libc++ container-overflow annotations in `__config_site`.",
+    "why": "So that applications can use the prebuilds with `find_package` or `cmake-gn` and link against matching headers and flags.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use `find_package(v8 <exact version>)` and link `v8::static`, or use `add_gn_package` from `cmake-gn`. Compile all C++ that shares standard library types with V8 against `c++::headers`, without RTTI. Update any scripts that read libraries from `obj/prebuilds`."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer",
+  "sha": "f9eb5803732080af0218fb8fcc401951116d91bf",
+  "date": "2026-11-20T17:49:52+01:00",
+  "subject": "Fix: improve the request and response api for push notifications (#253)",
+  "pr": 253,
+  "url": "https://github.com/holepunchto/blind-peer/pull/253",
+  "release": "3.20.0",
+  "files": 4,
+  "additions": 22,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Push notification requests use block.upgrade and responses now return { length }",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Send-notification requests now read `request.block.upgrade` instead of `request.upgradeLength`. Responses are now `{ length }` (the length of the core in the notification) instead of `null`; the response is `{ length: 0 }` when no gateway is configured. Dependencies bumped: blind-push ^1.3.0, blind-peer-muxer ^1.9.0, hypercore ^11.40.4.",
+    "why": "To improve the push notification request/response API, so the client gets the latest notification length back.",
+    "why_source": "commit-message",
+    "for_app_developers": "Update clients to send `upgrade` (e.g. `{ start, length }`) instead of `upgradeLength`, and use a blind-peering version that supports it (≥2.15.0 is used in tests). Callers that checked for a `null` response must now handle `{ length }`."
+  }
+}

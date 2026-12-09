@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "bcf6e9c2ab0a78f5d86d9878ac48d9a4f9b25704",
+  "date": "2026-11-24T14:39:25+01:00",
+  "subject": "Fix/refuse inbound at cap (#98)",
+  "pr": 98,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/98",
+  "release": "1.5.0",
+  "files": 6,
+  "additions": 206,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New inbound peers get a busy reply when the connection cap is reached",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "The server now registers a hyperdht `accept` hook that refuses new inbound peers (PEER_BUSY) when the cap is reached. Reconnects, redials that dedupe would keep, and one inbound per idle connection are still accepted. Refusals are counted in `stats.connects.server.refused`, and refused peers are not banned.",
+    "why": "To tell new peers to try later instead of accepting them and then evicting them in GC.",
+    "why_source": "code-comments",
+    "for_app_developers": "Remote peers may now see PEER_BUSY errors from busy nodes. The refusal needs hyperdht 6.37.0 or later; older versions ignore the hook and evict extra connections in GC instead."
+  }
+}

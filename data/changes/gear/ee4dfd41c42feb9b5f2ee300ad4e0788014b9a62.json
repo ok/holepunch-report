@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "ee4dfd41c42feb9b5f2ee300ad4e0788014b9a62",
+  "date": "2026-11-20T23:24:48+02:00",
+  "subject": "fix: the Releases tab shows what the repo released (#62)",
+  "pr": 62,
+  "url": "https://github.com/holepunchto/gear/pull/62",
+  "release": null,
+  "files": 6,
+  "additions": 63,
+  "deletions": 160,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Repo Releases tab simplified; making and following keys moved off the tab",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The createKey and follow actions on /<repo>/releases are removed. With no key, the tab now links to /releases/new?repo=, which redirects back to the tab with ?created=<key>. The tab shows the release log but no install card or Move away, and the archived count no longer includes old-format keys. The repo layout now follows release events.",
+    "why": "The tab should show what the repo released. Key management lives on the key page.",
+    "why_source": "commit-message",
+    "for_app_developers": "Create keys at /releases/new?repo=<name>. Anything that posted to the removed tab actions will stop working."
+  }
+}

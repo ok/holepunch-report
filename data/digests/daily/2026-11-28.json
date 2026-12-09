@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-28",
+  "headline": "bare-stream WritableStream now calls close() at the end of the stream as the spec requires, and new obfuscation tools ship for Bare bundles and bare-stow",
+  "overview": "bare-stream changed WritableStream so close() runs once all writes have finished. Streams that take strings or objects now count each chunk as 1024 bytes for backpressure. Two new packages ship at 0.1.0: bare-bundle-obfuscate and its bare-stow transform. hyperscion added JSON output for its commands and a new error format. bare-module, bare-pack and bare-unpack replaced the promaphore dependency with a built-in semaphore.",
+  "highlights": [
+    {
+      "repo": "bare-stream",
+      "sha": "c25484b70bff18bd73e4ccea35860682331b9abb",
+      "reason": "WritableStream sinks now get close() only after start() and all writes finish, and string or object chunks count as 1024 bytes each, so code that relied on an early close() or on the old backpressure may break."
+    },
+    {
+      "repo": "hyperscion",
+      "sha": "e35ac7eafaf968533474f12f7dcb63d4c8183244",
+      "reason": "A failing `--json` command now prints an `{\"error\"}` object on stdout and exits with 1, so scripts must check the exit code and not treat any stdout as success."
+    },
+    {
+      "repo": "bare-bundle-obfuscate",
+      "sha": "5c4bf64c02281ab9463655bf2e3a2b1d4ba2aa4b",
+      "reason": "New obfuscate(bundle, opts) API with level presets, per-pass toggles and a seed; parse failures throw a SyntaxError, and the 'high' level adds runtime overhead and size."
+    },
+    {
+      "repo": "bare-stow-transform-obfuscate",
+      "sha": "b5b8f99eff8951a67412a1b110a32fba81bbb0d5",
+      "reason": "Adds obfuscation to bare-stow builds through `transforms`; pass `compress: false` if you need the deadCode pass, because compression mostly cancels it."
+    },
+    {
+      "repo": "hyperscion",
+      "sha": "3a8400369ef8031bd8668a796284d1f00f1c16e0",
+      "reason": "Task and info commands now support `--json` output, scripts should decide from `task start`'s `result` field rather than its exit code, and `hs restore --all` resets a worktree to main as of your last sync."
+    }
+  ],
+  "stats": {
+    "changes": 11,
+    "repos": 7,
+    "by_impact": {
+      "none": 6,
+      "high": 2,
+      "medium": 3
+    },
+    "by_category": {
+      "internal": 6,
+      "feature": 3,
+      "behaviour-change": 2
+    }
+  },
+  "model": "opus"
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-https",
+  "sha": "ffdee90227488a1938ab27c646a21eb4f933d81f",
+  "date": "2026-11-13T13:01:12+01:00",
+  "subject": "Update `bare-tls` to v4 (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/bare-https/pull/7",
+  "release": "4.0.0",
+  "files": 5,
+  "additions": 249,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Upgrade to bare-tls v4 and add a TLS handshake timeout plus secureConnection and tlsClientError server events",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The `bare-tls` dependency moves from ^3 to ^4. The HTTPS server now waits for the TLS handshake to finish before it creates the HTTP connection. It then emits `secureConnection` with the TLS socket. If a connection fails before the handshake completes, the server emits `tlsClientError(err, socket)`, unless the server itself closed that connection. A new `handshakeTimeout` option, defaulting to 120000 ms (0 turns it off), destroys connections that stall during the handshake with error code `HANDSHAKE_TIMEOUT`. `HTTPSSocket` now re-emits the underlying TCP socket's `connect` and `timeout` events, and `setTimeout(ms, ontimeout)` now registers or removes the callback. The TypeScript types add `HTTPSServerEvents` and the `handshakeTimeout` option.",
+    "why": "Before this change, a peer that never finished the handshake could keep a connection open indefinitely, because the HTTP deadlines only start after the handshake. The 120-second default matches Node.js.",
+    "why_source": "code-comments",
+    "for_app_developers": "Servers now drop connections whose TLS handshake takes longer than 120 s by default; set `handshakeTimeout` to change this. Listen for `tlsClientError` to see handshake failures and `secureConnection` for completed handshakes. The `connection` event still receives the raw TCP socket."
+  }
+}

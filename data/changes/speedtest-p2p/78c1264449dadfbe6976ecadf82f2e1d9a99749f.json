@@ -1,0 +1,23 @@
+{
+  "repo": "speedtest-p2p",
+  "sha": "78c1264449dadfbe6976ecadf82f2e1d9a99749f",
+  "date": "2026-11-16T12:35:20-03:00",
+  "subject": "fix for pm2 / background process (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/speedtest-p2p/pull/2",
+  "release": null,
+  "files": 2,
+  "additions": 14,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Peer command runs without an interactive terminal, e.g. under pm2",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Removed the check that threw 'speedtest-p2p requires an interactive terminal' when stdin or stdout was not a TTY. When stdout is not a TTY, the TUI now writes to a no-op stream, so its output is thrown away. The README adds instructions for running under pm2.",
+    "why": "So the app can run as a background process, for example under pm2, where no TTY is attached.",
+    "why_source": "commit-message",
+    "for_app_developers": "Without a TTY, the peer command no longer exits with an error. It keeps running and prints no TUI output. You can run the built binary with `pm2 start`."
+  }
+}

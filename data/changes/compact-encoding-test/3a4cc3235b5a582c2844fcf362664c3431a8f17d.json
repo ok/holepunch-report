@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "3a4cc3235b5a582c2844fcf362664c3431a8f17d",
+  "date": "2026-11-19T13:45:36+05:30",
+  "subject": "Cover the fixed-width big-endian codecs (#198)",
+  "pr": 198,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/198",
+  "release": "0.3.0",
+  "files": 13,
+  "additions": 149,
+  "deletions": 23,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add conformance cases for uint16be, int16be, int32be and int64be",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Each of the four codecs gets an encode and a decode byte-order case, and the C-only `implementations` and `reason` fields are removed. `kinds.json` now lets big-endian decodes be plain numbers, and a mutant is added for reading bytes in the wrong order.",
+    "why": "The reference carries these codecs, so nothing was blocking coverage.",
+    "why_source": "commit-message",
+    "for_app_developers": "Ports that provide these codecs now have cases to pass: most significant byte first, with zigzag for the signed ones. Ports without them should declare them unsupported."
+  }
+}

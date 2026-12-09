@@ -1,0 +1,23 @@
+{
+  "repo": "libmqjs",
+  "sha": "4f7f309732e3e3fd4b4916a1da0d980d203faa7b",
+  "date": "2026-11-12T08:46:37+01:00",
+  "subject": "Add continuation frame APIs (#20)",
+  "pr": 20,
+  "url": "https://github.com/holepunchto/libmqjs/pull/20",
+  "release": null,
+  "files": 2,
+  "additions": 195,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add continuation snapshot, scope and variable APIs",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `js_get_continuation_snapshot`, `js_open_continuation_scope`, `js_close_continuation_scope`, `js_get_continuation_variable` and `js_open_continuation_variable_scope`. Each snapshot is stored as a small key/value array. Finalizers run with the continuation cleared, and scopes still open when the env closes are freed.",
+    "why": "Adds the continuation APIs that libjs exposes, so the library stays ABI compatible with it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can now carry values across calls with continuation variables. Snapshots are not carried into promise reactions, and the upstream tests that use symbols are skipped, so do not rely on symbol keys."
+  }
+}

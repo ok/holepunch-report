@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "3ab8341b811c5c2b7274b2813278b534575a4a59",
+  "date": "2026-12-01T19:24:04+01:00",
+  "subject": "Fix reexports of symbols from linked libraries (#32)",
+  "pr": 32,
+  "url": "https://github.com/holepunchto/cmake-prelude/pull/32",
+  "release": "0.1.17",
+  "files": 6,
+  "additions": 126,
+  "deletions": 21,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix re-exporting symbols from linked libraries on Windows",
+    "category": "fix",
+    "impact": "low",
+    "what": "On Windows, `::exports` targets now only use `/EXPORT:` options from a response file, applied to executables and shared and module libraries. They no longer use .def files.",
+    "why": "CMake dropped .def files that a library got from link dependencies when the same sources were read through $<TARGET_PROPERTY:name,SOURCES>, which lost re-exported symbols.",
+    "why_source": "code-comments",
+    "for_app_developers": "Shared libraries that privately link another library's `::exports` and re-export its symbols now export them correctly on Windows."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "2bcddc953d33831f1ccfc50abaa6fac6cf8e2d84",
+  "date": "2026-11-19T05:05:27+01:00",
+  "subject": "fix `TODO`: Dialer scheduler O(1) (#110)",
+  "pr": 110,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/110",
+  "release": "1.4.0",
+  "files": 4,
+  "additions": 137,
+  "deletions": 29,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Dialer keeps peers in a sorted set instead of rescanning on every refresh",
+    "category": "performance",
+    "impact": "low",
+    "what": "Adds an internal OrderedSet keyed on each peer's next dial time and a `dialer.reschedule(peer)` method that is called after every state change. The internal `_reschedule` was renamed to `_scheduleRefresh`.",
+    "why": "Resolves the 'Dialer scheduler O(1)' TODO by removing the per-refresh scan and sort.",
+    "why_source": "commit-message",
+    "for_app_developers": "No public API change. Code that changes peer state directly must now call `dialer.reschedule(peer)`, or the dialer's schedule will go stale."
+  }
+}

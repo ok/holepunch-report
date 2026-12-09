@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "96db46a1365223c08c2012ba36345d1f18275cc0",
+  "date": "2026-11-24T15:54:47+01:00",
+  "subject": "Disable ELF CREL",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/96db46a1365223c08c2012ba36345d1f18275cc0",
+  "release": null,
+  "files": 1,
+  "additions": 19,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Disable ELF CREL relocations on Linux",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Adds a patch that removes `-Wa,--crel,--allow-experimental-crel` from Chromium's Linux compiler flags.",
+    "why": "Not stated. CREL is an experimental relocation format, so the likely reason is that consumer toolchains could not link objects that use it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Linux prebuilds should now link with standard toolchains that do not support CREL."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "21bacc50591aaad45ff7c5b4582645a8bc0ebe76",
+  "date": "2026-11-20T23:24:34+02:00",
+  "subject": "feat: release service and routes (#24)",
+  "pr": 24,
+  "url": "https://github.com/holepunchto/gear/pull/24",
+  "release": null,
+  "files": 12,
+  "additions": 905,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add a server-side release service and form routes for multi-signed release keys",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a release service singleton (`getReleases(db)`). It opens the release keys this device knows and mirrors them to blind peers. Its form actions create a key, propose a release from a repo tag, take in a pasted proposal, inspect and sign it, add pasted signatures, commit once the quorum is reached, and withdraw a proposal. Inspect also checks against the repo that it has reached the proposed length, that the tag points at the commit and that the tree hash matches. A new `release` SSE event fires on changes, `getTagTarget` is added to repo.ts, and Settings now shows this device's signing key.",
+    "why": "To wire the release-key module into Gear so co-signers can propose, verify and commit releases.",
+    "why_source": "commit-message",
+    "for_app_developers": "Share the signing key from Settings with whoever sets up a release key. Listen for the `release` event on `/api/events` to refresh release data. The release service opens at startup, and if that fails the error is only logged."
+  }
+}

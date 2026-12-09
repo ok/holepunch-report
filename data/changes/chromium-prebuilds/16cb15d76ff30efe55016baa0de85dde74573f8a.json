@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "16cb15d76ff30efe55016baa0de85dde74573f8a",
+  "date": "2026-11-26T13:02:08+01:00",
+  "subject": "Disable features not supported without `PartitionAlloc`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/16cb15d76ff30efe55016baa0de85dde74573f8a",
+  "release": null,
+  "files": 1,
+  "additions": 5,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Disable BackupRefPtr and alloc token without PartitionAlloc",
+    "category": "fix",
+    "impact": "low",
+    "what": "Sets `enable_backup_ref_ptr_support = false` and `use_alloc_token = false`.",
+    "why": "Chromium only supports these features when PartitionAlloc replaces `malloc()` through the allocator shim, which is now disabled.",
+    "why_source": "code-comments",
+    "for_app_developers": "No action needed."
+  }
+}

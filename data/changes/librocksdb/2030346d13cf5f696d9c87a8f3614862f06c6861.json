@@ -1,0 +1,23 @@
+{
+  "repo": "librocksdb",
+  "sha": "2030346d13cf5f696d9c87a8f3614862f06c6861",
+  "date": "2026-11-13T07:42:58+01:00",
+  "subject": "Frees the env when open fails (#45)",
+  "pr": 45,
+  "url": "https://github.com/holepunchto/librocksdb/pull/45",
+  "release": null,
+  "files": 3,
+  "additions": 52,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix memory leak when opening a database fails",
+    "category": "fix",
+    "impact": "low",
+    "what": "The composite Env created during open is now released to the database only when the open succeeds. If the open fails, it is freed. A new test opens a database that is already locked.",
+    "why": "The Env used to be released unconditionally, so every failed open, such as one hitting a held lock, leaked it.",
+    "why_source": "tests",
+    "for_app_developers": "Apps that retry opening a locked or otherwise failing database no longer leak memory on each attempt. Nothing to change."
+  }
+}

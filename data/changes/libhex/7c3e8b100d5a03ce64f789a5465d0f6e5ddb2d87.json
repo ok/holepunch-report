@@ -1,0 +1,23 @@
+{
+  "repo": "libhex",
+  "sha": "7c3e8b100d5a03ce64f789a5465d0f6e5ddb2d87",
+  "date": "2026-11-16T12:00:05+01:00",
+  "subject": "Switch to `cmake-prelude` and `cmake-test` (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/libhex/pull/6",
+  "release": null,
+  "files": 16,
+  "additions": 67,
+  "deletions": 126,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build targets now defined with cmake-prelude; public functions get export attributes",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The hand-written CMake setup for the object, shared and static targets is replaced by `add_library_targets` from cmake-prelude. Tests now link to `hex::shared` or `hex::static`. The project declares version 0.0.0 and links `utf::headers`. A `HEX_EXPORT` macro (dllexport/dllimport on Windows, default visibility on GCC/Clang) is added to the public functions.",
+    "why": "The commit title says it moves the build and tests onto the shared `cmake-prelude` and `cmake-test` tooling.",
+    "why_source": "commit-message",
+    "for_app_developers": "If you link libhex through CMake, check that your target names still resolve and prefer the `hex::` targets that the tests now use. Windows consumers of the DLL should define `HEX_SHARED` so the functions are imported correctly."
+  }
+}

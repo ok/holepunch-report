@@ -1,0 +1,23 @@
+{
+  "repo": "simdle-native",
+  "sha": "baade6e69dfcd24addfc99f00be8c51c30d020ee",
+  "date": "2026-11-26T12:10:17+01:00",
+  "subject": "Use `libnapish`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/simdle-native/commit/baade6e69dfcd24addfc99f00be8c51c30d020ee",
+  "release": null,
+  "files": 2,
+  "additions": 4,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Node build now uses libnapish for N-API and requires CMake 4.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "The Node addon now fetches and statically links libnapish. It no longer uses the bare-compat-napi headers or sets NAPI_VERSION=9 itself. The minimum CMake version goes from 3.25 to 4.0, and cmake-napi goes to ^1.5.0.",
+    "why": "The commit message says only \"Use libnapish\". From the diff, libnapish replaces the bare-compat-napi setup for N-API support.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The JavaScript API is unchanged. If you build the addon from source, you now need CMake 4.0 or newer."
+  }
+}

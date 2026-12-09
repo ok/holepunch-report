@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-20",
+  "headline": "Blind push notifications swap upgradeLength for an upgrade range across blind-peering, blind-push, blind-peer and the muxer; dht-rpc tightens which responses it accepts; replicator is renamed hyperjoin",
+  "overview": "The blind-peer stack shipped a coordinated breaking change. Push notifications now take an `upgrade` range instead of `upgradeLength` and return `{ length }` responses, and the change touches blind-peering 2.15.0, blind-push 1.3.0, blind-peer 3.20.0 and blind-peer-muxer 1.9.0. dht-rpc 6.30.0 now accepts a response only from the host and port the request was sent to, which changes how relayed requests must be answered. gip-transport 3.1.0 now follows git's protocol strictly. Gear landed a large release-key and multisig signing feature set. The rest of the day was compact-encoding conformance work and fixes across Bare native modules and libjson.",
+  "highlights": [
+    {
+      "repo": "blind-peering",
+      "sha": "8e0efb0b205e8140578f4094d9931d0225546e38",
+      "reason": "sendNotification now ignores `upgradeLength` and returns `{ length }`, so callers must switch to `upgrade: { start: 0, length }` and pass the returned length to the next notification."
+    },
+    {
+      "repo": "blind-peer-muxer",
+      "sha": "2d1b78ed2fa744e62acece2f8dc3da562d8b0358",
+      "reason": "The wire encoding of notification responses changed and `onnotification` handlers must now return a response object, so peers on older versions may not interoperate."
+    },
+    {
+      "repo": "blind-peer",
+      "sha": "f9eb5803732080af0218fb8fcc401951116d91bf",
+      "reason": "Push requests now use block.upgrade and responses return `{ length }`, so clients must upgrade together with blind-peering 2.15.0 or later."
+    },
+    {
+      "repo": "dht-rpc",
+      "sha": "bb27c734ab865472da5ab68edd37a7f144566134",
+      "reason": "Responses are now accepted only from the node the request was sent to, so a relay target that replies directly after req.relay() now causes REQUEST_TIMEOUT."
+    },
+    {
+      "repo": "hyperjoin",
+      "sha": "7351c32862f5794de1fb4d55ab3e827907b2d5a7",
+      "reason": "@holepunchto/replicator was renamed to hyperjoin, so installs and require() calls must change."
+    },
+    {
+      "repo": "gip-transport",
+      "sha": "91938a1d9c4405db3785679cb2061cfe83b1a730",
+      "reason": "Non-fast-forward pushes are now rejected unless forced, and push or fetch no longer keep a repo reachable, so you need to run `gip seed` or configure a blind peer."
+    },
+    {
+      "repo": "bare-ffmpeg",
+      "sha": "e07b1eabee0eaee8d2f3858cbcd968d010f27e4b",
+      "reason": "The FFmpeg 9.1 upgrade rejects some custom channel masks for Resampler, such as one that includes only one speaker of a pair."
+    },
+    {
+      "repo": "compact-encoding-python",
+      "sha": "cbf16cac17a4dbcc51a3857e0e81f647d50f9ef1",
+      "reason": "uint and int now accept values above 2**53, but the JS reference may raise when decoding them, so check your JS peers before sending such values."
+    }
+  ],
+  "stats": {
+    "changes": 115,
+    "repos": 29,
+    "by_impact": {
+      "medium": 38,
+      "none": 20,
+      "low": 45,
+      "high": 12
+    },
+    "by_category": {
+      "feature": 42,
+      "internal": 18,
+      "fix": 18,
+      "behaviour-change": 16,
+      "breaking": 14,
+      "docs": 7
+    }
+  },
+  "model": "opus"
+}

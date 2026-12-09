@@ -1,0 +1,23 @@
+{
+  "repo": "libjsc",
+  "sha": "617b92ef33e0fe4840360f862d3c799562d0b9ff",
+  "date": "2026-11-19T15:23:08+01:00",
+  "subject": "Align thread-safe function abort behavior",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjsc/commit/617b92ef33e0fe4840360f862d3c799562d0b9ff",
+  "release": null,
+  "files": 1,
+  "additions": 5,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Releasing a thread-safe function with abort stops dispatching queued calls",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "After `js_release_threadsafe_function` is called with abort mode, queued items are no longer run on the JavaScript thread. They are passed to the callback with a NULL env when the function closes.",
+    "why": "To match libjs abort behaviour.",
+    "why_source": "commit-message",
+    "for_app_developers": "Expect items queued before an abort to reach your callback with a NULL env, not as normal calls."
+  }
+}

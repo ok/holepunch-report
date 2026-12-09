@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "158178bde300ec01cef7c06e19835d0c198a93d0",
+  "date": "2026-11-20T14:06:45+01:00",
+  "subject": "Always install from lockfile",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare/commit/158178bde300ec01cef7c06e19835d0c198a93d0",
+  "release": "1.39.0",
+  "files": 3,
+  "additions": 8,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI always installs dependencies from the lockfile",
+    "category": "internal",
+    "impact": "none",
+    "what": "CI workflows enable `clean-install`.",
+    "why": "Makes CI installs reproducible.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

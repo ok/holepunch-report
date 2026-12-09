@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-bare",
+  "sha": "edeff31b32b54f537b6499f218f55e09c59f206d",
+  "date": "2026-11-24T14:57:44+01:00",
+  "subject": "Don't link `NOTFOUND` addons (#61)",
+  "pr": 61,
+  "url": "https://github.com/holepunchto/cmake-bare/pull/61",
+  "release": "1.19.1",
+  "files": 3,
+  "additions": 41,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Skip unresolvable addons excluded by name in link_bare_modules FROM",
+    "category": "fix",
+    "impact": "low",
+    "what": "With `FROM` and `EXCLUDE_FROM <target>`, an addon that can't be resolved locally is now skipped when its mangled name is recorded on the excluded target.",
+    "why": "Such an addon may be installed only as a dependency of the library that already links it. Linking it anyway failed.",
+    "why_source": "code-comments",
+    "for_app_developers": "Consumers of a library that bundles addons no longer need those addons installed locally to configure."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "pear-repo",
+  "sha": "f70a031bbac7bf2d96c43c048badce588afef884",
+  "date": "2026-12-02T18:58:09+01:00",
+  "subject": "publish (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/pear-repo/pull/2",
+  "release": "0.0.1",
+  "files": 2,
+  "additions": 17,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Make the package publishable to npm and add a tag-triggered publish workflow",
+    "category": "internal",
+    "impact": "low",
+    "what": "Removes `private: true` from package.json and adds a GitHub workflow that publishes to npm on `v*` tags.",
+    "why": "Lets the package be released on npm.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Once a version tag is pushed, you can install pear-repo from npm."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hello-pear-daemon",
+  "sha": "701ffe072e097abf81a68a79c779b8e94430637e",
+  "date": "2026-11-25T16:21:23+01:00",
+  "subject": "add pear.json (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/hello-pear-daemon/pull/4",
+  "release": null,
+  "files": 1,
+  "additions": 7,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add pear.json with a placeholder multisig config (2-of-3 quorum)",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a pear.json file with a multisig section. It holds three placeholder public keys, the namespace \"holepunchto/hello-pear-daemon\" and a quorum of 2.",
+    "why": "The commit gives no reason. From the diff, it appears to set up multisig signing for releases of the example app.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you base your app on this example, put your own signer public keys in place of the <PUBKEY_HERE> placeholders and set your own namespace before using the multisig config."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-subprocess",
+  "sha": "5e33b6f4292aac1584790d4f359aa30ce9e1eaa8",
+  "date": "2026-11-23T14:31:35+01:00",
+  "subject": "Avoid truncating long paths (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/bare-subprocess/pull/25",
+  "release": "6.2.3",
+  "files": 2,
+  "additions": 73,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Long file and cwd paths are no longer cut off at 4096 bytes",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The native binding used to copy `file` and `cwd` into fixed 4097-byte buffers, so longer strings were silently cut short. It now uses a 256-byte stack buffer and allocates a larger one when needed, so the full string always reaches libuv. Paths longer than the OS allows now fail with `ENAMETOOLONG` instead of running against a shortened path.",
+    "why": "Cutting a path short could make the call run the wrong executable or use the wrong working directory. The commit title says the goal is to avoid truncating long paths.",
+    "why_source": "commit-message",
+    "for_app_developers": "`spawn` and `spawnSync` now accept long `file` and `cwd` values. If a path is longer than the platform limit, you get an `ENAMETOOLONG` error rather than a silently shortened path. The `echo` test is now skipped on Windows because of a libuv pipe issue."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-linux",
+  "sha": "e8e50b38b5316b8c87942c1e1fff4783d1b842cf",
+  "date": "2026-12-04T15:58:37+01:00",
+  "subject": "chore: release 0.9.4 (#82)",
+  "pr": 82,
+  "url": "https://github.com/holepunchto/bare-bluetooth-linux/pull/82",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Release 0.9.4",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps the package version to 0.9.4.",
+    "why": "Release housekeeping.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

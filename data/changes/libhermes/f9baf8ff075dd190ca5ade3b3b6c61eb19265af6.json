@@ -1,0 +1,23 @@
+{
+  "repo": "libhermes",
+  "sha": "f9baf8ff075dd190ca5ade3b3b6c61eb19265af6",
+  "date": "2026-12-03T14:16:25+01:00",
+  "subject": "Add `js_on_stack_emptied()`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libhermes/commit/f9baf8ff075dd190ca5ade3b3b6c61eb19265af6",
+  "release": null,
+  "files": 2,
+  "additions": 41,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add js_on_stack_emptied() callback",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds js_on_stack_emptied to register a callback. It fires when the JavaScript stack returns to depth 0 after microtasks run or an exception propagates, but not after termination.",
+    "why": "To provide the stack-emptied hook from libjs.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Register a callback with js_on_stack_emptied to run work each time control returns from JavaScript to the top level."
+  }
+}

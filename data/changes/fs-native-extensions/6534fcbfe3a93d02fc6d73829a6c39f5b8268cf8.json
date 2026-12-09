@@ -1,0 +1,23 @@
+{
+  "repo": "fs-native-extensions",
+  "sha": "6534fcbfe3a93d02fc6d73829a6c39f5b8268cf8",
+  "date": "2026-11-18T15:38:51+01:00",
+  "subject": "Publish privacy manifest",
+  "pr": null,
+  "url": "https://github.com/holepunchto/fs-native-extensions/commit/6534fcbfe3a93d02fc6d73829a6c39f5b8268cf8",
+  "release": "1.5.4",
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Include the privacy manifest in the published npm package",
+    "category": "fix",
+    "impact": "low",
+    "what": "Adds PrivacyInfo.xcprivacy to the package.json files list so it ships with the npm package.",
+    "why": "CMakeLists.txt references the manifest, so builds from the npm package need the file to be present.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Building from the npm package now picks up the privacy manifest as intended."
+  }
+}

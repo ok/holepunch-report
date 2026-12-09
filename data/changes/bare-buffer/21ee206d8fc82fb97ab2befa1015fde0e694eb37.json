@@ -1,0 +1,23 @@
+{
+  "repo": "bare-buffer",
+  "sha": "21ee206d8fc82fb97ab2befa1015fde0e694eb37",
+  "date": "2026-11-16T20:00:40+01:00",
+  "subject": "Update dependencies",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-buffer/commit/21ee206d8fc82fb97ab2befa1015fde0e694eb37",
+  "release": "3.7.3",
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump libutf, libbase64 and libhex",
+    "category": "internal",
+    "impact": "low",
+    "what": "Updates the pinned commits of the libutf, libbase64 and libhex native dependencies.",
+    "why": "Routine dependency update; the commit message gives no further reason.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do. Prebuilds will use the newer library versions."
+  }
+}

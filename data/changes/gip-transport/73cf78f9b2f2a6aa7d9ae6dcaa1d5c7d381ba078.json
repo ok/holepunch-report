@@ -1,0 +1,23 @@
+{
+  "repo": "gip-transport",
+  "sha": "73cf78f9b2f2a6aa7d9ae6dcaa1d5c7d381ba078",
+  "date": "2026-11-11T15:11:38+01:00",
+  "subject": "Pear Deployment & npm integration (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/gip-transport/pull/4",
+  "release": "3.0.0",
+  "files": 25,
+  "additions": 817,
+  "deletions": 184,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Standalone self-updating binaries, a git+pear wrapper for npm installs, --storage flag; git-pear bin removed",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Adds standalone Bare builds of `gip`, `git-remote-git+pear` and a new `git+pear` executable, installable with `pear install`. On Bare they update themselves peer-to-peer during `gip seed` and during fetch or push. To opt out, pass `--no-updates` or set `GIP_NO_UPDATES=1`. The `git-pear` bin alias is gone, the scripts now start with `#!/usr/bin/env node`, and the license changed from ISC to Apache-2.0. Other new pieces: a `gip --storage <dir>` flag, a `gip --version` flag, and a `git+pear` wrapper that maps `file://pear/` URLs to `git+pear://`. `drive.js` and `index.html` were deleted.",
+    "why": "To ship gip as evergreen standalone binaries deployed through Pear, and to let npm install peer-to-peer git dependencies.",
+    "why_source": "commit-message",
+    "for_app_developers": "Replace any `git-pear` calls with `gip`. To install gip-seeded repos with npm, add `git=git+pear` and `allow-git=all` to `.npmrc`, then use `npm install git+file://pear/<key>/<name>`. Prefix the key with `<fork>.<length>.` to pin an exact version."
+  }
+}

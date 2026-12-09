@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "ef17d13b80af034cd95fc6b05ca2de24c3bff093",
+  "date": "2026-11-20T23:24:36+02:00",
+  "subject": "feat: show a repo's release wherever we know one (#31)",
+  "pr": 31,
+  "url": "https://github.com/holepunchto/gear/pull/31",
+  "release": null,
+  "files": 10,
+  "additions": 168,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Release status now shows on repo pages and on Library and Discover cards",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a `RepoRelease` type plus `byRepo()` and `repoReleases()`, which return the latest release and pending state for each repo. The repo page sidebar gets a Signed release card. Library and Discover cards get a compact release line. The repo layout's `release` data now has the `RepoRelease` shape: `pending` is an object instead of a boolean, and it adds `key`, `name` and `index`.",
+    "why": "So every place that shows release state reads it from one function. Mint means signed and apricot means something is pending.",
+    "why_source": "commit-message",
+    "for_app_developers": "Code that reads `repo.release` from the `[repo]` layout must handle the new shape, especially `pending`, which is now an object or null instead of a boolean."
+  }
+}

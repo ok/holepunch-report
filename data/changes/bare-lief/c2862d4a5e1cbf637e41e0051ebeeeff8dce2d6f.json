@@ -1,0 +1,23 @@
+{
+  "repo": "bare-lief",
+  "sha": "c2862d4a5e1cbf637e41e0051ebeeeff8dce2d6f",
+  "date": "2026-12-04T08:49:30+01:00",
+  "subject": "Fix packed relocations on Android (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/bare-lief/pull/25",
+  "release": "0.2.14",
+  "files": 8,
+  "additions": 125,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix Android packed relocations; ELF build failures now throw",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "A LIEF patch reserves extra space for Android packed relocations (ANDROID_REL[A]), so they still fit when an added segment shifts their addresses. ELF `toBuffer` and `toDisk` now throw `Error('Failed to build ELF binary')` when LIEF produces no output, instead of silently returning or writing an empty result.",
+    "why": "On Android, adding a segment could grow the encoded relocation offsets until the rebuild failed. LIEF reports build failures only through its log, so these failures went unnoticed.",
+    "why_source": "code-comments",
+    "for_app_developers": "Editing Android libraries that use packed relocations, such as changing the SONAME, now works. Code that previously got an empty buffer when an ELF build failed now gets an exception."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "cebcda2a43598309b7169af510d7a6fd133c0d0f",
+  "date": "2026-12-03T15:44:58+01:00",
+  "subject": "Update `bare-build`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-ndk/commit/cebcda2a43598309b7169af510d7a6fd133c0d0f",
+  "release": "0.4.2",
+  "files": 2,
+  "additions": 10,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Require bare-build 2 and make it an optional peer dependency",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The `bare-build` peer dependency changes from ^1.0.0 to ^2.0.0 and is marked optional. `runtime.js` no longer imports `bare-build/constants` and uses the string `'shared-library'` as the prebuild type.",
+    "why": "Not stated beyond \"Update bare-build\". The diff shows `runtime.js` changing to the bare-build 2 prebuild type format.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use bare-build 2.x with `--runtime bare-ndk/runtime`. bare-build 1.x is no longer supported."
+  }
+}

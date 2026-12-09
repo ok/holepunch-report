@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-docker",
+  "sha": "e21cc42d4cd70b27c0cc3b64fa04db95534da983",
+  "date": "2026-12-03T16:34:33+07:00",
+  "subject": "deps bump (blind-peer-cli 1.17.0) (#5)",
+  "pr": 5,
+  "url": "https://github.com/holepunchto/blind-peer-docker/pull/5",
+  "release": "1.17.0-r1",
+  "files": 3,
+  "additions": 53,
+  "deletions": 62,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump blind-peer-cli to 1.17.0, Bare runtime to 1.39.0, and refresh the Node build image",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The blind-peer-cli dependency moves from ^1.16.4 to ^1.17.0, and the Bare runtime moves from 1.38.0 to 1.39.0. The Node build image now uses the node:24-slim tag instead of node:24.22.3-slim, with a new pinned digest.",
+    "why": "The commit message only says it bumps dependencies and the Docker images.",
+    "why_source": "commit-message",
+    "for_app_developers": "Images built from this commit run blind-peer-cli 1.17.x on Bare 1.39.0. Check the blind-peer-cli 1.17.0 changes before you redeploy. The Node build image is still pinned by digest, so builds stay reproducible even though the tag is less specific."
+  }
+}

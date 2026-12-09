@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-24",
+  "headline": "gip links now pin versions, many native modules now reject NUL bytes, hyperdht adds PEER_BUSY, and Bare Kit gets Dart, Flutter, Go, Rust and .NET bindings",
+  "overview": "Many Bare native modules now throw a TypeError when a string contains NUL bytes instead of quietly cutting it short. Affected modules include bare, bare-tls, bare-sqlite, bare-open, tt-native and dl-native. Versioned git+pear links in gip-transport and gip-remote now open read-only snapshots pinned to that version. hyperdht adds an accept hook that answers with PEER_BUSY, and hyperjoin uses it to turn away new peers once it reaches its connection cap. Bare Kit now has first releases for Dart, Flutter, Go, Rust and .NET, bare-stow hosts arrive in four languages, and libnapish now builds Bare addons for Node.js. For native builds, cmake-gn, chromium-prebuilds and libjstl all have breaking changes.",
+  "highlights": [
+    {
+      "repo": "gip-transport",
+      "sha": "9bb93e4a46a8b0577fffd36726a7ae71ed05fb9b",
+      "reason": "Links shaped like `0.N.<key>`, which older gip versions printed, are now read-only snapshots and pushes to them fail, so switch to `git+pear://<key>/<name>` for pushing."
+    },
+    {
+      "repo": "gip-remote",
+      "sha": "e931da3ba49fb17e7229eb5f3d35f6fe49c8791d",
+      "reason": "Versioned links now open read-only remotes pinned to that version and remote.url is unversioned, so readers or writers that should follow latest must use an unversioned link."
+    },
+    {
+      "repo": "hyperdht",
+      "sha": "1b3feb55b0d5336ef5a909817d67a04e6b0a72b2",
+      "reason": "A new server `accept` hook lets busy servers turn away connections fast, and code that matched SERVER_ERROR for TRY_LATER replies will now get PEER_BUSY."
+    },
+    {
+      "repo": "hyperjoin",
+      "sha": "bcf6e9c2ab0a78f5d86d9878ac48d9a4f9b25704",
+      "reason": "New inbound peers now get a PEER_BUSY reply once the connection cap is reached (needs hyperdht 6.37.0 or later)."
+    },
+    {
+      "repo": "bare",
+      "sha": "853ff358886fb49bb51dfd1c2b697e6a502d3a24",
+      "reason": "Paths and Thread strings with embedded NUL bytes now throw instead of being cut short, part of the same change in many native modules (bare-tls, bare-sqlite, bare-open, tt-native, dl-native and others)."
+    },
+    {
+      "repo": "expo-bare-kit",
+      "sha": "b90568d603c7896536ae6258364b26603e3196b7",
+      "reason": "Adds a per-platform `engine` option, and prebuild now fails when worker or engine settings conflict. If you sign iOS apps yourself and keep V8, enable Extended Virtual Addressing for your App IDs (EAS Build does this for you)."
+    },
+    {
+      "repo": "bare-kit-flutter",
+      "sha": "da3515e7115adc6209244d94e395fb20b5d05c29",
+      "reason": "First release of bare_kit_flutter, which runs Bare worklets in Flutter apps. Bare Kit bindings for Dart, Go, Rust and .NET also had first releases today."
+    },
+    {
+      "repo": "libjstl",
+      "sha": "eaebaf340b65dc0654d98848be578a453db3c60a",
+      "reason": "Breaking change for C++ addon authors: std support moves to <jstl/std.h>, and unmarshalling to raw char pointers is no longer supported."
+    }
+  ],
+  "stats": {
+    "changes": 94,
+    "repos": 60,
+    "by_impact": {
+      "low": 17,
+      "none": 37,
+      "medium": 22,
+      "high": 18
+    },
+    "by_category": {
+      "feature": 15,
+      "fix": 6,
+      "performance": 1,
+      "internal": 45,
+      "security": 6,
+      "behaviour-change": 17,
+      "breaking": 4
+    }
+  },
+  "model": "opus"
+}

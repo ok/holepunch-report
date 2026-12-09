@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-host-dotnet",
+  "sha": "f92c1ab6a227ab50b52467be4dd893d7e469609c",
+  "date": "2026-11-24T14:29:59+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow-host-dotnet/commit/f92c1ab6a227ab50b52467be4dd893d7e469609c",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README containing only the project name and description.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

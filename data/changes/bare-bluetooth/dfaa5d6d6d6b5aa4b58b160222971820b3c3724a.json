@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth",
+  "sha": "dfaa5d6d6d6b5aa4b58b160222971820b3c3724a",
+  "date": "2026-11-19T11:02:51+01:00",
+  "subject": "chore: publish dts (#43)",
+  "pr": 43,
+  "url": "https://github.com/holepunchto/bare-bluetooth/pull/43",
+  "release": "0.6.7",
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "TypeScript declarations now included in the published package",
+    "category": "fix",
+    "impact": "low",
+    "what": "`index.d.ts` is now in the package.json `files` list, so it ships with the npm package.",
+    "why": "The commit message says only \"publish dts\". Before this, the type declarations were not included in the published package.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "TypeScript users get types for bare-bluetooth from the installed package without writing their own declarations."
+  }
+}

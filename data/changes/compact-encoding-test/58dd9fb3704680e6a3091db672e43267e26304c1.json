@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "58dd9fb3704680e6a3091db672e43267e26304c1",
+  "date": "2026-11-18T21:18:11+05:30",
+  "subject": "Say what the combinator rules leave open (#189)",
+  "pr": 189,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/189",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 5,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Spec settles the array count bound, record pair order and repeated record keys",
+    "category": "docs",
+    "impact": "low",
+    "what": "`array-count-ceiling` now says a count of exactly 1048576 is allowed. The spec explains why the one two-pair `record` case writes the same bytes under every pair order, and states that repeated keys on encode are outside the rules.",
+    "why": "The combinators finish test found these three points unclear or unstated.",
+    "why_source": "commit-message",
+    "for_app_developers": "Accept an array count of exactly 1048576. How a port encodes a record with a repeated key is its own choice. No case currently tells the two readings of the bound apart."
+  }
+}

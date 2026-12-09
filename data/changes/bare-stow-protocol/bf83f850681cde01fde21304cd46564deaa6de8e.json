@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-protocol",
+  "sha": "bf83f850681cde01fde21304cd46564deaa6de8e",
+  "date": "2026-12-07T13:03:58+01:00",
+  "subject": "Document `reload` control frame",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow-protocol/commit/bf83f850681cde01fde21304cd46564deaa6de8e",
+  "release": null,
+  "files": 2,
+  "additions": 5,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Document the `reload` control frame and add its event to the TypeScript types",
+    "category": "docs",
+    "impact": "low",
+    "what": "The README now lists a Worker -> Host `reload` control frame with no payload. A worker sends it after its bundle has been restarted in place and is ready again, but not on its first start. index.d.ts adds a `reload: []` entry to ProtocolEvents.",
+    "why": "Not stated. The diff suggests the goal is to document the reload signal used for in-place restarts during development and to make the event available in the TypeScript types.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Hosts can listen for `reload` to learn that a worker restarted in place and is ready again. TypeScript users now get a typed `reload` event."
+  }
+}

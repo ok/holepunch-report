@@ -1,0 +1,23 @@
+{
+  "repo": "bare-crypto",
+  "sha": "d96ce4bc41a979589a767b768ac18aada725e72f",
+  "date": "2026-11-18T15:50:38+01:00",
+  "subject": "Publish privacy manifest",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-crypto/commit/d96ce4bc41a979589a767b768ac18aada725e72f",
+  "release": "1.16.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Include the privacy manifest in the published npm package",
+    "category": "fix",
+    "impact": "low",
+    "what": "Adds PrivacyInfo.xcprivacy to the package.json files list, so it is now part of the published package.",
+    "why": "Inferred: the manifest added in the earlier commit was not in the published files, so builds from the npm package could not install it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Installs from npm now include the privacy manifest that the build expects."
+  }
+}

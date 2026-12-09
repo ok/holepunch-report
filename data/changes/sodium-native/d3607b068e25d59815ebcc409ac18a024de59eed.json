@@ -1,0 +1,23 @@
+{
+  "repo": "sodium-native",
+  "sha": "d3607b068e25d59815ebcc409ac18a024de59eed",
+  "date": "2026-11-18T14:53:38+01:00",
+  "subject": "Always use `arc4random()` on Apple platforms (#255)",
+  "pr": 255,
+  "url": "https://github.com/holepunchto/sodium-native/pull/255",
+  "release": "5.2.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Always use arc4random() for randomness on macOS and iOS",
+    "category": "security",
+    "impact": "low",
+    "what": "The libsodium build for darwin and iOS now defines HAVE_SAFE_ARC4RANDOM=1. This makes libsodium's random number generation use the system arc4random() on Apple platforms.",
+    "why": "Probably to use Apple's system random source directly on every Apple build instead of other fallbacks.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Random APIs work the same way, but on Apple platforms the randomness now always comes from arc4random(). No code changes needed."
+  }
+}

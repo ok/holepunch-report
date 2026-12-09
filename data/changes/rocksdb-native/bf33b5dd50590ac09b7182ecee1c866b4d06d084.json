@@ -1,0 +1,23 @@
+{
+  "repo": "rocksdb-native",
+  "sha": "bf33b5dd50590ac09b7182ecee1c866b4d06d084",
+  "date": "2026-11-18T15:10:01+01:00",
+  "subject": "Add privacy manifest (#132)",
+  "pr": 132,
+  "url": "https://github.com/holepunchto/rocksdb-native/pull/132",
+  "release": "3.19.6",
+  "files": 3,
+  "additions": 34,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Ships an Apple privacy manifest with the Bare module",
+    "category": "feature",
+    "impact": "low",
+    "what": "Added `PrivacyInfo.xcprivacy`, which declares file timestamp (C617.1) and disk space (E174.1) API use, and installed it with the Bare module. It is included in the npm package, and the cmake-bare requirement is now ^1.15.0.",
+    "why": "Apple requires a privacy manifest that declares this kind of API use.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "iOS/macOS apps that bundle the Bare addon now get a privacy manifest for it automatically, which helps with App Store submission."
+  }
+}

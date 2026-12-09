@@ -1,0 +1,23 @@
+{
+  "repo": "awesome-pears",
+  "sha": "9ff5094e12d278f4df4cc527fb576c2965d5676c",
+  "date": "2026-11-25T17:29:16+01:00",
+  "subject": "add hello-pear-bare-tui (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/awesome-pears/pull/15",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add Hello Pear Bare TUI template to the Terminal templates list",
+    "category": "docs",
+    "impact": "low",
+    "what": "Adds hello-pear-bare-tui, a worker-updater template with a TUI, to the Terminal templates list. Also adds a missing trailing newline to the README.",
+    "why": "To list a new official starter template for terminal apps with a TUI.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you're building a terminal app with a TUI and worker-based updates, you can start from hello-pear-bare-tui."
+  }
+}

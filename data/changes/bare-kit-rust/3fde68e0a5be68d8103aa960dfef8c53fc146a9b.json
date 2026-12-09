@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-rust",
+  "sha": "3fde68e0a5be68d8103aa960dfef8c53fc146a9b",
+  "date": "2026-11-24T14:45:31+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-rust/commit/3fde68e0a5be68d8103aa960dfef8c53fc146a9b",
+  "release": "0.1.0",
+  "files": 26,
+  "additions": 1700,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release of the bare-kit Rust crate: start worklets and talk to them over IPC",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the `bare-kit` crate. `start()` and `Worklet::builder()` (with memory limit, inline source, argv and Android JVM/context options) run a Bare worklet that implements `Read`/`Write` over `Bare.IPC`, on `Worklet` and on `&Worklet`. The crate also provides `end`, `suspend`, `resume`, `wakeup`, `terminate`, `exit_code`, `wait`, `optimize_for_memory` and an unsafe `teardown`. The build script downloads a checksummed static Bare Kit prebuild for the target, or uses one from `BARE_KIT_DIR` or `BARE_KIT_MIRROR`, and supports Android, iOS, Linux, macOS and Windows.",
+    "why": "Gives Rust applications bindings to Bare Kit, which runs Bare on a thread inside the application.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Add with `cargo add bare-kit`. On Windows, build with `+crt-static` or the build script panics. Dropping a `Worklet` terminates it, and an uncaught JS error aborts the whole process."
+  }
+}

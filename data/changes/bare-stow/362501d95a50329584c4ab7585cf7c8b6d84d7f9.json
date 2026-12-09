@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "362501d95a50329584c4ab7585cf7c8b6d84d7f9",
+  "date": "2026-12-03T18:03:50+01:00",
+  "subject": "Update `bare-link` (#69)",
+  "pr": 69,
+  "url": "https://github.com/holepunchto/bare-stow/pull/69",
+  "release": "0.4.1",
+  "files": 2,
+  "additions": 4,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update to bare-link 5 for linking addons",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "bare-link was bumped from ^4.5.0 to ^5.0.0, and the option `alwaysMultiHost` became `xcframework`. Every resource path bare-link reports is now yielded as an `addon` artifact. Results are no longer filtered to those inside the output directory.",
+    "why": "Adopts the bare-link 5 API.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Linked addon output now comes from bare-link 5. Check the addon artifacts you consume if you depended on the old filtering."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "639336d49453b9ebea96aa3ac6692554819f8115",
+  "date": "2026-11-18T17:46:32+05:30",
+  "subject": "Say what a NaN keeps and what it does not (#170)",
+  "pr": 170,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/170",
+  "release": "0.3.0",
+  "files": 7,
+  "additions": 32,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "A decoded NaN keeps its sign bit, and `bits` is given at the codec's own width",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`float-nan-pattern` now says a decoded NaN keeps its sign as well as its payload, with new cases `float32-nan-sign` and `float64-nan-sign`. `bits` is defined as what the NaN writes back through the same codec at that codec's width. The spec also notes that mapping a payload between float widths is left undefined.",
+    "why": "Finish tests found that the width of `bits`, NaN sign handling and payload mapping between widths were all unstated.",
+    "why_source": "commit-message",
+    "for_app_developers": "A port must keep a NaN's sign bit on decode and re-encode, and report `bits` at 4 bytes for float32 and 8 for float64."
+  }
+}

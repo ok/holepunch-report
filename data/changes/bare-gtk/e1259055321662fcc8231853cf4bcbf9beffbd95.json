@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gtk",
+  "sha": "e1259055321662fcc8231853cf4bcbf9beffbd95",
+  "date": "2026-12-07T15:07:06+01:00",
+  "subject": "Only pass the program name in `argv` to GTK (#39)",
+  "pr": 39,
+  "url": "https://github.com/holepunchto/bare-gtk/pull/39",
+  "release": "0.5.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "GTK no longer receives the app's command-line arguments",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The runtime now passes only the program name to `g_application_run` instead of the full `argc`/`argv`. GApplication and GTK therefore no longer parse or act on command-line options.",
+    "why": "Not stated. Most likely to stop GApplication from parsing or rejecting arguments meant for the Bare app.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Your app's command-line arguments are no longer handled by GApplication, for example its built-in `--help`. Handle every option yourself from Bare's argv."
+  }
+}

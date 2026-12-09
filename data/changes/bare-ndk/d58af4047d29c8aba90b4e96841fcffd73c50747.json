@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "d58af4047d29c8aba90b4e96841fcffd73c50747",
+  "date": "2026-11-19T08:49:32+01:00",
+  "subject": "Update Bare and switch to `cmake-prelude`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-ndk/commit/d58af4047d29c8aba90b4e96841fcffd73c50747",
+  "release": "0.3.6",
+  "files": 2,
+  "additions": 41,
+  "deletions": 40,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update Bare to 1.38.0 and move the build to cmake-prelude",
+    "category": "internal",
+    "impact": "low",
+    "what": "The runtime now builds against Bare 1.38.0 and uses cmake-prelude's `add_library_targets`. The shared `libbare` is stripped and exports only an explicit list of symbols. The CMake project is renamed from `bare_android` to `bare_ndk`.",
+    "why": "Not stated. The diff moves the build to the newer cmake-bare and cmake-prelude helpers and a newer Bare.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Apps get Bare 1.38.0 in the runtime. The JS API is unchanged."
+  }
+}

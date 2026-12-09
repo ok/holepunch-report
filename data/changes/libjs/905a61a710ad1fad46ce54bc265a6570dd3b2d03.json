@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "905a61a710ad1fad46ce54bc265a6570dd3b2d03",
+  "date": "2026-11-26T18:28:02+01:00",
+  "subject": "Add explicit snapshot and code cache release APIs",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/905a61a710ad1fad46ce54bc265a6570dd3b2d03",
+  "release": null,
+  "files": 15,
+  "additions": 155,
+  "deletions": 97,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Snapshot and code cache functions return a handle that you free with new release functions",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`js_take_snapshot()`, `js_create_script_code_cache()`, `js_create_module_code_cache()` and `js_create_function_code_cache()` now return `const void *data` plus a new handle (`js_snapshot_t *` or `js_code_cache_t *`) as an extra output parameter. The data is no longer a malloc'd copy. It stays valid until you call the new `js_release_snapshot()` or `js_release_code_cache()`. A code cache can be released after the environment that created it has been destroyed.",
+    "why": "Not stated. The diff removes the malloc-and-copy of V8's buffer, so the library now hands back V8's own buffer, tied to a handle that can outlive the environment.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Update every call site to pass the extra handle out-parameter and use `const void *` for the data. Replace `free(data)` with `js_release_snapshot()` or `js_release_code_cache()`; calling `free()` on this data is now invalid. Copy the bytes first if you need them after the release."
+  }
+}

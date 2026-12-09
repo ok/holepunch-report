@@ -1,0 +1,23 @@
+{
+  "repo": "bare-dns",
+  "sha": "d6310c8f5c88003eaed29d339cd4fe4ea1f7feea",
+  "date": "2026-11-16T20:02:45+01:00",
+  "subject": "Update dependencies",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-dns/commit/d6310c8f5c88003eaed29d339cd4fe4ea1f7feea",
+  "release": "2.3.3",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump libintrusive to 9f003c7",
+    "category": "internal",
+    "impact": "none",
+    "what": "The pinned libintrusive revision changed from 3903632 to 9f003c7.",
+    "why": "Routine dependency update.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

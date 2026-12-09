@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow-target-pear-runtime",
+  "sha": "1d88c545b64197bfdaf13e4b122930294eb0467a",
+  "date": "2026-12-01T14:52:39+01:00",
+  "subject": "Update `bare-stow`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-stow-target-pear-runtime/commit/1d88c545b64197bfdaf13e4b122930294eb0467a",
+  "release": "0.4.0",
+  "files": 9,
+  "additions": 11,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Requires bare-stow 0.4: `options` renamed to `languageOptions`, format fields removed",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The peer dependency is now bare-stow ^0.4.0. `languages.javascript.options` is renamed to `languageOptions`, and the target no longer exports `linked`, `format`, `encoding` or `extension`. The typings swap the TargetLanguage generic parameters. Test fixtures now call the runtime entry as `start({ ipc })` and use bare-stow-runtime ^0.1.2.",
+    "why": "The commit message only says it updates bare-stow. The diff shows the target being changed to match the bare-stow 0.4 interface.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Upgrade to bare-stow 0.4 to use this target. Code that reads `target.format` or `languages.javascript.options` must switch to `languageOptions`. Based on the updated fixtures, start functions probably need to destructure `{ ipc }`."
+  }
+}

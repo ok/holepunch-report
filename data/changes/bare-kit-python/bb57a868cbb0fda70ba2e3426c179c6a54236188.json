@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-python",
+  "sha": "bb57a868cbb0fda70ba2e3426c179c6a54236188",
+  "date": "2026-11-11T18:52:12+01:00",
+  "subject": "Update Bare Kit to v3.1.0 (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/bare-kit-python/pull/9",
+  "release": "0.2.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundle Bare Kit v3.1.0 instead of v3.0.1",
+    "category": "feature",
+    "impact": "low",
+    "what": "The build now fetches and bundles Bare Kit 3.1.0 instead of 3.0.1. No Python binding code changed.",
+    "why": "Keeps the bindings in step with the latest Bare Kit release. The commit message gives no further reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "New builds ship the Bare Kit 3.1.0 native library, so runtime behaviour follows that release. The Python API is unchanged."
+  }
+}

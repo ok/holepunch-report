@@ -1,0 +1,23 @@
+{
+  "repo": "bare-lief",
+  "sha": "555aee58d06af5a3de6192fff4f7fa94492ee064",
+  "date": "2026-11-09T10:05:33+01:00",
+  "subject": "Report a handle signature for `bare_lief_handle_t` (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/bare-lief/pull/19",
+  "release": "0.2.11",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Native handle type now reports an object signature instead of an external",
+    "category": "fix",
+    "impact": "low",
+    "what": "The type signature `js_type_info_t` reports for `bare_lief_handle_t` changed from `js_external` to `js_object`.",
+    "why": "The commit doesn't say why. The diff suggests the declared signature should match the JS object values the bindings actually pass in for handles.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed. This only affects how the native bindings type-check handle arguments."
+  }
+}

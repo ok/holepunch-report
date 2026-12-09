@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "e6ec08453bb44495dc0a553f905a24e9de7d1336",
+  "date": "2026-11-10T13:47:10+01:00",
+  "subject": "Add per-target option files and fix iOS snapshots",
+  "pr": null,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/commit/e6ec08453bb44495dc0a553f905a24e9de7d1336",
+  "release": null,
+  "files": 29,
+  "additions": 143,
+  "deletions": 82,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Single per-target option files replace three-way gn imports; content/webrtc removed; iOS snapshots fixed",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Adds one `v8-<target>-<mode>.gni` file per target and mode, which holds that target's overrides. Removes the `content` and `webrtc` modules and the `is_prebuild` argument. iOS builds now set `v8_enable_lite_mode = true`, and only release builds are provided for iOS.",
+    "why": "V8 otherwise took lite mode from Blink, so the host `mksnapshot` made a JIT-enabled startup snapshot that jitless iOS rejected at runtime. The per-target files keep the overrides in one place.",
+    "why_source": "code-comments",
+    "for_app_developers": "Replace the separate imports of `v8.gni`, `mode/*.gni` and `target/*.gni` with a single `import(\"//prebuilds/v8-<target>-<release|debug>.gni\")`. Only V8 can be built now. Rebuild iOS prebuilds so the snapshot works at runtime."
+  }
+}

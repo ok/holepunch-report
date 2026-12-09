@@ -1,0 +1,23 @@
+{
+  "repo": "libmqjs",
+  "sha": "175f9db5b76d996897274d0292fddfd3e11434d2",
+  "date": "2026-11-17T13:23:11+01:00",
+  "subject": "Update `cmake-prelude` and `cmake-test`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libmqjs/commit/175f9db5b76d996897274d0292fddfd3e11434d2",
+  "release": null,
+  "files": 3,
+  "additions": 669,
+  "deletions": 695,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Build: update cmake-prelude and cmake-test, embed mqjs objects",
+    "category": "internal",
+    "impact": "none",
+    "what": "The mqjs objects are now included through `EMBED`, manual header setup is removed, and the test list is rewritten for `add_test_executables`.",
+    "why": "Housekeeping for the build setup.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "0a02ea5b6da63ee8da5f11196d68c03051843351",
+  "date": "2026-11-26T15:42:16+01:00",
+  "subject": "Update `cmake-prelude`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/0a02ea5b6da63ee8da5f11196d68c03051843351",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump `cmake-prelude` to ^0.1.16",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps the `cmake-prelude` dev dependency to ^0.1.16.",
+    "why": "Dependency update to the build tooling.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-linux",
+  "sha": "63d88a5dc6c8698b7f2526959b1374259c067672",
+  "date": "2026-12-03T16:39:13+01:00",
+  "subject": "fix: update libjstl and migrate binding.cc (#79)",
+  "pr": 79,
+  "url": "https://github.com/holepunchto/bare-bluetooth-linux/pull/79",
+  "release": "0.9.3",
+  "files": 2,
+  "additions": 2,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update libjstl dependency and add its std header",
+    "category": "internal",
+    "impact": "none",
+    "what": "Bumps the libjstl dependency to d38e6bb and adds an include of jstl/std.h in binding.cc.",
+    "why": "Moves the native binding to the newer libjstl version.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

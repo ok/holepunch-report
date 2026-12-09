@@ -1,0 +1,23 @@
+{
+  "repo": "picolibc-sysroot",
+  "sha": "115daa048abb843cf69340848f4d7ada349fa2ed",
+  "date": "2026-11-09T10:04:45+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/picolibc-sysroot/commit/115daa048abb843cf69340848f4d7ada349fa2ed",
+  "release": "0.1.0",
+  "files": 33,
+  "additions": 1040,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release: prebuilt picolibc 1.8.12 sysroots for riscv32 and Armv8-M targets",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds a CMake/Meson build that compiles picolibc 1.8.12 for riscv32-unknown-none-elf (rv32imac_zicsr_zifencei, ilp32) and thumbv8m.main-none-eabihf (fpv5-sp-d16), with 64-bit integer printf support. The sysroots ship as per-target npm packages. The root `picolibc-sysroot` package exports `sysroot(target)`, which returns the sysroot path and throws `No sysroot found for target '<target>'` if the target is unknown or its package isn't installed. CI workflows for linting, prebuilding and publishing are also added.",
+    "why": "To provide picolibc sysroots for the llvm-runtime compiler, with the same instruction set and ABI as the matching cmake-toolchains toolchains. Code comments say 64-bit printf is on because JavaScript engines print 64-bit integers.",
+    "why_source": "code-comments",
+    "for_app_developers": "Install `picolibc-sysroot` and call `require('picolibc-sysroot')(target)` to get the sysroot path for llvm-runtime builds. Only the two listed targets are supported, and the per-target packages are optional dependencies."
+  }
+}

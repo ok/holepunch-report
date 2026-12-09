@@ -1,0 +1,23 @@
+{
+  "repo": "bare-posix",
+  "sha": "3c49ee0a052f6e6e2f711f3c0745be27a45f9b19",
+  "date": "2026-11-24T09:28:38+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-posix/commit/3c49ee0a052f6e6e2f711f3c0745be27a45f9b19",
+  "release": "1.0.2",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI prebuild and publish workflows moved from macOS 14 to macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows for darwin and iOS now run on macos-15 instead of macos-14.",
+    "why": "Keeps the build runners up to date. The commit doesn't give a reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

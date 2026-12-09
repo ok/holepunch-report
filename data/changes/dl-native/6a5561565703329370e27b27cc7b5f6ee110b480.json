@@ -1,0 +1,23 @@
+{
+  "repo": "dl-native",
+  "sha": "6a5561565703329370e27b27cc7b5f6ee110b480",
+  "date": "2026-11-24T08:56:39+01:00",
+  "subject": "Reject embedded `NULL` bytes (#3)",
+  "pr": 3,
+  "url": "https://github.com/holepunchto/dl-native/pull/3",
+  "release": "1.0.2",
+  "files": 3,
+  "additions": 36,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Library filenames and symbol names that contain NUL bytes now throw a TypeError",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`open(filename)`, `lib.symbol(name)` and `lib.exports(name)` now throw a TypeError if the string contains a `\\0` byte. Both the JS layer and the native binding run this check. Before, the name was quietly cut off at the first NUL.",
+    "why": "The values are passed to `uv_dlopen`/`uv_dlsym` as C strings, so an embedded NUL would cut the name short. The wrong library or symbol could then be loaded.",
+    "why_source": "code-comments",
+    "for_app_developers": "If you pass names built from untrusted or concatenated input, expect a TypeError when they contain NUL bytes. Before, the name was cut off silently. Valid names behave as before."
+  }
+}

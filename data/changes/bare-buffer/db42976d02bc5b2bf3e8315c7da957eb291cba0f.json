@@ -1,0 +1,23 @@
+{
+  "repo": "bare-buffer",
+  "sha": "db42976d02bc5b2bf3e8315c7da957eb291cba0f",
+  "date": "2026-11-13T08:21:11+01:00",
+  "subject": "Update dependencies",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-buffer/commit/db42976d02bc5b2bf3e8315c7da957eb291cba0f",
+  "release": "3.7.2",
+  "files": 2,
+  "additions": 4,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump libutf, libbase64, libhex and cmake-bare",
+    "category": "internal",
+    "impact": "low",
+    "what": "Updates the pinned commits of the native libutf, libbase64 and libhex libraries and raises the cmake-bare dev dependency from ^1.1.6 to ^1.13.0.",
+    "why": "Routine dependency update; the commit message gives no further reason.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do. Prebuilt binaries will include newer versions of the encoding libraries."
+  }
+}

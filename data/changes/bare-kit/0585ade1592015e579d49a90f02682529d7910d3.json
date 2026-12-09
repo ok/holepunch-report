@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit",
+  "sha": "0585ade1592015e579d49a90f02682529d7910d3",
+  "date": "2026-11-20T14:08:03+01:00",
+  "subject": "Always install from lockfile",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit/commit/0585ade1592015e579d49a90f02682529d7910d3",
+  "release": "3.3.0",
+  "files": 1,
+  "additions": 4,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI installs dependencies from the lockfile",
+    "category": "internal",
+    "impact": "none",
+    "what": "The lint and test CI jobs now run a clean install.",
+    "why": "Makes CI use the locked dependency versions.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

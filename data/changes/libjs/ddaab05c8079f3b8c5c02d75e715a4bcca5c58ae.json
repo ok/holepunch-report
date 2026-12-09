@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "ddaab05c8079f3b8c5c02d75e715a4bcca5c58ae",
+  "date": "2026-11-09T08:05:05+01:00",
+  "subject": "Enter the isolate only when the thread isn't already inside it (#81)",
+  "pr": 81,
+  "url": "https://github.com/holepunchto/libjs/pull/81",
+  "release": null,
+  "files": 3,
+  "additions": 148,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Skip entering the V8 isolate when the thread is already inside it",
+    "category": "performance",
+    "impact": "low",
+    "what": "libjs now records, per thread, which isolate it has entered. It only calls `Isolate::Enter`/`Exit` when switching to a different isolate, and nested scopes restore the previous one on exit. A new test calls into a second environment from a native callback of the first.",
+    "why": "Entering an isolate costs a few nanoseconds and is redundant when the thread is already inside it, for example in native callbacks.",
+    "why_source": "code-comments",
+    "for_app_developers": "No API change. Calls into libjs get slightly cheaper, and calling into another environment on the same thread from a native callback is tested."
+  }
+}

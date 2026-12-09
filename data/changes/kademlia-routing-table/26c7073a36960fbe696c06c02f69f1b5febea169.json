@@ -1,0 +1,23 @@
+{
+  "repo": "kademlia-routing-table",
+  "sha": "26c7073a36960fbe696c06c02f69f1b5febea169",
+  "date": "2026-12-01T14:18:25+01:00",
+  "subject": "docs: fix README (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/kademlia-routing-table/pull/9",
+  "release": "1.0.7",
+  "files": 1,
+  "additions": 19,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "README fixes: row.remove takes an id, listener order, and the 'full' event",
+    "category": "docs",
+    "impact": "low",
+    "what": "The README now says `row.remove` takes a node id, not a node. The usage example attaches the 'row' listener before adding nodes. Old `onfullrow` references are replaced with the row 'full' event, typos are fixed, and the Ethereum Kademlia link points to an archived copy.",
+    "why": "The docs described an outdated API and an example order that misses rows created before the listener is attached.",
+    "why_source": "commit-message",
+    "for_app_developers": "Attach `table.on('row')` before calling `table.add`. In 'full' handlers, call `row.remove(worst.id)`, not `row.remove(worst)`."
+  }
+}

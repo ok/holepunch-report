@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-golang",
+  "sha": "b5e0fff25d47273df92a28042f7849870cbec72b",
+  "date": "2026-11-24T20:34:18+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-golang/commit/b5e0fff25d47273df92a28042f7849870cbec72b",
+  "release": "0.1.0",
+  "files": 27,
+  "additions": 1752,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release of the Go bindings for Bare Kit, with a prebuild downloader and CLI",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the barekit package. Open loads a Bare Kit shared library at runtime through purego, and Library.Start runs a worklet. The returned Worklet works as an io.Reader/io.Writer over Bare.IPC and also has CloseWrite, Close, Wait, Suspend, Resume, Wakeup and Terminate. Also adds a prebuild package and a bare-kit-prebuild tool that download prebuilt Bare Kit libraries from GitHub releases, verify their SHA-256 checksums, cache them and extract them, for Linux, macOS, Windows, Android and iOS.",
+    "why": "Lets Go programs run Bare worklets in-process without needing cgo on desktop platforms.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Run `go get github.com/holepunchto/bare-kit-golang`, call prebuild.Download (or `go tool bare-kit-prebuild`) to get the library, then pass its path to barekit.Open. An uncaught error in a worklet aborts the whole Go process. On Android and iOS, loading the library requires cgo."
+  }
+}

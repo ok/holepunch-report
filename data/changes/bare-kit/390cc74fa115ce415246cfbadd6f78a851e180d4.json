@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit",
+  "sha": "390cc74fa115ce415246cfbadd6f78a851e180d4",
+  "date": "2026-12-04T14:39:14+01:00",
+  "subject": "Keep the requested timeout when iOS reports no background time limit (#154)",
+  "pr": 154,
+  "url": "https://github.com/holepunchto/bare-kit/pull/154",
+  "release": "3.5.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "iOS: keep the requested linger or deadline when there is no background time limit",
+    "category": "fix",
+    "impact": "medium",
+    "what": "When iOS reports unlimited background time (backgroundTimeRemaining is DBL_MAX), the requested timeout is now used as is. A negative timeout still falls back to 30 seconds. Before, the limit was always forced to 30 seconds in this case.",
+    "why": "With no reported limit, the old code replaced a caller's timeout with 30 seconds.",
+    "why_source": "commit-message",
+    "for_app_developers": "On iOS, the linger passed to bare_worklet_suspend() and the deadline passed to bare_worklet_wakeup() are now respected when the system reports no time limit, so they can be longer or shorter than 30 seconds."
+  }
+}

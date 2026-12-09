@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "e87946ec7867b01846e2eb91c5b2d93784d65f54",
+  "date": "2026-11-11T14:55:48+01:00",
+  "subject": "Update dependencies (#276)",
+  "pr": 276,
+  "url": "https://github.com/holepunchto/bare/pull/276",
+  "release": "1.37.1",
+  "files": 1,
+  "additions": 86,
+  "deletions": 80,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Commit with no message or diff",
+    "category": "internal",
+    "impact": "none",
+    "what": "The input has no message or diff for this commit.",
+    "why": "Not stated.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

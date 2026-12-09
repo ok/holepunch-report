@@ -1,0 +1,23 @@
+{
+  "repo": "bare-sidecar-swift",
+  "sha": "38f9f2c2b1d64b36d5d9c6793ac228286c692d80",
+  "date": "2026-11-25T12:25:56+01:00",
+  "subject": "Update Bare and switch to `cmake-prelude`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-sidecar-swift/commit/38f9f2c2b1d64b36d5d9c6793ac228286c692d80",
+  "release": null,
+  "files": 6,
+  "additions": 108,
+  "deletions": 97,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundled Bare updated to 1.38.0, adds bare-buffer and bare-sleep builtins, build moves to cmake-prelude",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The bundled Bare runtime goes from 1.36.2 to 1.38.0, and `Sidecar.versions[\"bare\"]` now reports the new version. `bare-buffer` and `bare-sleep` are added to the sidecar builtins. The CMake build now uses cmake-prelude's `add_executable_target` and links native modules from `lib/builtins.json` with `link_bare_modules`, replacing the hand-written per-module linking and strip flags.",
+    "why": "Not stated. The diff indicates the goal is to update Bare and simplify the build by deriving linked addons from the builtins list.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Sidecar entry points run on Bare 1.38.0 and can use the bare-buffer and bare-sleep builtins. Check that your entry code still works on the newer runtime."
+  }
+}

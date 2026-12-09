@@ -1,0 +1,23 @@
+{
+  "repo": "bare-build",
+  "sha": "726966297f3b2586ca19ecd1a8f88e1ce879de7b",
+  "date": "2026-12-03T16:32:01+01:00",
+  "subject": "Rework options handling and update Bare (#86)",
+  "pr": 86,
+  "url": "https://github.com/holepunchto/bare-build/pull/86",
+  "release": "2.0.0",
+  "files": 59,
+  "additions": 2019,
+  "deletions": 1057,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Reworked options: `format`, per-platform option groups, new output layout, and Bare 1.40.0",
+    "category": "breaking",
+    "impact": "high",
+    "what": "API changes:\n- `build(entry, preflight, opts)` is now `build(entry, opts)`, with `preflight` as an option.\n- `standalone` and `package` are replaced by `format: 'app' | 'package' | 'executable'`.\n- `bare-build/standalone` is now `bare-build/executable`.\n- Platform options (signing, manifests, versions and so on) move under `darwin`, `ios`, `android`, `linux` and `win32`. The `identity` and `compatibility` options and `constants` are removed.\n- Each build is written to a subdirectory such as `darwin`, `ios`, `android` or `linux-x64`.\n\nBehaviour changes:\n- Builds yield `{ type, path }` objects.\n- `identifier` is now required for apps and packages, and `version` must be a semantic version.\n- `sign` defaults to true for ios-arm64.\n\nAdded: `transforms`, `android.permissions` with INTERNET always requested, XML-escaped template variables, TypeScript types, and prebuild checks before building.",
+    "why": "Not stated. The diff suggests the goals were letting one build target several platforms with platform-specific options, and making formats and outputs explicit.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Update your code and CLI flags:\n- Call `build(entry, { preflight, ... })` instead of passing `preflight` as the second argument.\n- Replace `--standalone`/`--package` with `--format`, and require `bare-build/executable` instead of `bare-build/standalone`.\n- Move platform options under their platform key or use prefixed flags such as `--darwin-installer-identity`.\n- Always pass `identifier` for apps and packages.\n- Read outputs from the per-platform subdirectories and `resource.path`."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stow",
+  "sha": "1499a742ba9477bb43d9c175b2de45b161de259e",
+  "date": "2026-12-09T04:43:35+01:00",
+  "subject": "Add `packing` for the `bare-worker` target (#77)",
+  "pr": 77,
+  "url": "https://github.com/holepunchto/bare-stow/pull/77",
+  "release": "0.4.4",
+  "files": 9,
+  "additions": 324,
+  "deletions": 107,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "bare-worker gains a packing=app option so the host app packs the entry itself",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The bare-worker target now takes a `packing` option: `'package'` (the default) or `'app'`. With `'app'`, `stow()` writes no bundle. It writes `main.cjs` and, if a server is requested, `server.cjs` shims (artifact type `'shim'`) that import bare-stow-runtime and the RPC library as package dependencies. The supported hosts extend to Android and iOS, and any earlier bundle is removed. Transforms are rejected in this mode. `TargetProfile` gains a `packing` field.",
+    "why": "Lets hosts that pack their own modules, such as apps built with Bark, pack the entry with the rest of their modules and link its addons for any platform, including mobile.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass `--target-option packing=app` (or `targetOptions: { packing: 'app' }`) to let your app's own packer include the entry. Don't pass transforms in this mode."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libcompact",
+  "sha": "4fc05c7c648ef940d301a7174e44beecbe13b7db",
+  "date": "2026-11-20T20:04:35+05:30",
+  "subject": "run the compact-encoding corpus against this library (#10)",
+  "pr": 10,
+  "url": "https://github.com/holepunchto/libcompact/pull/10",
+  "release": null,
+  "files": 4,
+  "additions": 1265,
+  "deletions": 1,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Add a test that checks this library against the compact-encoding test corpus",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds test/conformance.c, which checks the codecs against the compact-encoding-test fixtures in node_modules, plus a README section on running it.",
+    "why": "Shows where the C library behaves differently from the JavaScript reference.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do; this only adds a test."
+  }
+}

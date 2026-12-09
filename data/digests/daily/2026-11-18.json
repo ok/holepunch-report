@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-18",
+  "headline": "bare-kit 3.2.0 renames its CMake targets, cmake-bare/cmake-prelude strip release builds by default, and gip-remote adds pushRef with stricter pushes",
+  "overview": "The Bare build toolchain was reworked. bare-kit moved to cmake-prelude and renamed its targets, cmake-bare and cmake-prelude now dead-strip release builds, and the Kotlin, Swift and Python bindings picked up Bare Kit 3.2.1. Bluetooth on Android and Apple now exposes advertised service UUIDs, and bare-bluetooth-apple adds a 'disconnect' event with a NOT_CONNECTED error. Several native modules now ship Apple privacy manifests. The compact-encoding-test conformance corpus got a large 0.3.0 update, and there are fixes in hyperdb and libudx and a new clearUpgradeDrive() API in pear-runtime and pear-mobile.",
+  "highlights": [
+    {
+      "repo": "bare-kit",
+      "sha": "6920cc97ca1d6cfb94d525ce45050ecb80b9f1e7",
+      "reason": "Breaking: CMake targets are renamed to bare_kit::*, and static linking now needs WHOLE_ARCHIVE on bare_kit::static plus bare_kit::exports."
+    },
+    {
+      "repo": "cmake-bare",
+      "sha": "8754000f870bd3661687005be64e1395067f0c23",
+      "reason": "Release addon builds are now dead-stripped and stripped by default, so pass STRIP OFF if debuggers or crash reporters need the symbols."
+    },
+    {
+      "repo": "cmake-prelude",
+      "sha": "fd50b59a20b803c7c10c995fc03df16ebe3072d5",
+      "reason": "Release builds always drop unreachable code, so anything that is only looked up at runtime must be exported."
+    },
+    {
+      "repo": "gip-remote",
+      "sha": "5e022f5cf12cd97ae0c6fbc8210365f795a04d2e",
+      "reason": "Pushes may now reject with MISSING_OBJECTS. The release adds pushRef/deleteRef with compare-and-swap and streaming refObjects, and requires hyperbee2 ^2.22."
+    },
+    {
+      "repo": "bare-bluetooth-apple",
+      "sha": "a8c031dd21a3dd5003858e1f3ff92fc10e7f0452",
+      "reason": "Peripheral now emits 'disconnect', and its methods throw NOT_CONNECTED after the link drops where they used to fail silently."
+    },
+    {
+      "repo": "hyperdb",
+      "sha": "9ed1eb53b49a47ffd51036fa231df2f540d8233d",
+      "reason": "Fixes writes landing in indexes newer than the current db version, and fixes wrong results from new indexes after deletes."
+    },
+    {
+      "repo": "libudx",
+      "sha": "e3845326b51fac4af9cac74ce7aaecec2f035a1c",
+      "reason": "You can now safely reuse a write buffer once its ack callback fires, including when the socket's send buffer was full or the write was cancelled."
+    },
+    {
+      "repo": "bare-bluetooth",
+      "sha": "eb43c2e63da3f8aa9d9d0d0b78a63e30c5163a4b",
+      "reason": "New peripheral.serviceUUIDs lets apps filter discovered devices by the services they advertise."
+    }
+  ],
+  "stats": {
+    "changes": 74,
+    "repos": 30,
+    "by_impact": {
+      "none": 17,
+      "medium": 19,
+      "high": 4,
+      "low": 34
+    },
+    "by_category": {
+      "internal": 18,
+      "feature": 20,
+      "behaviour-change": 10,
+      "fix": 9,
+      "breaking": 3,
+      "docs": 12,
+      "performance": 1,
+      "security": 1
+    }
+  },
+  "model": "opus"
+}

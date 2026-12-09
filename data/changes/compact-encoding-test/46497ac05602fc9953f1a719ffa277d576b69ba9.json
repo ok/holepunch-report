@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "46497ac05602fc9953f1a719ffa277d576b69ba9",
+  "date": "2026-11-19T18:55:15+05:30",
+  "subject": "Close the finish test (#202)",
+  "pr": 202,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/202",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 3,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Close the finish-test TODO and document when finish tests run",
+    "category": "internal",
+    "impact": "none",
+    "what": "Marks the 1.0.0 finish-test gate as met in TODO.md and explains the per-family run cadence in the agents README.",
+    "why": "Every family now has a passing finish-test run.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

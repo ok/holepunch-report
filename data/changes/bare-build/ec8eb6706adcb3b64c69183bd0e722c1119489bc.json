@@ -1,0 +1,23 @@
+{
+  "repo": "bare-build",
+  "sha": "ec8eb6706adcb3b64c69183bd0e722c1119489bc",
+  "date": "2026-12-04T09:02:36+01:00",
+  "subject": "Provide helpers as subpath exports (#88)",
+  "pr": 88,
+  "url": "https://github.com/holepunchto/bare-build/pull/88",
+  "release": "2.1.0",
+  "files": 10,
+  "additions": 131,
+  "deletions": 22,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Apple identities and Apple/Windows signing helpers moved to subpath exports",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "`build.appleIdentities` is removed from the main export and is now `bare-build/apple/identities`. New `bare-build/apple/sign` (codesign) and `bare-build/windows/sign` (signtool) helpers sign an existing resource with the same option names as the platform options.",
+    "why": "Not stated. Exposing the helpers as separate subpath modules keeps them out of the main build module.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Replace `build.appleIdentities()` with `require('bare-build/apple/identities')()`. Use the new sign helpers to sign artifacts outside a build."
+  }
+}

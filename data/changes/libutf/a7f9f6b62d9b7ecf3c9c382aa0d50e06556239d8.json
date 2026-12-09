@@ -1,0 +1,23 @@
+{
+  "repo": "libutf",
+  "sha": "a7f9f6b62d9b7ecf3c9c382aa0d50e06556239d8",
+  "date": "2026-11-13T08:02:34+01:00",
+  "subject": "Only build shared library when supported",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libutf/commit/a7f9f6b62d9b7ecf3c9c382aa0d50e06556239d8",
+  "release": null,
+  "files": 1,
+  "additions": 25,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build the shared library only on platforms that support it; require CMake 4.0",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The `utf_shared` target and its install rule are only created when CMake reports shared-library support. Position-independent code now follows the same setting. The minimum CMake version went from 3.31 to 4.0.",
+    "why": "Inferred: so the library builds on targets without shared libraries, such as embedded or FreeRTOS builds.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You now need CMake 4.0 or newer. On platforms without shared-library support, link the static library because `utf_shared` won't exist there."
+  }
+}

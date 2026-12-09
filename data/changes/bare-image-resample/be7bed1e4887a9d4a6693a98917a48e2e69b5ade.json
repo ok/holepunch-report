@@ -1,0 +1,23 @@
+{
+  "repo": "bare-image-resample",
+  "sha": "be7bed1e4887a9d4a6693a98917a48e2e69b5ade",
+  "date": "2026-11-19T17:25:56+01:00",
+  "subject": "chore: bump cmake-bare to 1.18.0 (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/bare-image-resample/pull/11",
+  "release": "1.1.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to ^1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Raised the cmake-bare devDependency from ^1.10.1 to ^1.18.0.",
+    "why": "Keeps the build tooling current; the commit gives no other reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

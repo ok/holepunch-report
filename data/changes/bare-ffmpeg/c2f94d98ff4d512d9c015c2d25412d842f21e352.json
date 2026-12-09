@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "c2f94d98ff4d512d9c015c2d25412d842f21e352",
+  "date": "2026-11-30T14:29:43+01:00",
+  "subject": "Align sample buffers to 64-byte boundaries (#281)",
+  "pr": 281,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/281",
+  "release": "1.7.5",
+  "files": 7,
+  "additions": 71,
+  "deletions": 60,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Align Samples buffers to 64 bytes so resampler output is the same wherever buffers are allocated",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Samples.fill() and Samples.read() now allocate their data buffers on a 64-byte boundary using a new native samplesAlignmentOffset helper. The same commit upgrades bundled Opus to 1.6.1 (dropping a Windows clang patch and enabling the static runtime on Windows) and fixes the libvpx tag reference.",
+    "why": "Some FFmpeg routines take a faster SIMD path only for aligned buffers, and that path can round differently. As a result, resampler output could change depending on where the buffer happened to be allocated.",
+    "why_source": "code-comments",
+    "for_app_developers": "Resampled output is now consistent from run to run, although some rounded samples may differ slightly from before. samples.data is still a Buffer of the expected length, but its byteOffset inside the underlying ArrayBuffer may be different."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-swift",
+  "sha": "630b9fea9c77285e6c0e7d5e085ec702eba86187",
+  "date": "2026-11-18T11:36:47+01:00",
+  "subject": "Update Bare Kit to v3.2.1 (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/bare-kit-swift/pull/19",
+  "release": "2.4.2",
+  "files": 2,
+  "additions": 16,
+  "deletions": 32,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update Bare Kit to v3.2.1 and build the framework from Bare Kit's own shared library",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Bare Kit moves to v3.2.1 and libjsc to 255ffb1. The framework is now Bare Kit's `bare_kit::shared` target with framework properties applied, replacing a local library that linked bare::kit with release dead-strip flags. cmake-bare and cmake-fetch are bumped.",
+    "why": "Bare Kit 3.2.1 provides its own shared library target, so the local wrapper library is no longer needed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The public API is unchanged. The binary is now produced by Bare Kit's own build, so link details may differ."
+  }
+}

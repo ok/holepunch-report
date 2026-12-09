@@ -1,0 +1,23 @@
+{
+  "repo": "bare-url",
+  "sha": "71d3b4142c3cc12224b540df8121815af89d8c5d",
+  "date": "2026-11-13T08:31:08+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-url/commit/71d3b4142c3cc12224b540df8121815af89d8c5d",
+  "release": "2.5.7",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build Darwin and iOS prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now run on macos-15 runners instead of macos-14.",
+    "why": "CI runner update.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

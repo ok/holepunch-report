@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-android",
+  "sha": "c331b630b1c6f038f2df43e9d0d1df4cac08f598",
+  "date": "2026-11-18T12:36:12+01:00",
+  "subject": "feat(scan-*): expose service uuids  (#112)",
+  "pr": 112,
+  "url": "https://github.com/holepunchto/bare-bluetooth-android/pull/112",
+  "release": "0.11.8",
+  "files": 8,
+  "additions": 97,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Expose advertised service UUIDs on scan records and peripherals",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The native scan handler now reads the service UUID list from Android scan records. That list is available as `ScanRecord.serviceUUIDs` and `Peripheral.serviceUUIDs`. Both are arrays of UUID strings and are empty when nothing was advertised.",
+    "why": "Apps can see which services a peripheral advertises without connecting to it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Read `peripheral.serviceUUIDs` in your `discover` handler to filter or identify devices. The value is always an array, never null."
+  }
+}

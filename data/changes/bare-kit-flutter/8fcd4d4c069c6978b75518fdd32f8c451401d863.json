@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-flutter",
+  "sha": "8fcd4d4c069c6978b75518fdd32f8c451401d863",
+  "date": "2026-11-24T14:12:43+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-kit-flutter/commit/8fcd4d4c069c6978b75518fdd32f8c451401d863",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with only the package name and a one-line description.",
+    "why": "Sets up the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

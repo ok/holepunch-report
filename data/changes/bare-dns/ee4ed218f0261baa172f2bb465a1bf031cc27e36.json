@@ -1,0 +1,23 @@
+{
+  "repo": "bare-dns",
+  "sha": "ee4ed218f0261baa172f2bb465a1bf031cc27e36",
+  "date": "2026-11-11T13:59:03+01:00",
+  "subject": "Fix c-ares shadowing the `IOS` CMake variable (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/bare-dns/pull/17",
+  "release": "2.3.2",
+  "files": 3,
+  "additions": 45,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Patch c-ares so its Apple checks no longer overwrite the `IOS` CMake variable",
+    "category": "fix",
+    "impact": "low",
+    "what": "The bundled c-ares 1.34.9 is now patched at build time so its Apple compile checks store results in `CARES_IOS`, `CARES_IOS_V10` and `CARES_MACOS_V1012` instead of `IOS`, `IOS_V10` and `MACOS_V1012`. The `patches` directory is now included in the published package.",
+    "why": "c-ares's check result shadowed the `IOS` variable that the build itself relies on, which could change how the module is configured on Apple platforms.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do if you use prebuilds. If you build from source for macOS or iOS, the `IOS` variable now keeps the value your toolchain sets."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-app-kit",
+  "sha": "a5cfe0b4ea000514633e03f9ed1f88a8c5eaea62",
+  "date": "2026-12-03T14:05:42+01:00",
+  "subject": "Update Bare (#36)",
+  "pr": 36,
+  "url": "https://github.com/holepunchto/bare-app-kit/pull/36",
+  "release": "0.3.8",
+  "files": 4,
+  "additions": 14,
+  "deletions": 21,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundled runtime moves to Bare 1.40.0 and drops its run-loop observer",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The runtime is now built against Bare 1.40.0. The CFRunLoop observer that ran the Bare loop each time the main run loop was about to wait has been removed. A new test checks that a timer set from a display-link callback fires on time.",
+    "why": "Inferred from the new test: timers set from callbacks that run outside the runtime's loop, such as display-link ticks, should fire on time with Bare 1.40.0 without the extra observer.",
+    "why_source": "tests",
+    "for_app_developers": "Apps now run on Bare 1.40.0. Timers scheduled from display-link or animation-frame callbacks should fire on time. The Bare loop no longer runs on every run-loop idle."
+  }
+}

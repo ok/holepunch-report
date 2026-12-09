@@ -1,0 +1,23 @@
+{
+  "repo": "bare-yoga",
+  "sha": "08e6e94ac3a1b8cb9de0bd735620da25f757cb9c",
+  "date": "2026-12-02T18:23:53+01:00",
+  "subject": "Fix teardown under new `libjs` semantics (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/bare-yoga/pull/11",
+  "release": "0.1.3",
+  "files": 5,
+  "additions": 39,
+  "deletions": 27,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix crash-prone teardown when an environment (e.g. a thread) exits with measured nodes still alive",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The buffer that measure functions write their results into is now an ordinary JS-owned ArrayBuffer held by a reference. Before, it was an external buffer pointing into native instance memory, kept alive by a manual refcount. Instance release now cleans up measure-function references using the finalizer's env and deletes the buffer reference. A test checks that a thread can exit cleanly while it still has a measured node.",
+    "why": "Under the new libjs teardown semantics, the old external buffer and refcounting could leave a view pointing at freed memory or release in the wrong order when an environment was torn down.",
+    "why_source": "code-comments",
+    "for_app_developers": "If your app uses Yoga nodes with measure functions in threads or other short-lived Bare environments, update to get clean teardown. The public API is unchanged."
+  }
+}

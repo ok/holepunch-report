@@ -1,0 +1,23 @@
+{
+  "repo": "bare-type",
+  "sha": "6595fa9e22bc98dc3209f68a0a80cec181dac685",
+  "date": "2026-11-12T10:50:06+01:00",
+  "subject": "Add `isDetachableArrayBuffer()` (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/bare-type/pull/17",
+  "release": "1.5.0",
+  "files": 5,
+  "additions": 32,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add isDetachableArrayBuffer(); type.of() now reports non-detachable ArrayBuffers separately",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "Adds `isDetachableArrayBuffer()` and a new `NON_DETACHABLE_ARRAYBUFFER` constant. `type.of()` now returns `NON_DETACHABLE_ARRAYBUFFER` instead of `ARRAYBUFFER` for buffers that can't be detached, such as `WebAssembly.Memory` buffers. `isArrayBuffer()` still returns true for both kinds. The minimum Bare version goes from 1.32.0 to 1.37.0.",
+    "why": "So callers can tell whether an ArrayBuffer can be detached (for example, before transferring it). Tests use WebAssembly memory as the non-detachable case.",
+    "why_source": "tests",
+    "for_app_developers": "If you compare `type.of(x) === ARRAYBUFFER`, also handle `NON_DETACHABLE_ARRAYBUFFER`, or switch to `isArrayBuffer()`. You need Bare 1.37.0 or later."
+  }
+}

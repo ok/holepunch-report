@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-python",
+  "sha": "4d881208c232c0b48a7b6c328a724d3ca1d0d46a",
+  "date": "2026-11-10T14:25:02+01:00",
+  "subject": "Add cancellation support (#39)",
+  "pr": 39,
+  "url": "https://github.com/holepunchto/bare-rpc-python/pull/39",
+  "release": "0.3.0",
+  "files": 12,
+  "additions": 1126,
+  "deletions": 45,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add request cancellation, a request() timeout, and cancelling of handler tasks when the session ends",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "Adds a CANCEL message (Type.CANCEL, CancelMessage, encode_cancel). Cancelling the future a call waits for now sends a cancel to the peer and fails the request's streams with RPCError code CANCELLED. request() gains a `timeout` keyword that cancels the request with code TIMEOUT. On the answering side, a cancel from the peer cancels the handler task and sets `IncomingRequest.cancellation_error`. The request's streams end as if the peer had destroyed them, and any later answer is not sent. When the session ends, running request and event handler tasks are now cancelled, and a handler that awaits close() is cancelled once close() returns.",
+    "why": "So callers can stop in-flight requests and have the peer stop handling them, matching cancellation support in librpc.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Cancelling a task that awaits request(), request_with_response_stream() or create_bidirectional_stream() now sends a cancel frame. A peer without cancel support fails the session with UNKNOWN_MESSAGE, so only rely on this with peers that support it. Handlers should expect asyncio.CancelledError on peer cancel or session close, including handlers that call close() themselves."
+  }
+}

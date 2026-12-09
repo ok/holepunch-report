@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "1ae85794441b8d25db667804026ce988e71bd438",
+  "date": "2026-12-01T10:08:58+01:00",
+  "subject": "Generate merged `.tbd` stubs when creating XCFramework (#155)",
+  "pr": 155,
+  "url": "https://github.com/holepunchto/actions/pull/155",
+  "release": null,
+  "files": 1,
+  "additions": 4,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "create-xcframework regenerates .tbd stubs for merged binaries",
+    "category": "fix",
+    "impact": "low",
+    "what": "After lipo merges the architectures, create-xcframework regenerates any existing `<binary>.tbd` from the merged binary using `xcrun tapi stubify` (tbd-v5).",
+    "why": "So the text stubs match the merged multi-arch binary instead of a single architecture.",
+    "why_source": "commit-message",
+    "for_app_developers": "XCFrameworks that ship .tbd stubs now list all merged architectures."
+  }
+}

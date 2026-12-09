@@ -1,0 +1,23 @@
+{
+  "repo": "bare-media",
+  "sha": "3dba880d2a6c268063773ef45a6990932a35ad5d",
+  "date": "2026-11-13T15:08:32+01:00",
+  "subject": "Add concat() to the audio API (#107)",
+  "pr": 107,
+  "url": "https://github.com/holepunchto/bare-media/pull/107",
+  "release": "2.13.0",
+  "files": 8,
+  "additions": 402,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add audio concat() to join audio files without re-encoding",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `audio(a).concat(b | [..])`, `audio().concat([...])` and `audio.concat(fds, opts)`. These remux audio packets back to back into an in-memory buffer. The default format is `ipod` (m4a), and you can change it with `opts.format`. The pipeline can now be awaited: `await audio(path)` resolves the joined buffer, or the raw file bytes if no steps were added. `.save(filename)` writes the result to disk. All inputs must share codec, sample rate and channel count.",
+    "why": "Lets apps join audio segments, such as voice recordings, into one file without re-encoding.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use `await audio().concat([...paths]).save(out)` to join segments. Mismatched inputs throw 'Segment N does not match…'. `audio.concat` accepts only file descriptors and leaves them open."
+  }
+}

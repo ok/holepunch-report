@@ -1,0 +1,23 @@
+{
+  "repo": "gear",
+  "sha": "bffe5eca338d8838a4e5f0f862cff9dd7d9dc8b6",
+  "date": "2026-11-20T23:24:40+02:00",
+  "subject": "feat: only suggest tags newer than the latest release (#41)",
+  "pr": 41,
+  "url": "https://github.com/holepunchto/gear/pull/41",
+  "release": null,
+  "files": 6,
+  "additions": 243,
+  "deletions": 38,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Propose form suggests only tags newer than the latest release",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The propose form now lists only unreleased tags that come after the latest release on this key or on keys it was rotated from. A tag counts as newer if its commit descends from the release commit on first-parent history; otherwise semver order decides. Older unreleased tags sit under a collapsed \"Release an older tag…\" section. If there are no newer tags, the form says the repo is up to date. A tag already released on a rotated-from key is now refused.",
+    "why": "After releasing v1.9.0, the form was suggesting v1.8.1 as the default.",
+    "why_source": "commit-message",
+    "for_app_developers": "Proposing an older tag now means opening the older-tag section. The `Candidates` type changed: `tags` is now `string[]`, `older` and `latest` were added, and `TagOption` was removed."
+  }
+}

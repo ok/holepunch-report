@@ -1,0 +1,23 @@
+{
+  "repo": "bare-tls",
+  "sha": "7b76fb8f717461f641b2fe72936ba97ce085105a",
+  "date": "2026-11-18T15:51:23+01:00",
+  "subject": "Update `cmake-bare`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-tls/commit/7b76fb8f717461f641b2fe72936ba97ce085105a",
+  "release": "4.1.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump cmake-bare dev dependency to ^1.18.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Updates the cmake-bare dev dependency.",
+    "why": "Build tooling update.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

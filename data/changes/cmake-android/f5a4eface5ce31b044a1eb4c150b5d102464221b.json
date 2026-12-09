@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-android",
+  "sha": "f5a4eface5ce31b044a1eb4c150b5d102464221b",
+  "date": "2026-11-19T09:20:02+01:00",
+  "subject": "Fix the Java release version to one D8 knows (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/cmake-android/pull/11",
+  "release": "0.1.9",
+  "files": 1,
+  "additions": 6,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "add_dex now compiles Java with --release 11 unless a --release flag is already set",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "add_dex now adds `--release 11` to CMAKE_JAVA_COMPILE_FLAGS before calling add_jar. It skips this if the flags already contain `--release`. Previously, class files targeted whatever release the installed JDK defaulted to.",
+    "why": "d8 rejects class files from Java releases newer than it supports, so builds on newer JDKs could fail at the dex step.",
+    "why_source": "code-comments",
+    "for_app_developers": "Java sources built through add_dex now target Java 11, so code that uses language or API features newer than Java 11 will no longer compile. To pick a different target, put your own `--release N` in CMAKE_JAVA_COMPILE_FLAGS."
+  }
+}

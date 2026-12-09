@@ -1,0 +1,23 @@
+{
+  "repo": "bare-directory",
+  "sha": "afce51edb26c26c4fd3f333a3b279f2c73008b7b",
+  "date": "2026-11-13T08:21:43+01:00",
+  "subject": "Update dependencies",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-directory/commit/afce51edb26c26c4fd3f333a3b279f2c73008b7b",
+  "release": "0.1.1",
+  "files": 2,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump libutf and cmake-bare build dependencies",
+    "category": "internal",
+    "impact": "none",
+    "what": "Moved the libutf pin to a7f9f6b and raised the cmake-bare dev dependency to ^1.13.0.",
+    "why": "Routine dependency update.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit",
+  "sha": "cb54082447bf2471fe2ac0298e24a729130f1984",
+  "date": "2026-11-11T15:37:01+01:00",
+  "subject": "Update Bare to v1.37.1 (#143)",
+  "pr": 143,
+  "url": "https://github.com/holepunchto/bare-kit/pull/143",
+  "release": "3.1.0",
+  "files": 4,
+  "additions": 72,
+  "deletions": 51,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update Bare to v1.37.1 and add bare-sleep as a builtin addon",
+    "category": "feature",
+    "impact": "low",
+    "what": "The bundled Bare runtime goes from v1.36.2 to v1.37.1. bare-sleep is added to the builtin addons and to the modules excluded from separate linking.",
+    "why": "The commit message gives no reason. The diff suggests Bare 1.37 ships bare-sleep as a builtin, so Bare Kit has to include it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Worklets now run on Bare v1.37.1, and bare-sleep is available as a builtin."
+  }
+}

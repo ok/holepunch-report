@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bmp",
+  "sha": "5f78da54c4050fa856e89172872775d3b69f5a70",
+  "date": "2026-11-19T17:37:08+01:00",
+  "subject": "ci: bump macOS runner to 15 (#12)",
+  "pr": 12,
+  "url": "https://github.com/holepunchto/bare-bmp/pull/12",
+  "release": "1.1.1",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move CI macOS and iOS prebuild runners to macOS 15",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now run on macos-15 instead of macos-14.",
+    "why": "Keeps the CI runner images up to date.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. This only changes CI."
+  }
+}

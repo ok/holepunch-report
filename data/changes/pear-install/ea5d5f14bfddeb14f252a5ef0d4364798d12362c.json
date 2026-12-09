@@ -1,0 +1,23 @@
+{
+  "repo": "pear-install",
+  "sha": "ea5d5f14bfddeb14f252a5ef0d4364798d12362c",
+  "date": "2026-11-27T12:59:58+01:00",
+  "subject": "added link length support (#49)",
+  "pr": 49,
+  "url": "https://github.com/holepunchto/pear-install/pull/49",
+  "release": "2.1.0",
+  "files": 2,
+  "additions": 65,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Links that include a length now install that exact pinned version",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "After syncing, `Install` checks out the drive at the link's `length` if there is one, and otherwise at the current core length. Before, any length in the link was ignored and the latest version was installed. `close()` now closes both the checkout and the root drive.",
+    "why": "So a pear:// link with a length installs that exact version, as the new test checks.",
+    "why_source": "tests",
+    "for_app_developers": "A link with a length now installs the pinned version instead of the latest. To get the newest build, use links without a length."
+  }
+}

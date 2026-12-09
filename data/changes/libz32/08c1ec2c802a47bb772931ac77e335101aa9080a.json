@@ -1,0 +1,23 @@
+{
+  "repo": "libz32",
+  "sha": "08c1ec2c802a47bb772931ac77e335101aa9080a",
+  "date": "2026-11-13T15:48:22+01:00",
+  "subject": "Test on FreeRTOS",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libz32/commit/08c1ec2c802a47bb772931ac77e335101aa9080a",
+  "release": null,
+  "files": 2,
+  "additions": 46,
+  "deletions": 20,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Require CMake 4.0 and only build the shared library on platforms that support it",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The minimum CMake version goes from 3.25 to 4.0. The shared library target is now built and installed only when the platform supports shared libraries, and position-independent code depends on the same check. CI now also builds for Android and iOS and runs tests on FreeRTOS (riscv32 and armv8m under QEMU).",
+    "why": "This lets the library build for FreeRTOS and other targets that have no shared libraries. The commit message gives FreeRTOS testing as the goal.",
+    "why_source": "commit-message",
+    "for_app_developers": "You need CMake 4.0 or newer to build libz32 from source. On platforms without shared-library support, only the static library is produced."
+  }
+}

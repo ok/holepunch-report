@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "a7ef9bfb46befa7c202041a61d435898a86ad494",
+  "date": "2026-11-19T12:47:27+01:00",
+  "subject": "Add `version` and `clean-install` inputs to `node-base` (#148)",
+  "pr": 148,
+  "url": "https://github.com/holepunchto/actions/pull/148",
+  "release": null,
+  "files": 4,
+  "additions": 35,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `version` and `clean-install` inputs in node-base, and `node-version` in bare-base",
+    "category": "feature",
+    "impact": "low",
+    "what": "node-base now accepts `version` (Node.js version, default lts/*) and `clean-install` (use npm clean-install), and passes them to setup-node and install-npm-dependencies. bare-base passes the same options through as `node-version` and `clean-install`. Input descriptions were also reworded.",
+    "why": "So callers can choose the Node.js version and use clean installs without wiring up the lower-level actions themselves.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass `version: 24` or `clean-install: true` to node-base, or `node-version` to bare-base. The defaults keep the previous behaviour."
+  }
+}

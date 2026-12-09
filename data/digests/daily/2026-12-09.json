@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-09",
+  "headline": "cable 2.0.0-0 changes the call API and leaves bare packing to the app, bare-module-traverse now detects ESM in untyped packages, and bark adds programmatic commands",
+  "overview": "Most of the day's work was on the Bare build and tooling chain. cable, bark, bare-stow and bare-refresh now let the host app pack bundles itself and write assets as real files. bare-module-traverse and bare-module-lexer improve ESM/CJS detection, which changes module types in packages that declare no type. bare-crypto adds HKDF and checks its inputs more strictly, and bare-tls updates its root certificates. The rest is smaller additions in hypercore, libjstl, bare-ndk and the native doctor app.",
+  "highlights": [
+    {
+      "repo": "cable",
+      "sha": "93bb966ddce9ea5b958cd6f4c213201577e40a88",
+      "reason": "This is a breaking change: string data in the programmatic call API now goes through `args`, there are new event types to handle, and apps using the `bare` target must pack the core themselves."
+    },
+    {
+      "repo": "bare-module-traverse",
+      "sha": "e1384e5b81506e861d61ca0f5f3c88fd54a90115",
+      "reason": "Files with import/export in packages that declare no type are now treated as MODULE instead of SCRIPT. Add \"type\": \"commonjs\" to keep the old behaviour."
+    },
+    {
+      "repo": "bare-native-test",
+      "sha": "4b9be871cf0c784069b3b42b05976896cba56ed2",
+      "reason": "This is a breaking change: custom runtimes now need a `harness` export, or closing the last window during a test may quit the app."
+    },
+    {
+      "repo": "bare-crypto",
+      "sha": "f732b850ff39534ea290e6476397e4c54212a5fb",
+      "reason": "Unknown numeric algorithm constants and fractional iteration counts or key lengths now throw instead of being accepted."
+    },
+    {
+      "repo": "bare-module-traverse",
+      "sha": "f8cf5be4f593ab43389a5f0c812b2be1a20916e9",
+      "reason": "preresolved() now follows only the target hosts' addons, so a missing addon for another platform no longer makes traversal fail."
+    },
+    {
+      "repo": "bark",
+      "sha": "02af0e5caae8d0d181129bf616c731a374dc50a2",
+      "reason": "Tools can now run bark commands as async generators that yield events, and bark/config adds typed configs and ESM config support."
+    },
+    {
+      "repo": "bark",
+      "sha": "1d0bede16d7d2a2ce14ae190dc3c7597686bc3f4",
+      "reason": "Config now always receives `hosts`. Apps made from the old template should change the platform check to hosts.includes('ios-arm64') so simulator builds stop using the provisioning profile."
+    },
+    {
+      "repo": "bare-crypto",
+      "sha": "64bac398d14ec4cdd1cbcebd3c6374d320428c0d",
+      "reason": "Adds HKDF key derivation through crypto.hkdf and crypto.hkdfSync. Unlike Node, the callback form runs synchronously before calling back."
+    }
+  ],
+  "stats": {
+    "changes": 27,
+    "repos": 18,
+    "by_impact": {
+      "medium": 12,
+      "none": 2,
+      "high": 3,
+      "low": 10
+    },
+    "by_category": {
+      "feature": 15,
+      "behaviour-change": 4,
+      "internal": 2,
+      "fix": 3,
+      "breaking": 2,
+      "security": 1
+    }
+  },
+  "model": "opus"
+}

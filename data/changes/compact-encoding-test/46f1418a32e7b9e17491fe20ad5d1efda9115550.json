@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-test",
+  "sha": "46f1418a32e7b9e17491fe20ad5d1efda9115550",
+  "date": "2026-11-19T12:56:16+05:30",
+  "subject": "Say when a case states its own answer (#197)",
+  "pr": 197,
+  "url": "https://github.com/holepunchto/compact-encoding-test/pull/197",
+  "release": "0.3.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Spec says a case states its own answer for reference rejections too",
+    "category": "docs",
+    "impact": "low",
+    "what": "The spec now says that a case states the format's answer as `answer` when the reference rejects bytes the format decodes, as well as when it refuses a value the format writes.",
+    "why": "The text previously mentioned only encode refusals.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do. Harnesses still read every expected answer from `answers.json`."
+  }
+}
