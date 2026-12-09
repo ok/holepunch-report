@@ -1,5 +1,7 @@
 # Holepunch Report
 
+**[hpr.zsapping.net](https://hpr.zsapping.net)**
+
 A daily, plain-language account of what changed across the public repositories of [github.com/holepunchto](https://github.com/holepunchto), written for developers who build apps on Pear, Bare and the Hypercore stack.
 
 This is a community project. It is not affiliated with Holepunch, just fond of it.
@@ -22,14 +24,14 @@ Each change also gets a category (breaking, behaviour change, security, feature,
 
 ### Feeds, for people and for agents
 
-Everything on the site is also published as RSS (Atom) and JSON Feed:
+Everything on the site is also published as RSS (Atom) and JSON Feed, under `https://hpr.zsapping.net`:
 
 | Feed | Atom | JSON Feed |
 | --- | --- | --- |
-| Daily digest | `/feed/daily.xml` | `/feed/daily.json` |
-| Weekly digest | `/feed/weekly.xml` | `/feed/weekly.json` |
-| High-impact changes only | `/feed/highlights.xml` | `/feed/highlights.json` |
-| All changes | `/feed/all.xml` | `/feed/all.json` |
+| Daily digest | [`/feed/daily.xml`](https://hpr.zsapping.net/feed/daily.xml) | [`/feed/daily.json`](https://hpr.zsapping.net/feed/daily.json) |
+| Weekly digest | [`/feed/weekly.xml`](https://hpr.zsapping.net/feed/weekly.xml) | [`/feed/weekly.json`](https://hpr.zsapping.net/feed/weekly.json) |
+| High-impact changes only | [`/feed/highlights.xml`](https://hpr.zsapping.net/feed/highlights.xml) | [`/feed/highlights.json`](https://hpr.zsapping.net/feed/highlights.json) |
+| All changes | [`/feed/all.xml`](https://hpr.zsapping.net/feed/all.xml) | [`/feed/all.json`](https://hpr.zsapping.net/feed/all.json) |
 | One repository | `/feed/repo/<name>.xml` | `/feed/repo/<name>.json` |
 
 They work fine in your feed reader of choice. They're also built to be read by machines: items have stable IDs, titles that make sense on their own, and the full what / why / what-it-means-for-your-app breakdown. The feeds are static files that need no key and allow requests from any origin.
