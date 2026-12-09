@@ -9,15 +9,15 @@ eleventyComputed:
 ---
 {% import "macros.njk" as m %}
 <div class="muted small"><a href="/repos/">Repositories</a> / {{ repo.area }}</div>
-<div class="head" style="margin-top:10px">
+<div class="head mt-10">
 <div><h1 class="mono">{{ repo.name }}</h1>{% if repo.description %}<p class="muted">{{ repo.description }}</p>{% endif %}</div>
 <div class="btns"><a class="btn" href="https://github.com/holepunchto/{{ repo.name }}">View on GitHub</a><a class="btn" href="/feed/repo/{{ repo.name }}.xml">RSS for this repo</a></div>
 </div>
-<div class="split" style="margin-top:28px">
+<div class="split mt-28">
 <div class="mainc">
 {% for w in repo.weeks %}
-<section{% if loop.first %} style="margin-top:0"{% endif %}>
-<h2><a href="/week/{{ w.id }}/" style="color:inherit">{{ w.label }}</a></h2>
+<section{% if loop.first %} class="mt-0"{% endif %}>
+<h2><a href="/week/{{ w.id }}/" class="plain">{{ w.label }}</a></h2>
 <div class="stack">{% for c in w.changes %}{{ m.full(c) }}{% endfor %}</div>
 </section>
 {% endfor %}

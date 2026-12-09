@@ -5,7 +5,7 @@ permalink: /costs/
 ---
 <div class="eyebrow">Token usage</div>
 <h1>What the summaries cost to produce</h1>
-<p class="muted" style="max-width:760px">Summaries are written by Claude ({{ report.usage.runs[0].model }}). The dollar figure is the list price of the tokens used; the project runs on a subscription, so it is a measure of consumption, not a bill.</p>
+<p class="muted measure">Summaries are written by Claude ({{ report.usage.runs[0].model }}). The dollar figure is the list price of the tokens used; the project runs on a subscription, so it is a measure of consumption, not a bill.</p>
 <div class="tiles">
 <div class="card"><div class="n">{{ report.usage.totals.changes | num }}</div><div class="muted">changes summarised</div></div>
 <div class="card"><div class="n">{{ report.usage.totals.input | num }}</div><div class="muted">input tokens</div></div>

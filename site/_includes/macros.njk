@@ -4,7 +4,7 @@
 {% macro highlight(h) %}
 <article class="card">
 <div class="meta">{{ chips(h.change) }}<a class="mono" href="/repo/{{ h.change.repo }}/"><strong>{{ h.change.repo }}</strong></a>{% if h.change.release %}<span class="mono muted">{{ h.change.release }}</span>{% endif %}<span class="muted small">{{ h.change.dayLabel }}</span></div>
-<h3><a href="{{ h.change.path }}" style="color:inherit">{{ h.change.summary.title | inline | safe }}</a></h3>
+<h3><a href="{{ h.change.path }}" class="plain">{{ h.change.summary.title | inline | safe }}</a></h3>
 <p>{{ h.change.summary.what | inline | safe }}</p>
 <p><strong>For your app:</strong> {{ h.change.summary.for_app_developers | inline | safe }}</p>
 </article>
