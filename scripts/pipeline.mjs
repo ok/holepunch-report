@@ -13,7 +13,8 @@
 //   releases/<repo>.json          version-bump commits
 //   digests/daily/<date>.json     digest per UTC day
 //   usage/<run>.json              token usage of each run
-//   state.json                    time of the last successful run
+//   state.json                    progress: last processed commit per repo, repos and
+//                                 digests to retry. A failed change is retried on the next run.
 
 import { execFile, spawn } from 'node:child_process'
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
@@ -34,14 +35,22 @@ const BUMP = /^v?(\d+\.\d+\.\d+(?:-[\w.]+)?)(?: \(#\d+\))?$/
 
 const args = parseArgs(process.argv.slice(2))
 const model = args.model || process.env.MODEL || 'opus'
-const state = readJson(`${DATA}/state.json`, {})
+const state = { heads: {}, retry: {}, pending_digests: [], ...readJson(`${DATA}/state.json`, {}) }
 const now = new Date()
 const since = new Date(args.since || state.last_run || now.getTime() - 24 * 3600 * 1000)
 const until = new Date(args.until || now)
 const only = args.repos ? new Set(args.repos.split(',')) : null
+// A run that reaches the present records its progress; a run with --until is a one-off window.
+const stateful = !args.until && !args['dry-run']
+// Scheduled runs follow each repo from its last processed commit, not by date.
+const follow = stateful && !args.since
+// pushed_at only says when a repo was last pushed, so look back generously; unchanged repos are cheap to skip.
+const listSince = follow ? new Date(since.getTime() - 48 * 3600 * 1000) : since
 const usage = { started: now.toISOString(), since: since.toISOString(), until: until.toISOString(), model, calls: [] }
 
 const touchedDays = new Set()
+const failedDays = new Set()
+let repoFailed = false
 
 // ---------------------------------------------------------------- collect
 
@@ -56,11 +65,16 @@ async function listRepos () {
     const list = await res.json()
     for (const r of list) {
       known[r.name] = { description: r.description, language: r.language, archived: r.archived, default_branch: r.default_branch, pushed_at: r.pushed_at }
-      if (new Date(r.pushed_at) >= since && !r.archived && !r.fork && (!only || only.has(r.name))) hits.push({ name: r.name, branch: r.default_branch })
+      if (new Date(r.pushed_at) >= listSince && !r.archived && !r.fork && (!only || only.has(r.name))) hits.push({ name: r.name, branch: r.default_branch })
     }
-    if (list.length < 100 || new Date(list.at(-1).pushed_at) < since) break
+    if (list.length < 100 || new Date(list.at(-1).pushed_at) < listSince) break
   }
   writeJson(`${DATA}/repos.json`, sortKeys(known))
+  if (stateful) {
+    for (const name of Object.keys(state.retry)) {
+      if (known[name] && !hits.some((h) => h.name === name) && (!only || only.has(name))) hits.push({ name, branch: known[name].default_branch })
+    }
+  }
   return hits
 }
 
@@ -75,9 +89,20 @@ async function processRepo ({ name, branch }) {
   }
   const git = async (...a) => (await exec('git', ['-C', dir, ...a], { maxBuffer: 256 * 1024 * 1024 })).stdout
 
-  const log = (await git('log', branch, '--no-merges', '--reverse', `--since=${since.toISOString()}`, `--until=${until.toISOString()}`, '--format=%H%x09%cI%x09%s'))
+  // Pick the commits to look at: everything after the last processed commit when it is
+  // known and still part of the branch, otherwise the date window.
+  const head = (await git('rev-parse', branch)).trim()
+  const old = follow ? state.heads[name] : null
+  let range = null
+  if (old) {
+    if (old === head) { settle(name, head, 0); return 'up to date' }
+    try { await git('merge-base', '--is-ancestor', old, head); range = `${old}..${head}` } catch {}
+  }
+  const from = follow && state.retry[name] && new Date(state.retry[name]) < since ? new Date(state.retry[name]) : since
+  const select = range ? [range] : [branch, `--since=${from.toISOString()}`, `--until=${until.toISOString()}`]
+  const log = (await git('log', ...select, '--no-merges', '--reverse', '--format=%H%x09%cI%x09%s'))
     .trim().split('\n').filter(Boolean).map((l) => { const [sha, date, ...s] = l.split('\t'); return { sha, date, subject: s.join('\t') } })
-  if (log.length === 0) return 'no commits on the default branch'
+  if (log.length === 0) { settle(name, head, 0); return 'no commits on the default branch' }
 
   // Version bumps mark releases; every change before a bump ships in it.
   const releases = readJson(`${DATA}/releases/${name}.json`, [])
@@ -124,7 +149,11 @@ async function processRepo ({ name, branch }) {
     if (missing.length) summaries = new Map([...summaries, ...await summarise(name, missing)])
     for (const c of batch) {
       const summary = summaries.get(c.sha)
-      if (!summary) { usage.failures = [...(usage.failures || []), { repo: name, sha: c.sha, error: 'no summary returned' }]; continue }
+      if (!summary) {
+        usage.failures = [...(usage.failures || []), { repo: name, sha: c.sha, error: 'no summary returned' }]
+        failedDays.add(new Date(c.date).toISOString().slice(0, 10))
+        continue
+      }
       const pr = c.subject.match(/\(#(\d+)\)$/)
       writeJson(changePath(name, c.sha), {
         repo: name, sha: c.sha, date: c.date, subject: c.subject, pr: pr ? Number(pr[1]) : null,
@@ -135,7 +164,16 @@ async function processRepo ({ name, branch }) {
       written++
     }
   }
+  settle(name, head, todo.length - written)
   return `${log.length} commits, ${written}/${todo.length} changes summarised`
+}
+
+// Progress only moves forward when every change up to the head has a summary.
+// Otherwise the repo is listed for retry and the next run covers the same commits again.
+function settle (name, head, failed) {
+  if (!stateful) return
+  if (failed) state.retry[name] = state.retry[name] || since.toISOString()
+  else { state.heads[name] = head; delete state.retry[name] }
 }
 
 function assignRelease (repo, version, bumpDate) {
@@ -215,10 +253,10 @@ const DIGEST_SYSTEM = 'You write the daily digest of changes across the Holepunc
 
 async function writeDigest (day) {
   const changes = allChanges().filter((c) => new Date(c.date).toISOString().slice(0, 10) === day)
-  if (!changes.length) return
+  if (!changes.length) return true
   const lines = changes.map((c) => JSON.stringify({ repo: c.repo, sha: c.sha, release: c.release, category: c.summary.category, impact: c.summary.impact, title: c.summary.title, for_app_developers: c.summary.for_app_developers }))
   const out = await claude('digest', day, DIGEST_SYSTEM, DIGEST_SCHEMA, `Date: ${day}\n\n${lines.join('\n')}`)
-  if (!out) return
+  if (!out) return false
   const known = new Set(changes.map((c) => `${c.repo}/${c.sha}`))
   writeJson(`${DATA}/digests/daily/${day}.json`, {
     date: day,
@@ -229,6 +267,7 @@ async function writeDigest (day) {
     model
   })
   console.log('Digest %s: %s', day, out.headline)
+  return true
 }
 
 function claude (kind, subject, system, schema, prompt) {
@@ -268,7 +307,7 @@ function writeUsage () {
     cache_read_tokens: sum('cache_read_tokens'), output_tokens: sum('output_tokens'), list_price_usd: Number(sum('list_price_usd').toFixed(4))
   }
   if (args['dry-run']) usage.totals = { repos: usage.calls.length, changes: sum2('changes'), diff_chars: sum2('diff_chars') }
-  else writeJson(`${DATA}/usage/${usage.started.replace(/[:.]/g, '-')}.json`, usage)
+  else if (usage.calls.length) writeJson(`${DATA}/usage/${usage.started.replace(/[:.]/g, '-')}.json`, usage)
   console.log('\nTotals: %s', JSON.stringify(usage.totals))
   if (usage.failures) console.log('Failures: %s', JSON.stringify(usage.failures))
   function sum2 (k) { return usage.calls.reduce((n, c) => n + (c[k] || 0), 0) }
@@ -303,7 +342,7 @@ async function pool (items, size, fn) {
 console.log('Window %s -> %s, model %s%s', since.toISOString(), until.toISOString(), model, args['dry-run'] ? ' (dry run)' : '')
 
 const repos = await listRepos()
-console.log('%d repositories pushed in the window', repos.length)
+console.log('%d repositories to check', repos.length)
 
 let done = 0
 await pool(repos, 4, async (repo) => {
@@ -313,11 +352,26 @@ await pool(repos, 4, async (repo) => {
   } catch (err) {
     console.error('[%d/%d] %s FAILED: %s', ++done, repos.length, repo.name, err.message)
     usage.failures = [...(usage.failures || []), { repo: repo.name, error: err.message }]
+    repoFailed = true
+    if (stateful) state.retry[repo.name] = state.retry[repo.name] || since.toISOString()
   }
 })
 
 if (!args['dry-run']) {
-  for (const day of [...touchedDays].sort()) await writeDigest(day)
-  if (!args.since && !args.until && !only) writeJson(`${DATA}/state.json`, { last_run: until.toISOString() })
+  // A digest is only written from complete data. Days with a failed change wait for the
+  // retry; when a whole repo failed its days are unknown, so every digest of this run waits.
+  const wanted = new Set([...touchedDays, ...failedDays, ...(stateful ? state.pending_digests : [])])
+  const waiting = []
+  for (const day of [...wanted].sort()) {
+    if (repoFailed || failedDays.has(day) || !(await writeDigest(day))) waiting.push(day)
+  }
+  if (waiting.length) console.log('Digests waiting for a retry: %s', waiting.join(', '))
+  if (stateful) {
+    state.pending_digests = waiting
+    if (!only) state.last_run = until.toISOString()
+    writeJson(`${DATA}/state.json`, { last_run: state.last_run, pending_digests: state.pending_digests, retry: sortKeys(state.retry), heads: sortKeys(state.heads) })
+    const retry = Object.keys(state.retry)
+    if (retry.length) console.log('Repositories to retry next run: %s', retry.join(', '))
+  }
 }
 writeUsage()
