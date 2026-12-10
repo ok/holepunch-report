@@ -1,0 +1,40 @@
+{
+  "started": "2026-12-10T06:00:36.109Z",
+  "since": "2026-12-09T20:41:31.093Z",
+  "until": "2026-12-10T06:00:36.109Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "hypercore",
+      "prompt_chars": 8835,
+      "input_tokens": 2,
+      "cache_write_tokens": 5817,
+      "cache_read_tokens": 0,
+      "output_tokens": 718,
+      "list_price_usd": 0.060904,
+      "duration_ms": 6919
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-09",
+      "prompt_chars": 12516,
+      "input_tokens": 2,
+      "cache_write_tokens": 6362,
+      "cache_read_tokens": 0,
+      "output_tokens": 1049,
+      "list_price_usd": 0.071884,
+      "duration_ms": 11254
+    }
+  ],
+  "finished": "2026-12-10T06:00:58.854Z",
+  "totals": {
+    "calls": 2,
+    "errors": 0,
+    "input_tokens": 4,
+    "cache_write_tokens": 12179,
+    "cache_read_tokens": 0,
+    "output_tokens": 1767,
+    "list_price_usd": 0.1328
+  }
+}

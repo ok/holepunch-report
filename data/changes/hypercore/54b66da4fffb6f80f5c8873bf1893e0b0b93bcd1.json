@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "54b66da4fffb6f80f5c8873bf1893e0b0b93bcd1",
+  "date": "2026-12-09T16:00:33-06:00",
+  "subject": "Small want default (#970)",
+  "pr": 970,
+  "url": "https://github.com/holepunchto/hypercore/pull/970",
+  "release": "11.41.4",
+  "files": 6,
+  "additions": 34,
+  "deletions": 43,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Small wants are now always on; compat wants mode removed and Hypercore.enable() is a no-op",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The replicator now always uses small wants: the want batch size is fixed at 4096 blocks (128 uints) and any-range wants go on the wire as `any: true` without rounding to batch boundaries. The COMPAT mode and `UPDATE_COMPAT` are removed, and `Hypercore.enable()` now does nothing. Also, `RemoteWants.hasAny` now matches any overlap between ranges, including a broadcast range that fully contains a want, and the maximum number of wants rises from 512 to 1024.",
+    "why": "The commit makes small wants the default. It also fixes `hasAny`, which missed a range that fully contained a remote's any-want, so `broadcastRange()` can now reach peers whose narrow want sits inside the broadcast range.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can drop calls to `Hypercore.enable(Hypercore.SMALL_WANTS)`. The commit message says `Hypercore.enable(0)` turns small wants off, but in the code it now does nothing, so you can no longer opt out. Peers on this version send smaller want batches and narrower any-ranges than peers still running the old compat default."
+  }
+}

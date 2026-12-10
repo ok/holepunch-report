@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-09T20:41:31.093Z",
+  "last_run": "2026-12-10T06:00:36.109Z",
   "pending_digests": [],
   "retry": {},
   "heads": {
@@ -235,7 +235,7 @@
     "hyperbeam": "aa862cb5cf79c9be01ef550438b72c766f9e3d83",
     "hyperbee2": "40da2ce00bbccc186f74dfb0450f575143a0cf22",
     "hyperbee2-bench": "045f6a032697b75302ec724edc7fc205bee182d9",
-    "hypercore": "9af447a2eb8b4d4bdccd94479bba52765c7f02be",
+    "hypercore": "a642bb89020e55d916d5606bfc988a9e0fdc31c2",
     "hypercore-sign": "000491b812599e8805e06a52d19125791c5013b6",
     "hypercore-stats": "0d3e34d1b78a833dac9d20e812a6893050115712",
     "hypercore-storage": "79f8b88b7f181445c5bc2aaccdcdb9db7832fc2d",

@@ -5,7 +5,7 @@
   "subject": "adding tailContigLength and test for it (#948)",
   "pr": 948,
   "url": "https://github.com/holepunchto/hypercore/pull/948",
-  "release": null,
+  "release": "11.41.3",
   "files": 9,
   "additions": 539,
   "deletions": 0,
