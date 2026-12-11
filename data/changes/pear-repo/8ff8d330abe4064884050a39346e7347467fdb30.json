@@ -1,0 +1,23 @@
+{
+  "repo": "pear-repo",
+  "sha": "8ff8d330abe4064884050a39346e7347467fdb30",
+  "date": "2026-12-11T02:37:24+01:00",
+  "subject": "repo-step (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/pear-repo/pull/11",
+  "release": null,
+  "files": 3,
+  "additions": 188,
+  "deletions": 75,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add repo.step() and opts.resolve; pear:// installs now spawn `pear install`; resolve emits a 'met' op",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`install()` of a `pear://` link no longer uses pear-install in-process. It now spawns `pear install <link>`, adding `--to` and `--dht-bootstrap` when those are set. That command goes through consent and reports as `script`/`output` ops instead of `app`/`path`/`placed`. `resolve()` now pushes a `{ tag: 'met', data: { tools } }` op before `final` when it passes. Other additions: a public `repo.step(command, what, opts)` that runs an arbitrary command as a lifecycle step; an `opts.resolve({ key, name })` hook that can redirect a `git+pear://` link to another core (optionally pinned by `fork`/`length`); and commands starting with `opts.invocation` are no longer asked for consent.",
+    "why": "The commit message gives no reason. The README says pear owns installing an app from a link, so that command is shown and consented to like any other spawn. `step()` is for callers that need extra steps, such as fetching a tool before a build. `resolve` lets a link whose key stands for a publisher be followed to the actual repo core.",
+    "why_source": "code-comments",
+    "for_app_developers": "Installing a `pear://` link now needs the `pear` CLI on PATH and must answer an `approve` op (or set `confirm: false`); code that waited for `app`, `path` or `placed` ops for these links should read `script`/`output` instead. Code that checks the exact op sequence from `resolve()` must allow for the new `met` op."
+  }
+}

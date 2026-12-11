@@ -1,0 +1,23 @@
+{
+  "repo": "bare-win-ui",
+  "sha": "330ee5fadc0890c2716d9effa15c5a9eba79867a",
+  "date": "2026-12-10T17:15:14+01:00",
+  "subject": "Use new event hooks (#47)",
+  "pr": 47,
+  "url": "https://github.com/holepunchto/bare-win-ui/pull/47",
+  "release": null,
+  "files": 4,
+  "additions": 34,
+  "deletions": 49,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use bare-events listener hooks to subscribe to WinRT events",
+    "category": "fix",
+    "impact": "low",
+    "what": "Event subscription now uses the `_newListener`/`_removeListener` hooks in bare-events instead of registering its own `newListener` and `removeListener` listeners. The `removeAllListeners` override is gone, and the bare-events dependency is raised to ^2.10.3.",
+    "why": "Inferred: the hooks are not ordinary listeners, so `removeAllListeners()` can no longer remove them and they do not have to be put back afterwards.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API change. `newListener` and `removeListener` events, and `listeners()`, no longer show internal observers."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pointer",
+  "sha": "391cd4bbeed942fe2137d5f92e9b91d6ca20cd7d",
+  "date": "2026-12-10T17:29:40+01:00",
+  "subject": "Fix iOS tests",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-pointer/commit/391cd4bbeed942fe2137d5f92e9b91d6ca20cd7d",
+  "release": "0.3.0",
+  "files": 1,
+  "additions": 16,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update iOS test fixtures for the new bare-ui-kit API",
+    "category": "internal",
+    "impact": "none",
+    "what": "The iOS test fixtures now use the newer bare-ui-kit constructors, the touch event API and the `change` event.",
+    "why": "The iOS tests broke after the runtime upgrade.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do; this only changes tests."
+  }
+}

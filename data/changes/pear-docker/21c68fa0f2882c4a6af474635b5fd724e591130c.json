@@ -1,0 +1,23 @@
+{
+  "repo": "pear-docker",
+  "sha": "21c68fa0f2882c4a6af474635b5fd724e591130c",
+  "date": "2026-12-10T18:15:16-06:00",
+  "subject": "Remove pear config dir from stage and remove unnecessary dependencies (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/pear-docker/pull/8",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Image build no longer keeps Pear config from `pear -v`; libatomic1 and libstdc++6 dropped",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "During the build, `pear -v` now runs with a tmpfs mounted at /root/.config/pear, so the config/state it creates is not saved in the image layer. The explicit libatomic1 and libstdc++6 apt packages were also removed.",
+    "why": "The commit message says this removes the Pear config dir from the build stage and drops dependencies it calls unnecessary. A Dockerfile comment says Pear sidecar state is tied to the build filesystem.",
+    "why_source": "commit-message",
+    "for_app_developers": "Containers now start without leftover Pear config from the build. Images built from this commit alone may be missing libatomic1 and libstdc++6; the next commit adds them back."
+  }
+}

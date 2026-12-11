@@ -1,0 +1,23 @@
+{
+  "repo": "bare-animation-frame",
+  "sha": "2800e8032a665aa450de8be769956c64f09e9bd9",
+  "date": "2026-12-10T16:16:21+01:00",
+  "subject": "Use latest runtimes (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/bare-animation-frame/pull/11",
+  "release": "0.2.0",
+  "files": 7,
+  "additions": 31,
+  "deletions": 20,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move to new major versions of the native UI runtime bindings (app-kit, foundation, gtk, win-ui)",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "Bumps bare-app-kit to ^0.5, bare-core-animation to ^0.2, bare-foundation to ^0.2, bare-gtk to ^0.6 and bare-win-ui to ^0.5, and updates the clocks to the new APIs. On macOS the display link now comes from `source.displayLinkWithTarget()` on the screen (default `Screen.mainScreen`). On iOS it uses `DisplayLink.displayLinkWithTarget()`. Linux reads the frame clock with `widget.getFrameClock()`. Run loop calls now use `RunLoop.mainRunLoop` and `RunLoop.Mode.Common`. Test helpers were updated to match.",
+    "why": "The commit message says it moves to the latest runtimes. The code changes follow the renamed APIs in those dependency releases.",
+    "why_source": "commit-message",
+    "for_app_developers": "If you pass your own target to the clock, it must be an object from the new versions: a bare-app-kit 0.5 Screen with `displayLinkWithTarget()` on macOS, or a bare-gtk 0.6 widget with `getFrameClock()` on Linux. Upgrade your own bare-app-kit, bare-gtk, bare-foundation and bare-win-ui dependencies to match, so you don't end up with two versions of each."
+  }
+}

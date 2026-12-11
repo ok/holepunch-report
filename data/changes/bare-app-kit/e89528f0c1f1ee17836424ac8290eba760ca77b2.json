@@ -5,7 +5,7 @@
   "subject": "Run tests",
   "pr": null,
   "url": "https://github.com/holepunchto/bare-app-kit/commit/e89528f0c1f1ee17836424ac8290eba760ca77b2",
-  "release": null,
+  "release": "0.5.0",
   "files": 1,
   "additions": 1,
   "deletions": 1,

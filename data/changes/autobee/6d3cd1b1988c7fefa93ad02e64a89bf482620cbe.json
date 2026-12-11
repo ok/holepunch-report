@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "6d3cd1b1988c7fefa93ad02e64a89bf482620cbe",
+  "date": "2026-12-10T14:39:54Z",
+  "subject": "fix: discard stale trust lookups after a view change (#406)",
+  "pr": 406,
+  "url": "https://github.com/holepunchto/autobee/pull/406",
+  "release": null,
+  "files": 5,
+  "additions": 963,
+  "deletions": 27,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Discard trust answers that resolve after an undo or fast-forward replaces the view",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Trust lookups now belong to an epoch. An undo or a fast-forward landing advances the epoch and pauses trust. Any `isTrusted`/`mostRecentTrusted` answer still in flight when that happens resolves to false/null and is not cached. While paused, only pinned keys count as trusted, and genesis/indexer trust does not apply. Writers whose head lookup was cut off this way retry against the restored view once trust resumes. Fast-forward runs caught up by a move are cancelled, and a newer advertised head gets its own attempt.",
+    "why": "An answer computed against the old view could grant trust or fast-forward ownership after the view had been undone or replaced.",
+    "why_source": "commit-message",
+    "for_app_developers": "Your `isTrusted`/`mostRecentTrusted` hooks may be called again after an undo or landing, and answers that arrive after the view changed are ignored. Use `pin()` for keys that must stay trusted across view changes. Positives already cached before a landing are kept; an undo clears them."
+  }
+}

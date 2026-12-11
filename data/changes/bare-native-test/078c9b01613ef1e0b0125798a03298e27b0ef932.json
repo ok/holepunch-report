@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-test",
+  "sha": "078c9b01613ef1e0b0125798a03298e27b0ef932",
+  "date": "2026-12-10T10:49:57+01:00",
+  "subject": "Update example",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-native-test/commit/078c9b01613ef1e0b0125798a03298e27b0ef932",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "README example uses PascalCase Window constants",
+    "category": "docs",
+    "impact": "low",
+    "what": "In the README example, Window.STYLE_MASK.TITLED is now Window.StyleMask.Titled and Window.BACKING_STORE_TYPE.BUFFERED is now Window.BackingStoreType.Buffered.",
+    "why": "The commit message only says \"Update example\". The rename suggests the window module now names these constants in PascalCase.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use the PascalCase constant names from the updated example. If your window module still uses the old names, check which names it exports."
+  }
+}

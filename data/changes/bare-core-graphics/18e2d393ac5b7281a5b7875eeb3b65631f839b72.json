@@ -1,0 +1,23 @@
+{
+  "repo": "bare-core-graphics",
+  "sha": "18e2d393ac5b7281a5b7875eeb3b65631f839b72",
+  "date": "2026-12-10T10:09:06+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-core-graphics/commit/18e2d393ac5b7281a5b7875eeb3b65631f839b72",
+  "release": "0.1.0",
+  "files": 29,
+  "additions": 1667,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release of Core Graphics bindings: Path, MutablePath and Color for macOS and iOS",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the module's first API. Path has createWithRect, createWithEllipseInRect, createWithRoundedRect, createMutableCopy, getBoundingBox, isEmpty and equalToPath. MutablePath adds moveToPoint, addLineToPoint, addCurveToPoint, addRect, addArc and closeSubpath, all chainable. Color has createSRGB, getAlpha, getNumberOfComponents, getComponents and equalToColor. Objects are shared with other addons through bare-foundation-registry, and prebuilds are provided for darwin x64/arm64, iOS arm64 and the iOS simulator.",
+    "why": "Lets apps create paths and colors that other addons accept, such as bare-core-animation shape layers and bare-core-text frames (stated in the README).",
+    "why_source": "code-comments",
+    "for_app_developers": "Each method has the same name and argument order as its Core Graphics function. Pass every argument, using null for NULL (undefined throws), and compare objects with equalToPath or equalToColor rather than ===. Mutability is not checked, so only call MutablePath methods on a MutablePath."
+  }
+}

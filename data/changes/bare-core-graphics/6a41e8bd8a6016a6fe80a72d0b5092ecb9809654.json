@@ -1,0 +1,23 @@
+{
+  "repo": "bare-core-graphics",
+  "sha": "6a41e8bd8a6016a6fe80a72d0b5092ecb9809654",
+  "date": "2026-12-10T09:48:51+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-core-graphics/commit/6a41e8bd8a6016a6fe80a72d0b5092ecb9809654",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with only the module name and description.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-foundation-registry",
+  "sha": "8444f464c71fce8a6af018a34c267585ecad4624",
+  "date": "2026-12-10T09:43:10+01:00",
+  "subject": "Make adoption check and string conversion more strict",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-foundation-registry/commit/8444f464c71fce8a6af018a34c267585ecad4624",
+  "release": "0.2.0",
+  "files": 5,
+  "additions": 88,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "adopt() rejects undefined and non-objects; stricter URL reads and UTF-16 string output",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`adopt()` now returns null only for `null`. It throws a `TypeError` that names the new optional `name` argument for `undefined` or any other non-object. `bare_foundation_read_value()` throws when Foundation cannot parse a URL instead of passing `nil` on. A new `bare_foundation_from_string()` returns JS strings as UTF-16, or `null` for `nil`, and is now used for string values, URL hrefs and dictionary keys. An `NSRange` field set to `NSNotFound` is now returned as -1.",
+    "why": "The title says the goal is stricter adoption checks and string conversion. Code comments add that `UTF8String` returns NULL for strings with unpaired surrogates, and that before macOS 14 and iOS 17 Foundation parses fewer URLs than JS `URL` does.",
+    "why_source": "code-comments",
+    "for_app_developers": "Pass `null`, not `undefined`, to mean nil when calling `adopt()`, and pass a `name` if you want clearer error messages. Expect a TypeError for URLs that Foundation cannot parse on older OS versions, and expect -1 for `NSNotFound` range fields."
+  }
+}

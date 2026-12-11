@@ -1,0 +1,23 @@
+{
+  "repo": "bare-web-kit",
+  "sha": "8037acbe65e60635c1b1ba9f7e59417a173a19f3",
+  "date": "2026-12-10T10:57:01+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-web-kit/commit/8037acbe65e60635c1b1ba9f7e59417a173a19f3",
+  "release": "0.3.0",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build prebuilds on macOS 15 CI runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now run on macos-15 instead of macos-14.",
+    "why": "Not stated; the commit only moves CI to the newer runner image.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

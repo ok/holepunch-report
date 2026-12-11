@@ -1,0 +1,23 @@
+{
+  "repo": "bare-winrt-registry",
+  "sha": "5ec111ff9f41403cc02d48acdae7a86f2a125f55",
+  "date": "2026-12-10T14:30:06+01:00",
+  "subject": "Only accept `null` as none (#5)",
+  "pr": 5,
+  "url": "https://github.com/holepunchto/bare-winrt-registry/pull/5",
+  "release": "0.2.0",
+  "files": 4,
+  "additions": 85,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "adopt() now throws on undefined and non-objects; only null means none",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "`adopt()` used to return `null` for both `null` and `undefined`. It now returns `null` only for `null` and throws a `TypeError` for `undefined` and any other non-object value. A new optional third argument, `name`, sets the argument name shown in the error message. The default is 'object'. The TypeScript overloads were updated to match, and JS-side tests were added.",
+    "why": "The commit title says only `null` should count as none. This matches native `nullptr` arguments, and the change also catches invalid values early with a clear error.",
+    "why_source": "commit-message",
+    "for_app_developers": "Find any `adopt()` calls that might receive `undefined` and convert those values to `null` first. Otherwise the call now throws. You can pass the argument's name as the third parameter to get clearer error messages."
+  }
+}

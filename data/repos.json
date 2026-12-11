@@ -11,7 +11,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T17:15:18Z"
+    "pushed_at": "2026-12-10T21:12:22Z"
   },
   "awesome-pears": {
     "description": "Official collection of awesome things regarding Pears",
@@ -67,7 +67,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-03T18:02:37Z"
+    "pushed_at": "2026-12-10T16:04:57Z"
   },
   "bare-ansi-escapes": {
     "description": "Parse and produce ANSI escape sequences",
@@ -88,7 +88,7 @@
     "language": "Objective-C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T16:21:25Z"
+    "pushed_at": "2026-12-10T16:13:09Z"
   },
   "bare-async-context": {
     "description": "Async context propagation for Bare",
@@ -235,14 +235,21 @@
     "language": "Objective-C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T18:07:39Z"
+    "pushed_at": "2026-12-10T09:52:40Z"
+  },
+  "bare-core-graphics": {
+    "description": "Core Graphics bindings for Bare",
+    "language": "Objective-C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T09:37:59Z"
   },
   "bare-core-text": {
     "description": "Core Text bindings for Bare",
     "language": "Objective-C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T18:07:04Z"
+    "pushed_at": "2026-12-10T09:52:42Z"
   },
   "bare-cpu-info": {
     "description": "libcpuinfo bindings for Bare",
@@ -256,7 +263,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T11:50:23Z"
+    "pushed_at": "2026-12-10T12:18:50Z"
   },
   "bare-daemon": {
     "description": "Create and manage daemon processes in JavaScript",
@@ -375,14 +382,14 @@
     "language": "Objective-C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T17:45:12Z"
+    "pushed_at": "2026-12-10T09:37:53Z"
   },
   "bare-foundation-registry": {
     "description": "A registry of live Foundation objects, shared by Bare addons",
     "language": "Objective-C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T19:32:14Z"
+    "pushed_at": "2026-12-10T09:15:17Z"
   },
   "bare-fs": {
     "description": "Native file system operations for Bare",
@@ -397,6 +404,13 @@
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-11-30T09:34:45Z"
+  },
+  "bare-gobject-registry": {
+    "description": "A registry of live GObject instances, shared by Bare addons",
+    "language": "C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T13:38:55Z"
   },
   "bare-gpac": {
     "description": "GPAC bindings for Bare",
@@ -417,7 +431,7 @@
     "language": "C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-07T14:11:50Z"
+    "pushed_at": "2026-12-10T16:12:57Z"
   },
   "bare-hc": {
     "description": "Bare bindings for libhc",
@@ -634,7 +648,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T09:44:46Z"
+    "pushed_at": "2026-12-10T20:36:06Z"
   },
   "bare-native-doctor": {
     "description": "The Bare Native doctor application",
@@ -655,14 +669,14 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-04T20:00:00Z"
+    "pushed_at": "2026-12-10T15:21:26Z"
   },
   "bare-native-test": {
     "description": "Run tests inside native apps built with Bare",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T15:00:56Z"
+    "pushed_at": "2026-12-10T09:50:05Z"
   },
   "bare-navigation-android": {
     "description": "Android navigation controls and handlers for Bare",
@@ -746,7 +760,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-04T15:32:59Z"
+    "pushed_at": "2026-12-10T16:53:49Z"
   },
   "bare-posix": {
     "description": "POSIX-specific bindings for Bare",
@@ -795,7 +809,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T09:44:50Z"
+    "pushed_at": "2026-12-10T12:38:56Z"
   },
   "bare-refresh-build": {
     "description": "The application builder for bare-refresh",
@@ -1257,7 +1271,21 @@
     "language": "Objective-C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T17:41:39Z"
+    "pushed_at": "2026-12-10T16:16:32Z"
+  },
+  "bare-ui-kit-touch": {
+    "description": "Synthesized UIKit touches for testing Bare apps on iOS",
+    "language": "Objective-C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T13:15:20Z"
+  },
+  "bare-uniform-type-identifiers": {
+    "description": "UniformTypeIdentifiers bindings for Bare",
+    "language": "Objective-C",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T09:37:55Z"
   },
   "bare-unpack": {
     "description": "Bundle unpacking for Bare",
@@ -1334,14 +1362,14 @@
     "language": "Objective-C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T17:43:58Z"
+    "pushed_at": "2026-12-10T12:18:40Z"
   },
   "bare-web-kit-gtk": {
     "description": "WebKitGTK bindings for Bare",
     "language": "C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-03T19:09:53Z"
+    "pushed_at": "2026-12-10T15:13:44Z"
   },
   "bare-webp": {
     "description": "WebP support for Bare",
@@ -1362,7 +1390,14 @@
     "language": "C++",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-07T08:43:50Z"
+    "pushed_at": "2026-12-10T16:15:16Z"
+  },
+  "bare-winrt-registry": {
+    "description": "A registry of live WinRT objects, shared by Bare addons",
+    "language": "C++",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T13:38:50Z"
   },
   "bare-ws": {
     "description": "WebSocket library for JavaScript",
@@ -1397,7 +1432,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T10:13:32Z"
+    "pushed_at": "2026-12-10T12:57:47Z"
   },
   "beam": {
     "description": "1-1 end-to-end P2P encrypted pipe on Pear",
@@ -1439,14 +1474,14 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-03T08:16:20Z"
+    "pushed_at": "2026-12-10T09:41:42Z"
   },
   "blind-peer-docker": {
     "description": "Docker image for blind-peer",
     "language": "Dockerfile",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-08T13:02:51Z"
+    "pushed_at": "2026-12-10T14:30:06Z"
   },
   "blind-peer-muxer": {
     "description": "Protomux channel muxer for blind peers",
@@ -1467,7 +1502,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T07:45:44Z"
+    "pushed_at": "2026-12-10T11:40:53Z"
   },
   "blind-peering-cli": {
     "description": "CLI for blind-peering",
@@ -1482,6 +1517,13 @@
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-11-20T15:09:57Z"
+  },
+  "blind-push-gateway-docker": {
+    "description": "Docker image for blind-push-gateway",
+    "language": null,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-10T08:56:58Z"
   },
   "blind-relay-service": {
     "description": "CLI for running blind relays",
@@ -1733,7 +1775,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-02T14:58:28Z"
+    "pushed_at": "2026-12-10T16:51:52Z"
   },
   "dl-native": {
     "description": "Dynamic library JavaScript bindings for Node.js",
@@ -1978,7 +2020,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T23:02:03Z"
+    "pushed_at": "2026-12-10T17:02:06Z"
   },
   "hypercore-sign": {
     "description": "Sign and verify Hypercores",
@@ -1999,7 +2041,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-26T14:56:05Z"
+    "pushed_at": "2026-12-10T08:40:54Z"
   },
   "hyperdb": {
     "description": "P2P first database",
@@ -2041,14 +2083,14 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-10T03:44:44Z"
+    "pushed_at": "2026-12-11T02:11:03Z"
   },
   "hyperlogger": {
     "description": "Small, hardened logger for Holepunch modules, silent until the app turns it on",
     "language": null,
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-08T17:13:14Z"
+    "pushed_at": "2026-12-10T15:29:22Z"
   },
   "hyperschema-c": {
     "description": "C code generation for Hyperschema",
@@ -2503,14 +2545,14 @@
     "language": "Dockerfile",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-01T19:27:24Z"
+    "pushed_at": "2026-12-11T00:35:21Z"
   },
   "pear-docs": {
     "description": null,
     "language": null,
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T21:23:15Z"
+    "pushed_at": "2026-12-10T17:32:32Z"
   },
   "pear-install": {
     "description": "Install Pear and Pear Applications",
@@ -2531,7 +2573,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-08T00:05:28Z"
+    "pushed_at": "2026-12-11T01:23:49Z"
   },
   "pear-mobile": {
     "description": "Embeddable Pear runtime for mobile applications",
@@ -2545,7 +2587,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-08T14:39:11Z"
+    "pushed_at": "2026-12-11T01:37:49Z"
   },
   "pear-runtime": {
     "description": "Embeddable Runtime library for Pear with P2P OTA updates, Bare workers and storage APIs",
@@ -2650,7 +2692,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-10T05:57:18Z"
+    "pushed_at": "2026-12-10T07:54:11Z"
   },
   "rpc": {
     "description": "RPC over the Hyperswarm DHT",

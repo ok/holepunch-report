@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-cli",
+  "sha": "75e1b143cfa6e3cd1dd3a6084bac5f009df5cda4",
+  "date": "2026-12-10T10:28:05+01:00",
+  "subject": "add blobGarbageCollectionAgeCutOff, periodicCompactionSeconds (#70)",
+  "pr": 70,
+  "url": "https://github.com/holepunchto/blind-peer-cli/pull/70",
+  "release": "1.18.0",
+  "files": 1,
+  "additions": 18,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New RocksDB flags for blob GC age cutoff and periodic compaction, with defaults that are always applied",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Adds two advanced CLI flags. `--rocksdb-blob-gc-age-cutoff` (float 0-1, default 0.5) sets which blob files count as old for garbage collection. `--rocksdb-periodic-compaction-seconds` (int, default 30 days, 0 disables) sets how old SST files must be before they can be compacted without new writes. Both values are now always passed to storage as `blobGarbageCollectionAgeCutOff` and `periodicCompactionSeconds`, even when the flags are not set.",
+    "why": "The commit message only names the two options. The diff shows the goal is to let operators tune RocksDB blob garbage collection and compaction from the CLI.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "After upgrading, existing blind peers run with a blob GC age cutoff of 0.5 and 30-day periodic compaction, so disk usage and compaction activity may change. Use the new flags to choose other values, or pass 0 to `--rocksdb-periodic-compaction-seconds` to turn periodic compaction off."
+  }
+}

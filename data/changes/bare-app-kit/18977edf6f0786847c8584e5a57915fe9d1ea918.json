@@ -5,7 +5,7 @@
   "subject": "Break cyclic test dependency",
   "pr": null,
   "url": "https://github.com/holepunchto/bare-app-kit/commit/18977edf6f0786847c8584e5a57915fe9d1ea918",
-  "release": null,
+  "release": "0.5.0",
   "files": 9,
   "additions": 289,
   "deletions": 21,

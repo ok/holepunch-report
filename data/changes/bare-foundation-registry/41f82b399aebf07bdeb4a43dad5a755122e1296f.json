@@ -5,7 +5,7 @@
   "subject": "Add value converters (#8)",
   "pr": 8,
   "url": "https://github.com/holepunchto/bare-foundation-registry/pull/8",
-  "release": null,
+  "release": "0.1.2",
   "files": 6,
   "additions": 505,
   "deletions": 2,

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-foundation",
+  "sha": "8161759e2259a88cdc26c17f877187e643d93f72",
+  "date": "2026-12-10T10:17:16+01:00",
+  "subject": "Write down API conventions and align bindings (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/bare-foundation/pull/6",
+  "release": "0.2.0",
+  "files": 45,
+  "additions": 3735,
+  "deletions": 55,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Rename RunLoop APIs to Foundation names and add NotificationCenter, AttributedString, UndoManager and more",
+    "category": "breaking",
+    "impact": "high",
+    "what": "RunLoop.main/current are renamed to RunLoop.mainRunLoop/currentRunLoop, and RunLoop.MODE.DEFAULT/COMMON is now RunLoop.Mode.Default/Common. Calling the RunLoop or ProcessInfo constructor directly now throws a TypeError, and every wrapper gets a static [registry.from]. The commit adds Object, NotificationCenter, Notification, OperationQueue, URLRequest, AttributedString, MutableAttributedString, UndoManager, Value and a macOS-only RectEdge constant, and adds docs/conventions.md describing how names and values map from Foundation to JavaScript.",
+    "why": "To write down one set of API conventions, where each binding maps to a single Foundation API under its own name, and to bring the existing bindings in line with them.",
+    "why_source": "commit-message",
+    "for_app_developers": "Replace RunLoop.main, RunLoop.current and RunLoop.MODE.* with mainRunLoop, currentRunLoop and Mode.Default/Mode.Common. Don't construct RunLoop or ProcessInfo directly. You can now observe and post notifications, build attributed strings and use NSUndoManager from JavaScript."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-foundation-registry",
+  "sha": "bad2aeacfacebf3f9c055617fd58998d20bee996",
+  "date": "2026-12-10T10:10:56+01:00",
+  "subject": "Add `bare_foundation_to_string()`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-foundation-registry/commit/bad2aeacfacebf3f9c055617fd58998d20bee996",
+  "release": "0.2.1",
+  "files": 2,
+  "additions": 12,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add public `bare_foundation_to_string()`; JS strings now reach Foundation as UTF-16",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The internal string helper is now public as `bare_foundation_to_string()`. It copies a JS string into an `NSString` as UTF-16 rather than UTF-8, so unpaired surrogates and NUL characters are kept. Value and dictionary reads use it, and a dictionary key that cannot be converted to UTF-8 now gets an empty name in error messages.",
+    "why": "So that native code can turn a JS string into an `NSString` without loss, matching `bare_foundation_from_string()` in the other direction.",
+    "why_source": "code-comments",
+    "for_app_developers": "Call `bare_foundation_to_string()` only on a value you have already checked is a string. Strings with lone surrogates or NULs now reach Foundation unchanged."
+  }
+}

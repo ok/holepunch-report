@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gtk",
+  "sha": "647e46e5dfd36c102216eebe68ab5751248005a2",
+  "date": "2026-12-10T15:40:07+01:00",
+  "subject": "Write down API conventions and align bindings (#41)",
+  "pr": 41,
+  "url": "https://github.com/holepunchto/bare-gtk/pull/41",
+  "release": "0.6.0",
+  "files": 153,
+  "additions": 5786,
+  "deletions": 2618,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Rework the API to map one-to-one onto GTK names, with conventions documented in docs/conventions.md",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Bindings are renamed and reshaped to follow GTK/GObject Introspection naming. Constants are now grouped into enum objects exported at the top level (e.g. `Orientation.HORIZONTAL`), and the `constants` and `text` exports are gone. Many members changed: `label.text` is now `label.label`, `window.defaultSize` is now `defaultWidth`/`defaultHeight`, getter-only values are now methods (e.g. `getFirstChild()`), `clipboard.readTextAsync(cancellable)` returns a promise, `clipboard.formats` is a `ContentFormats`, and `Adjustment` can be constructed and its `valueChanged` event carries no arguments. New classes include `Layout`, `Context`, `FontDescription`, `Cancellable`, `ContentFormats` and `EventSequence`, plus `Application.addWindow()`/`removeWindow()`.",
+    "why": "The commit sets down written API conventions so that each API maps to exactly one GTK, GDK, GLib, Gio or Pango API under the same name, and changes the bindings to match.",
+    "why_source": "commit-message",
+    "for_app_developers": "Expect to migrate most call sites: change constants to the enum objects, rename properties and events (e.g. `notify::cursorPosition`), and switch clipboard reads to promises. Errors from GTK now carry `code` and `domain`, strings that contain NUL bytes throw `TypeError`, and exceptions thrown in listeners are reported as uncaught exceptions."
+  }
+}

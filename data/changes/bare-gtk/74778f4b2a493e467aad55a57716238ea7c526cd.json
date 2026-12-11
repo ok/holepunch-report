@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gtk",
+  "sha": "74778f4b2a493e467aad55a57716238ea7c526cd",
+  "date": "2026-12-10T17:12:54+01:00",
+  "subject": "Use new event hooks (#43)",
+  "pr": 43,
+  "url": "https://github.com/holepunchto/bare-gtk/pull/43",
+  "release": null,
+  "files": 3,
+  "additions": 24,
+  "deletions": 39,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Track signal listeners through bare-events hooks instead of internal listeners",
+    "category": "internal",
+    "impact": "low",
+    "what": "GObject now overrides the `_newListener`/`_removeListener` hooks from bare-events to connect and disconnect GTK signals. It no longer registers its own `newListener`/`removeListener` listeners or overrides `removeAllListeners()`. The minimum bare-events version goes up to ^2.10.3.",
+    "why": "bare-events now provides hooks for listener changes, so the workaround that registered observer listeners and re-added them after `removeAllListeners()` is no longer needed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API changes. Hidden internal listeners no longer appear on `newListener`/`removeListener`, and apps need bare-events 2.10.3 or later."
+  }
+}

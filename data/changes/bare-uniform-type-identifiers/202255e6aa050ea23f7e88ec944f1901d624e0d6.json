@@ -1,0 +1,23 @@
+{
+  "repo": "bare-uniform-type-identifiers",
+  "sha": "202255e6aa050ea23f7e88ec944f1901d624e0d6",
+  "date": "2026-12-10T09:49:53+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-uniform-type-identifiers/commit/202255e6aa050ea23f7e88ec944f1901d624e0d6",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with only the module name and a one-line description.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

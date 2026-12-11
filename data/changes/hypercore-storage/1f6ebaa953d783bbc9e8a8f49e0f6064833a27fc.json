@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore-storage",
+  "sha": "1f6ebaa953d783bbc9e8a8f49e0f6064833a27fc",
+  "date": "2026-12-10T09:34:50+01:00",
+  "subject": "pass periodicCompactionSeconds, enableBlobDirectWrite and blobDirectWritePartitions (#141)",
+  "pr": 141,
+  "url": "https://github.com/holepunchto/hypercore-storage/pull/141",
+  "release": "3.5.0",
+  "files": 3,
+  "additions": 47,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Pass periodicCompactionSeconds, enableBlobDirectWrite and blobDirectWritePartitions to RocksDB",
+    "category": "feature",
+    "impact": "low",
+    "what": "The column family setup now reads three new Storage options and passes them to RocksDB: periodicCompactionSeconds (default 0), enableBlobDirectWrite (default false) and blobDirectWritePartitions (default 1). The rocksdb-native dependency is raised from ^3.18.0 to ^3.21.1.",
+    "why": "The commit message says these RocksDB tuning options are now passed down. The new test checks that they, and the existing options, reach the column family.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can now set these options on the Storage constructor. Defaults are unchanged. If you set enableBlobDirectWrite, the test shows you must also set allowConcurrentMemtableWrite: false."
+  }
+}

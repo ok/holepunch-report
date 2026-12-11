@@ -1,0 +1,23 @@
+{
+  "repo": "bare-win-ui",
+  "sha": "5416d0bc2d4b59924c2a5ab1bc56bfa4e3129cf9",
+  "date": "2026-12-10T15:17:57+01:00",
+  "subject": "Write down API conventions and align bindings (#44)",
+  "pr": 44,
+  "url": "https://github.com/holepunchto/bare-win-ui/pull/44",
+  "release": "0.5.0",
+  "files": 228,
+  "additions": 6686,
+  "deletions": 6019,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Align the whole API with WinUI/WinRT naming and types, and document the conventions",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Adds docs/conventions.md and reworks the bindings to follow it. Enums are now exported by name (such as `Stretch`, `ContentDialogButton` and `DispatcherShutdownMode`), which replaces the removed `constants` and `text` exports and `Application.DISPATCHER_SHUTDOWN_MODE`. Listeners now receive event-args objects such as `RoutedEventArgs` and `PointerRoutedEventArgs`, and failed calls throw an `Error` whose `code` is the unsigned HRESULT. `undefined` is no longer accepted in place of `null`, and struct arguments must give every field, so `SolidColorBrush` now takes `{ a, r, g, b }` directly. URIs are returned as `URL` objects. New classes include `CanvasDevice`, `ContentControl`, `InputScope`, `ResourceDictionary`, `TextElement` and `AddPackageOptions`, and `AppWindow` gains `resize`, `resizeClient` and `clientSize`.",
+    "why": "To give every class, method, property and event a predictable 1:1 mapping to the WinUI/WinRT API of the same name.",
+    "why_source": "commit-message",
+    "for_app_developers": "Expect to rewrite most app code: switch to the exported enums, read event args in your listeners, pass full structs and `null` rather than `undefined`, and update `AppWindow.show()`, `Run` and the text APIs. Use docs/conventions.md as the reference while migrating."
+  }
+}

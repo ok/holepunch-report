@@ -1,0 +1,23 @@
+{
+  "repo": "bare-refresh",
+  "sha": "648f33e6086c68ae3f4bd9246294e935a70b99c5",
+  "date": "2026-12-10T13:31:58+01:00",
+  "subject": "Handle Windows drives (#20)",
+  "pr": 20,
+  "url": "https://github.com/holepunchto/bare-refresh/pull/20",
+  "release": "0.1.7",
+  "files": 2,
+  "additions": 27,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Asset keys that include a Windows drive letter now write to a valid path",
+    "category": "fix",
+    "impact": "low",
+    "what": "When writing assets to the assets directory, Refresh now strips colons from each bundle key before joining it to the directory. A key such as `/C:/app/icon.png` therefore becomes `<assets>/C/app/icon.png`. A test covers a bundle rooted above its drives.",
+    "why": "Bundles that span drives keep the drive letter in their keys, and a Windows path can't contain a colon in that position, so writing those assets failed.",
+    "why_source": "code-comments",
+    "for_app_developers": "Bundles that span Windows drives can now be refreshed with the `assets` option. Those assets are written under a folder named after the drive letter (for example `C/`) inside the assets directory. Any key that contains a colon now has its colons removed from the written path."
+  }
+}

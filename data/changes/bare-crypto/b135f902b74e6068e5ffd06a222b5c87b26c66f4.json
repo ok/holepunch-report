@@ -1,0 +1,23 @@
+{
+  "repo": "bare-crypto",
+  "sha": "b135f902b74e6068e5ffd06a222b5c87b26c66f4",
+  "date": "2026-12-10T11:43:11+01:00",
+  "subject": "Add stricter hash and buffer checks (#60)",
+  "pr": 60,
+  "url": "https://github.com/holepunchto/bare-crypto/pull/60",
+  "release": "1.18.0",
+  "files": 4,
+  "additions": 163,
+  "deletions": 20,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Validate hash, salt, info and iterations more strictly in PBKDF2 and HKDF",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "PBKDF2 and HKDF deriveBits now check their parameters through new shared helpers. The hash must be SHA-1, SHA-256, SHA-384 or SHA-512 (any letter case); other hashes throw NOT_SUPPORTED, and a missing or malformed hash throws TypeError. Salt and info must be an ArrayBuffer or ArrayBufferView, and ArrayBuffer values are now accepted. PBKDF2 iterations must be a number. RangeErrors from the underlying primitives, and a null PBKDF2 length, now surface as OPERATION_ERROR.",
+    "why": "Makes parameter validation and error types follow the WebCrypto spec instead of passing unchecked values to the native primitives.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Calls that pass unsupported hashes, missing salt or info, or non-numeric iterations now reject early with TypeError or NOT_SUPPORTED, so check any error handling that relied on the old errors. You can now pass plain ArrayBuffers for salt and info."
+  }
+}

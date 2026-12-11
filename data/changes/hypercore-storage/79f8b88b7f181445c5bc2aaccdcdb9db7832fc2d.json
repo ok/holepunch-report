@@ -5,7 +5,7 @@
   "subject": "compact for whole range (#138)",
   "pr": 138,
   "url": "https://github.com/holepunchto/hypercore-storage/pull/138",
-  "release": null,
+  "release": "3.5.0",
   "files": 2,
   "additions": 37,
   "deletions": 2,

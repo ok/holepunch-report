@@ -1,0 +1,23 @@
+{
+  "repo": "bare-crypto",
+  "sha": "6a8150edae88cc53638415a89a0e16d6cb62e070",
+  "date": "2026-12-10T11:31:59+01:00",
+  "subject": "HKDF support in SubtleCrypto (#59)",
+  "pr": 59,
+  "url": "https://github.com/holepunchto/bare-crypto/pull/59",
+  "release": "1.18.0",
+  "files": 5,
+  "additions": 210,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add HKDF support to SubtleCrypto importKey, deriveBits and deriveKey",
+    "category": "feature",
+    "impact": "medium",
+    "what": "SubtleCrypto can now import raw HKDF keys and use them in deriveBits and deriveKey, with salt, info and a SHA hash. Imported HKDF keys cannot be extractable, only allow the 'deriveKey'/'deriveBits' usages, and can only be imported in 'raw' format. Typings now include the HKDF overloads.",
+    "why": "Adds the WebCrypto HKDF algorithm, which was missing, so it can be used through the standard API.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can now call importKey('raw', secret, 'HKDF', false, [...]) and then deriveBits or deriveKey with { name: 'HKDF', hash, salt, info }. A length that is not a multiple of 8, or is too large, throws OPERATION_ERROR."
+  }
+}

@@ -5,7 +5,7 @@
   "subject": "Always pass `hosts` and only use provisioning profile for device builds (#12)",
   "pr": 12,
   "url": "https://github.com/holepunchto/bark/pull/12",
-  "release": null,
+  "release": "0.2.6",
   "files": 7,
   "additions": 19,
   "deletions": 13,

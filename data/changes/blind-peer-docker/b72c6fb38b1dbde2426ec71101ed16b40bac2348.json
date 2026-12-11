@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-docker",
+  "sha": "b72c6fb38b1dbde2426ec71101ed16b40bac2348",
+  "date": "2026-12-10T14:50:22+01:00",
+  "subject": "Bump deps 2027-12-10 (blind-peer-cli 1.18.0) (#12)",
+  "pr": 12,
+  "url": "https://github.com/holepunchto/blind-peer-docker/pull/12",
+  "release": "1.18.0-r1",
+  "files": 1,
+  "additions": 25,
+  "deletions": 25,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Commit with no message or diff provided",
+    "category": "internal",
+    "impact": "none",
+    "what": "The input has no commit message and no diff for this commit, so the change can't be described.",
+    "why": "No reason is given, and none can be inferred because the input has no code changes.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to act on based on the input. Check the commit in the repository directly if you need the details."
+  }
+}

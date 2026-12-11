@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "851e7338b0d92ff01bafadb7bc156af8b36c6653",
+  "date": "2026-12-10T20:32:14+01:00",
+  "subject": "faster `Dialer.settle()` (#126)",
+  "pr": 126,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/126",
+  "release": null,
+  "files": 3,
+  "additions": 11,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Make Dialer.settle() faster by checking only peers at the current order and using a backoff lookup table",
+    "category": "performance",
+    "impact": "low",
+    "what": "When `Dialer.settle()` counts peers at the order currently being processed, it now looks only at peers in that order range, using a new `OrderedSet.range(start, end)` helper, instead of going through every peer. `Peer.backoffDuration()` now reads from a fixed table of whole-millisecond delays (1s, 2.5s, 6s, 15s, 37s, 91s, 225s, 555s, 10min) instead of calling `Math.exp`. The table's last entry is the 10-minute maximum, so the separate cap in `retryAt` was removed.",
+    "why": "The commit title asks for a faster `settle()` and says not to iterate all peers. It also says the lookup table gives whole-number orders and better performance.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed: dial retry timing should match the old schedule to within a millisecond, and the old 10-minute cap still applies. If you call the internal `Peer.backoffDuration()` directly, it now returns whole numbers and stops at 10 minutes; before, it returned decimals and had no upper limit."
+  }
+}

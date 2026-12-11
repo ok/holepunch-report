@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ui-kit",
+  "sha": "735dcdf556957eaba9e43f97bb6e0526a93bf796",
+  "date": "2026-12-10T17:16:29+01:00",
+  "subject": "Use new event hooks (#32)",
+  "pr": 32,
+  "url": "https://github.com/holepunchto/bare-ui-kit/pull/32",
+  "release": null,
+  "files": 5,
+  "additions": 45,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix events not firing for listeners added after removeAllListeners",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Views and view controllers now turn native event reporting on and off through bare-events' _newListener/_removeListener hooks instead of their own 'newListener'/'removeListener' listeners. The bare-events dependency is raised to ^2.10.3.",
+    "why": "Calling removeAllListeners() also removed the internal newListener listener, so a listener added afterwards never received events. A new test covers this case.",
+    "why_source": "tests",
+    "for_app_developers": "Listeners added after removeAllListeners() on a view or controller now receive events. A subclass that overrides _newListener or _removeListener must call super."
+  }
+}

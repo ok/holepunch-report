@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pointer",
+  "sha": "88bc72e3778d1704d54337fcd117b7ea361ad609",
+  "date": "2026-12-10T17:10:22+01:00",
+  "subject": "Use latest runtimes (#30)",
+  "pr": 30,
+  "url": "https://github.com/holepunchto/bare-pointer/pull/30",
+  "release": "0.3.0",
+  "files": 7,
+  "additions": 124,
+  "deletions": 65,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move to the latest runtime bindings (bare-app-kit 0.5, bare-win-ui 0.5, bare-gtk 0.6 API)",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Dependencies are bumped: bare-app-kit ^0.5, bare-foundation ^0.2, bare-animation-frame ^0.2 and bare-win-ui ^0.5. The macOS and Linux backends now use the newer binding APIs. On macOS that means `Type`/`Mask` enums, `sharedApplication` and `mouseEventWithType`. On Linux it means `view.getWidth()`, `getNative()`, `getSurface().getXid()`, `getSurfaceTransform()` and object-shaped points. Test fixtures and the test harness were updated to match.",
+    "why": "The commit title says it moves to the latest runtimes. The diff shows the code being adapted to their renamed and reshaped APIs.",
+    "why_source": "commit-message",
+    "for_app_developers": "Upgrade your app's UI runtime bindings, such as bare-gtk 0.6, bare-app-kit 0.5 and bare-win-ui 0.5, to the same versions as this release. On Linux, views from older bare-gtk versions lack `getNative()`/`getWidth()` and will throw. On macOS, the pointer now relies on the bare-app-kit 0.5 API from its own dependency."
+  }
+}

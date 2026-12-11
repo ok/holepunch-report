@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native",
+  "sha": "2afcbb21f91e10e0209ae5809ee665722e05a295",
+  "date": "2026-12-10T18:23:34+01:00",
+  "subject": "Use latest runtimes and add top-level `Application` API (#47)",
+  "pr": 47,
+  "url": "https://github.com/holepunchto/bare-native/pull/47",
+  "release": null,
+  "files": 89,
+  "additions": 1614,
+  "deletions": 799,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Add top-level Application API with a 'quit' event, move to the latest platform runtimes",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "Adds an exported `Application` event emitter. Its `quit` event fires when the user asks to quit (Command-Q on macOS, or closing the last window on macOS and Linux). While it has listeners, the app stays open. All platform code moves to the newer bare-app-kit, bare-ui-kit, bare-gtk and bare-win-ui APIs. Some results change: on macOS the app now gets a main menu with Quit and Edit items, and closing the last window quits it. On Linux, dismissing an alert now resolves to 0 instead of the last button's index. On iOS, each changed touch emits its own pointer event with its own `pointerId`.",
+    "why": "The commit title gives the goal: adopt the latest runtimes and expose quit handling. The type docs say the event lets an app finish work, such as closing storage, before it quits.",
+    "why_source": "commit-message",
+    "for_app_developers": "To clean up before quitting, listen for `Application.on('quit', ...)` and call `Bare.exit()` when done. It never fires on Windows, iOS or Android. Check any code that relies on the Linux alert dismissal index, on single touch events on iOS, or on macOS staying open after the last window closes."
+  }
+}

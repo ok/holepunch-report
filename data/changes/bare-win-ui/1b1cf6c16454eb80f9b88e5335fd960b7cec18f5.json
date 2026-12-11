@@ -1,0 +1,23 @@
+{
+  "repo": "bare-win-ui",
+  "sha": "1b1cf6c16454eb80f9b88e5335fd960b7cec18f5",
+  "date": "2026-12-10T15:47:41+01:00",
+  "subject": "Add separate `CoreWebView2` bindings (#45)",
+  "pr": 45,
+  "url": "https://github.com/holepunchto/bare-win-ui/pull/45",
+  "release": "0.5.0",
+  "files": 13,
+  "additions": 202,
+  "deletions": 204,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Split CoreWebView2 out of WebView2; the web view no longer starts on construction",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Adds a `CoreWebView2` class with `settings`, `navigate()`, `navigateToString()` and `openDevToolsWindow()`. `WebView2` loses `ready()`, `settings`, `navigate()` and `openDevToolsWindow()`, and gains `coreWebView2` (`null` until started), `ensureCoreWebView2Async()`, `reload()`, `goBack()` and `goForward()`. `WebView2.navigateToString()` is now synchronous and returns `this`.",
+    "why": "To remove the one exception to the 1:1 API conventions by binding CoreWebView2 as its own class, as WinRT does.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Replace `await view.ready()` with `await view.ensureCoreWebView2Async()`, then use `view.coreWebView2.settings` and `view.coreWebView2.navigate(...)`. A new `WebView2` no longer starts itself, so you must call `ensureCoreWebView2Async()` yourself."
+  }
+}

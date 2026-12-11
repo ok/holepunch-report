@@ -1,0 +1,23 @@
+{
+  "repo": "bare-app-kit",
+  "sha": "aaaaf6e2acf723cf69d2ed1faa4fa3c1787067d5",
+  "date": "2026-12-10T11:00:18+01:00",
+  "subject": "Write down API conventions and align bindings (#39)",
+  "pr": 39,
+  "url": "https://github.com/holepunchto/bare-app-kit/pull/39",
+  "release": "0.5.0",
+  "files": 294,
+  "additions": 10452,
+  "deletions": 9235,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "API rewritten to mirror AppKit names, initializers, constants and delegates one-to-one",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The whole binding now follows a new docs/conventions.md: constructors take AppKit's designated initializer arguments flattened (e.g. `new Window(x, y, w, h, styleMask, backing, defer)` instead of an options object), methods and properties use AppKit selector names (`beginSheetModalForWindow`, `appearanceNamed`, `Application.sharedApplication`), and constants move from UPPER_CASE (`STYLE_MASK.TITLED`) to Swift-style groups (`StyleMask.Titled`). Completion handlers now return promises, delegate return values become function properties (e.g. `shouldTerminate`, `shouldTerminateAfterLastWindowClosed`), and setters throw a `TypeError` on wrong types or `undefined`. `AttributedString`, `UndoManager`, `ContentType`, `TextMeasurer` and `defaultMenu` are removed. New wrappers include `ColorSpace`, `LayoutDimension`, `RunningApplication`, `Scroller`, `StatusBar`, `CollectionViewLayout` and `WorkspaceOpenConfiguration`, plus top-level enums such as `TextAlignment`.",
+    "why": "To document one consistent rule for turning AppKit APIs into JavaScript and bring every binding in line with it.",
+    "why_source": "commit-message",
+    "for_app_developers": "Expect to rewrite most calls: switch to positional constructors, the new constant names, AppKit method names and promise-based sheets and panels. Get attributed strings and undo managers from bare-foundation now, and build your own menu, since `defaultMenu` is gone. `Application` is now a class, so use `Application.sharedApplication`."
+  }
+}

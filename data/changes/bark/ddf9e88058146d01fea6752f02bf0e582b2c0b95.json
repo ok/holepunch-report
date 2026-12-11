@@ -5,7 +5,7 @@
   "subject": "Add `.gitattributes`",
   "pr": null,
   "url": "https://github.com/holepunchto/bark/commit/ddf9e88058146d01fea6752f02bf0e582b2c0b95",
-  "release": null,
+  "release": "0.2.6",
   "files": 1,
   "additions": 1,
   "deletions": 0,

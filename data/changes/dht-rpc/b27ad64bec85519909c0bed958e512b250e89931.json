@@ -1,0 +1,23 @@
+{
+  "repo": "dht-rpc",
+  "sha": "b27ad64bec85519909c0bed958e512b250e89931",
+  "date": "2026-12-10T10:50:28-06:00",
+  "subject": "stats: count requests per query and emit query-close (#148)",
+  "pr": 148,
+  "url": "https://github.com/holepunchto/dht-rpc/pull/148",
+  "release": null,
+  "files": 4,
+  "additions": 100,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Count requests per query, flag background queries and emit a 'query-close' event",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`node.stats.queries` now includes `requests` and `background: { total, requests }`. Each query has new public fields: `requests`, `background`, `seeded`, `cached` and `fromTable`. The old private `_seeded` and `_fromTable` fields were renamed to `seeded` and `fromTable`. The node emits `'query-close'` whenever a query is destroyed, whether it finished, failed or was destroyed early, including internal bootstrap and refresh queries.",
+    "why": "The commit message says the goal is metrics: counting requests per query, exposing how each query was seeded, and signalling when a query closes.",
+    "why_source": "commit-message",
+    "for_app_developers": "Listen to `node.on('query-close', q)` to read per-query request counts and see where each query got its first candidates. To leave out internal queries, check `q.background` or subtract `stats.queries.background`. Request counts cover only requests sent while iterating, not commits, down hints or retransmissions."
+  }
+}

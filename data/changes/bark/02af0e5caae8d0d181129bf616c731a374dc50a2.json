@@ -5,7 +5,7 @@
   "subject": "Expose commands (#11)",
   "pr": 11,
   "url": "https://github.com/holepunchto/bark/pull/11",
-  "release": null,
+  "release": "0.2.6",
   "files": 29,
   "additions": 982,
   "deletions": 216,

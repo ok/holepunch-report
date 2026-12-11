@@ -5,7 +5,7 @@
   "subject": "Run tests",
   "pr": null,
   "url": "https://github.com/holepunchto/bare-ui-kit/commit/1268951982f617abcbc135ea428b2a072d0e1ffc",
-  "release": null,
+  "release": "0.5.0",
   "files": 1,
   "additions": 1,
   "deletions": 1,

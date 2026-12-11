@@ -1,0 +1,23 @@
+{
+  "repo": "pear-docker",
+  "sha": "22786be5ad6c488afe939a07729492576f1d0bdf",
+  "date": "2026-12-10T18:35:19-06:00",
+  "subject": "put back deps (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/pear-docker/pull/9",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Restore libatomic1 and libstdc++6 to the image",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Adds libatomic1 and libstdc++6 back to the apt install list. The tmpfs mount for `pear -v` from the previous commit stays in place.",
+    "why": "The commit message only says \"put back deps\". The comment removed in the previous commit said Pear needs libatomic1 and sodium-native needs libstdc++6, so they were most likely still required.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use this or a later build. Pear and native modules such as sodium-native get their runtime libraries again."
+  }
+}

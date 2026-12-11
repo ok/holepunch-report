@@ -1,0 +1,23 @@
+{
+  "repo": "bare-core-text",
+  "sha": "34e799fb9561241a0868f8ee1a5620586f35b313",
+  "date": "2026-12-10T10:41:46+01:00",
+  "subject": "Write down API conventions and align bindings (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/bare-core-text/pull/8",
+  "release": "0.2.0",
+  "files": 22,
+  "additions": 849,
+  "deletions": 259,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Framesetter now mirrors Core Text: measure() removed, createFrame, Frame, Line and frame constants added",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`new Framesetter()`, `measure()` and `measureAttributed()` are gone. The new API maps one-to-one onto Core Text: `Framesetter.createWithAttributedString()`, `suggestFrameSizeWithConstraints()`, which returns `{ result, fitRange }`, and `createFrame()`, which returns a `Frame` that has `getLines()` and `getVisibleStringRange()`. `Line` has `getStringRange()`. The module also exports frame attribute keys and the `FrameProgression` and `FramePathFillRule` enums. Arguments are checked strictly, `bare-foundation-registry` is now ^0.2.0, and `docs/conventions.md` describes the mapping rules.",
+    "why": "The commit sets down API conventions so that each binding matches one Core Text function under the same name, and rewrites the existing bindings to follow them.",
+    "why_source": "commit-message",
+    "for_app_developers": "Replace `framesetter.measure(...)` with an `AttributedString` from bare-foundation, then call `Framesetter.createWithAttributedString(str).suggestFrameSizeWithConstraints(0, 0, null, width, Infinity)`. Pass every argument (`null` for NULL; `undefined` throws), and count lines yourself with `createFrame(...).getLines().length` because the `lines` count and the width rounding are gone. The framesetter no longer caches text for you."
+  }
+}

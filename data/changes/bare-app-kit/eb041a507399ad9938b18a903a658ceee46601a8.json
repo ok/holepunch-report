@@ -5,7 +5,7 @@
   "subject": "Update `bare-native-test`",
   "pr": null,
   "url": "https://github.com/holepunchto/bare-app-kit/commit/eb041a507399ad9938b18a903a658ceee46601a8",
-  "release": null,
+  "release": "0.5.0",
   "files": 1,
   "additions": 1,
   "deletions": 1,

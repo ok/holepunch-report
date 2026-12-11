@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-10",
+  "headline": "Bare's native UI bindings (app-kit, ui-kit, gtk, win-ui, foundation, web-kit) now use platform names one-to-one in breaking 0.x releases",
+  "overview": "Most of the day's work was a coordinated breaking rewrite of Bare's native UI bindings. bare-app-kit 0.5, bare-ui-kit 0.5, bare-gtk 0.6, bare-win-ui 0.5, bare-foundation 0.2, bare-core-animation 0.2, bare-core-text 0.2, bare-web-kit 0.3 and bare-web-kit-gtk 0.6 now use their platform's API names directly, and the registries now reject `undefined` in `adopt()`. Dependent modules like bare-pointer and bare-animation-frame moved to the new versions, so apps should upgrade the whole set together. On the P2P side, bare-crypto gained HKDF with stricter checks on its inputs, and rocksdb-native fixed `blockCache: false`. autobee now drops trust answers that arrive after the view has changed.",
+  "highlights": [
+    {
+      "repo": "bare-app-kit",
+      "sha": "aaaaf6e2acf723cf69d2ed1faa4fa3c1787067d5",
+      "reason": "The macOS API now uses AppKit names and constructors one-to-one, so most app code needs rewriting. `defaultMenu` is gone and `Application` is now a class accessed through `sharedApplication`."
+    },
+    {
+      "repo": "bare-win-ui",
+      "sha": "5416d0bc2d4b59924c2a5ab1bc56bfa4e3129cf9",
+      "reason": "The Windows API now matches WinUI/WinRT naming and types. `WebView2` no longer starts on construction, so you must call `ensureCoreWebView2Async()` yourself."
+    },
+    {
+      "repo": "bare-gtk",
+      "sha": "647e46e5dfd36c102216eebe68ab5751248005a2",
+      "reason": "GTK bindings now use GTK names one-to-one, with enum objects, renamed properties and events, and promise-based clipboard reads. Most Linux call sites need migrating."
+    },
+    {
+      "repo": "bare-ui-kit",
+      "sha": "f5d8e0c6aa2d4fbcf32ac0fc22e1b40b80e4dd7c",
+      "reason": "The iOS API is renamed to UIKit names (e.g. `viewDidLayoutSubviews`). Attributed strings and keyboard notifications now come from bare-foundation."
+    },
+    {
+      "repo": "bare-foundation",
+      "sha": "8161759e2259a88cdc26c17f877187e643d93f72",
+      "reason": "RunLoop APIs are renamed (`mainRunLoop`, `Mode.Default`), and the release adds NotificationCenter, AttributedString and UndoManager, which the other Apple bindings now rely on."
+    },
+    {
+      "repo": "bare-web-kit",
+      "sha": "307d020a01fcd01ff684ad3eb374f4f9dce5a174",
+      "reason": "WebView now takes a positional constructor and loads pages with `loadRequest(URLRequest...)`, and load calls can no longer be chained. bare-web-kit-gtk also renamed `loadURI`/`loadHTML` to `loadUri`/`loadHtml`."
+    },
+    {
+      "repo": "bare-native",
+      "sha": "2afcbb21f91e10e0209ae5809ee665722e05a295",
+      "reason": "Adds an `Application` 'quit' event for cleanup before exit (it never fires on Windows, iOS or Android) and moves to the new runtimes. Alert indexes on Linux, touch events on iOS and macOS's behaviour after the last window closes may have changed."
+    },
+    {
+      "repo": "bare-crypto",
+      "sha": "6a8150edae88cc53638415a89a0e16d6cb62e070",
+      "reason": "SubtleCrypto now supports HKDF. PBKDF2 and HKDF also validate hash, salt, info and iterations more strictly, so check any error handling that relied on the old errors."
+    }
+  ],
+  "stats": {
+    "changes": 46,
+    "repos": 32,
+    "by_impact": {
+      "medium": 13,
+      "high": 16,
+      "low": 9,
+      "none": 8
+    },
+    "by_category": {
+      "behaviour-change": 5,
+      "breaking": 15,
+      "fix": 5,
+      "docs": 3,
+      "feature": 7,
+      "internal": 10,
+      "performance": 1
+    }
+  },
+  "model": "opus"
+}

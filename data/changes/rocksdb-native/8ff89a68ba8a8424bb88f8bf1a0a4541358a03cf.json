@@ -1,0 +1,23 @@
+{
+  "repo": "rocksdb-native",
+  "sha": "8ff89a68ba8a8424bb88f8bf1a0a4541358a03cf",
+  "date": "2026-12-10T08:20:37+01:00",
+  "subject": "Fix disabling the block cache for a column family (#145)",
+  "pr": 145,
+  "url": "https://github.com/holepunchto/rocksdb-native/pull/145",
+  "release": "3.21.1",
+  "files": 2,
+  "additions": 13,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Passing `blockCache: false` now actually disables the block cache",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Block cache options are now read only when `blockCache` is a non-null object. Before this, `blockCache: false` passed the `null` check, so undefined fields were read from `false` and used as cache arguments. Now `false` leaves the default arguments in place and no block cache is configured. A new test checks that `rocksdb.block-cache-capacity` is undefined in that case.",
+    "why": "Disabling the block cache for a column family with `blockCache: false` did not work as intended.",
+    "why_source": "commit-message",
+    "for_app_developers": "`blockCache: false` now turns off the block cache, as the new test shows when combined with `tableCacheIndexAndFilterBlocks: false`. If you passed `false` before, the cache setup you get may change."
+  }
+}

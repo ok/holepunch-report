@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ui-kit",
+  "sha": "f5d8e0c6aa2d4fbcf32ac0fc22e1b40b80e4dd7c",
+  "date": "2026-12-10T11:06:37+01:00",
+  "subject": "Write down API conventions and align bindings (#28)",
+  "pr": 28,
+  "url": "https://github.com/holepunchto/bare-ui-kit/pull/28",
+  "release": "0.5.0",
+  "files": 110,
+  "additions": 3828,
+  "deletions": 1589,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Rename the API to match UIKit names and add docs/conventions.md",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Classes, methods, properties, events and constants now use UIKit's names. Examples: Font.systemFontOfSize, Color.colorWithRed, BezierPath.moveToPoint/addLineToPoint, PascalCase constant groups such as Font.Weight.Bold and View.ContentMode, and top-level enums such as TextAlignment. The options-object constructors are gone: Window now takes a scene and views take (x, y, width, height). Scene.connected becomes Application.sharedApplication.connectedScenes, AlertController and AlertAction are built through factory methods, and AttributedString moves to bare-foundation. New bindings: Touch, Event, TraitCollection, TextRange/TextPosition, WindowScene, MutableParagraphStyle, view.layer and CGColor/CGPath.",
+    "why": "To write down one consistent rule, where each API maps to exactly one UIKit API under the same name, and to bring the bindings in line with it.",
+    "why_source": "commit-message",
+    "for_app_developers": "Expect to update most call sites. Follow the README and docs/conventions.md for the new names (for example, 'didLayoutSubviews' is now 'viewDidLayoutSubviews' and AlertAction's 'selected' event becomes a handler argument). Use bare-foundation's AttributedString with the AttributedStringKey constants, and observe keyboard changes through NotificationCenter."
+  }
+}

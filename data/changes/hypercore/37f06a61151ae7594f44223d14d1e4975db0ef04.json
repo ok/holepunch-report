@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "37f06a61151ae7594f44223d14d1e4975db0ef04",
+  "date": "2026-12-10T11:02:02-06:00",
+  "subject": "Fix flaky tests that had race between appending & `.update()` call (#976)",
+  "pr": 976,
+  "url": "https://github.com/holepunchto/hypercore/pull/976",
+  "release": null,
+  "files": 1,
+  "additions": 6,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix flaky tailContiguousLength tests by waiting for the 'append' event instead of update()",
+    "category": "internal",
+    "impact": "none",
+    "what": "Two tailContiguousLength tests now wait for the replica's 'append' event instead of calling update({ wait: true }) after each append.",
+    "why": "update() could resolve before the peer had seen the new length, which caused intermittent test failures.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do. Only tests changed."
+  }
+}

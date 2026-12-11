@@ -1,0 +1,23 @@
+{
+  "repo": "bare-web-kit",
+  "sha": "307d020a01fcd01ff684ad3eb374f4f9dce5a174",
+  "date": "2026-12-10T10:54:07+01:00",
+  "subject": "Write down API conventions and align bindings (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/bare-web-kit/pull/6",
+  "release": "0.3.0",
+  "files": 19,
+  "additions": 790,
+  "deletions": 166,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "WebView API now mirrors WebKit: positional constructor, URLRequest loading, Navigation return values",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The WebView constructor now takes positional arguments: (x, y, width, height[, configuration]) or no arguments. It replaces the old options object. loadRequest takes a bare-foundation URLRequest instead of a URL string. loadHTMLString requires a baseURL (null, a string or a URL). loadRequest, loadHTMLString, reload and reloadFromOrigin return a Navigation or null instead of the view. The frame setter needs all four fields, and inspectable throws on systems older than macOS 13.3 / iOS 16.4. Arguments are now type-checked and throw TypeError. The commit also adds WebViewConfiguration (applicationNameForUserAgent, suppressesIncrementalRendering), Navigation, and webView.layer / webView.configuration getters.",
+    "why": "The bindings were aligned with newly documented conventions in docs/conventions.md, under which each API maps one-to-one onto a WebKit API with the same name.",
+    "why_source": "commit-message",
+    "for_app_developers": "Update calls: use `new WebView(x, y, w, h)` and `loadRequest(URLRequest.requestWithURL(url))`, pass `null` as baseURL to loadHTMLString, and stop chaining after load/reload calls. Set every frame field, and guard `inspectable` on older OS versions. bare-foundation-registry moves to ^0.2.0, and bare-core-animation becomes a new dependency."
+  }
+}

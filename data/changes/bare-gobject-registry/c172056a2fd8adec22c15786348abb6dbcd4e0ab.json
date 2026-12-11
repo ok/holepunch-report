@@ -1,0 +1,23 @@
+{
+  "repo": "bare-gobject-registry",
+  "sha": "c172056a2fd8adec22c15786348abb6dbcd4e0ab",
+  "date": "2026-12-10T14:30:10+01:00",
+  "subject": "Support boxed values (#6)",
+  "pr": 6,
+  "url": "https://github.com/holepunchto/bare-gobject-registry/pull/6",
+  "release": "0.2.0",
+  "files": 2,
+  "additions": 231,
+  "deletions": 22,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Support boxed values; handle format changes and unclaimed instances are now freed from the main loop",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Adds `bare_gobject_tag_boxed()` and `bare_gobject_read_boxed()`, so boxed types such as `GdkContentFormats` can be tagged, wrapped, claimed and passed between addons. The registry keeps its own copy made with `g_boxed_copy()`. `bare_gobject_read_tag()` now throws a `TypeError` when given a boxed tag. The carrier type tag used by `handle()`/`adopt()` has a new value. Instances that are no longer claimed, and those held only by carriers, are now freed from a GLib main-loop source at default priority instead of directly in the GC finalizer.",
+    "why": "Boxed types are not GObjects, so the registry needs their type to copy and free them. Freeing an instance can run GTK code that calls into JavaScript, and a finalizer cannot do that because it runs during garbage collection.",
+    "why_source": "code-comments",
+    "for_app_developers": "Rebuild all addons that share instances against this version: the carrier type tag changed, so `adopt()` will reject handles made by addons built with an older header. Expect unclaimed instances to be freed on a later main-loop iteration rather than straight after GC, and use `bare_gobject_read_boxed()` with the expected GType to read boxed values."
+  }
+}

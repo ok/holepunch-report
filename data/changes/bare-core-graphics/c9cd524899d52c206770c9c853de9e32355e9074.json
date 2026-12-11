@@ -1,0 +1,23 @@
+{
+  "repo": "bare-core-graphics",
+  "sha": "c9cd524899d52c206770c9c853de9e32355e9074",
+  "date": "2026-12-10T10:12:18+01:00",
+  "subject": "Only test on macOS",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-core-graphics/commit/c9cd524899d52c206770c9c853de9e32355e9074",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: run tests only on the macOS target",
+    "category": "internal",
+    "impact": "none",
+    "what": "CI still builds the iOS job but skips `npm test` there.",
+    "why": "Tests can only run on the macOS host.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

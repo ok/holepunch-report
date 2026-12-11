@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-react",
+  "sha": "051c11334adbaf55d0ea27ac3d0ba7db636c9c79",
+  "date": "2026-12-10T16:20:09+01:00",
+  "subject": "Update typings",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-native-react/commit/051c11334adbaf55d0ea27ac3d0ba7db636c9c79",
+  "release": null,
+  "files": 2,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Docs and typings say <image> source can be a file: URL, e.g. from import.meta.asset()",
+    "category": "docs",
+    "impact": "low",
+    "what": "The README and the JSDoc on ImageProps.source now say `source` takes either a file path or a `file:` URL, such as one returned by `import.meta.asset()`. The type is still `string | null`.",
+    "why": "The commit message only says \"Update typings\". The diff suggests the goal was to document that `file:` URLs, including ones from `import.meta.asset()`, are valid image sources.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can pass a `file:` URL from `import.meta.asset()` straight to `<image source>`. No code changes are needed."
+  }
+}

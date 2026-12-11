@@ -1,0 +1,23 @@
+{
+  "repo": "bare-core-animation",
+  "sha": "49b6f66a50d97d7d3c45c7da566cfe559aceaadf",
+  "date": "2026-12-10T10:41:36+01:00",
+  "subject": "Write down API conventions and align bindings (#10)",
+  "pr": 10,
+  "url": "https://github.com/holepunchto/bare-core-animation/pull/10",
+  "release": "0.2.0",
+  "files": 22,
+  "additions": 872,
+  "deletions": 478,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bindings now match Core Animation names: colors and paths come from bare-core-graphics, Layer.of removed",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The commit adds docs/conventions.md and changes the API to follow it. Removed: `Layer.of(view)` (use the view's `layer` from bare-app-kit or bare-ui-kit) and `Layer.CORNER_MASK` (use the exported `CornerMask.LayerMinXMinYCorner` and the other values). `insertSublayer` is now `insertSublayerAtIndex`. Colors and `path` now take and return bare-core-graphics `Color`/`Path` objects or `null`, not `{red,green,blue,alpha}` objects or NSBezierPath/UIBezierPath. `transform` is now an `{m11..m44}` object, not a 16-number array. `convertRect*` methods take flat `x, y, width, height, layer` arguments. The `layer` argument of `convert*` is required, though it can be `null`. `new DisplayLink()` now throws: use `DisplayLink.displayLinkWithTarget()` on iOS or `view.displayLinkWithTarget()` on macOS (macOS 14+). ShapeLayer gains getters for path, colors, `lineWidth` and `lineDashPattern`.",
+    "why": "To make each API map to one Core Animation API under the same name, with consistent value types and argument checks, as the new conventions document describes.",
+    "why_source": "commit-message",
+    "for_app_developers": "Switch to bare-core-graphics `Color`/`Path`, `view.layer`, `CornerMask`, `insertSublayerAtIndex`, `{m11..m44}` transforms and the new display link factories. Struct setters such as `frame` now need every field, `undefined` no longer stands for `nil`, and wrong types or non-integer `maskedCorners`/index values now throw `TypeError`."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-app-kit",
+  "sha": "563f21d22248f551f897ed666a2405517da24c80",
+  "date": "2026-12-10T17:13:06+01:00",
+  "subject": "Use new event hooks (#41)",
+  "pr": 41,
+  "url": "https://github.com/holepunchto/bare-app-kit/pull/41",
+  "release": null,
+  "files": 9,
+  "additions": 78,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Events keep firing after removeAllListeners() and new listeners are added",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Window, View, Menu, MenuItem, Toolbar and ToolbarItem now track listeners through the `_newListener`/`_removeListener` hooks in bare-events instead of registering their own `newListener`/`removeListener` listeners. The bare-events requirement is raised to ^2.10.3.",
+    "why": "Calling `removeAllListeners()` also removed the internal tracking listeners, so AppKit was never asked to report events for listeners added afterwards. A new test checks that `didResize` fires in this case.",
+    "why_source": "tests",
+    "for_app_developers": "Listeners added after `removeAllListeners()` now receive events. Because of this change, the module needs bare-events 2.10.3 or later."
+  }
+}

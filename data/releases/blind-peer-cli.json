@@ -23,5 +23,10 @@
     "version": "1.17.0",
     "sha": "bc5fcecf3eec785c18dba2b4d040f9b41a7e392c",
     "date": "2026-12-03T09:16:16+01:00"
+  },
+  {
+    "version": "1.18.0",
+    "sha": "6cbd57dba37129ceffbc592cdbcc3e4a044c2757",
+    "date": "2026-12-10T16:41:40+07:00"
   }
 ]

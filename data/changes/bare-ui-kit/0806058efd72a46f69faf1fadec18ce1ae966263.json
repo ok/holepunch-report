@@ -5,7 +5,7 @@
   "subject": "Break cyclic test dependency",
   "pr": null,
   "url": "https://github.com/holepunchto/bare-ui-kit/commit/0806058efd72a46f69faf1fadec18ce1ae966263",
-  "release": null,
+  "release": "0.5.0",
   "files": 8,
   "additions": 97,
   "deletions": 16,

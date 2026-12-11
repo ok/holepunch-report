@@ -5,7 +5,7 @@
   "subject": "Make nullish check stricter",
   "pr": null,
   "url": "https://github.com/holepunchto/bare-foundation-registry/commit/d448f30f45d79fc1aea2a9a1beda0c791214be10",
-  "release": null,
+  "release": "0.1.2",
   "files": 1,
   "additions": 15,
   "deletions": 2,

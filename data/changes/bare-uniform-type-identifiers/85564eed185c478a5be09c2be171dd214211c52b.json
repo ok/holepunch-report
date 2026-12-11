@@ -1,0 +1,23 @@
+{
+  "repo": "bare-uniform-type-identifiers",
+  "sha": "85564eed185c478a5be09c2be171dd214211c52b",
+  "date": "2026-12-10T10:07:08+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-uniform-type-identifiers/commit/85564eed185c478a5be09c2be171dd214211c52b",
+  "release": "0.1.0",
+  "files": 23,
+  "additions": 1346,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First release of UTType bindings for Bare: the Type class and the UTCoreTypes constants",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds a `Type` class that wraps `UTType`. It has static lookups `typeWithIdentifier`, `typeWithFilenameExtension` and `typeWithMIMEType`, each returning `null` when no type is found. It has read-only properties `identifier`, `preferredFilenameExtension`, `preferredMIMEType`, `localizedDescription`, `dynamic`, `declared` and `publicType`, plus `conformsToType()`. The `UTCoreTypes.h` constants are exported without the `UT` prefix (for example `TypePlainText`). Wrappers are shared through `bare-foundation-registry`. Builds target macOS and iOS.",
+    "why": "Gives Bare apps access to Apple's UniformTypeIdentifiers framework, with one JavaScript API per native API, as docs/conventions.md describes.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Call the static lookup methods or read the exported constants to get a type; `new Type()` is not supported. `TypeCSS`, `TypeTarArchive` and `TypeGeoJSON` are `null` before macOS 15 and iOS 18. Passing `null` or `undefined` where a type or string is required throws a `TypeError`."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-web-kit-gtk",
+  "sha": "9c7e4c0fd6af2a8551b2ffc8eefdb2f4e1b753b2",
+  "date": "2026-12-10T16:03:10+01:00",
+  "subject": "Write down API conventions and align bindings (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/bare-web-kit-gtk/pull/19",
+  "release": "0.6.0",
+  "files": 14,
+  "additions": 344,
+  "deletions": 63,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rename loadURI/loadHTML to loadUri/loadHtml, make Settings constructible and settable, document conventions",
+    "category": "breaking",
+    "impact": "high",
+    "what": "`loadURI` is renamed to `loadUri` and `loadHTML` to `loadHtml`. `loadHtml(content, baseUri)` now requires both arguments: `baseUri` must be a string or `null`, and `undefined` throws a TypeError. It used to default to `about:blank`. `Settings` is now exported and can be constructed with `new Settings()`. `webView.settings` can now be set, and only to a Settings object. WebView and Settings now extend the bare-gtk widget and GObject classes and are registered with bare-gtk's wrapper, so a web view that GTK hands back (for example from `getFirstChild()`) comes back as the same `WebView` instance. The dependencies move to bare-gtk ^0.6.0 and bare-gobject-registry ^0.2.0, and a new docs/conventions.md explains how WebKitGTK names and types map to JavaScript.",
+    "why": "To write down one set of rules for turning WebKitGTK's API into JavaScript, following GObject Introspection naming and nullability, and to bring the existing bindings in line with them.",
+    "why_source": "commit-message",
+    "for_app_developers": "Rename `loadURI` and `loadHTML` calls to `loadUri` and `loadHtml`, and pass `null` (or a URI) explicitly as the second argument to `loadHtml`. Upgrade to bare-gtk ^0.6.0. You can now create a `Settings` object and assign it to `webView.settings`."
+  }
+}

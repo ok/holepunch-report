@@ -1,0 +1,23 @@
+{
+  "repo": "bare-app-kit",
+  "sha": "fb0ef77ab9afaa118f4dd4f7e28618d5d47aa7dd",
+  "date": "2026-12-10T11:06:59+01:00",
+  "subject": "Fix example",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-app-kit/commit/fb0ef77ab9afaa118f4dd4f7e28618d5d47aa7dd",
+  "release": "0.5.0",
+  "files": 1,
+  "additions": 11,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "README example updated to the new positional constructors",
+    "category": "docs",
+    "impact": "low",
+    "what": "The README usage example now builds Window, TextField and Button with positional initializer arguments instead of options objects.",
+    "why": "The previous example still used the old options-object constructors, which the API rewrite had replaced.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use the README example as a reference for the new constructor signatures."
+  }
+}

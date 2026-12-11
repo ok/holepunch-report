@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ui-kit-touch",
+  "sha": "08188bb861a9f45ad2b691d7f3be6a3ebf64c47a",
+  "date": "2026-12-10T14:15:17+01:00",
+  "subject": "Update dependencies and inline test helpers (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/bare-ui-kit-touch/pull/4",
+  "release": null,
+  "files": 3,
+  "additions": 51,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Move to bare-foundation-registry 0.2 and bare-ui-kit 0.5; inline test frame helper",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The runtime dependency bare-foundation-registry goes from ^0.1.0 to ^0.2.0. Dev dependencies move to bare-ui-kit ^0.5.0 and bare-native-test ^0.3.0, and bare-animation-frame is swapped for bare-core-animation and bare-foundation. The README example now uses the bare-ui-kit 0.5 API: `new Window(Application.sharedApplication.connectedScenes[0])`. The tests now carry their own afterAnimationFrame helper built on DisplayLink.",
+    "why": "The commit message only says it updates dependencies and inlines the test helpers. The diff shows the module and its tests being moved to the newer bare-foundation and bare-ui-kit 0.x APIs.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The module now pulls in bare-foundation-registry 0.2, a 0.x minor bump. Check that your app's bare-foundation and bare-ui-kit versions match it (the tests use bare-ui-kit 0.5). If you follow the README, switch to the `Application.sharedApplication.connectedScenes[0]` window setup."
+  }
+}

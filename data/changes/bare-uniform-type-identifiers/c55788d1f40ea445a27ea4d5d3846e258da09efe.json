@@ -1,0 +1,23 @@
+{
+  "repo": "bare-uniform-type-identifiers",
+  "sha": "c55788d1f40ea445a27ea4d5d3846e258da09efe",
+  "date": "2026-12-10T10:15:43+01:00",
+  "subject": "Update registry",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-uniform-type-identifiers/commit/c55788d1f40ea445a27ea4d5d3846e258da09efe",
+  "release": "0.1.0",
+  "files": 2,
+  "additions": 2,
+  "deletions": 11,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Use the registry's string helper and require bare-foundation-registry ^0.2.1",
+    "category": "internal",
+    "impact": "low",
+    "what": "Replaces the module's own UTF-16 string conversion with `bare_foundation_to_string` and raises the `bare-foundation-registry` requirement to ^0.2.1.",
+    "why": "Uses the shared helper from the updated registry instead of duplicating the conversion code.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API changes. Installs now need bare-foundation-registry 0.2.1 or later."
+  }
+}

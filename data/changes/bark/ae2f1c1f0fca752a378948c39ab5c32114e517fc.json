@@ -1,0 +1,23 @@
+{
+  "repo": "bark",
+  "sha": "ae2f1c1f0fca752a378948c39ab5c32114e517fc",
+  "date": "2026-12-10T13:45:10+01:00",
+  "subject": "Add `assets` and `constants` (#13)",
+  "pr": 13,
+  "url": "https://github.com/holepunchto/bark/pull/13",
+  "release": "0.2.6",
+  "files": 13,
+  "additions": 465,
+  "deletions": 32,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `constants` and generated `assets` maps to bark.config.js",
+    "category": "feature",
+    "impact": "medium",
+    "what": "bark.config.js takes two new options. `constants` holds JSON values that the app imports from `bark/constants`, either by name or all together. `assets` lists modules that `bark dev`, `run`, `build` and `test` write before building. Each maps export names to files or to single-`*` patterns using `import.meta.asset()` or `require.asset()`, with a `.d.ts` beside it. `bark dev` watches the globbed directories and rewrites the maps when files are added or removed, which refreshes the app.",
+    "why": "The commit message gives no reason. Going by the README, it lets apps build in config values such as a release channel taken from the environment, and saves writing asset references for many files by hand.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Import build-time values from `bark/constants`, which exports nothing outside Bark. Constant names must be valid identifiers and values must be JSON, or config loading throws. Commit the generated asset maps to version control and leave them out of formatters, because Bark rewrites them whenever their contents differ."
+  }
+}
