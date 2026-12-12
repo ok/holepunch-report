@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "0b803feade696f8ac78828264d59898612c5a0b5",
+  "date": "2026-12-11T15:23:36Z",
+  "subject": "fix: track trusted writers when wakeups hit the writer cap (#407)",
+  "pr": 407,
+  "url": "https://github.com/holepunchto/autobee/pull/407",
+  "release": null,
+  "files": 7,
+  "additions": 960,
+  "deletions": 28,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Admit trusted writers whose wakeup hints arrive after the untrusted writer cap is reached",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Before, a wakeup hint refused by the untrusted writer cap was dropped. Now it becomes a bounded 'exemption' (up to 32) that runs its own trust lookup and adds an ordinary writer if the key is trusted. Pinned keys are admitted straight away. Exemption lookups are retried when trust resumes, and the boot cursor is not saved while exemptions are pending. A peer also keeps announcing the exact head it fast-forwarded to, even after that writer is closed. A new `openWorkingView()` method returns a stable snapshot of the working view.",
+    "why": "Without this, a peer at the writer cap could stop tracking trusted writers that it should follow.",
+    "why_source": "commit-message",
+    "for_app_developers": "Untrusted peers at the writer cap now pick up trusted writers' hints. Your `isTrusted` hook may be called for these keys, with a working-view snapshot that is closed when the lookup ends. Trust lookups also now treat a synchronous `false` from the hook as an answer."
+  }
+}

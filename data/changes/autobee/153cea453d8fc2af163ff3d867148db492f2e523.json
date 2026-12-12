@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "153cea453d8fc2af163ff3d867148db492f2e523",
+  "date": "2026-12-11T17:04:42Z",
+  "subject": "fix: a rescan raised while the standing is read survives the scan (#411)",
+  "pr": 411,
+  "url": "https://github.com/holepunchto/autobee/pull/411",
+  "release": null,
+  "files": 3,
+  "additions": 106,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Keep approval rescan requests raised during an in-progress approval scan",
+    "category": "fix",
+    "impact": "low",
+    "what": "`_collectApprovals` now takes and clears the rescan flags before it reads the standing, and sets them again if the standing is not positive or the approvals fail. Before, a rescan requested while the standing was being read could be cleared without ever being processed.",
+    "why": "A promotion change raised during the scan could be lost, so a pending approval might not be sent until some later trigger.",
+    "why_source": "code-comments",
+    "for_app_developers": "Gated-grant approvals are now sent more reliably when promotions change during a scan. No API changes."
+  }
+}

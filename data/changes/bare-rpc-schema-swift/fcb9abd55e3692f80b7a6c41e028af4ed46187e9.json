@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-swift",
+  "sha": "fcb9abd55e3692f80b7a6c41e028af4ed46187e9",
+  "date": "2026-12-11T20:09:35+01:00",
+  "subject": "Update `bare-rpc-swift`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-swift/commit/fcb9abd55e3692f80b7a6c41e028af4ed46187e9",
+  "release": null,
+  "files": 2,
+  "additions": 29,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Generated streamed-request methods stop the producer and close the stream once the reply arrives",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The generated Swift package now requires bare-rpc-swift 3.0.1 or later. When the reply to a streamed request arrives, or the request fails, the `produce` closure's task is now cancelled and its outgoing stream destroyed, so no further values are sent. `OutgoingValues.write` no longer checks for task cancellation itself. A stopped producer now fails because the stream was destroyed, so the error is no longer guaranteed to be `CancellationError`.",
+    "why": "The new code comment says cancelling the task does not stop a producer that only writes. Destroying the stream as well makes the producer's writes fail, so it actually stops.",
+    "why_source": "code-comments",
+    "for_app_developers": "Regenerate your code and update to bare-rpc-swift 3.0.1. If a `produce` closure catches `CancellationError` specifically, change it to handle any error thrown by `write`, and expect values written after the reply arrives to be dropped."
+  }
+}

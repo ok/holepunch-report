@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "56e9f41a45afe73a24f0e4b29b286ffc79b69e0c",
+  "date": "2026-12-11T12:57:23+01:00",
+  "subject": "use dedup for provision mirror (#1286)",
+  "pr": 1286,
+  "url": "https://github.com/holepunchto/pear/pull/1286",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Provision now mirrors with deduplication enabled",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The provision operation now calls the mirror step with `dedup: true` as well as `batch: true` when it copies the source drive to the target.",
+    "why": "No reason is given. Going by the option name, the goal is likely to avoid writing content the target already has.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API changes. Provisioning may write less data and report different diffs or change counts when content already exists on the target."
+  }
+}

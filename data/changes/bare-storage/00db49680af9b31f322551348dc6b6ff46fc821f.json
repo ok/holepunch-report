@@ -1,0 +1,23 @@
+{
+  "repo": "bare-storage",
+  "sha": "00db49680af9b31f322551348dc6b6ff46fc821f",
+  "date": "2026-12-11T15:05:25+01:00",
+  "subject": "Don't assume UID 0 on Android (#11)",
+  "pr": 11,
+  "url": "https://github.com/holepunchto/bare-storage/pull/11",
+  "release": "1.1.2",
+  "files": 1,
+  "additions": 12,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Android: derive app paths from the process UID instead of assuming Android user 0",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "On Android, the module now reads the UID from /proc/self/status. It treats the process as an app when `uid % 100000 >= 10000`, where it previously checked whether the process name contained a '.'. App directories are now built as /data/user/<uid / 100000>/<package> instead of always /data/user/0/<package>. Any ':<name>' suffix from secondary app processes is removed from the package name.",
+    "why": "The old code hard-coded Android user 0 and used the raw process name. Paths were therefore wrong for apps running under other Android users (such as work profiles or secondary users) and for an app's non-main processes. The name check also tested a heuristic rather than whether the process really belongs to an app.",
+    "why_source": "code-comments",
+    "for_app_developers": "On Android, apps running under a non-zero user or in a secondary process (`<package>:<name>`) now get correct storage paths, so their returned paths will differ from before. Processes with an app ID below 10000, such as the shell, no longer get app paths even if their name contains a '.'."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native",
+  "sha": "3958fa7696624bc062c955dd0ba4c3f8283d66d4",
+  "date": "2026-12-11T10:25:16+01:00",
+  "subject": "Activate the app on `window.show()` (#49)",
+  "pr": 49,
+  "url": "https://github.com/holepunchto/bare-native/pull/49",
+  "release": "0.4.0",
+  "files": 3,
+  "additions": 10,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`window.show()` now brings the app to the front on macOS and Linux",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "On macOS, `show()` now activates the app before making the window key and ordering it to the front. On Linux it calls `present()` on the window instead of just setting `visible = true`. The typings now say `show()` raises the app unless the system declines.",
+    "why": "So that showing a window also brings the app to the foreground. A code comment notes that activation on macOS is cooperative, so the system can decline it while the user is busy in another app.",
+    "why_source": "code-comments",
+    "for_app_developers": "Calling `show()` may now move your app in front of other apps on macOS and Linux. If you only want to make a window visible without taking focus, check whether this is acceptable. macOS may still decline activation."
+  }
+}

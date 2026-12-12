@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-query",
+  "sha": "ef80b9b3f2d09f0c4c49336a25ff1b1e160c21e0",
+  "date": "2026-12-11T11:45:44+01:00",
+  "subject": "Accept `bare-native` v0.4",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-native-query/commit/ef80b9b3f2d09f0c4c49336a25ff1b1e160c21e0",
+  "release": "0.1.1",
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Peer dependency now accepts bare-native v0.4 as well as v0.3",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The bare-native peer dependency range goes from ^0.3.8 to ^0.3.8 || ^0.4.0. The dev dependencies move to bare-native ^0.4.0 and bare-native-test ^0.3.1.",
+    "why": "Lets the module install next to bare-native v0.4.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can now use bare-native-query with bare-native 0.4.x without peer dependency warnings or conflicts. Apps on 0.3.8 or later still work."
+  }
+}

@@ -5,7 +5,7 @@
   "subject": "Update dependencies and inline test helpers (#4)",
   "pr": 4,
   "url": "https://github.com/holepunchto/bare-ui-kit-touch/pull/4",
-  "release": null,
+  "release": "0.2.0",
   "files": 3,
   "additions": 51,
   "deletions": 17,

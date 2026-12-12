@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "b01e20052c2b56fe23c5b36539fd75cd2d107024",
+  "date": "2026-12-11T18:53:35+01:00",
+  "subject": "fix: stop playback on stop and restart (#123)",
+  "pr": 123,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/123",
+  "release": null,
+  "files": 2,
+  "additions": 17,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "VideoConverter playback stops on stop/restart and no longer autoplays",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The VideoConverter screen now has a blank() method that replaces the WebView's HTML with an empty black page. It is called when the run stops and before each new transcode starts. The autoplay attribute was also removed from the video element, so playback now waits for the user to start it.",
+    "why": "Video from a previous run kept playing after stop or restart. Blanking the WebView stops it.",
+    "why_source": "commit-message",
+    "for_app_developers": "In the doctor app, playback now ends when you stop or restart the converter, and you have to press play on the converted video yourself."
+  }
+}

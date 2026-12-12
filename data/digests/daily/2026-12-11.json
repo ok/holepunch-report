@@ -1,35 +1,65 @@
 {
   "date": "2026-12-11",
-  "headline": "pear-repo changes how pear:// links install (now through the `pear install` CLI) and adds repo.step(); pear-docker restores runtime libraries to the image",
-  "overview": "Two repos had changes today. In pear-repo, installing a pear:// link now runs the `pear install` CLI, which breaks code that expects the old behaviour. The same change adds repo.step(), opts.resolve and a new 'met' op from resolve(). In pear-docker, builds no longer carry over Pear config from `pear -v`. A follow-up commit restores libatomic1 and libstdc++6, which the earlier commit had removed by accident.",
+  "headline": "blind-peering 3.0 changes its API to take blind peers per call, pear-make v2 moves builds into pear.json, and bare-native 0.4 changes scrolling and quit on Windows",
+  "overview": "Several breaking releases landed. blind-peering 3.0 now takes blind peer keys on every call and adds typed errors. pear-make v2 is driven by config, and pear-repo now runs `pear install` for pear:// links. bare-native 0.4 adds scroll anchoring and changes how quit works on Windows, and the libraries around it (react, query, test, bark) were updated to allow it. Fixes and new APIs also arrived in bare-fs (EEXIST on exclusive opens, watchFile), autobee, hyperbee2, bare-storage on Android and bare-win-ui, and a new hyperbeam CLI called beam was released.",
   "highlights": [
+    {
+      "repo": "blind-peering",
+      "sha": "11e1cbd8280593a1a212f45298caff6959f2b1c5",
+      "reason": "Breaking major: every call now needs blind peer keys, sendNotification throws new typed error codes, and closing the DHT now also closes BlindPeering."
+    },
+    {
+      "repo": "pear-make",
+      "sha": "e67c3d6ef6dc8139bd368358c2ee0c90c6acc5b9",
+      "reason": "Breaking v2: the entry argument and the --name/--path flags are gone, builds are declared in pear.json#make, and output goes to new locations."
+    },
     {
       "repo": "pear-repo",
       "sha": "8ff8d330abe4064884050a39346e7347467fdb30",
-      "reason": "Breaking: pear:// installs now need the `pear` CLI on PATH and must answer an `approve` op (or set confirm: false). Code waiting on app/path/placed ops should read script/output instead, and resolve() now also emits a 'met' op."
+      "reason": "Breaking: pear:// installs now need the pear CLI on PATH and an approve op (or confirm: false), and resolve() emits a new 'met' op."
     },
     {
-      "repo": "pear-docker",
-      "sha": "22786be5ad6c488afe939a07729492576f1d0bdf",
-      "reason": "Build from this commit or later: it puts back libatomic1 and libstdc++6, which Pear and native modules like sodium-native need at runtime."
+      "repo": "bare-native",
+      "sha": "7fa816e5fb2d30b11eb440b56b7bde3be8dde3d9",
+      "reason": "ScrollView now anchors content on its own when items are inserted, and on Windows a quit listener stops the last window from closing, so you must call Bare.exit()."
     },
     {
-      "repo": "pear-docker",
-      "sha": "21c68fa0f2882c4a6af474635b5fd724e591130c",
-      "reason": "Containers no longer start with leftover Pear config from the build, but images built from this commit alone are missing libatomic1 and libstdc++6."
+      "repo": "bare-fs",
+      "sha": "dc9535c7048684ed32783a3066557565505c5d38",
+      "reason": "Exclusive 'x' open flags now throw EEXIST as they should, instead of overwriting existing files."
+    },
+    {
+      "repo": "bare-storage",
+      "sha": "00db49680af9b31f322551348dc6b6ff46fc821f",
+      "reason": "Android storage paths are now correct for non-zero users and secondary processes, so the returned paths may differ from before."
+    },
+    {
+      "repo": "bare-native-react",
+      "sha": "8e7eb4c403677471275720b4233723873cbc0641",
+      "reason": "Adds inverted lists for chat UIs, scrollOrigin and focusRing, and now requires bare-native ^0.4.0."
+    },
+    {
+      "repo": "autobee",
+      "sha": "4caa70faa0007ea94f790ed2062d1e882812a10f",
+      "reason": "New holdAcks()/releaseAcks() pause automatic acks so local oplog positions stay predictable; every hold needs a matching release."
     }
   ],
   "stats": {
-    "changes": 3,
-    "repos": 2,
+    "changes": 39,
+    "repos": 26,
     "by_impact": {
-      "medium": 2,
-      "high": 1
+      "medium": 19,
+      "none": 4,
+      "low": 11,
+      "high": 5
     },
     "by_category": {
-      "behaviour-change": 1,
-      "fix": 1,
-      "breaking": 1
+      "fix": 7,
+      "internal": 6,
+      "feature": 14,
+      "behaviour-change": 8,
+      "breaking": 3,
+      "docs": 1
     }
   },
   "model": "opus"

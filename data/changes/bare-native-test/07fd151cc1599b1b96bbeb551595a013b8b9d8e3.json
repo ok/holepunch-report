@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-test",
+  "sha": "07fd151cc1599b1b96bbeb551595a013b8b9d8e3",
+  "date": "2026-12-11T10:27:37+01:00",
+  "subject": "Accept `bare-native` v0.4",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-native-test/commit/07fd151cc1599b1b96bbeb551595a013b8b9d8e3",
+  "release": "0.3.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Allow bare-native v0.4 as a peer dependency",
+    "category": "feature",
+    "impact": "low",
+    "what": "The bare-native peer dependency range now accepts ^0.4.0 as well as ^0.3.2.",
+    "why": "To let projects on bare-native v0.4 use bare-native-test without peer dependency conflicts.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can upgrade bare-native to v0.4 alongside bare-native-test without peer dependency warnings or errors. Projects on v0.3.2 and later 0.3 releases are unaffected."
+  }
+}

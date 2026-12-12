@@ -5,7 +5,7 @@
   "subject": "stats: count requests per query and emit query-close (#148)",
   "pr": 148,
   "url": "https://github.com/holepunchto/dht-rpc/pull/148",
-  "release": null,
+  "release": "6.31.1",
   "files": 4,
   "additions": 100,
   "deletions": 14,

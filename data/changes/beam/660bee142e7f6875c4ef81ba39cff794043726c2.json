@@ -1,0 +1,23 @@
+{
+  "repo": "beam",
+  "sha": "660bee142e7f6875c4ef81ba39cff794043726c2",
+  "date": "2026-12-11T17:31:50+01:00",
+  "subject": "beam (#1)",
+  "pr": 1,
+  "url": "https://github.com/holepunchto/beam/pull/1",
+  "release": null,
+  "files": 12,
+  "additions": 4412,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial release of beam: a hyperbeam CLI on Bare, installable over Pear and self-updating",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the `beam` CLI. It wraps hyperbeam so stdin on one side is piped to stdout on the other over an end-to-end encrypted HyperDHT connection. The tool is built with bare-build as standalone executables for six platform/arch targets and published at pear://beamuumxphx9zehmuu4j9sd5f4emdprjzdf3iqeq94yzetijbuso. Each run spawns a detached updater that pear-runtime gates with a cooldown and a lock file, and it only applies releases signed under the multisig in pear.json.",
+    "why": "Ships hyperbeam as a self-contained, peer-to-peer deployable app that updates over the air, built on the hello-pear-bare boilerplate.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Install with `pear install pear://beam…` or take a release binary, then run `beam` to get a passphrase and `beam <passphrase>` to connect. Use `-r` to restart the announcing side, and `--no-updates`, `--update-cooldown` and `--update-window` to control updates. Set `BEAM_BOOTSTRAP=host:port` to use a custom DHT bootstrap."
+  }
+}

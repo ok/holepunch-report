@@ -1,0 +1,23 @@
+{
+  "repo": "bare-storage",
+  "sha": "fd801997c04e4f95af4163d526fcac7abd2debe3",
+  "date": "2026-12-11T15:06:16+01:00",
+  "subject": "Use macOS 15",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-storage/commit/fd801997c04e4f95af4163d526fcac7abd2debe3",
+  "release": "1.1.2",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI: build darwin and iOS prebuilds on macOS 15 runners",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows now use macos-15 runners instead of macos-14.",
+    "why": "To move CI to a newer macOS runner image; the commit gives no specific reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

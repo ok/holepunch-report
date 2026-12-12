@@ -1,0 +1,23 @@
+{
+  "repo": "pear-make",
+  "sha": "e67c3d6ef6dc8139bd368358c2ee0c90c6acc5b9",
+  "date": "2026-12-11T18:32:53+01:00",
+  "subject": "v2 (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/pear-make/pull/17",
+  "release": null,
+  "files": 88,
+  "additions": 3776,
+  "deletions": 408,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "pear-make v2: config-driven builds from pear.json#make, new resolve/release/install commands",
+    "category": "breaking",
+    "impact": "high",
+    "what": "This is a rewrite of the CLI. The old `pear-make [--name --host --path] <entry>` interface is replaced by `pear make [source]` and the subcommands `resolve`, `release` and `install`. Builds are now declared in `pear.json#make`, or derived from `package.json` bin/main when none are declared. The rewrite adds toolchain checks, lifecycle hooks, host-keyed option maps, `$VAR` expansion, `--json` output, `--no-updates`, and bare-build overrides passed after `--`. bare-build moves to v2, the code runs on both Bare and Node, the production upgrade link changes, and the package is now publishable to npm.",
+    "why": "The commit message gives no reason. The new README describes the goal: declare builds once and make them for any host, check build tools, prepare deployment folders for `pear stage`, and install apps from `git+pear://` repositories.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The `<entry>` argument and the `--name` and `--path` flags are gone, so scripts that use them will break. Declare builds in `pear.json#make.builds`, or rely on the defaults derived from `package.json`. Output now goes to `out/make/<host>`, and `pear make release` writes a deployment folder to `out/release`."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "a6fe400289d5ee18784036f109637f04e816b244",
+  "date": "2026-12-11T18:07:52+01:00",
+  "subject": "fix: enable video converter on macOS (#122)",
+  "pr": 122,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/122",
+  "release": null,
+  "files": 2,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "VideoConverter check is now enabled on macOS",
+    "category": "feature",
+    "impact": "low",
+    "what": "The VideoConverter module and view now run when Bare.platform is 'darwin' as well as 'ios'. On other platforms the notice now reads 'VideoConverter is only available on iOS and macOS'.",
+    "why": "To enable the video converter check on macOS, which it was previously gated off from.",
+    "why_source": "commit-message",
+    "for_app_developers": "The doctor app can now be used to check video conversion on macOS. Android still shows a not-available notice."
+  }
+}

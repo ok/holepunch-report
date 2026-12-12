@@ -5,7 +5,7 @@
   "subject": "Use `libnapish`",
   "pr": null,
   "url": "https://github.com/holepunchto/bare-storage/commit/145dffe5f03f674e701b63f17e94c77b01dd1fd2",
-  "release": null,
+  "release": "1.1.2",
   "files": 2,
   "additions": 5,
   "deletions": 14,

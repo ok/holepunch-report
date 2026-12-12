@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-query",
+  "sha": "175d9c9073f4c3315900bb330ed8b141cef984a5",
+  "date": "2026-12-11T11:50:13+01:00",
+  "subject": "Test against `bare-native` v0.3 for now",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-native-query/commit/175d9c9073f4c3315900bb330ed8b141cef984a5",
+  "release": "0.1.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Dev dependency on bare-native set back to v0.3 for testing",
+    "category": "internal",
+    "impact": "none",
+    "what": "The bare-native dev dependency changes from ^0.4.0 to ^0.3.0. The peer range still accepts both v0.3 and v0.4.",
+    "why": "The commit message says tests run against v0.3 for now.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed. Note that the test suite runs against v0.3, not v0.4."
+  }
+}

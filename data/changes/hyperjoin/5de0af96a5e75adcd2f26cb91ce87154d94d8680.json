@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "5de0af96a5e75adcd2f26cb91ce87154d94d8680",
+  "date": "2026-12-11T21:36:03+01:00",
+  "subject": "Don't abort discovery before the session opens (#132)",
+  "pr": 132,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/132",
+  "release": null,
+  "files": 2,
+  "additions": 18,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix crash when pinning or closing a discovering session before it opens",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Calling pin() or close() on a session that is in the discovering state no longer throws if the session has not opened yet. The abort is skipped when discovery has not been created. A test covers pin() right after join() with discover: true.",
+    "why": "Before the session opened, discovery was still null, so aborting it threw an error.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can now call pin() or close() on a session right after join() with discover: true, without waiting for it to open. If you added workarounds that waited for the session to open first, you can remove them."
+  }
+}

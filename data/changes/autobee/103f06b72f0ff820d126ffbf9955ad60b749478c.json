@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "103f06b72f0ff820d126ffbf9955ad60b749478c",
+  "date": "2026-12-11T12:14:55Z",
+  "subject": "fix recovery flake with consistent assertion (#409)",
+  "pr": 409,
+  "url": "https://github.com/holepunchto/autobee/pull/409",
+  "release": "2.16.2",
+  "files": 1,
+  "additions": 12,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Make flaky remap recovery tests independent of landing count",
+    "category": "internal",
+    "impact": "none",
+    "what": "Two remap tests now check landing invariants instead of exact fast-forward and warning counts, which depend on timing.",
+    "why": "The number of landings it takes to catch up varies with timing, so the old exact-count checks were flaky.",
+    "why_source": "code-comments",
+    "for_app_developers": "Nothing to do. This change only touches tests."
+  }
+}

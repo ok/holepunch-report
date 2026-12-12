@@ -5,7 +5,7 @@
   "subject": "Fast suspend (#125)",
   "pr": 125,
   "url": "https://github.com/holepunchto/hyperjoin/pull/125",
-  "release": null,
+  "release": "1.5.1",
   "files": 3,
   "additions": 57,
   "deletions": 3,

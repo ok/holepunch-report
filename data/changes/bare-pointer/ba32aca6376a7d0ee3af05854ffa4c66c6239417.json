@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pointer",
+  "sha": "ba32aca6376a7d0ee3af05854ffa4c66c6239417",
+  "date": "2026-12-11T19:59:41+01:00",
+  "subject": "Wait for cursor move on Windows before tapping (#33)",
+  "pr": 33,
+  "url": "https://github.com/holepunchto/bare-pointer/pull/33",
+  "release": "0.3.2",
+  "files": 4,
+  "additions": 108,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Windows: wait for the view to load and for XAML to see the cursor move before pressing",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Before pressing, the pointer now waits for a backend `ready(view)` hook. On Windows, that hook waits for the view's `loaded` event if it has no `xamlRoot` yet. After hovering, the pointer checks a backend `hovered()` hook and keeps resending the move each frame until XAML reports `pointerMoved`. If that hasn't happened after 60 frames, it throws 'The view does not take input'. The Windows hover now moves the cursor 1px off the target and then back, so the move is always reported.",
+    "why": "Windows drops input to a window it has just shown until the compositor routes input to the window's content. A press sent before then was lost, so taps on newly shown windows did nothing.",
+    "why_source": "code-comments",
+    "for_app_developers": "On Windows, `tap` now works on views in windows that were just shown, so you don't need to await a frame first. A press on a view that never loads will now wait indefinitely, and a view that never reports cursor moves will now fail with 'The view does not take input' instead of failing silently."
+  }
+}

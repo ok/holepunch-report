@@ -5,7 +5,7 @@
   "subject": "Use new event hooks (#47)",
   "pr": 47,
   "url": "https://github.com/holepunchto/bare-win-ui/pull/47",
-  "release": null,
+  "release": "0.5.1",
   "files": 4,
   "additions": 34,
   "deletions": 49,

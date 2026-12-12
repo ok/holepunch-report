@@ -5,7 +5,7 @@
   "subject": "fix: discard stale trust lookups after a view change (#406)",
   "pr": 406,
   "url": "https://github.com/holepunchto/autobee/pull/406",
-  "release": null,
+  "release": "2.16.2",
   "files": 5,
   "additions": 963,
   "deletions": 27,

@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peering",
+  "sha": "7ca41bdb0c638d0627f6db805a6fb3f8de96a799",
+  "date": "2026-12-11T13:25:14+01:00",
+  "subject": "E2E tests (#126)",
+  "pr": 126,
+  "url": "https://github.com/holepunchto/blind-peering/pull/126",
+  "release": "3.0.0",
+  "files": 6,
+  "additions": 140,
+  "deletions": 46,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add end-to-end tests that read cores, autobases and autobees back from a blind peer",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds end-to-end tests that read data back from the blind peer after the writer goes offline, plus a test that checks a notification reaches the push gateway and verifies against the core.",
+    "why": "To check that data added through blind-peering is fully stored on the blind peer and can be read from it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do; this commit only changes tests."
+  }
+}

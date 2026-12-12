@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "72d168e4d7039b2b45799bd0e6587b4760cd1083",
+  "date": "2026-12-11T15:08:06+01:00",
+  "subject": "Handle `SharedArrayBuffer` allocation failuress (#93)",
+  "pr": 93,
+  "url": "https://github.com/holepunchto/libjs/pull/93",
+  "release": null,
+  "files": 6,
+  "additions": 89,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "SharedArrayBuffer creation throws a RangeError on allocation failure instead of crashing",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`js_create_sharedarraybuffer` and `js_create_unsafe_sharedarraybuffer` now call V8's `SharedArrayBuffer::MaybeNew`. When allocation fails, they throw a RangeError (\"Array buffer allocation failed\") and return an error code. The header docs now say these functions throw if the length exceeds `js_platform_limits_t::arraybuffer_length`. They also document `js_out_of_memory` failures for `js_create_platform` and for queuing a threadsafe function call, and note that the engine decides whether out-of-memory is reported or ends the process.",
+    "why": "The commit title says the goal is to handle SharedArrayBuffer allocation failures. The new test checks that a request one byte over the platform limit fails without crashing the process.",
+    "why_source": "commit-message",
+    "for_app_developers": "Check the return value of these calls, because oversized or failed SharedArrayBuffer allocations now come back as a catchable RangeError. Before this change V8 aborted the process."
+  }
+}

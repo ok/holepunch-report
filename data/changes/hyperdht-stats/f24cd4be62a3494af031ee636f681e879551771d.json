@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht-stats",
+  "sha": "f24cd4be62a3494af031ee636f681e879551771d",
+  "date": "2026-12-11T14:36:25+01:00",
+  "subject": "export query request stats from dht-rpc 6.31.1 (#21)",
+  "pr": 21,
+  "url": "https://github.com/holepunchto/hyperdht-stats/pull/21",
+  "release": "1.12.0",
+  "files": 4,
+  "additions": 149,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Export per-query request stats from dht-rpc 6.31.1, with an opt-in detailed histogram",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds the Prometheus gauges dht_total_query_requests, dht_total_background_queries and dht_total_background_query_requests. It also adds a dht_requests_per_query histogram labelled by background, source and from_table. registerPrometheusMetrics now takes an `{ includeDetailed }` option: by default the histogram exports only `_sum`, `_count` and the +Inf bucket, and with `includeDetailed: true` it exports the full buckets. The `queries` field in toJson() and the toString() output now include `requests` and a nested `background: { total, requests }`.",
+    "why": "To expose the query request stats that dht-rpc 6.31.1 now provides. The histogram buckets are opt-in because they add many time series per label combination.",
+    "why_source": "commit-message",
+    "for_app_developers": "New metrics are added automatically. Pass `{ includeDetailed: true }` if you need percentiles. Code that parses toJson().queries or toString() will see the new fields, which default to 0 on dht-rpc older than 6.31.1. The histogram is only populated by dht-rpc 6.31.1 or later, which emits the 'query-close' event."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-win-ui",
+  "sha": "ef1c24bc5bbe4541a32be00b6dd5fccca566cc9c",
+  "date": "2026-12-11T11:14:18+01:00",
+  "subject": "Add `closing` event for `AppWindow` (#48)",
+  "pr": 48,
+  "url": "https://github.com/holepunchto/bare-win-ui/pull/48",
+  "release": "0.5.1",
+  "files": 13,
+  "additions": 174,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "AppWindow now emits `closing` (which you can cancel) and `destroying` events",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`AppWindow` now emits two events. `closing` fires when the user asks to close the window and passes a new `AppWindowClosingEventArgs` with a writable `cancel` property. `destroying` fires with no args when the window is about to be destroyed, however it was closed. `AppWindowClosingEventArgs` is exported from the package. Because `AppWindow` has no weak references, these listeners are registered by token and keep the `AppWindow` alive until they are removed.",
+    "why": "The commit title says it adds the `closing` event. The tests show the goal: a listener can keep a window open when the user tries to close it, and can see when a window is destroyed.",
+    "why_source": "tests",
+    "for_app_developers": "To keep a window open, call `window.appWindow.on('closing', (args) => { args.cancel = true })`, for example to ask the user to confirm first. Listen for `destroying` to clean up when a window goes away. Remove listeners with `off` when you no longer need them, because they keep the `AppWindow` alive."
+  }
+}

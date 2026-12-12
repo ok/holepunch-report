@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "70f8d2c52a77804c3678d89413a3e09e9884c815",
+  "date": "2026-12-11T17:36:04+01:00",
+  "subject": "fix: fit camera preview on macOS (#121)",
+  "pr": 121,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/121",
+  "release": null,
+  "files": 2,
+  "additions": 4,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Camera preview now fits the available space on macOS",
+    "category": "fix",
+    "impact": "low",
+    "what": "The video capture view and preview image now use flex: 1, and the preview uses resizeMode 'contain'. The aspect ratio computed from each frame's width and height has been removed.",
+    "why": "The commit title says the camera preview did not fit on macOS. The new layout fills the view and letterboxes the frame instead of sizing it by aspect ratio.",
+    "why_source": "commit-message",
+    "for_app_developers": "The doctor app's camera preview now scales to fit its container. Apps that show frames this way can use flex with resizeMode 'contain' instead of a per-frame aspectRatio."
+  }
+}

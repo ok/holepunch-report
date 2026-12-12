@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-toolchains",
+  "sha": "4ba8a32ab3135c1eb7f544fa821e3ea09979b7f7",
+  "date": "2026-12-11T14:21:09+01:00",
+  "subject": "Enable `configUSE_TRACE_FACILITY` on FreeRTOS (#66)",
+  "pr": 66,
+  "url": "https://github.com/holepunchto/cmake-toolchains/pull/66",
+  "release": "2.4.3",
+  "files": 1,
+  "additions": 4,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Enable configUSE_TRACE_FACILITY in the FreeRTOS kernel config",
+    "category": "feature",
+    "impact": "low",
+    "what": "The bundled FreeRTOSConfig.h now sets configUSE_TRACE_FACILITY to 1. This turns on FreeRTOS's trace facility, which `vTaskGetInfo()` depends on.",
+    "why": "`vTaskGetInfo()` can then report the stack bounds of a task, which embedders use to find out how much stack they have.",
+    "why_source": "code-comments",
+    "for_app_developers": "FreeRTOS builds that use this toolchain can now call `vTaskGetInfo()` to read a task's stack bounds. With the trace facility on, the kernel also keeps a little extra trace data for each task."
+  }
+}

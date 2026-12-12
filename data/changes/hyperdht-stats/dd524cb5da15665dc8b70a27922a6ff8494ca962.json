@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht-stats",
+  "sha": "dd524cb5da15665dc8b70a27922a6ff8494ca962",
+  "date": "2026-12-11T15:22:32+01:00",
+  "subject": "Cleanup readme (#22)",
+  "pr": 22,
+  "url": "https://github.com/holepunchto/hyperdht-stats/pull/22",
+  "release": "1.12.0",
+  "files": 1,
+  "additions": 22,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix README examples and add an API section",
+    "category": "docs",
+    "impact": "low",
+    "what": "Fixes the README example: the require name is now 'hyperdht', and DhtStats is now passed `dht` instead of `swarm`. Adds an API section that documents the constructor and the registerPrometheusMetrics `includeDetailed` option.",
+    "why": "To clean up and correct the README.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use the corrected example and see the API section for the `includeDetailed` option."
+  }
+}

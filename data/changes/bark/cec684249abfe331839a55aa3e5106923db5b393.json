@@ -1,0 +1,23 @@
+{
+  "repo": "bark",
+  "sha": "cec684249abfe331839a55aa3e5106923db5b393",
+  "date": "2026-12-11T19:54:55+01:00",
+  "subject": "Update dependencies and add `manifest` (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/bark/pull/15",
+  "release": "0.2.7",
+  "files": 13,
+  "additions": 83,
+  "deletions": 22,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `bark/manifest` with the app's name, identifier and version; export `Application`; bump native deps",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a new `bark/manifest` entry point. At build time Bark fills it with the app's `name`, `identifier` and `version`. The version is `build.version` from the config, then `version` from `package.json`, then `'1.0.0'`, and any prerelease tag is kept. `bark` now also re-exports `Application` from bare-native-react. The resolved config gains a `version` field. Dependencies are bumped to new 0.x minor versions, including bare-native 0.4, bare-native-react 0.2, bare-native-test 0.3, bare-pointer 0.3 and bare-animation-frame 0.2.",
+    "why": "The commit message gives no reason. From the README and tests, the goal is to let apps read their own name, identifier and version as written into the platform metadata. `Application` comes in with the updated bare-native-react.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use `import { version } from 'bark/manifest'` (or `name`, `identifier`) to read the app's details at runtime. Outside a Bark build it exports nothing. The new 0.x minor versions of bare-native and bare-native-react may change native or renderer behaviour, so test your app after upgrading."
+  }
+}

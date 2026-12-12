@@ -1,0 +1,23 @@
+{
+  "repo": "hyperbee2",
+  "sha": "104145fea04dd3c6b5a6faf0937e768d067472ad",
+  "date": "2026-12-11T15:58:27-06:00",
+  "subject": "Add session api (#133)",
+  "pr": 133,
+  "url": "https://github.com/holepunchto/hyperbee2/pull/133",
+  "release": "2.22.1",
+  "files": 4,
+  "additions": 139,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add db.session() to create an independent Hyperbee session on the current root",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a new `db.session([options])` method. It returns a Hyperbee that starts at the same root as the original and accepts `writable`, `timeout` and `wait` options, each defaulting to the parent's value. Moving, writing to or closing the session does not affect the parent, and closing it leaves the store open. Sessions never auto update.",
+    "why": "The commit message gives no reason. The tests suggest the goal is a separate handle on the same tree that can be moved or written without changing the original. Auto update was removed from sessions on purpose, per the commit message.",
+    "why_source": "tests",
+    "for_app_developers": "Call `db.session()` when you need a separate cursor or writer on the same tree. A session does not follow new data, even if it comes from an auto-updating reader, so call `move` or `update` on it to advance it. Writes made through a session do not appear in the parent."
+  }
+}

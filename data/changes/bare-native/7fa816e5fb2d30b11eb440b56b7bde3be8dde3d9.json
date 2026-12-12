@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native",
+  "sha": "7fa816e5fb2d30b11eb440b56b7bde3be8dde3d9",
+  "date": "2026-12-11T11:39:38+01:00",
+  "subject": "Add `scrollOrigin` for `ScrollView` and handle `closing` event (#50)",
+  "pr": 50,
+  "url": "https://github.com/holepunchto/bare-native/pull/50",
+  "release": "0.4.0",
+  "files": 13,
+  "additions": 591,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `scrollOrigin` and scroll anchoring to ScrollView, and emit `quit` on Windows when the last window closes",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "ScrollView has a new `scrollOrigin` property (`'start'` or `'end'`). At `'end'`, `contentOffset` is measured from the end of the content, and content shorter than the viewport sits at the end. Scroll views now also do CSS-style scroll anchoring at both origins: a scrolled view keeps the visible node in place when content is added before it, and a view at offset zero stays at zero. On Windows, closing the last visible window now emits `Application`'s `quit` event while it has listeners, and the window stays open. The commit also changes platform code so scrolls past the previous content size are no longer clamped on Windows, Linux and Android.",
+    "why": "`scrollOrigin` supports views pinned to the end, such as chat logs, and anchoring stops visible content from jumping as items are added. WinUI has no quit request, only window closing, so closing the last shown window is treated as the user quitting.",
+    "why_source": "code-comments",
+    "for_app_developers": "Existing scroll views that are scrolled away from offset zero will now change `contentOffset` on their own to keep visible content in place when items are inserted before it, so drop any manual offset fix-ups you added for this. On Windows, if you listen for `quit`, the last window will no longer close by itself, and you must call `Bare.exit()`."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "4caa70faa0007ea94f790ed2062d1e882812a10f",
+  "date": "2026-12-11T14:57:10Z",
+  "subject": "Add holdAcks and releaseAcks (#400)",
+  "pr": 400,
+  "url": "https://github.com/holepunchto/autobee/pull/400",
+  "release": "2.16.2",
+  "files": 3,
+  "additions": 125,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add holdAcks() and releaseAcks() to pause automatic acks on the local writer",
+    "category": "feature",
+    "impact": "medium",
+    "what": "New `await db.holdAcks()` stops ack (null) nodes from being appended to the local writer until a matching `db.releaseAcks()`. Holds nest. `holdAcks` resolves after any ack already being appended has landed. When the last hold is released, an ack that came due during the hold is appended.",
+    "why": "With acks paused, callers can know in advance which local positions their own appends will take (`db.local.length`, `+1`, and so on).",
+    "why_source": "commit-message",
+    "for_app_developers": "Wrap appends in `await db.holdAcks()` / `db.releaseAcks()` when you need predictable local oplog positions. Every hold needs a matching release, or acking stays paused."
+  }
+}

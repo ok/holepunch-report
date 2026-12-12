@@ -1,0 +1,23 @@
+{
+  "repo": "cable",
+  "sha": "a0d1a93d73c1bd0a66e9e9012ad630908bbe8d6c",
+  "date": "2026-12-11T19:00:11+01:00",
+  "subject": "Add `cable/schema` (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/cable/pull/2",
+  "release": null,
+  "files": 8,
+  "additions": 32,
+  "deletions": 21,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `cable/schema` export and scaffold schemas without a separate bare-rpc-schema dependency",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a new `cable/schema` entry point, with typings, that re-exports the `Schema` class from `bare-rpc-schema`. `cable create --schema` and `cable init --schema` now write `schema.js` files that import from `cable/schema`, and they no longer add `bare-rpc-schema` to devDependencies. `scaffold.devDependencies()` no longer takes a `schema` option.",
+    "why": "The README says this lets an app declare a schema without any dependency beyond cable.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can now `require('cable/schema')` in place of `bare-rpc-schema` and drop that package from your dependencies. Projects scaffolded with `--schema` will no longer list `bare-rpc-schema` in package.json, so add it yourself if other code imports it directly."
+  }
+}

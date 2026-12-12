@@ -5,7 +5,7 @@
   "subject": "Use latest runtimes and add top-level `Application` API (#47)",
   "pr": 47,
   "url": "https://github.com/holepunchto/bare-native/pull/47",
-  "release": null,
+  "release": "0.4.0",
   "files": 89,
   "additions": 1614,
   "deletions": 799,

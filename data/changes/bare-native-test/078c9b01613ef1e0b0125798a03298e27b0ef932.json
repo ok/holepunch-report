@@ -5,7 +5,7 @@
   "subject": "Update example",
   "pr": null,
   "url": "https://github.com/holepunchto/bare-native-test/commit/078c9b01613ef1e0b0125798a03298e27b0ef932",
-  "release": null,
+  "release": "0.3.1",
   "files": 1,
   "additions": 2,
   "deletions": 2,

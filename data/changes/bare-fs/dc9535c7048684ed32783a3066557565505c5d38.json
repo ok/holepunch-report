@@ -1,0 +1,23 @@
+{
+  "repo": "bare-fs",
+  "sha": "dc9535c7048684ed32783a3066557565505c5d38",
+  "date": "2026-12-11T18:22:07+01:00",
+  "subject": "Define `O_EXCL` and `O_SYNC` (#69)",
+  "pr": 69,
+  "url": "https://github.com/holepunchto/bare-fs/pull/69",
+  "release": "4.10.0",
+  "files": 4,
+  "additions": 50,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Define O_EXCL and O_SYNC constants so exclusive 'x' open flags fail with EEXIST",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Adds `fs.constants.O_EXCL` and `fs.constants.O_SYNC`, mapped to libuv's `UV_FS_O_EXCL` and `UV_FS_O_SYNC`. New tests check that flags such as 'wx', 'ax' and 'xw+' now throw EEXIST on an existing file or a dangling symlink, in both `open` and `writeFile`, and leave the file unchanged.",
+    "why": "The tests indicate that exclusive-create flags did not reject existing files before, because these constants were undefined.",
+    "why_source": "tests",
+    "for_app_developers": "Opening with 'wx', 'ax' or a similar flag on a path that already exists, or on a dangling symlink, now throws EEXIST instead of opening or overwriting the file. If your code relied on the old behaviour, it will now get an error."
+  }
+}

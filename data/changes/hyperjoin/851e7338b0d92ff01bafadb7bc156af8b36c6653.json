@@ -5,7 +5,7 @@
   "subject": "faster `Dialer.settle()` (#126)",
   "pr": 126,
   "url": "https://github.com/holepunchto/hyperjoin/pull/126",
-  "release": null,
+  "release": "1.5.1",
   "files": 3,
   "additions": 11,
   "deletions": 7,

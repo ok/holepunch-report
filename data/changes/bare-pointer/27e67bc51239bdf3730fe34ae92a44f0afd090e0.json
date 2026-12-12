@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pointer",
+  "sha": "27e67bc51239bdf3730fe34ae92a44f0afd090e0",
+  "date": "2026-12-11T13:59:21+01:00",
+  "subject": "Update `bare-ui-kit-touch`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-pointer/commit/27e67bc51239bdf3730fe34ae92a44f0afd090e0",
+  "release": "0.3.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump bare-ui-kit-touch dependency range to ^0.2.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "The `bare-ui-kit-touch` version range in package.json goes from ^0.1.0 to ^0.2.0.",
+    "why": "The commit message gives no reason beyond updating the dependency.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If your project also installs bare-ui-kit-touch for iOS testing, make sure it is on a 0.2.x version that matches this range."
+  }
+}

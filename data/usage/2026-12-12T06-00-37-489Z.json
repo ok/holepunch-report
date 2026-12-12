@@ -1,0 +1,293 @@
+{
+  "started": "2026-12-12T06:00:37.489Z",
+  "since": "2026-12-11T06:32:39.968Z",
+  "until": "2026-12-12T06:00:37.489Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "hyperjoin",
+      "prompt_chars": 1585,
+      "input_tokens": 2,
+      "cache_write_tokens": 2346,
+      "cache_read_tokens": 0,
+      "output_tokens": 299,
+      "list_price_usd": 0.024756,
+      "duration_ms": 3344
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-rpc-schema-swift",
+      "prompt_chars": 6111,
+      "input_tokens": 2,
+      "cache_write_tokens": 4111,
+      "cache_read_tokens": 0,
+      "output_tokens": 445,
+      "list_price_usd": 0.041796,
+      "duration_ms": 4222
+    },
+    {
+      "kind": "changes",
+      "subject": "hyperbee2",
+      "prompt_chars": 5124,
+      "input_tokens": 2,
+      "cache_write_tokens": 3957,
+      "cache_read_tokens": 0,
+      "output_tokens": 404,
+      "list_price_usd": 0.039743999999999995,
+      "duration_ms": 4652
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-pointer",
+      "prompt_chars": 6598,
+      "input_tokens": 2,
+      "cache_write_tokens": 3540,
+      "cache_read_tokens": 1072,
+      "output_tokens": 937,
+      "list_price_usd": 0.0472824,
+      "duration_ms": 9845
+    },
+    {
+      "kind": "changes",
+      "subject": "cable",
+      "prompt_chars": 7537,
+      "input_tokens": 2,
+      "cache_write_tokens": 4064,
+      "cache_read_tokens": 1072,
+      "output_tokens": 413,
+      "list_price_usd": 0.0409944,
+      "duration_ms": 3932
+    },
+    {
+      "kind": "changes",
+      "subject": "bark",
+      "prompt_chars": 11457,
+      "input_tokens": 2,
+      "cache_write_tokens": 5640,
+      "cache_read_tokens": 1072,
+      "output_tokens": 644,
+      "list_price_usd": 0.0582224,
+      "duration_ms": 5798
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-native-doctor",
+      "prompt_chars": 6229,
+      "input_tokens": 2,
+      "cache_write_tokens": 3358,
+      "cache_read_tokens": 1072,
+      "output_tokens": 818,
+      "list_price_usd": 0.043446399999999996,
+      "duration_ms": 8100
+    },
+    {
+      "kind": "changes",
+      "subject": "pear",
+      "prompt_chars": 850,
+      "input_tokens": 2,
+      "cache_write_tokens": 986,
+      "cache_read_tokens": 1072,
+      "output_tokens": 262,
+      "list_price_usd": 0.0133504,
+      "duration_ms": 2980
+    },
+    {
+      "kind": "changes",
+      "subject": "pear-make",
+      "prompt_chars": 100232,
+      "input_tokens": 2,
+      "cache_write_tokens": 44077,
+      "cache_read_tokens": 1072,
+      "output_tokens": 583,
+      "list_price_usd": 0.3644984,
+      "duration_ms": 5756
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-fs",
+      "prompt_chars": 23890,
+      "input_tokens": 2,
+      "cache_write_tokens": 12636,
+      "cache_read_tokens": 1072,
+      "output_tokens": 1142,
+      "list_price_usd": 0.1241504,
+      "duration_ms": 10191
+    },
+    {
+      "kind": "changes",
+      "subject": "beam",
+      "prompt_chars": 48710,
+      "input_tokens": 2,
+      "cache_write_tokens": 21496,
+      "cache_read_tokens": 1072,
+      "output_tokens": 530,
+      "list_price_usd": 0.18279040000000002,
+      "duration_ms": 5269
+    },
+    {
+      "kind": "changes",
+      "subject": "hyperdht-stats",
+      "prompt_chars": 13262,
+      "input_tokens": 2,
+      "cache_write_tokens": 6480,
+      "cache_read_tokens": 1072,
+      "output_tokens": 784,
+      "list_price_usd": 0.0677424,
+      "duration_ms": 7283
+    },
+    {
+      "kind": "changes",
+      "subject": "gear",
+      "prompt_chars": 592,
+      "input_tokens": 2,
+      "cache_write_tokens": 912,
+      "cache_read_tokens": 1072,
+      "output_tokens": 295,
+      "list_price_usd": 0.0134184,
+      "duration_ms": 3134
+    },
+    {
+      "kind": "changes",
+      "subject": "autobee",
+      "prompt_chars": 59134,
+      "input_tokens": 2,
+      "cache_write_tokens": 26097,
+      "cache_read_tokens": 1072,
+      "output_tokens": 1189,
+      "list_price_usd": 0.2327784,
+      "duration_ms": 11979
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-storage",
+      "prompt_chars": 3544,
+      "input_tokens": 2,
+      "cache_write_tokens": 2075,
+      "cache_read_tokens": 1072,
+      "output_tokens": 823,
+      "list_price_usd": 0.033282400000000004,
+      "duration_ms": 8116
+    },
+    {
+      "kind": "changes",
+      "subject": "libjs",
+      "prompt_chars": 7746,
+      "input_tokens": 2,
+      "cache_write_tokens": 4652,
+      "cache_read_tokens": 1072,
+      "output_tokens": 474,
+      "list_price_usd": 0.0469184,
+      "duration_ms": 4506
+    },
+    {
+      "kind": "changes",
+      "subject": "cmake-toolchains",
+      "prompt_chars": 944,
+      "input_tokens": 2,
+      "cache_write_tokens": 1086,
+      "cache_read_tokens": 1072,
+      "output_tokens": 345,
+      "list_price_usd": 0.0158104,
+      "duration_ms": 3539
+    },
+    {
+      "kind": "changes",
+      "subject": "blind-peering",
+      "prompt_chars": 112537,
+      "input_tokens": 2,
+      "cache_write_tokens": 50718,
+      "cache_read_tokens": 1072,
+      "output_tokens": 939,
+      "list_price_usd": 0.42474639999999997,
+      "duration_ms": 8992
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-native-react",
+      "prompt_chars": 20543,
+      "input_tokens": 2,
+      "cache_write_tokens": 9287,
+      "cache_read_tokens": 1072,
+      "output_tokens": 718,
+      "list_price_usd": 0.0888784,
+      "duration_ms": 6820
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-native-query",
+      "prompt_chars": 1414,
+      "input_tokens": 2,
+      "cache_write_tokens": 1313,
+      "cache_read_tokens": 1072,
+      "output_tokens": 496,
+      "list_price_usd": 0.0206464,
+      "duration_ms": 4844
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-native-test",
+      "prompt_chars": 611,
+      "input_tokens": 2,
+      "cache_write_tokens": 883,
+      "cache_read_tokens": 1072,
+      "output_tokens": 280,
+      "list_price_usd": 0.0128864,
+      "duration_ms": 2894
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-win-ui",
+      "prompt_chars": 12932,
+      "input_tokens": 2,
+      "cache_write_tokens": 6775,
+      "cache_read_tokens": 1072,
+      "output_tokens": 466,
+      "list_price_usd": 0.0637424,
+      "duration_ms": 4854
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-native",
+      "prompt_chars": 29813,
+      "input_tokens": 2,
+      "cache_write_tokens": 13616,
+      "cache_read_tokens": 1072,
+      "output_tokens": 1212,
+      "list_price_usd": 0.1333904,
+      "duration_ms": 11832
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-build",
+      "prompt_chars": 13150,
+      "input_tokens": 2,
+      "cache_write_tokens": 5994,
+      "cache_read_tokens": 1072,
+      "output_tokens": 442,
+      "list_price_usd": 0.0570144,
+      "duration_ms": 4619
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-11",
+      "prompt_chars": 17259,
+      "input_tokens": 2,
+      "cache_write_tokens": 8212,
+      "cache_read_tokens": 0,
+      "output_tokens": 1106,
+      "list_price_usd": 0.08782400000000001,
+      "duration_ms": 12147
+    }
+  ],
+  "finished": "2026-12-12T06:01:45.577Z",
+  "totals": {
+    "calls": 25,
+    "errors": 0,
+    "input_tokens": 50,
+    "cache_write_tokens": 244311,
+    "cache_read_tokens": 22512,
+    "output_tokens": 16046,
+    "list_price_usd": 2.2801
+  }
+}

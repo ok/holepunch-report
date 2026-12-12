@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peering",
+  "sha": "11e1cbd8280593a1a212f45298caff6959f2b1c5",
+  "date": "2026-12-11T11:07:58+01:00",
+  "subject": "New major (#125)",
+  "pr": 125,
+  "url": "https://github.com/holepunchto/blind-peering/pull/125",
+  "release": "3.0.0",
+  "files": 20,
+  "additions": 3043,
+  "deletions": 886,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "New major: blind peers are now passed per call, Autobee support added, typed errors",
+    "category": "breaking",
+    "impact": "high",
+    "what": "This rewrite removes the `blindPeers`, `keys` and `pick` constructor options, along with `setBlindPeers`, `setKeys`, `keys` and `bump()`. `addCore`, `addAutobase`, `sendNotification` and their `*Background` variants now take the list of blind peer keys as an explicit second argument, and the `target`, `announce`, `pick`, `blindPeers` and `keys` options are gone. The commit also adds `addAutobee`/`addAutobeeBackground` and a static `BlindPeering.pick(target, blindPeers, n)` helper for XOR-closest selection, and introduces `BlindPeeringError`. The add methods now resolve only after the blind peer accepts the request, and they throw `CORE_CLOSED`, `AUTOBASE_CLOSED`, `AUTOBEE_CLOSED` or `BLIND_PEERING_CLOSED` instead of returning silently.",
+    "why": "The commit message gives no reason. The diff suggests the goal was to separate choosing blind peers from the core/autobase/autobee tracking logic and to add first-class Autobee support.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Update every call to pass blind peer keys, e.g. `addCore(core, keys, { referrer, priority })`. Use `BlindPeering.pick(target, list, n)` if you relied on the old XOR selection, and handle the new error codes: `sendNotification` now throws `NOTIFICATION_FAILED` (it used to throw an `AggregateError`), and a rate-limit timeout now throws `NOTIFICATION_RATE_LIMITED`. Closing the DHT now also closes the BlindPeering instance, and add requests that hit a rate limit or time out are retried with backoff."
+  }
+}

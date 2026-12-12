@@ -1,0 +1,23 @@
+{
+  "repo": "bare-build",
+  "sha": "64c4da26406d3147dc2bf7eb9c44e16da2d68591",
+  "date": "2026-12-11T11:14:06+01:00",
+  "subject": "Allow runtimes to override platform requirements (#93)",
+  "pr": 93,
+  "url": "https://github.com/holepunchto/bare-build/pull/93",
+  "release": null,
+  "files": 9,
+  "additions": 139,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Runtimes can declare per-platform requirements: minimum OS version and Android activity, config, permissions",
+    "category": "feature",
+    "impact": "medium",
+    "what": "A runtime can now export a `platforms` object. Its `minimumVersion` for darwin, ios, android or win32 raises that platform's default minimum version, and a build now fails if an explicit `minimumVersion` is lower than the runtime's. On Android, the runtime can also set the activity class (default `to.holepunch.bare.Activity`) and `configChanges` (default: every change), and add permissions that are merged with INTERNET and the app's own.",
+    "why": "Lets runtimes whose prebuilds need newer OS versions or a custom Android activity or permissions declare this themselves, so app authors don't have to configure it by hand.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "With a runtime that declares `platforms`, the default minimum OS version may go up, and builds that set `minimumVersion` below the runtime's requirement now throw an error. Raise your `minimumVersion` or leave it unset."
+  }
+}
