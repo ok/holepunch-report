@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "f55da06816dfe6c6622f9c6208c9aae890450fa3",
+  "date": "2026-12-12T16:12:09+01:00",
+  "subject": "Handle proofs signed at a later length",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hypercore/commit/f55da06816dfe6c6622f9c6208c9aae890450fa3",
+  "release": "11.42.0",
+  "files": 1,
+  "additions": 32,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Accept remote proofs signed at a later length than the upgrade",
+    "category": "fix",
+    "impact": "low",
+    "what": "Tree comparison and repair now take the roots at proof.upgrade.length from the verified batch's nodes. Before, the batch length had to equal the upgrade length. If the needed roots are missing, the comparison returns false and repair fails.",
+    "why": "Supports proofs whose signed batch is longer than the upgrade length being compared or repaired.",
+    "why_source": "commit-message",
+    "for_app_developers": "Repair and tree comparison can now succeed with proofs signed at a later length. No API changes."
+  }
+}

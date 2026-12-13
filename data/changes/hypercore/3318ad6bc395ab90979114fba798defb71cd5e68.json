@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "3318ad6bc395ab90979114fba798defb71cd5e68",
+  "date": "2026-12-12T16:12:09+01:00",
+  "subject": "Reuse batch roots in tree repair",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hypercore/commit/3318ad6bc395ab90979114fba798defb71cd5e68",
+  "release": "11.42.0",
+  "files": 1,
+  "additions": 4,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Tree repair writes roots from the verified batch",
+    "category": "fix",
+    "impact": "low",
+    "what": "Tree repair now writes batch.roots from the verified batch to storage, instead of the raw proof.upgrade.nodes.",
+    "why": "Probably so only verified nodes are stored during repair.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed. Repair now stores verified root nodes."
+  }
+}

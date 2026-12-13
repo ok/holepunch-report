@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-docker",
+  "sha": "1c8275dd37f77c58ac8a910c653af724b28553c7",
+  "date": "2026-12-12T16:54:06+01:00",
+  "subject": "bump hypercore 11.42.0 (no other changes) (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/blind-peer-docker/pull/14",
+  "release": "1.18.0-r2",
+  "files": 2,
+  "additions": 7,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add hypercore ^11.42.0 as a direct dependency to pull in the newer version",
+    "category": "internal",
+    "impact": "low",
+    "what": "package.json now lists hypercore ^11.42.0 as a direct dependency next to blind-peer-cli ^1.17.0. The commit says nothing else changed.",
+    "why": "The commit title gives no reason. Most likely it makes the image install hypercore 11.42.0 or later without waiting for a blind-peer-cli release.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Images built from this commit run hypercore 11.42.0 or later. No configuration or usage changes are needed."
+  }
+}

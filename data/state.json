@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-12T06:32:26.854Z",
+  "last_run": "2026-12-13T06:00:38.833Z",
   "pending_digests": [],
   "retry": {},
   "heads": {
@@ -108,7 +108,7 @@
     "bare-rpc-kotlin": "6905adbedaf422cd20277495c5f26b155c56a3fc",
     "bare-rpc-python": "a05b1c45fb41f788f05c4c314b26283d8dcc9aef",
     "bare-rpc-rust": "5194e60e4f34b054dbbd7d0624e630aa8266fcdf",
-    "bare-rpc-schema": "8256070408a8e1f36620a08ee3682878ea188e97",
+    "bare-rpc-schema": "667925a9242d5caac749ed7056d2200ab8094c6d",
     "bare-rpc-schema-dart": "f398db7b01968073ad81ce84084f94ac060ed216",
     "bare-rpc-schema-dotnet": "7e6c5544b85d08f73008cadecfbe98c6eb095d80",
     "bare-rpc-schema-golang": "b75cdb858baef8f160919620dd08e04b7daea043",
@@ -180,7 +180,7 @@
     "ble-swarm": "290e027db115f3536c8728b41bd72adbcd4ffc12",
     "blind-peer": "097367591bd863ae1b95de863eadd2121e29cbcd",
     "blind-peer-cli": "6cbd57dba37129ceffbc592cdbcc3e4a044c2757",
-    "blind-peer-docker": "2081141714fcdb231e527bf50d75eb672f781091",
+    "blind-peer-docker": "208654172e1d82b3145fa614e6018fff1c52ba22",
     "blind-peer-muxer": "629b135ca9da11b6682e3d761f5d013d6ca5e012",
     "blind-peering": "277c7c5008f31c469fb2aa49f7b35aeb65c8fe25",
     "blind-push": "1a961006f1b6bf55926b914b05ce3ea26d1b497c",
@@ -241,7 +241,7 @@
     "hyperbeam": "aa862cb5cf79c9be01ef550438b72c766f9e3d83",
     "hyperbee2": "12653bf13aa94f0aaaf55c5987d8e0bb8bd8b2eb",
     "hyperbee2-bench": "045f6a032697b75302ec724edc7fc205bee182d9",
-    "hypercore": "37f06a61151ae7594f44223d14d1e4975db0ef04",
+    "hypercore": "a86c9c158f18d3e0e07e093f00ead0623e6442ea",
     "hypercore-sign": "000491b812599e8805e06a52d19125791c5013b6",
     "hypercore-stats": "0d3e34d1b78a833dac9d20e812a6893050115712",
     "hypercore-storage": "52435e43d4e6360c0e6c3a036b2b127d85fc94b8",

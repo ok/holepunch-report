@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-12",
+  "headline": "hypercore 11.42.0 makes proof verification stricter for forked prologue and fully remote proofs, and bare-rpc-schema adds namespaced modules through schema.use()",
+  "overview": "hypercore 11.42.0 makes remote proof verification stricter and more correct. Forked prologue batches and fully remote proofs now go through the full manifest verifier. Several repair and tree-comparison fixes are also included, and the release ignores remote bitfield data far past the local length. bare-rpc-schema adds namespaced modules with schema.use() and new naming checks. blind-peer-docker now builds against hypercore 11.42.0.",
+  "highlights": [
+    {
+      "repo": "hypercore",
+      "sha": "348f47353491a43df5c303f0152c1679c9f430a8",
+      "reason": "In cores whose manifest has a prologue, a forked batch at or below the prologue length now needs a valid signature."
+    },
+    {
+      "repo": "hypercore",
+      "sha": "c7ff6aebdc1a94b5bc500c5a36edb16cb537cc56",
+      "reason": "Fully remote proofs are now checked against the full manifest rules, so multi-signer and prologue cores may accept or reject different proofs than before."
+    },
+    {
+      "repo": "bare-rpc-schema",
+      "sha": "667925a9242d5caac749ed7056d2200ab8094c6d",
+      "reason": "New schema.use() and schema.roles let you build namespaced modules. New DUPLICATE_NAME and RESERVED_NAME errors and a change in how handle() replaces handlers may affect you after you regenerate."
+    },
+    {
+      "repo": "hypercore",
+      "sha": "3143d6010c311580c62edde03cd740f1f43ab1f7",
+      "reason": "Peer availability more than 2048 pages past your local length is now ignored until your length grows."
+    },
+    {
+      "repo": "hypercore",
+      "sha": "f55da06816dfe6c6622f9c6208c9aae890450fa3",
+      "reason": "Repair and tree comparison now succeed with remote proofs signed at a later length than the upgrade."
+    },
+    {
+      "repo": "hypercore",
+      "sha": "1eaaf581b262c1dafb4fa88d47beaf05519ad843",
+      "reason": "Malformed remote proofs no longer throw from the tree comparison check."
+    },
+    {
+      "repo": "hypercore",
+      "sha": "3318ad6bc395ab90979114fba798defb71cd5e68",
+      "reason": "Tree repair now stores root nodes from the verified batch."
+    }
+  ],
+  "stats": {
+    "changes": 8,
+    "repos": 3,
+    "by_impact": {
+      "medium": 3,
+      "low": 5
+    },
+    "by_category": {
+      "feature": 1,
+      "internal": 1,
+      "fix": 3,
+      "behaviour-change": 3
+    }
+  },
+  "model": "opus"
+}

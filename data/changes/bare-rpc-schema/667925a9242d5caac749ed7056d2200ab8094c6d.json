@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema",
+  "sha": "667925a9242d5caac749ed7056d2200ab8094c6d",
+  "date": "2026-12-12T11:08:54+01:00",
+  "subject": "Support namespaced schemas (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/bare-rpc-schema/pull/2",
+  "release": null,
+  "files": 7,
+  "additions": 510,
+  "deletions": 139,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add schema.use() for namespaced modules, plus nested namespace objects in generated JavaScript",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `schema.use(namespace, declare)` and a read-only `schema.roles`. `use()` calls `declare` with a view of the schema that prefixes every type and command it declares, and every type it refers to, with the namespace (for example `blobs/put`). Namespaces can be nested, and type and command names may now contain `/`. In generated JavaScript, each namespace becomes an object on the role (for example `host.blobs.put()`) with its own `handle()` and `rpc`. Handlers can be nested (for example `{ blobs: { put() {} } }`), and namespaced types get flattened names such as `BlobsBlob`.",
+    "why": "So that separate modules can be combined into one schema without their names clashing.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use `schema.use()` to combine modules, and `schema.roles` so a module can declare commands without hardcoding role names. A module cannot refer to types outside its own namespace. A command that shares its name with a sibling namespace fails with DUPLICATE_NAME, and so do names that only clash once flattened (`blobs-blob` vs `blobs/blob`). Namespace names that are reserved in JavaScript (such as `handle`) fail with RESERVED_NAME. After you regenerate, `handle()` replaces the handlers of its own namespace and of the nested namespaces you pass in, and keeps the ones you leave out. Schemas without namespaces work as before."
+  }
+}

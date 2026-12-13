@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "3143d6010c311580c62edde03cd740f1f43ab1f7",
+  "date": "2026-12-12T16:12:09+01:00",
+  "subject": "Skip remote bitfield pages far past local length",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hypercore/commit/3143d6010c311580c62edde03cd740f1f43ab1f7",
+  "release": "11.42.0",
+  "files": 2,
+  "additions": 22,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Ignore remote bitfield data and wants far beyond the local length",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Remote bitfields and missing-block tracking are capped at the local core length plus 2048 bitfield pages. Bitfield and range data above the cap is ignored, and want requests above it are not sent. The cap is recalculated when bitfield and range messages arrive.",
+    "why": "Probably to stop peers from making a node allocate bitfield pages far past the core's known length.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed for normal replication. Peer availability more than 2048 pages past your known length is ignored until your length grows."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "c7ff6aebdc1a94b5bc500c5a36edb16cb537cc56",
+  "date": "2026-12-12T16:12:09+01:00",
+  "subject": "Use verifier in fully remote proofs",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hypercore/commit/c7ff6aebdc1a94b5bc500c5a36edb16cb537cc56",
+  "release": "11.42.0",
+  "files": 2,
+  "additions": 10,
+  "deletions": 20,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fully remote proofs are checked with the full manifest verifier",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Fully remote proof verification now uses the Verifier with the core's key and manifest. Before, it checked one signature against signers[0] by hand. The result has a new `nodes` field, and the code in index.js that stores tree nodes from the proof now uses `p.nodes` instead of `p.proof.upgrade.nodes`.",
+    "why": "Probably so fully remote proofs (for example push notifications) follow the same rules as normal verification, including multi-signer and prologue manifests.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Fully remote proofs are now accepted or rejected by the core's full manifest rules, so results can change for multi-signer or prologue cores. The internal verify result now includes `nodes`."
+  }
+}

@@ -5,7 +5,7 @@
   "subject": "Fix flaky tests that had race between appending & `.update()` call (#976)",
   "pr": 976,
   "url": "https://github.com/holepunchto/hypercore/pull/976",
-  "release": null,
+  "release": "11.42.0",
   "files": 1,
   "additions": 6,
   "deletions": 7,

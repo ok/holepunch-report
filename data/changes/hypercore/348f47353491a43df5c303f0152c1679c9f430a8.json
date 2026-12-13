@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "348f47353491a43df5c303f0152c1679c9f430a8",
+  "date": "2026-12-12T16:12:09+01:00",
+  "subject": "Reorder prologue check",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hypercore/commit/348f47353491a43df5c303f0152c1679c9f430a8",
+  "release": "11.42.0",
+  "files": 2,
+  "additions": 4,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Prologue shortcut in the verifier now only applies to batches with fork 0",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "A batch that matches the manifest prologue's length and hash is only accepted without a signature when its fork is 0. If the fork is not 0, the batch now goes through normal signature verification. Shorter batches and hash mismatches are still rejected.",
+    "why": "Probably so a forked tree that happens to match the prologue can't skip signature checks.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you use manifests with a prologue, a forked batch at or below the prologue length now needs a valid signature. Unforked cores behave as before."
+  }
+}

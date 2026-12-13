@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "1eaaf581b262c1dafb4fa88d47beaf05519ad843",
+  "date": "2026-12-12T16:12:09+01:00",
+  "subject": "Reuse batch hash when comparing trees",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hypercore/commit/1eaaf581b262c1dafb4fa88d47beaf05519ad843",
+  "release": "11.42.0",
+  "files": 1,
+  "additions": 5,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remote tree comparison hashes the verified batch instead of the raw proof nodes",
+    "category": "fix",
+    "impact": "low",
+    "what": "In Core, the fully-remote tree comparison now uses the hash of the verified batch instead of hashing proof.upgrade.nodes directly. It returns false if the batch length differs from the upgrade length. Errors thrown by verifyFullyRemote are now caught, giving the same result as a failed upgrade check.",
+    "why": "Probably so the comparison only uses data that has passed verification.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. Malformed remote proofs no longer throw from this check."
+  }
+}
