@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht-prometheus-bridge-docker",
+  "sha": "9a9e40709e70c1d0e676ec06263ae2f3d11c3cc1",
+  "date": "2026-12-14T14:54:47+07:00",
+  "subject": "node 24.24 and deps (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/hyperdht-prometheus-bridge-docker/pull/25",
+  "release": null,
+  "files": 2,
+  "additions": 147,
+  "deletions": 176,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Container base image updated from Node 24.22.3 to Node 24.24.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "The Dockerfile's base image moves from node:24.22.3-bookworm to node:24.24.0-bookworm, pinned to a new digest. The commit title also mentions dependencies, but this diff only changes the Dockerfile.",
+    "why": "The commit message gives the reason as updating Node and dependencies. The image stays pinned by digest so builds are reproducible.",
+    "why_source": "commit-message",
+    "for_app_developers": "Images built from this commit run the bridge on Node 24.24.0 instead of 24.22.3. Nothing else needs to change, but if you depend on the exact Node version inside the container, test again."
+  }
+}

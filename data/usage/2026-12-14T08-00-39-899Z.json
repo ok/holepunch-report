@@ -1,0 +1,40 @@
+{
+  "started": "2026-12-14T08:00:39.899Z",
+  "since": "2026-12-14T06:33:01.162Z",
+  "until": "2026-12-14T08:00:39.899Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "hyperdht-prometheus-bridge-docker",
+      "prompt_chars": 710,
+      "input_tokens": 2,
+      "cache_write_tokens": 2058,
+      "cache_read_tokens": 0,
+      "output_tokens": 489,
+      "list_price_usd": 0.026251999999999998,
+      "duration_ms": 5796
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-14",
+      "prompt_chars": 448,
+      "input_tokens": 2,
+      "cache_write_tokens": 1575,
+      "cache_read_tokens": 0,
+      "output_tokens": 249,
+      "list_price_usd": 0.017588,
+      "duration_ms": 2644
+    }
+  ],
+  "finished": "2026-12-14T08:00:52.601Z",
+  "totals": {
+    "calls": 2,
+    "errors": 0,
+    "input_tokens": 4,
+    "cache_write_tokens": 3633,
+    "cache_read_tokens": 0,
+    "output_tokens": 738,
+    "list_price_usd": 0.0438
+  }
+}

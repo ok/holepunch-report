@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-14",
+  "headline": "Quiet day: the only change moved the HyperDHT Prometheus bridge container to Node 24.24.0",
+  "overview": "There was one change across the organization today. hyperdht-prometheus-bridge-docker moved its container base image from Node 24.22.3 to Node 24.24.0. Nothing changed for Pear, Bare or Hypercore stack application developers. If you run the bridge image and rely on the exact Node version inside it, test it again.",
+  "highlights": [],
+  "stats": {
+    "changes": 1,
+    "repos": 1,
+    "by_impact": {
+      "low": 1
+    },
+    "by_category": {
+      "internal": 1
+    }
+  },
+  "model": "opus"
+}
