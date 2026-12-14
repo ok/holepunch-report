@@ -1,0 +1,23 @@
+{
+  "repo": "bare-events",
+  "sha": "bd81d44bb8dd50d66142b43ef4c3cabe7136375c",
+  "date": "2026-12-13T09:45:22+01:00",
+  "subject": "Formatting",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-events/commit/bd81d44bb8dd50d66142b43ef4c3cabe7136375c",
+  "release": null,
+  "files": 1,
+  "additions": 24,
+  "deletions": 24,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Rename internal listeners symbol constant from kEvents to EVENTS",
+    "category": "internal",
+    "impact": "none",
+    "what": "Renamed the internal symbol variable `kEvents` to `EVENTS` in index.js. The symbol's description ('bare.events.listeners') and all behaviour stay the same.",
+    "why": "Code style cleanup, per the commit message 'Formatting'.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

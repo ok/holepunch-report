@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-13",
+  "headline": "A quiet day: the only change was an internal symbol rename in bare-events, and app developers don't need to do anything.",
+  "overview": "Only one change landed across the Holepunch organization on 2026-12-13. In bare-events, the internal listeners symbol constant was renamed from kEvents to EVENTS. It has no effect on applications built on Pear, Bare or the Hypercore stack.",
+  "highlights": [],
+  "stats": {
+    "changes": 1,
+    "repos": 1,
+    "by_impact": {
+      "none": 1
+    },
+    "by_category": {
+      "internal": 1
+    }
+  },
+  "model": "opus"
+}

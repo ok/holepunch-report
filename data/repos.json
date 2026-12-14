@@ -11,7 +11,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-12T20:54:21Z"
+    "pushed_at": "2026-12-13T14:06:21Z"
   },
   "awesome-pears": {
     "description": "Official collection of awesome things regarding Pears",
@@ -326,7 +326,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-01T11:37:45Z"
+    "pushed_at": "2026-12-13T08:45:46Z"
   },
   "bare-exif": {
     "description": "EXIF support for Bare",
@@ -2041,7 +2041,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-10T08:40:54Z"
+    "pushed_at": "2026-12-13T22:59:57Z"
   },
   "hyperdb": {
     "description": "P2P first database",
