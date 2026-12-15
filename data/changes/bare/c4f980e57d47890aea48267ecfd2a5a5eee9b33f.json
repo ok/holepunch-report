@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "c4f980e57d47890aea48267ecfd2a5a5eee9b33f",
+  "date": "2026-12-15T09:01:13+01:00",
+  "subject": "Update dependencies (#295)",
+  "pr": 295,
+  "url": "https://github.com/holepunchto/bare/pull/295",
+  "release": null,
+  "files": 2,
+  "additions": 96,
+  "deletions": 96,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump default libjs engine pin from 5a81add to b0b94f6",
+    "category": "internal",
+    "impact": "low",
+    "what": "The default BARE_ENGINE CMake cache value now points to holepunchto/libjs commit b0b94f6 instead of 5a81add.",
+    "why": "Routine dependency update, according to the commit message.",
+    "why_source": "commit-message",
+    "for_app_developers": "New Bare builds use a newer libjs revision. The diff doesn't show what changed in libjs. Builds that set BARE_ENGINE themselves are not affected."
+  }
+}

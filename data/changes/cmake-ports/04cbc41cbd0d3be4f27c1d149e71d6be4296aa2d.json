@@ -5,7 +5,7 @@
   "subject": "Use `CMAKE_HOST_TOOLCHAIN_FILE` for `HOST` builds (#31)",
   "pr": 31,
   "url": "https://github.com/holepunchto/cmake-ports/pull/31",
-  "release": null,
+  "release": "1.15.1",
   "files": 11,
   "additions": 83,
   "deletions": 10,

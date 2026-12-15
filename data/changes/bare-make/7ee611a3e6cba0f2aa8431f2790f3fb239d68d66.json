@@ -1,0 +1,23 @@
+{
+  "repo": "bare-make",
+  "sha": "7ee611a3e6cba0f2aa8431f2790f3fb239d68d66",
+  "date": "2026-12-15T08:29:31+01:00",
+  "subject": "Add `--minimum-version` (#29)",
+  "pr": 29,
+  "url": "https://github.com/holepunchto/bare-make/pull/29",
+  "release": "2.2.0",
+  "files": 7,
+  "additions": 67,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add --minimum-version flag to set the lowest target platform version",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`generate` now takes a `minimumVersion` option, and the CLI has a matching `--minimum-version <version>` flag. On darwin, ios and watchos it sets `CMAKE_OSX_DEPLOYMENT_TARGET`. On android it sets `ANDROID_PLATFORM=android-<version>`. Any other platform throws an `UNSUPPORTED_MINIMUM_VERSION` error, which the CLI prints before exiting with code 1.",
+    "why": "It lets you pick the minimum OS or API level to build for without passing CMake defines by hand. The commit gives no reason, so this is inferred from the diff.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use `--minimum-version` (or `minimumVersion`) to choose deployment targets on Apple platforms or the API level on Android. Don't pass it for other platforms such as linux, because generate will fail with `UNSUPPORTED_MINIMUM_VERSION`."
+  }
+}

@@ -1,29 +1,40 @@
 {
   "date": "2026-12-15",
-  "headline": "Autobee 2.17.2 now keeps unapplied writer heads across restarts and drops the `preserveHints` option. The blind relay service exports more DHT metrics.",
-  "overview": "There were two changes today. Autobee 2.17.2 changes behaviour: it now saves the heads of writers it hasn't caught up with so they survive a restart, and it removes the `preserveHints` option. Separately, blind-relay-service 2.4.0 turns on detailed DHT stats in its Prometheus instrumentation.",
+  "headline": "Autobee 2.17.2 removes `preserveHints` and keeps writer hints across restarts. bare-make adds `--minimum-version` and bare-qt prebuilds now set minimum OS versions.",
+  "overview": "Autobee changed how it tracks unapplied writer heads: they now persist across restarts, and the `preserveHints` option was removed. On the build side, bare-make 2.2.0 adds a `--minimum-version` flag for Apple and Android targets. bare-qt uses it, and its prebuilds now set minimum macOS 14.4 and iOS 18.0. blind-relay-service exports more DHT metrics to Prometheus, and Bare bumped its default libjs pin.",
   "highlights": [
     {
       "repo": "autobee",
       "sha": "4043c9972d80d5cfeec7292e8733516963a28063",
-      "reason": "`preserveHints` has been removed and no longer does anything. Writers you haven't caught up with are re-hinted after a restart for up to two days, and after that only when a peer announces them."
+      "reason": "The `preserveHints` option was removed and no longer has any effect. Writers you hadn't caught up with are re-hinted after a restart for up to two days, then only when a peer announces them."
+    },
+    {
+      "repo": "bare-qt",
+      "sha": "df7d54176b414cd0da39e131539505857ccbf2db",
+      "reason": "Prebuilds now explicitly target iOS 18.0 and macOS 14.4, so check that your app's deployment targets match. Source builds now take the minimum macOS version from the toolchain."
+    },
+    {
+      "repo": "bare-make",
+      "sha": "7ee611a3e6cba0f2aa8431f2790f3fb239d68d66",
+      "reason": "New `--minimum-version` flag sets Apple deployment targets or the Android API level. On other platforms such as linux, generate fails with `UNSUPPORTED_MINIMUM_VERSION`."
     },
     {
       "repo": "blind-relay-service",
       "sha": "56911c5694d7f377d5eb60203dd4cf4226aa1b94",
-      "reason": "Relays that export Prometheus metrics will now expose more DHT metric series, so plan for the extra load on your metrics storage. No config change is needed."
+      "reason": "Relays with Prometheus metrics enabled now expose more DHT metrics, so plan for the extra series."
     }
   ],
   "stats": {
-    "changes": 2,
-    "repos": 2,
+    "changes": 5,
+    "repos": 5,
     "by_impact": {
-      "medium": 1,
-      "low": 1
+      "medium": 3,
+      "low": 2
     },
     "by_category": {
-      "behaviour-change": 1,
-      "feature": 1
+      "behaviour-change": 2,
+      "internal": 1,
+      "feature": 2
     }
   },
   "model": "opus"

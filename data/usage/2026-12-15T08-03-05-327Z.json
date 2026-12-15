@@ -1,0 +1,62 @@
+{
+  "started": "2026-12-15T08:03:05.327Z",
+  "since": "2026-12-15T06:33:05.608Z",
+  "until": "2026-12-15T08:03:05.327Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "bare",
+      "prompt_chars": 763,
+      "input_tokens": 2,
+      "cache_write_tokens": 2062,
+      "cache_read_tokens": 0,
+      "output_tokens": 271,
+      "list_price_usd": 0.021924,
+      "duration_ms": 2705
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-make",
+      "prompt_chars": 5891,
+      "input_tokens": 2,
+      "cache_write_tokens": 4400,
+      "cache_read_tokens": 0,
+      "output_tokens": 455,
+      "list_price_usd": 0.044308,
+      "duration_ms": 4458
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-qt",
+      "prompt_chars": 5446,
+      "input_tokens": 2,
+      "cache_write_tokens": 4265,
+      "cache_read_tokens": 0,
+      "output_tokens": 852,
+      "list_price_usd": 0.051168,
+      "duration_ms": 8019
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-15",
+      "prompt_chars": 2233,
+      "input_tokens": 2,
+      "cache_write_tokens": 2290,
+      "cache_read_tokens": 0,
+      "output_tokens": 735,
+      "list_price_usd": 0.033028,
+      "duration_ms": 6765
+    }
+  ],
+  "finished": "2026-12-15T08:03:25.353Z",
+  "totals": {
+    "calls": 4,
+    "errors": 0,
+    "input_tokens": 8,
+    "cache_write_tokens": 13017,
+    "cache_read_tokens": 0,
+    "output_tokens": 2313,
+    "list_price_usd": 0.1504
+  }
+}

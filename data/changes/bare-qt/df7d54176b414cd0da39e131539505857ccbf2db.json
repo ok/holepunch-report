@@ -1,0 +1,23 @@
+{
+  "repo": "bare-qt",
+  "sha": "df7d54176b414cd0da39e131539505857ccbf2db",
+  "date": "2026-12-15T08:56:21+01:00",
+  "subject": "Forward toolchain and set minimum targets",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-qt/commit/df7d54176b414cd0da39e131539505857ccbf2db",
+  "release": null,
+  "files": 6,
+  "additions": 35,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Qt builds now use the project toolchain, and prebuilds set minimum macOS 14.4 and iOS 18.0",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Prebuild, publish and CI workflows now pass `--minimum-version 14.4` for macOS and `--minimum-version 18.0` for iOS, including the iOS simulator. The Qt port no longer hardcodes `CMAKE_OSX_DEPLOYMENT_TARGET=14.4`. Native Qt builds, both the host-tools build and same-platform builds, used to drop the toolchain file. They now get a generated wrapper that includes the toolchain and unsets `CMAKE_SYSTEM_NAME`/`CMAKE_SYSTEM_PROCESSOR`. `cmake-toolchains` is added as a dev dependency.",
+    "why": "The commit title says the goal is to pass the toolchain through to Qt and set minimum deployment targets. Code comments explain that Qt treats a toolchain file that names a system as a cross build, so native builds need the toolchain without that name.",
+    "why_source": "code-comments",
+    "for_app_developers": "Published iOS prebuilds now explicitly target iOS 18.0, and macOS prebuilds target 14.4. Check that your app's deployment targets match. If you build from source, the minimum macOS version now comes from the toolchain and its `--minimum-version` flag instead of being fixed at 14.4 in the Qt port."
+  }
+}
