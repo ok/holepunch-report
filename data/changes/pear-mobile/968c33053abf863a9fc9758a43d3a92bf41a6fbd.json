@@ -5,7 +5,7 @@
   "subject": "fix ota minver race (#19)",
   "pr": 19,
   "url": "https://github.com/holepunchto/pear-mobile/pull/19",
-  "release": null,
+  "release": "4.4.1",
   "files": 2,
   "additions": 4,
   "deletions": 16,

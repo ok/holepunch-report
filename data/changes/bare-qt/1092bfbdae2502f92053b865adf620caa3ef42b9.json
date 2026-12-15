@@ -1,0 +1,23 @@
+{
+  "repo": "bare-qt",
+  "sha": "1092bfbdae2502f92053b865adf620caa3ef42b9",
+  "date": "2026-12-14T11:56:54+01:00",
+  "subject": "Add Windows and Linux bits",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-qt/commit/1092bfbdae2502f92053b865adf620caa3ef42b9",
+  "release": null,
+  "files": 3,
+  "additions": 71,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Runtime support for Linux and Windows",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds runtime prebuild entries and test harnesses for linux-arm64, linux-x64, win32-arm64 and win32-x64, and makes the runtime build on Windows. The runtime now looks for bundles in a per-platform location. On macOS that is `../../Resources`. On Linux it is `../../share/<executable name>`. On other platforms, including Windows, the bundle sits next to the executable. Qt uses pkg-config on Linux to find X11 and Wayland.",
+    "why": "Extends the runtime beyond macOS.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can now build apps with `bare-qt/runtime` for Linux and Windows."
+  }
+}

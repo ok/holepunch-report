@@ -5,7 +5,7 @@
   "subject": "Support namespaced schemas (#2)",
   "pr": 2,
   "url": "https://github.com/holepunchto/bare-rpc-schema/pull/2",
-  "release": null,
+  "release": "0.1.1",
   "files": 7,
   "additions": 510,
   "deletions": 139,

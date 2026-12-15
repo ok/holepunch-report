@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "d506e0e94a8b8f8284eefd8c7fb12a76116e0fd5",
+  "date": "2026-12-14T12:35:41+01:00",
+  "subject": "Configurable PR title and commit message for bump-deps (#160)",
+  "pr": 160,
+  "url": "https://github.com/holepunchto/actions/pull/160",
+  "release": null,
+  "files": 2,
+  "additions": 18,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "bump-deps workflow can now set the PR title and commit message",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds optional `commit-message` and `title` inputs to the reusable bump-deps workflow and its internal step. Both inputs are passed to create-pull-request and default to 'Bump deps'.",
+    "why": "The commit message gives no reason. The diff suggests it lets repos customise the generated PR, for example to follow their own commit conventions.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Existing callers keep the 'Bump deps' title and commit message. To customise them, pass `title` and/or `commit-message` when calling the bump-deps workflow."
+  }
+}

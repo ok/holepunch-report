@@ -5,7 +5,7 @@
   "subject": "Fix flake (#262)",
   "pr": 262,
   "url": "https://github.com/holepunchto/blind-peer/pull/262",
-  "release": null,
+  "release": "3.22.0",
   "files": 1,
   "additions": 2,
   "deletions": 1,

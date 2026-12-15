@@ -1,16 +1,65 @@
 {
   "date": "2026-12-14",
-  "headline": "Quiet day: the only change moved the HyperDHT Prometheus bridge container to Node 24.24.0",
-  "overview": "There was one change across the organization today. hyperdht-prometheus-bridge-docker moved its container base image from Node 24.22.3 to Node 24.24.0. Nothing changed for Pear, Bare or Hypercore stack application developers. If you run the bridge image and rely on the exact Node version inside it, test it again.",
-  "highlights": [],
+  "headline": "Autobee makes writer trust revocation best effort, cable build stops obfuscating by default, and bare-qt debuts with Qt Quick bindings and a runtime",
+  "overview": "The biggest changes for app developers are in autobee and cable. In autobee, revoking a writer's trust is now best effort. In cable, production builds are no longer obfuscated by default. The new bare-qt repo landed Qt Quick bindings and a Bare runtime for Linux, Windows and iOS. The bare-rpc-schema generators for Kotlin, Python and Swift now support schema namespaces, and cable can mount modules under namespaces. The CMake tooling (cmake-ports, cmake-toolchains, cmake-prelude, cmake-test) gained host builds, configure-time ports and deployment-target forwarding.",
+  "highlights": [
+    {
+      "repo": "autobee",
+      "sha": "352c147237cfcce1da605570c7d0484212df2956",
+      "reason": "Revoking a writer through `isTrusted` is now only best effort, so you should rotate a writer instead. Trusted writers past the cap now trigger a fast-forward instead of having their nodes applied."
+    },
+    {
+      "repo": "cable",
+      "sha": "6189618747e9d91101ab34b78c4be33f53cfe3cf",
+      "reason": "Production builds now ship unobfuscated cores unless you set `obfuscate: true` in `cable.config.js`."
+    },
+    {
+      "repo": "bare-qt",
+      "sha": "7f79d1d657b22c5cc8ec6ddcf16b566df2f68aca",
+      "reason": "First release of Qt Quick bindings and a Qt-based Bare runtime for building QML apps with `bare-build --runtime bare-qt/runtime`."
+    },
+    {
+      "repo": "bare-qt",
+      "sha": "114f1f79ffde5ff77b89023c538259491f0c5daf",
+      "reason": "`set()` and `call()` now throw `INVALID_PROPERTY_VALUE` or `INVALID_ARGUMENT` when a value has the wrong type."
+    },
+    {
+      "repo": "cmake-toolchains",
+      "sha": "ae3f1d72ff5ac002df4d1cb2e31f61e0e76b8e23",
+      "reason": "A `CMAKE_OSX_DEPLOYMENT_TARGET` value your build already passes used to be silently ignored and now changes the compiled target. External projects also receive the minimum OS version."
+    },
+    {
+      "repo": "cmake-ports",
+      "sha": "af2525a73f0ca8edc7933e46cd75d4dfbe707e90",
+      "reason": "Adds a `HOST` option for build-time tools. List-valued ARGS entries are no longer split on semicolons, so pass separate entries instead."
+    },
+    {
+      "repo": "libjs",
+      "sha": "059b7e3b6f914ca425e0dfefc416ff4356973dc5",
+      "reason": "Fixes a failure when a process creates envs with a `memory_limit` and then envs without one."
+    },
+    {
+      "repo": "cable",
+      "sha": "a5ad87a23d85976e1c70b81ee8ce2c358fb8ad99",
+      "reason": "Schema namespaces let modules bring their own commands. The bare-rpc-schema generators for Kotlin, Python and Swift add matching namespace support."
+    }
+  ],
   "stats": {
-    "changes": 1,
-    "repos": 1,
+    "changes": 33,
+    "repos": 22,
     "by_impact": {
-      "low": 1
+      "medium": 17,
+      "low": 9,
+      "high": 2,
+      "none": 5
     },
     "by_category": {
-      "internal": 1
+      "feature": 19,
+      "behaviour-change": 6,
+      "internal": 5,
+      "performance": 1,
+      "docs": 1,
+      "fix": 1
     }
   },
   "model": "opus"

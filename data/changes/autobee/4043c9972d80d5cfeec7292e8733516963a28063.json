@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "4043c9972d80d5cfeec7292e8733516963a28063",
+  "date": "2026-12-15T01:56:09+01:00",
+  "subject": "Persist unapplied heads (#421)",
+  "pr": 421,
+  "url": "https://github.com/holepunchto/autobee/pull/421",
+  "release": "2.17.2",
+  "files": 7,
+  "additions": 206,
+  "deletions": 45,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Persist unapplied writer heads across restarts and remove the `preserveHints` option",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The boot cursor now always advances. Up to 64 writers whose cores are ahead of what was applied are saved in the `autobee/previous-drain` record with their length and the time they fell behind, and are hinted again on open. A writer still behind after 2 days is dropped from the record. The record format gains a heads array, and older timestamp-only records still decode. `preserveHints` is removed. The drain is now also stored after a wakeup flush, but only when nothing was applied that round.",
+    "why": "Holding the cursor for stalled writers made every open replay a growing range. Storing the specific heads keeps unapplied work hinted without that cost.",
+    "why_source": "commit-message",
+    "for_app_developers": "Remove any `preserveHints` option. It no longer has any effect. Writers you hadn't caught up with are re-hinted after a restart for up to two days, and after that they are picked up again only when a peer announces them."
+  }
+}

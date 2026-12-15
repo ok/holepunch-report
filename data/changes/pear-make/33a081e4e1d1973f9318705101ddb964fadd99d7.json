@@ -1,0 +1,23 @@
+{
+  "repo": "pear-make",
+  "sha": "33a081e4e1d1973f9318705101ddb964fadd99d7",
+  "date": "2026-12-14T17:23:33+01:00",
+  "subject": "make script host (win32-arm64 building win32-x64 on pear-ci-builds fix) (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/pear-make/pull/19",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "make script reads target host from the HOST env var when no CLI args are given",
+    "category": "feature",
+    "impact": "low",
+    "what": "scripts/make.mjs now falls back to the HOST environment variable for the target host when no host names are passed as arguments. Hosts passed on the command line still take precedence.",
+    "why": "It fixes builds on pear-ci-builds where a win32-arm64 machine has to build win32-x64, so the target is set through the environment.",
+    "why_source": "commit-message",
+    "for_app_developers": "To cross-build in CI, set HOST (for example HOST=win32-x64) instead of passing the host as an argument. Calls that already pass explicit host arguments work as before."
+  }
+}

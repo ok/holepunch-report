@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-ports",
+  "sha": "af2525a73f0ca8edc7933e46cd75d4dfbe707e90",
+  "date": "2026-12-14T12:48:36+01:00",
+  "subject": "Add `HOST` (#29)",
+  "pr": 29,
+  "url": "https://github.com/holepunchto/cmake-ports/pull/29",
+  "release": "1.15.0",
+  "files": 7,
+  "additions": 121,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add HOST option for host-built CMake ports; list-valued ARGS are no longer split",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "A new `HOST` flag (CMake ports only) builds the port for the build machine instead of the target. It drops the target toolchain and Android settings, and adds `-host` to the target name so the same project can also be declared for the target. Separately, an `ARGS` entry that contains a CMake list (e.g. `\"-DX=${list}\"`) is now passed through as one argument using `LIST_SEPARATOR`, where it used to be split into several. This also applies to `IMMEDIATE` ports.",
+    "why": "To build tools that a cross build of another port runs on the host. The ARGS change lets list values reach the port intact.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use `HOST` for build-time tools when cross-compiling; using it with MESON, AUTOTOOLS or ZIG is a fatal error. If you relied on a semicolon in an ARGS entry splitting it into separate arguments, pass them as separate entries instead."
+  }
+}

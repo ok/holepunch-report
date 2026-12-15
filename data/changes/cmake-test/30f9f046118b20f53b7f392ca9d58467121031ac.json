@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-test",
+  "sha": "30f9f046118b20f53b7f392ca9d58467121031ac",
+  "date": "2026-12-14T09:24:56+01:00",
+  "subject": "Add `add_test_runner()` (#14)",
+  "pr": 14,
+  "url": "https://github.com/holepunchto/cmake-test/pull/14",
+  "release": "0.1.8",
+  "files": 2,
+  "additions": 57,
+  "deletions": 25,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add add_test_runner() and a FEATURES option for test executables",
+    "category": "feature",
+    "impact": "medium",
+    "what": "New `add_test_runner(<target> <sources>... [FEATURES] [LINK] [EXPORTS])` builds an executable the same way as a test executable (NDEBUG off, `<package>::<TYPE>` link resolution, symbol exports, runtime DLL handling) but does not register a CTest test. `add_test_executable()` and `add_test_executables()` now accept `FEATURES` and pass it to `target_compile_features()`. Internally, `add_test_executable()` now calls `add_test_runner()` to build its target.",
+    "why": "Projects need to build harness executables that test scripts pass as their `RUNNER`, and need a way to require compile features such as `cxx_std_20` on test targets.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use `add_test_runner()` to build harnesses for `add_test_script(... RUNNER <target>)` without them also running as tests. Use `FEATURES` to set language standards on test targets instead of calling `target_compile_features()` yourself. Existing calls work as before."
+  }
+}

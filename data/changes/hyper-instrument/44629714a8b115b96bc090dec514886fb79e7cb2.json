@@ -1,0 +1,23 @@
+{
+  "repo": "hyper-instrument",
+  "sha": "44629714a8b115b96bc090dec514886fb79e7cb2",
+  "date": "2026-12-14T11:18:17+01:00",
+  "subject": "detailed-dht-stats (#42)",
+  "pr": 42,
+  "url": "https://github.com/holepunchto/hyper-instrument/pull/42",
+  "release": "3.5.0",
+  "files": 4,
+  "additions": 33,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add opt-in detailedDhtStats option to export detailed HyperDHT metrics",
+    "category": "feature",
+    "impact": "low",
+    "what": "A new constructor option, `detailedDhtStats` (default `false`), passes `includeDetailed` to hyperdht-stats when it registers Prometheus metrics. This adds metrics such as the `dht_requests_per_query` histogram buckets. The option throws if it is set without `dht`, so it cannot be combined with `swarm`. The hyperdht-stats dependency is raised to ^1.12.0.",
+    "why": "The README says the detailed stats add many time series, so they are off by default and only exported when you ask for them.",
+    "why_source": "code-comments",
+    "for_app_developers": "To get detailed DHT metrics, pass `detailedDhtStats: true` along with a `dht` instance. Expect more Prometheus time series. If you pass `swarm` instead of `dht`, setting this option throws an error."
+  }
+}

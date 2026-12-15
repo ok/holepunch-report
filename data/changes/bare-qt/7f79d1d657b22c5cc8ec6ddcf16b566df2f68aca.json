@@ -1,0 +1,23 @@
+{
+  "repo": "bare-qt",
+  "sha": "7f79d1d657b22c5cc8ec6ddcf16b566df2f68aca",
+  "date": "2026-12-14T09:44:21+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-qt/commit/7f79d1d657b22c5cc8ec6ddcf16b566df2f68aca",
+  "release": null,
+  "files": 75,
+  "additions": 4886,
+  "deletions": 1,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "First version of Qt Quick bindings and a Qt-based Bare runtime",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds `Engine` (load QML source, destroy), `QtObject` (`get`, `set`, `call`, `find`, `className`, and signals as events) and `Application` (`quitOnLastWindowClosed`, `quit`). It also adds a `bare-qt/runtime` executable that statically links Qt 6.12.1, runs Bare's event loop inside Qt's event loop, and loads `app.bundle` (plus an optional `preflight.bundle`). Only the QML modules listed in `lib/runtime/imports.qml` can be imported. Destroying an engine also destroys the objects it created, and a signal is only connected to Qt while it has at least one listener.",
+    "why": "Lets you build a Bare app's UI in QML and drive it from JavaScript.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Install `bare-qt`, load QML with `new Engine().load(source)` and build with `bare-build --runtime bare-qt/runtime`. QML can only import QtQml, QtQuick, Layouts, Shapes, Templates and the Controls styles bundled in the runtime."
+  }
+}

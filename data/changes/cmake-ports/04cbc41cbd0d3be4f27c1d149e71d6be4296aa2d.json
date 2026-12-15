@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-ports",
+  "sha": "04cbc41cbd0d3be4f27c1d149e71d6be4296aa2d",
+  "date": "2026-12-14T19:13:35+01:00",
+  "subject": "Use `CMAKE_HOST_TOOLCHAIN_FILE` for `HOST` builds (#31)",
+  "pr": 31,
+  "url": "https://github.com/holepunchto/cmake-ports/pull/31",
+  "release": null,
+  "files": 11,
+  "additions": 83,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "HOST ports use CMAKE_HOST_TOOLCHAIN_FILE; CMAKE_OSX_DEPLOYMENT_TARGET is forwarded to ports",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`HOST` CMake ports are now configured with `CMAKE_HOST_TOOLCHAIN_FILE` if the project sets it, and without a toolchain otherwise. `IMMEDIATE` ports also receive `CMAKE_HOST_TOOLCHAIN_FILE`. On Apple, a set `CMAKE_OSX_DEPLOYMENT_TARGET` is now passed to non-host CMake ports and to `IMMEDIATE` ports.",
+    "why": "So host builds can use a host toolchain such as the one `cmake-toolchains` provides, and so ports build against the same macOS deployment target as the consuming project.",
+    "why_source": "tests",
+    "for_app_developers": "Set `CMAKE_HOST_TOOLCHAIN_FILE` to control how `HOST` ports are built. On Apple, target ports now get your project's deployment target, so their build output can differ from before."
+  }
+}

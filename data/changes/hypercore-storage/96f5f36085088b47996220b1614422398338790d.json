@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore-storage",
+  "sha": "96f5f36085088b47996220b1614422398338790d",
+  "date": "2026-12-14T10:06:33Z",
+  "subject": "expose flushWAL method (#136)",
+  "pr": 136,
+  "url": "https://github.com/holepunchto/hypercore-storage/pull/136",
+  "release": null,
+  "files": 6,
+  "additions": 252,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add debounced WAL fsync tracking per core",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds an in-memory FsyncTracker (`store.fsyncs`) that calls RocksDB `flushWAL()`. Concurrent requests share one flush, and flushes run at most every 25ms. Cores gain `fsyncsNeeded()`, `markFsync()` and `fsync(target)`. A flush also starts on its own once 4096 cores have pending marks. `store.ready()` now resolves to undefined instead of the result of `db.ready()`.",
+    "why": "Lets callers make writes durable on disk when they need to, while sharing and rate-limiting the expensive WAL fsyncs across cores.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Call `core.markFsync()` after writes and `await core.fsync(target)` when you need them durable. The README mentions `store.flushFsync` and says `store.fsyncs` is persisted, but in this diff `store.fsyncs` is a tracker object kept only in memory (use `store.fsyncs.flush(target)`), and `store.flushFsync` does not exist."
+  }
+}

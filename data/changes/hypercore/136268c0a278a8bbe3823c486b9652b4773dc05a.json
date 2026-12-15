@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "136268c0a278a8bbe3823c486b9652b4773dc05a",
+  "date": "2026-12-14T17:45:26-06:00",
+  "subject": "cork range batches (#750)",
+  "pr": 750,
+  "url": "https://github.com/holepunchto/hypercore/pull/750",
+  "release": "11.42.1",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Batch replicator 'have' updates when applying bitfield ranges",
+    "category": "performance",
+    "impact": "low",
+    "what": "When the core applies verified bitfield ranges, it now corks the replicator before calling onhave for each range and uncorks it afterwards. This only happens when there is at least one verify to apply.",
+    "why": "Not stated. Corking most likely groups the per-range onhave notifications so peers receive fewer, batched updates instead of one message per range.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You don't need to do anything. Replication may send fewer 'have' messages when many ranges are applied at once."
+  }
+}

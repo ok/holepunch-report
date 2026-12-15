@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "059b7e3b6f914ca425e0dfefc416ff4356973dc5",
+  "date": "2026-12-14T19:23:42+01:00",
+  "subject": "Only create shared code cage with the default limits (#94)",
+  "pr": 94,
+  "url": "https://github.com/holepunchto/libjs/pull/94",
+  "release": null,
+  "files": 3,
+  "additions": 56,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Envs with a memory_limit no longer size the process-wide shared code range",
+    "category": "fix",
+    "impact": "medium",
+    "what": "When `js_create_env` is called with `memory_limit > 0`, it now sets the V8 code range size to 0 instead of deriving it from the heap limit. The shared code range is therefore always created with V8's default size. A new test creates an env with a 64 MiB limit and then one without a limit, with the optimizing compiler disabled.",
+    "why": "V8 shares one code range across every isolate in the process, and the first isolate that asks for it creates it, so its size should not depend on one isolate's heap limit. In jitless mode, asking for a code range also moved the process-wide code cage away from where isolates without a code range expect it.",
+    "why_source": "code-comments",
+    "for_app_developers": "If your process creates envs with a `memory_limit` and then envs without one, especially with `disable_optimizing_compiler`, this should now work. The heap limit itself is still applied, and you don't need to change any code."
+  }
+}

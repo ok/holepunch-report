@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "6e1c34bc1c35fa78c29a6349164ab5c11271688f",
+  "date": "2026-12-14T19:29:25Z",
+  "subject": "add `preserveHints` option (#419)",
+  "pr": 419,
+  "url": "https://github.com/holepunchto/autobee/pull/419",
+  "release": "2.17.1",
+  "files": 3,
+  "additions": 94,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `preserveHints` option so a stalled writer no longer holds the boot cursor",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a constructor option `preserveHints` (default `true`). Setting it to `false` lets the stored previous-drain cursor advance even while some writers are unapplied. Adds README docs for wakeup hints.",
+    "why": "A writer whose blocks no peer serves is never applied. It held the boot cursor in place, so every open replayed a growing range of the group.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass `preserveHints: false` to stop stalled writers from pinning the boot cursor. Work left unapplied is then not hinted on the next open. A later commit removes this option."
+  }
+}

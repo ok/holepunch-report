@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer",
+  "sha": "6b8001b1d1bc7742ec05df7fa3d53955b0b7d665",
+  "date": "2026-12-14T09:35:35+01:00",
+  "subject": "bytes_received/transmitted (#263)",
+  "pr": 263,
+  "url": "https://github.com/holepunchto/blind-peer/pull/263",
+  "release": "3.22.0",
+  "files": 3,
+  "additions": 144,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Track block bytes received and transmitted per core priority, with new Prometheus gauges",
+    "category": "feature",
+    "impact": "low",
+    "what": "The blind peer now counts block bytes downloaded and uploaded for each core, grouped by the core record's priority (0, 1, 2, or unknown). The totals are available as `stats.bytesReceived` and `stats.bytesTransmitted`. When metrics are registered, they are also exposed through two new gauges, `blind_peer_bytes_received` and `blind_peer_bytes_transmitted`, each with a `priority` label.",
+    "why": "The commit title only names bytes_received/transmitted. Going by the diff and tests, the aim is to show how much block traffic each priority class causes.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Operators can scrape the two new gauges or read `blindPeer.stats.bytesReceived` and `blindPeer.stats.bytesTransmitted` to watch traffic per priority. Bytes for cores with no record or no priority are counted under `unknown`. No action is needed."
+  }
+}

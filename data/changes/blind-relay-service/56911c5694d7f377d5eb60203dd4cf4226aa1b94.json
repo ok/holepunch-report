@@ -1,0 +1,23 @@
+{
+  "repo": "blind-relay-service",
+  "sha": "56911c5694d7f377d5eb60203dd4cf4226aa1b94",
+  "date": "2026-12-15T16:05:54+11:00",
+  "subject": "set detailedDhtStats to true to hyper-instrument (#20)",
+  "pr": 20,
+  "url": "https://github.com/holepunchto/blind-relay-service/pull/20",
+  "release": "2.4.0",
+  "files": 3,
+  "additions": 4,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Enable detailed DHT stats in Prometheus instrumentation",
+    "category": "feature",
+    "impact": "low",
+    "what": "The CLI now passes detailedDhtStats: true to hyper-instrument and adds hyperdht-stats ^1.12.0 as a dependency. package-lock.json is now gitignored.",
+    "why": "The commit title says the goal is to turn on detailed DHT stats in hyper-instrument. The new hyperdht-stats dependency is likely what supplies those metrics.",
+    "why_source": "commit-message",
+    "for_app_developers": "If you run the relay with Prometheus metrics, expect more DHT metrics on the scrape endpoint and plan for the extra series. No config change is needed."
+  }
+}

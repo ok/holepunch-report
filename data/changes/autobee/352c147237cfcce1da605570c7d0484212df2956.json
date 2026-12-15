@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "352c147237cfcce1da605570c7d0484212df2956",
+  "date": "2026-12-14T13:51:35Z",
+  "subject": "Simplify writer trust: best-effort revocation, fast-forward only past the cap (#415)",
+  "pr": 415,
+  "url": "https://github.com/holepunchto/autobee/pull/415",
+  "release": "2.17.0",
+  "files": 5,
+  "additions": 295,
+  "deletions": 1302,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Writer trust revocation is best effort; trusted writers past the cap only trigger fast-forwards",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "An undo or view landing no longer pauses trust or clears the trust cache, so a writer trusted once stays trusted. A trust answer still in flight during a clear now decides for its caller but is not cached. When the untrusted-writer cap is full, a hinted writer is now added as fast-forward only: the trust hook is asked in the background and, if it agrees, the writer's core is opened. Its latest block can trigger a fast-forward, but its own nodes are never applied. The exemption machinery and the internal `openWorkingView()` method are removed.",
+    "why": "The commit simplifies trust handling. A view that was trusted once may already have been fast-forwarded onto by other peers, so a revoke cannot take it back. The pause/resume logic, deferred retries and exemption records go away.",
+    "why_source": "commit-message",
+    "for_app_developers": "Don't rely on your `isTrusted` hook to revoke a writer after an undo. The README now says to rotate the writer instead, and to promote only writers you can truly trust. Past the cap, a trusted remote writer now leads to a fast-forward instead of having its nodes applied, until a slot frees up."
+  }
+}

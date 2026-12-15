@@ -1,0 +1,23 @@
+{
+  "repo": "bare-qt",
+  "sha": "114f1f79ffde5ff77b89023c538259491f0c5daf",
+  "date": "2026-12-14T10:11:05+01:00",
+  "subject": "Add tests",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-qt/commit/114f1f79ffde5ff77b89023c538259491f0c5daf",
+  "release": null,
+  "files": 8,
+  "additions": 209,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Adds tests; set() and call() now throw when a value can't be converted",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Adds a bare-tap test suite. Type coercion now reports failure. `set()` throws `INVALID_PROPERTY_VALUE` and leaves the property unchanged when the value can't be converted to the property's type. `call()` throws `INVALID_ARGUMENT` when an argument can't be converted to the parameter's type. Previously a failed conversion was ignored and the value was passed on anyway.",
+    "why": "The new tests check that invalid values are rejected and that the property is not written.",
+    "why_source": "tests",
+    "for_app_developers": "Expect `INVALID_PROPERTY_VALUE` or `INVALID_ARGUMENT` errors when you pass a wrongly typed value, such as a string for `width` or for a typed `real` parameter, and handle them."
+  }
+}

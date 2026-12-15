@@ -1,0 +1,23 @@
+{
+  "repo": "pear-install",
+  "sha": "c7e6edb9a31705a104c11855c13592c473d55e81",
+  "date": "2026-12-15T00:35:39+01:00",
+  "subject": "--force (#53)",
+  "pr": 53,
+  "url": "https://github.com/holepunchto/pear-install/pull/53",
+  "release": null,
+  "files": 2,
+  "additions": 8,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add --force option to overwrite an existing install",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Install now takes a `force` constructor option, and the CLI has a new `--force|-f` flag. When `force` is exactly `true`, targets that already exist (or an MSIX package that is already installed) are installed again instead of causing an ERR_EXISTS error. The ERR_EXISTS message now mentions --force as a way to reinstall.",
+    "why": "Users can reinstall over an existing app without removing it by hand first. The commit message only says \"--force\", so this reason is taken from the diff.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "To overwrite an existing install, pass `force: true` to Install or use `--force` on the CLI. Without it, installs still throw ERR_EXISTS, but any code that matches the error message text will need updating because the wording changed."
+  }
+}

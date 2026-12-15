@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-python",
+  "sha": "54d72bd59302eca0150031c1270a31759c5e47f1",
+  "date": "2026-12-14T13:05:29+01:00",
+  "subject": "Support namespaces (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-python/pull/2",
+  "release": "0.1.1",
+  "files": 6,
+  "additions": 305,
+  "deletions": 50,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Generate Python classes and handlers for schema namespaces",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Each namespace from `schema.use(...)` is now an attribute on the role class, named in snake case (for example `host.blobs.index`). It is an object of its own class, such as `HostBlobs` or `HostBlobsIndex`, with its own command methods, `rpc` and `handle()`. A matching handlers class (for example `HostBlobsHandlers`) is nested as an attribute on the parent handlers. Calling `handle()` on a role or namespace replaces its own handlers and those of each nested namespace set to a non-None value in `handlers`. Other namespaces keep their handlers. Type names now include their namespace words, so `blobs/blob` becomes `BlobsBlob`.",
+    "why": "The commit adds namespace support (#2), so schemas that use `schema.use` can produce usable Python code. This includes letting one module swap only its namespace's handlers.",
+    "why_source": "commit-message",
+    "for_app_developers": "Call namespaced commands as `host.blobs.put(...)`. Register handlers through namespace attributes on your handlers class, or with `host.blobs.handle(...)`. Generation now fails with RESERVED_NAME if a namespace is named `rpc` or `handle`, and with DUPLICATE_NAME on clashes such as types `blobs-blob` and `blobs/blob`."
+  }
+}

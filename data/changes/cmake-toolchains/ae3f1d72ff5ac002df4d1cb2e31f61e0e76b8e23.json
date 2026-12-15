@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-toolchains",
+  "sha": "ae3f1d72ff5ac002df4d1cb2e31f61e0e76b8e23",
+  "date": "2026-12-14T15:59:01+01:00",
+  "subject": "Allow overriding deployment targets and fix Node.js lookup (#68)",
+  "pr": 68,
+  "url": "https://github.com/holepunchto/cmake-toolchains/pull/68",
+  "release": "2.5.0",
+  "files": 26,
+  "additions": 193,
+  "deletions": 25,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Apple and Android minimum OS versions can be overridden and reach external projects; Node.js lookup fixed",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The macOS, iOS and watchOS toolchains now set CMAKE_OSX_DEPLOYMENT_TARGET only when it isn't already set, and build the compiler target triple from it. Before, they always overwrote it. Defaults are unchanged: macOS 13.0, iOS 15.0, watchOS 10.0, and 26.0 for watchos-arm64. ExternalProject_Add() now also passes CMAKE_OSX_DEPLOYMENT_TARGET and ANDROID_PLATFORM to subprojects as cache defaults. A new node/find-node.cmake module searches the PATH environment variable explicitly, so the llvm, nasm, musl, picolibc and wasi helpers still find Node.js when CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH is OFF.",
+    "why": "The commit message gives the goal as letting builds override deployment targets and fixing the Node.js lookup. Per the tests, the lookup failed inside try_compile() projects that turn off PATH searching, as Qt's checks do.",
+    "why_source": "commit-message",
+    "for_app_developers": "To change the minimum OS version, pass -DCMAKE_OSX_DEPLOYMENT_TARGET=<version> or -DANDROID_PLATFORM=android-<n>; external projects receive the same value. This is a behaviour change: a CMAKE_OSX_DEPLOYMENT_TARGET value your build already passes was silently ignored before and now changes the compiled target."
+  }
+}

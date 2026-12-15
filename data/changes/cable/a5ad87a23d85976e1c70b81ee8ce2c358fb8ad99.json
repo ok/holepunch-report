@@ -1,0 +1,23 @@
+{
+  "repo": "cable",
+  "sha": "a5ad87a23d85976e1c70b81ee8ce2c358fb8ad99",
+  "date": "2026-12-14T13:18:42+01:00",
+  "subject": "Support schema namespaces (#3)",
+  "pr": 3,
+  "url": "https://github.com/holepunchto/cable/pull/3",
+  "release": null,
+  "files": 5,
+  "additions": 169,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Support schema namespaces so modules can bring their own commands",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Schemas can now include modules under a namespace with `schema.use('blobs', ...)`. A core hands `rpc.blobs` to the module's `start()`, and the app calls commands as `core.rpc.blobs.put(...)`. `cable call` accepts namespaced commands as `blobs/put` or `blobs.put`. A schema that puts a request answered by the app inside a namespace now fails to load. The `SchemaCommand` type gains a `path` array, and `method` is now the path joined with dots.",
+    "why": "Lets reusable modules, such as a blob store, plug their commands into any app's core without changes to the app. Namespaces may only send the app events, which the app can leave unhandled.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can package commands as modules and mount them with `schema.use(namespace, module.schema)` and `module.start({ rpc: rpc.<namespace> })`. A module may only send the app events, not requests, or cable will reject the schema."
+  }
+}

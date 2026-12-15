@@ -1,0 +1,23 @@
+{
+  "repo": "cable",
+  "sha": "6189618747e9d91101ab34b78c4be33f53cfe3cf",
+  "date": "2026-12-14T13:21:04+01:00",
+  "subject": "Don't obfuscate by default (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/cable/pull/4",
+  "release": null,
+  "files": 7,
+  "additions": 10,
+  "deletions": 11,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`cable build` no longer obfuscates cores by default",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The default of the `obfuscate` config option changed from `true` in `build` mode to `false` in every mode. Docs, types and tests were updated to match.",
+    "why": "The commit message gives no reason beyond the title: cores should not be obfuscated by default.",
+    "why_source": "commit-message",
+    "for_app_developers": "Production builds now ship unobfuscated cores unless you set `obfuscate: true` (or pass obfuscator options) in `cable.config.js`. Set it explicitly if you relied on the old default."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "b0b94f6e340e55e8c9317c10984359c5ce1869e6",
+  "date": "2026-12-14T19:26:49+01:00",
+  "subject": "Unflake typed function tests",
+  "pr": null,
+  "url": "https://github.com/holepunchto/libjs/commit/b0b94f6e340e55e8c9317c10984359c5ce1869e6",
+  "release": null,
+  "files": 21,
+  "additions": 172,
+  "deletions": 244,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Make typed function tests reliable",
+    "category": "internal",
+    "impact": "none",
+    "what": "Typed function tests now call a short loop again until the fast path runs, instead of running a fixed 200,000 iterations once and asserting call counts.",
+    "why": "The tests depended on the engine optimizing within a fixed number of iterations, which made them flaky.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do; this only changes tests."
+  }
+}

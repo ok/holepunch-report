@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-prelude",
+  "sha": "29bfb30e8d037817670804e51525313f2125098f",
+  "date": "2026-12-14T09:27:47+01:00",
+  "subject": "Add `strip_target()` (#34)",
+  "pr": 34,
+  "url": "https://github.com/holepunchto/cmake-prelude/pull/34",
+  "release": "0.1.18",
+  "files": 2,
+  "additions": 7,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add public `strip_target()` to strip unexported symbols from any target",
+    "category": "feature",
+    "impact": "low",
+    "what": "The internal `_prelude_strip` function is now public as `strip_target(<target>)`, and the README documents it. It strips unexported symbols from release builds of a shared library or executable. `add_library_targets` and `add_executable_target` now call it when `STRIP` is on, and their behaviour is unchanged.",
+    "why": "The README says it lets you apply the same stripping as `STRIP` to targets created elsewhere, such as by another project, that are built without `STRIP`.",
+    "why_source": "commit-message",
+    "for_app_developers": "To strip a target the prelude helpers didn't create, such as one from a dependency, call `strip_target(<target>)` on it. Targets that already use `STRIP` need no changes."
+  }
+}

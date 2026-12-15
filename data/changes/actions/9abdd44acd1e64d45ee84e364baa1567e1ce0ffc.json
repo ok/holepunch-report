@@ -1,0 +1,23 @@
+{
+  "repo": "actions",
+  "sha": "9abdd44acd1e64d45ee84e364baa1567e1ce0ffc",
+  "date": "2026-12-14T12:35:22+01:00",
+  "subject": "Add `setup-qt` (#161)",
+  "pr": 161,
+  "url": "https://github.com/holepunchto/actions/pull/161",
+  "release": null,
+  "files": 1,
+  "additions": 73,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `setup-qt` action installs the Linux system libraries Qt needs",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a composite `setup-qt` action. On Linux runners it uses apt to install the runtime libraries Qt needs for X11, Wayland, EGL/OpenGL and fontconfig. With `dev: true` it installs the matching `-dev` packages and pkg-config instead. On other operating systems it does nothing.",
+    "why": "The commit message gives no reason. Going by the action's description, it gives workflows one place to install the system dependencies that Qt's X11 and Wayland platform plugins, OpenGL and fonts rely on.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "In CI jobs that build or run Qt-based code on Linux, use `holepunchto/actions/setup-qt`. Set `dev: true` if you build Qt from source."
+  }
+}

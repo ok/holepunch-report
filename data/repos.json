@@ -4,14 +4,14 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-04T09:34:40Z"
+    "pushed_at": "2026-12-14T11:35:59Z"
   },
   "autobee": {
     "description": "A multi-writer KV-store built with Autobase and Hyperbee",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-13T14:06:21Z"
+    "pushed_at": "2026-12-15T01:12:11Z"
   },
   "awesome-pears": {
     "description": "Official collection of awesome things regarding Pears",
@@ -461,6 +461,20 @@
     "default_branch": "main",
     "pushed_at": "2026-11-10T16:02:21Z"
   },
+  "bare-http2": {
+    "description": "HTTP/2 library for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-09T11:42:18Z"
+  },
+  "bare-http3": {
+    "description": "HTTP/3 library for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-09T11:42:41Z"
+  },
   "bare-https": {
     "description": "HTTPS library for Bare",
     "language": "JavaScript",
@@ -599,7 +613,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-05T08:30:13Z"
+    "pushed_at": "2026-12-14T13:45:27Z"
   },
   "bare-mdns-discovery": {
     "description": "Simple bare friendly MDNS discovery",
@@ -790,6 +804,13 @@
     "default_branch": "main",
     "pushed_at": "2026-11-27T13:06:26Z"
   },
+  "bare-qt": {
+    "description": "Qt Quick bindings and runtime for Bare",
+    "language": "C++",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-14T12:54:07Z"
+  },
   "bare-queue-microtask": {
     "description": "Microtask queuing for Bare",
     "language": "JavaScript",
@@ -886,7 +907,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-12T10:08:56Z"
+    "pushed_at": "2026-12-14T11:55:55Z"
   },
   "bare-rpc-schema-dart": {
     "description": "Dart code generator for https://github.com/holepunchto/bare-rpc-schema",
@@ -914,14 +935,14 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-08T11:11:57Z"
+    "pushed_at": "2026-12-14T12:09:04Z"
   },
   "bare-rpc-schema-python": {
     "description": "Python code generator for https://github.com/holepunchto/bare-rpc-schema",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-08T11:12:03Z"
+    "pushed_at": "2026-12-14T12:09:14Z"
   },
   "bare-rpc-schema-rust": {
     "description": "Rust code generator for https://github.com/holepunchto/bare-rpc-schema",
@@ -935,7 +956,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T19:09:45Z"
+    "pushed_at": "2026-12-14T12:09:11Z"
   },
   "bare-rpc-schema-test": {
     "description": "Cross-language conformance vectors for https://github.com/holepunchto/bare-rpc-schema code generators",
@@ -1252,6 +1273,13 @@
     "default_branch": "main",
     "pushed_at": "2026-10-29T14:25:10Z"
   },
+  "bare-tui": {
+    "description": "A TUI framework for Bare, based on bubbletea",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-15T04:58:21Z"
+  },
   "bare-type": {
     "description": "Cross-realm type predicates for Bare",
     "language": "JavaScript",
@@ -1271,7 +1299,7 @@
     "language": "Objective-C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T18:24:48Z"
+    "pushed_at": "2026-12-14T13:25:27Z"
   },
   "bare-ui-kit-touch": {
     "description": "Synthesized UIKit touches for testing Bare apps on iOS",
@@ -1467,7 +1495,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-14T06:22:33Z"
+    "pushed_at": "2026-12-14T15:02:31Z"
   },
   "blind-peer-cli": {
     "description": "CLI for running a blind peer",
@@ -1481,7 +1509,7 @@
     "language": "Dockerfile",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-12T16:03:53Z"
+    "pushed_at": "2026-12-14T22:22:15Z"
   },
   "blind-peer-muxer": {
     "description": "Protomux channel muxer for blind peers",
@@ -1502,7 +1530,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T14:10:39Z"
+    "pushed_at": "2026-12-15T04:56:45Z"
   },
   "blind-peering-cli": {
     "description": "CLI for blind-peering",
@@ -1530,7 +1558,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-08T08:34:47Z"
+    "pushed_at": "2026-12-15T05:35:51Z"
   },
   "brittle": {
     "description": "Brittle TAP test framework",
@@ -1551,7 +1579,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T18:00:13Z"
+    "pushed_at": "2026-12-14T12:21:06Z"
   },
   "canary-runner": {
     "description": "Run all tests of a list of repositories",
@@ -1642,28 +1670,28 @@
     "language": "CMake",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-07T09:34:36Z"
+    "pushed_at": "2026-12-14T18:21:32Z"
   },
   "cmake-prelude": {
     "description": "Common CMake patterns for Holepunch projects",
     "language": "CMake",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-01T18:32:18Z"
+    "pushed_at": "2026-12-14T10:26:21Z"
   },
   "cmake-test": {
     "description": "Testing utilities for CMake",
     "language": "CMake",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-17T13:13:36Z"
+    "pushed_at": "2026-12-14T10:26:23Z"
   },
   "cmake-toolchains": {
     "description": "Clang-based CMake toolchain definitions for easy cross compilation",
     "language": "CMake",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T13:45:24Z"
+    "pushed_at": "2026-12-14T16:04:51Z"
   },
   "compact-encoding": {
     "description": "A series of compact encoding schemes for building small and fast parsers and serializers",
@@ -1901,7 +1929,7 @@
     "language": "TypeScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-12T00:21:45Z"
+    "pushed_at": "2026-12-14T20:47:14Z"
   },
   "hello-pear-worker": {
     "description": "The worker used in all 'hello-pear' boilerplates that use a worker",
@@ -1971,14 +1999,14 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-18T03:09:17Z"
+    "pushed_at": "2026-12-14T10:24:07Z"
   },
   "hyper-multisig": {
     "description": "multisig hypercore and hyperdrive",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-03T14:56:07Z"
+    "pushed_at": "2026-12-14T19:42:23Z"
   },
   "hyper-multisig-cli": {
     "description": "CLI of hyper-multisig",
@@ -2020,7 +2048,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-12T15:16:06Z"
+    "pushed_at": "2026-12-15T04:27:39Z"
   },
   "hypercore-sign": {
     "description": "Sign and verify Hypercores",
@@ -2041,7 +2069,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-13T22:59:57Z"
+    "pushed_at": "2026-12-14T21:56:30Z"
   },
   "hyperdb": {
     "description": "P2P first database",
@@ -2069,7 +2097,7 @@
     "language": "Dockerfile",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-14T07:54:49Z"
+    "pushed_at": "2026-12-14T10:29:20Z"
   },
   "hyperdht-stats": {
     "description": "HyperDHT stats, with Prometheus support",
@@ -2090,7 +2118,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T20:36:06Z"
+    "pushed_at": "2026-12-15T00:55:33Z"
   },
   "hyperlogger": {
     "description": "Small, hardened logger for Holepunch modules, silent until the app turns it on",
@@ -2181,7 +2209,7 @@
     "language": null,
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-03T23:14:01Z"
+    "pushed_at": "2026-12-14T16:31:16Z"
   },
   "libbase64": {
     "description": "Encoder and decoder for base64 in C",
@@ -2265,7 +2293,7 @@
     "language": "C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T14:08:09Z"
+    "pushed_at": "2026-12-14T18:26:54Z"
   },
   "libjsc": {
     "description": "ABI compatible replacement for https://github.com/holepunchto/libjs built on JavaScriptCore",
@@ -2531,7 +2559,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T17:28:51Z"
+    "pushed_at": "2026-12-14T18:51:22Z"
   },
   "pear-ci": {
     "description": "Stateless stage for pear-runtime apps",
@@ -2559,14 +2587,14 @@
     "language": null,
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-10T17:32:32Z"
+    "pushed_at": "2026-12-14T15:20:37Z"
   },
   "pear-install": {
     "description": "Install Pear and Pear Applications",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-12T12:15:11Z"
+    "pushed_at": "2026-12-14T23:36:42Z"
   },
   "pear-ipc": {
     "description": "IPC for Pear",
@@ -2580,14 +2608,14 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T17:32:55Z"
+    "pushed_at": "2026-12-14T16:24:25Z"
   },
   "pear-mobile": {
     "description": "Embeddable Pear runtime for mobile applications",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-08T10:03:22Z"
+    "pushed_at": "2026-12-14T21:32:54Z"
   },
   "pear-repo": {
     "description": "Build, install, OTA update applications from source",

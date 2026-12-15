@@ -1,0 +1,282 @@
+{
+  "started": "2026-12-15T06:33:05.608Z",
+  "since": "2026-12-14T08:00:39.899Z",
+  "until": "2026-12-15T06:33:05.608Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "blind-relay-service",
+      "prompt_chars": 1273,
+      "input_tokens": 2,
+      "cache_write_tokens": 2325,
+      "cache_read_tokens": 0,
+      "output_tokens": 320,
+      "list_price_usd": 0.025008,
+      "duration_ms": 3719
+    },
+    {
+      "kind": "changes",
+      "subject": "hypercore",
+      "prompt_chars": 976,
+      "input_tokens": 2,
+      "cache_write_tokens": 2123,
+      "cache_read_tokens": 0,
+      "output_tokens": 291,
+      "list_price_usd": 0.022812,
+      "duration_ms": 3730
+    },
+    {
+      "kind": "changes",
+      "subject": "blind-peering",
+      "prompt_chars": 6176,
+      "input_tokens": 2,
+      "cache_write_tokens": 4608,
+      "cache_read_tokens": 0,
+      "output_tokens": 419,
+      "list_price_usd": 0.045252,
+      "duration_ms": 4509
+    },
+    {
+      "kind": "changes",
+      "subject": "blind-peer-docker",
+      "prompt_chars": 183,
+      "input_tokens": 2,
+      "cache_write_tokens": 695,
+      "cache_read_tokens": 1072,
+      "output_tokens": 232,
+      "list_price_usd": 0.0104224,
+      "duration_ms": 3170
+    },
+    {
+      "kind": "changes",
+      "subject": "pear-install",
+      "prompt_chars": 2632,
+      "input_tokens": 2,
+      "cache_write_tokens": 1716,
+      "cache_read_tokens": 1072,
+      "output_tokens": 374,
+      "list_price_usd": 0.021430400000000002,
+      "duration_ms": 3680
+    },
+    {
+      "kind": "changes",
+      "subject": "hypercore-storage",
+      "prompt_chars": 9475,
+      "input_tokens": 2,
+      "cache_write_tokens": 5248,
+      "cache_read_tokens": 1072,
+      "output_tokens": 624,
+      "list_price_usd": 0.054686399999999996,
+      "duration_ms": 5634
+    },
+    {
+      "kind": "changes",
+      "subject": "autobee",
+      "prompt_chars": 74048,
+      "input_tokens": 2,
+      "cache_write_tokens": 31861,
+      "cache_read_tokens": 1072,
+      "output_tokens": 1494,
+      "list_price_usd": 0.28499040000000003,
+      "duration_ms": 14691
+    },
+    {
+      "kind": "changes",
+      "subject": "keet-mobile-releases",
+      "prompt_chars": 521,
+      "input_tokens": 2,
+      "cache_write_tokens": 902,
+      "cache_read_tokens": 1072,
+      "output_tokens": 234,
+      "list_price_usd": 0.012118400000000001,
+      "duration_ms": 2767
+    },
+    {
+      "kind": "changes",
+      "subject": "libjs",
+      "prompt_chars": 37284,
+      "input_tokens": 2,
+      "cache_write_tokens": 19267,
+      "cache_read_tokens": 1072,
+      "output_tokens": 706,
+      "list_price_usd": 0.1684784,
+      "duration_ms": 6985
+    },
+    {
+      "kind": "changes",
+      "subject": "pear-make",
+      "prompt_chars": 843,
+      "input_tokens": 2,
+      "cache_write_tokens": 1022,
+      "cache_read_tokens": 1072,
+      "output_tokens": 304,
+      "list_price_usd": 0.014478399999999999,
+      "duration_ms": 3308
+    },
+    {
+      "kind": "changes",
+      "subject": "blind-peer",
+      "prompt_chars": 7166,
+      "input_tokens": 2,
+      "cache_write_tokens": 4024,
+      "cache_read_tokens": 1072,
+      "output_tokens": 443,
+      "list_price_usd": 0.041274399999999996,
+      "duration_ms": 4641
+    },
+    {
+      "kind": "changes",
+      "subject": "cmake-ports",
+      "prompt_chars": 34733,
+      "input_tokens": 2,
+      "cache_write_tokens": 18279,
+      "cache_read_tokens": 1072,
+      "output_tokens": 1627,
+      "list_price_usd": 0.1789944,
+      "duration_ms": 14353
+    },
+    {
+      "kind": "changes",
+      "subject": "cmake-toolchains",
+      "prompt_chars": 21586,
+      "input_tokens": 2,
+      "cache_write_tokens": 12794,
+      "cache_read_tokens": 1072,
+      "output_tokens": 959,
+      "list_price_usd": 0.1217544,
+      "duration_ms": 8863
+    },
+    {
+      "kind": "changes",
+      "subject": "cable",
+      "prompt_chars": 16719,
+      "input_tokens": 2,
+      "cache_write_tokens": 7464,
+      "cache_read_tokens": 1072,
+      "output_tokens": 688,
+      "list_price_usd": 0.07369440000000001,
+      "duration_ms": 7493
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-rpc-schema-swift",
+      "prompt_chars": 22956,
+      "input_tokens": 2,
+      "cache_write_tokens": 10563,
+      "cache_read_tokens": 1072,
+      "output_tokens": 807,
+      "list_price_usd": 0.1008664,
+      "duration_ms": 7448
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-rpc-schema-python",
+      "prompt_chars": 22045,
+      "input_tokens": 2,
+      "cache_write_tokens": 9827,
+      "cache_read_tokens": 1072,
+      "output_tokens": 837,
+      "list_price_usd": 0.09557840000000001,
+      "duration_ms": 7920
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-qt",
+      "prompt_chars": 132325,
+      "input_tokens": 2,
+      "cache_write_tokens": 58867,
+      "cache_read_tokens": 1072,
+      "output_tokens": 1888,
+      "list_price_usd": 0.5089184,
+      "duration_ms": 16893
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-rpc-schema-kotlin",
+      "prompt_chars": 25674,
+      "input_tokens": 2,
+      "cache_write_tokens": 11584,
+      "cache_read_tokens": 1072,
+      "output_tokens": 747,
+      "list_price_usd": 0.10783440000000001,
+      "duration_ms": 7616
+    },
+    {
+      "kind": "changes",
+      "subject": "actions",
+      "prompt_chars": 4721,
+      "input_tokens": 2,
+      "cache_write_tokens": 2715,
+      "cache_read_tokens": 1072,
+      "output_tokens": 652,
+      "list_price_usd": 0.0349824,
+      "duration_ms": 6454
+    },
+    {
+      "kind": "changes",
+      "subject": "cmake-test",
+      "prompt_chars": 6678,
+      "input_tokens": 2,
+      "cache_write_tokens": 3877,
+      "cache_read_tokens": 1072,
+      "output_tokens": 586,
+      "list_price_usd": 0.0429584,
+      "duration_ms": 5719
+    },
+    {
+      "kind": "changes",
+      "subject": "cmake-prelude",
+      "prompt_chars": 2156,
+      "input_tokens": 2,
+      "cache_write_tokens": 1548,
+      "cache_read_tokens": 1072,
+      "output_tokens": 352,
+      "list_price_usd": 0.019646399999999998,
+      "duration_ms": 3396
+    },
+    {
+      "kind": "changes",
+      "subject": "hyper-instrument",
+      "prompt_chars": 3865,
+      "input_tokens": 2,
+      "cache_write_tokens": 2405,
+      "cache_read_tokens": 1072,
+      "output_tokens": 396,
+      "list_price_usd": 0.0273824,
+      "duration_ms": 3801
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-14",
+      "prompt_chars": 13868,
+      "input_tokens": 2,
+      "cache_write_tokens": 7082,
+      "cache_read_tokens": 0,
+      "output_tokens": 1150,
+      "list_price_usd": 0.079664,
+      "duration_ms": 11737
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-15",
+      "prompt_chars": 866,
+      "input_tokens": 2,
+      "cache_write_tokens": 939,
+      "cache_read_tokens": 813,
+      "output_tokens": 460,
+      "list_price_usd": 0.016882599999999998,
+      "duration_ms": 4560
+    }
+  ],
+  "finished": "2026-12-15T06:34:20.177Z",
+  "totals": {
+    "calls": 24,
+    "errors": 0,
+    "input_tokens": 48,
+    "cache_write_tokens": 221735,
+    "cache_read_tokens": 21181,
+    "output_tokens": 16590,
+    "list_price_usd": 2.1101
+  }
+}

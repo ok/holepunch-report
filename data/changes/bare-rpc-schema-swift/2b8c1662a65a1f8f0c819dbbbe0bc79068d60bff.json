@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-swift",
+  "sha": "2b8c1662a65a1f8f0c819dbbbe0bc79068d60bff",
+  "date": "2026-12-14T13:05:23+01:00",
+  "subject": "Support namespaces (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-swift/pull/2",
+  "release": "0.1.1",
+  "files": 6,
+  "additions": 333,
+  "deletions": 51,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Generate Swift namespaces for namespaced schema commands and types",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Each schema namespace (e.g. `blobs` in `blobs/put`) now becomes a property on the role class. The property is a struct with the namespace's send methods, its own `rpc` and `handle(_:)`, and properties for any nested namespaces. Handler types are generated per namespace (e.g. `HostBlobsHandlers`, `HostBlobsIndexHandlers`), and each role's or namespace's handlers get an optional property for every child namespace. Type names fold the namespace into the name, so `blobs/blob` becomes `BlobsBlob`, and `generate.className(name)` now accepts types as well as roles.",
+    "why": "The commit adds namespace support. Before this change, the `/` in a command name was not converted, so namespaced commands did not map to valid Swift members.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can now call `host.blobs.put(...)` and hand `host.blobs` to a module, which can call `handle(_:)` to replace only that namespace's handlers. A role-level `handle(_:)` keeps the handlers of any namespaces you leave out. Generation now throws `RESERVED_NAME` for a namespace named `rpc` or `handle`, and `DUPLICATE_NAME` when names collide in Swift, such as a type `blobs-blob` alongside `blobs/blob`."
+  }
+}

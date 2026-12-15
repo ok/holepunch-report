@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-ports",
+  "sha": "c86166b1655a1ecbf202fd45812a6f281a6e7c66",
+  "date": "2026-12-14T09:53:34+01:00",
+  "subject": "Add `IMMEDIATE` (#27)",
+  "pr": 27,
+  "url": "https://github.com/holepunchto/cmake-ports/pull/27",
+  "release": "1.14.0",
+  "files": 7,
+  "additions": 210,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add IMMEDIATE option to build and install a port during configure",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`declare_port()` accepts a new `IMMEDIATE` flag. It generates a small CMake project for the port under `<prefix>/immediate`, then configures and builds it with `execute_process` while the consuming project is configured. On every configure it checks the port again, and does nothing once the port is up to date. An `IMMEDIATE` port can only depend on other `IMMEDIATE` ports; any other dependency is a fatal error.",
+    "why": "So that a port's install already exists during the rest of the configure step, for example for `find_package()` with the port's prefix.",
+    "why_source": "commit-message",
+    "for_app_developers": "Add `IMMEDIATE` to ports you need at configure time, such as for `find_package()`. Configure becomes slower the first time because the port is built then, and every `DEPENDS` entry must also be an `IMMEDIATE` port."
+  }
+}

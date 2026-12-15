@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-docker",
+  "sha": "4225ef3e96e1af974b6811326c7595e8b4a7e3a0",
+  "date": "2026-12-14T23:08:20+01:00",
+  "subject": "Blind peer 3.22.0 (#16)",
+  "pr": 16,
+  "url": "https://github.com/holepunchto/blind-peer-docker/pull/16",
+  "release": "1.18.0-r3",
+  "files": 1,
+  "additions": 4,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Commit with no message or diff content",
+    "category": "internal",
+    "impact": "none",
+    "what": "The input has no commit message or diff for this commit, so no changes can be identified.",
+    "why": "No reason given, and the input has nothing to infer one from.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

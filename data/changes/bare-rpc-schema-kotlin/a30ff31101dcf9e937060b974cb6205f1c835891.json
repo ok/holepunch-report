@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rpc-schema-kotlin",
+  "sha": "a30ff31101dcf9e937060b974cb6205f1c835891",
+  "date": "2026-12-14T13:05:18+01:00",
+  "subject": "Support namespaces (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/bare-rpc-schema-kotlin/pull/2",
+  "release": "0.1.1",
+  "files": 6,
+  "additions": 364,
+  "deletions": 56,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Generate nested classes and handler interfaces for schema namespaces",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Each namespace of a role now becomes an inner class reached through a camel-case property, such as `host.blobs.index`. Each namespace has its own methods, its own `handle()` and a handlers interface such as `HostBlobsIndexHandlers`. Handler interfaces gain nullable properties for nested namespaces, which default to `null`. Types in namespaces are flattened into names like `BlobsBlob`, and `className()` also resolves type names. Handlers are now held in an `AtomicReference`, with an opt-in to `ExperimentalAtomicApi`. New `RESERVED_NAME` and `DUPLICATE_NAME` checks cover namespace names and JVM getter clashes.",
+    "why": "To support namespaced schemas. Swapping all handlers in one atomic step means a module can replace the handlers of one namespace without touching the others, and a command never runs with only some of them replaced.",
+    "why_source": "commit-message",
+    "for_app_developers": "Commands in a namespace are now called and handled through `role.namespace`, and handlers for them go in the nested handler properties. `handle()` keeps the handlers of any namespace you leave `null`. Make sure your Kotlin build accepts the generated `@OptIn(ExperimentalAtomicApi)` code. Schemas with names that clash in Kotlin now throw `SchemaError` when the code is generated."
+  }
+}

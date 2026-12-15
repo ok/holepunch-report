@@ -1,0 +1,23 @@
+{
+  "repo": "bare-qt",
+  "sha": "b0f9171c1f3783d00fd571ab06254ed0904b6c5f",
+  "date": "2026-12-14T13:52:11+01:00",
+  "subject": "Add iOS bits",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-qt/commit/b0f9171c1f3783d00fd571ab06254ed0904b6c5f",
+  "release": null,
+  "files": 12,
+  "additions": 180,
+  "deletions": 26,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Runtime support for iOS and cross-compiling Qt",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds ports that build Qt for the host so Qt can be cross-compiled, and adds runtime prebuilds for ios-arm64 and ios-arm64-simulator with a minimum iOS version of 18.0. It also picks the C++ library, Qt entry point and rpath per platform: Frameworks on iOS, ../Frameworks on macOS and ../lib on Linux.",
+    "why": "Cross builds of Qt need a host build to provide Qt's tools, and on iOS Qt must start UIKit before `main()` runs.",
+    "why_source": "code-comments",
+    "for_app_developers": "You can target iOS devices and the simulator with `bare-qt/runtime`. iOS 18.0 or later is required."
+  }
+}

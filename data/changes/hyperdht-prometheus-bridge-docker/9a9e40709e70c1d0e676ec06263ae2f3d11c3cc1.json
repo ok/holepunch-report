@@ -5,7 +5,7 @@
   "subject": "node 24.24 and deps (#25)",
   "pr": 25,
   "url": "https://github.com/holepunchto/hyperdht-prometheus-bridge-docker/pull/25",
-  "release": null,
+  "release": "2.1.1-r9",
   "files": 2,
   "additions": 147,
   "deletions": 176,

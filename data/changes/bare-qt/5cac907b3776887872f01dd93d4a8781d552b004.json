@@ -1,0 +1,23 @@
+{
+  "repo": "bare-qt",
+  "sha": "5cac907b3776887872f01dd93d4a8781d552b004",
+  "date": "2026-12-14T09:36:31+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-qt/commit/5cac907b3776887872f01dd93d4a8781d552b004",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README stub",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with the project name and description.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}
