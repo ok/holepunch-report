@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-16T06:32:49.802Z",
+  "last_run": "2026-12-16T08:03:08.162Z",
   "pending_digests": [],
   "retry": {},
   "heads": {
@@ -329,6 +329,7 @@
     "pty-native": "4a7a0e49a54ddc586bc320a75b41c3b5a04caefe",
     "quickbit-native": "a8366b20ac2bc4e5fada6cfd08590eb28ba4458e",
     "rabin-native": "d30a33c317c1c216d93327d93ede7c88bce946bb",
+    "raw-text-display-parser": "8eb879a74ecbf48b92652650c89b5e6048b7a05d",
     "rocksdb-native": "b63bee69b3b73501aff766b51fccf9fcd80aeef6",
     "secure-prompt": "e62d7cceaefa447118921c3c79386860a11722f5",
     "secure-prompt-native": "8ec5777118caf0366219960a5a201e0c6acb0767",
