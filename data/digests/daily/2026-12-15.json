@@ -1,40 +1,64 @@
 {
   "date": "2026-12-15",
-  "headline": "Autobee 2.17.2 removes `preserveHints` and keeps writer hints across restarts. bare-make adds `--minimum-version` and bare-qt prebuilds now set minimum OS versions.",
-  "overview": "Autobee changed how it tracks unapplied writer heads: they now persist across restarts, and the `preserveHints` option was removed. On the build side, bare-make 2.2.0 adds a `--minimum-version` flag for Apple and Android targets. bare-qt uses it, and its prebuilds now set minimum macOS 14.4 and iOS 18.0. blind-relay-service exports more DHT metrics to Prometheus, and Bare bumped its default libjs pin.",
+  "headline": "bare-qt now links its native addon into the bare-qt runtime, autobee drops preserveHints, and bare-async-context brings AsyncLocalStorage to Bare",
+  "overview": "The biggest change for app developers is in bare-qt: the native addon now only works inside the bare-qt runtime, and iOS and macOS prebuilds have new minimum OS versions. autobee 2.17.2 saves unapplied writer heads across restarts and removes the preserveHints option. blind-peering changes how sendNotification creates blind peers, and libjs makes continuation snapshots opaque. New this day: bare-async-context ships a Node-compatible AsyncLocalStorage, and bare-make adds a --minimum-version flag. Bare 1.40.1 is rolled out through bare-kit and bare-kit-swift.",
   "highlights": [
+    {
+      "repo": "bare-qt",
+      "sha": "8baaf47aec4a5e254e1a4528b64544d71ab671e9",
+      "reason": "Breaking: the bare-qt binding now only works inside bare-qt/runtime, so loading it in plain Bare fails, and the main entries of the per-platform packages no longer work."
+    },
     {
       "repo": "autobee",
       "sha": "4043c9972d80d5cfeec7292e8733516963a28063",
-      "reason": "The `preserveHints` option was removed and no longer has any effect. Writers you hadn't caught up with are re-hinted after a restart for up to two days, then only when a peer announces them."
+      "reason": "The preserveHints option is gone and does nothing. Writers that weren't caught up are re-hinted after a restart for up to two days, then only picked up again when a peer announces them."
     },
     {
       "repo": "bare-qt",
       "sha": "df7d54176b414cd0da39e131539505857ccbf2db",
-      "reason": "Prebuilds now explicitly target iOS 18.0 and macOS 14.4, so check that your app's deployment targets match. Source builds now take the minimum macOS version from the toolchain."
+      "reason": "Prebuilds now target iOS 18.0 and macOS 14.4, so apps need to check their deployment targets match."
+    },
+    {
+      "repo": "blind-peering",
+      "sha": "d6f3e86ff8e76741babd106151af0de3a937bbc2",
+      "reason": "After sendNotification, blindPeers may hold fewer peers than the addresses you passed. Look peers up with the new getBlindPeer(address) instead of indexing blindPeers by hex key."
+    },
+    {
+      "repo": "libjs",
+      "sha": "04ddec8f5645e9994d8607bfba2dbe7454aef147",
+      "reason": "Continuation snapshots are now opaque, so their entries can't be read as an array, and js_open_continuation_scope() can fail on forged snapshots, so callers must check its return value."
+    },
+    {
+      "repo": "bare-async-context",
+      "sha": "c4dac65ee4f3e741882a6d69b75360db55ac7dbd",
+      "reason": "New package that brings Node-compatible AsyncLocalStorage to Bare. It needs Bare 1.38.0 or newer."
     },
     {
       "repo": "bare-make",
       "sha": "7ee611a3e6cba0f2aa8431f2790f3fb239d68d66",
-      "reason": "New `--minimum-version` flag sets Apple deployment targets or the Android API level. On other platforms such as linux, generate fails with `UNSUPPORTED_MINIMUM_VERSION`."
+      "reason": "New --minimum-version flag sets Apple deployment targets or the Android API level. Passing it for other platforms such as linux makes generate fail."
     },
     {
-      "repo": "blind-relay-service",
-      "sha": "56911c5694d7f377d5eb60203dd4cf4226aa1b94",
-      "reason": "Relays with Prometheus metrics enabled now expose more DHT metrics, so plan for the extra series."
+      "repo": "cmake-toolchains",
+      "sha": "88de8c287ffe0734bda238b9380301c35f93e27d",
+      "reason": "Calling find_package(cmake-toolchains) before project() now gives a valid host toolchain file."
     }
   ],
   "stats": {
-    "changes": 5,
-    "repos": 5,
+    "changes": 25,
+    "repos": 14,
     "by_impact": {
-      "medium": 3,
-      "low": 2
+      "medium": 8,
+      "low": 12,
+      "none": 3,
+      "high": 2
     },
     "by_category": {
-      "behaviour-change": 2,
-      "internal": 1,
-      "feature": 2
+      "behaviour-change": 7,
+      "internal": 5,
+      "fix": 8,
+      "feature": 4,
+      "breaking": 1
     }
   },
   "model": "opus"

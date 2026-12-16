@@ -5,7 +5,7 @@
   "subject": "Wake a blocked writer once a quarter of the ring is free (#156)",
   "pr": 156,
   "url": "https://github.com/holepunchto/bare-kit/pull/156",
-  "release": null,
+  "release": "3.5.2",
   "files": 3,
   "additions": 88,
   "deletions": 21,

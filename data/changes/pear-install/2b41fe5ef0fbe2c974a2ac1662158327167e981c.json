@@ -1,0 +1,23 @@
+{
+  "repo": "pear-install",
+  "sha": "2b41fe5ef0fbe2c974a2ac1662158327167e981c",
+  "date": "2026-12-16T01:12:23+01:00",
+  "subject": "force install windows while app running (#56)",
+  "pr": 56,
+  "url": "https://github.com/holepunchto/pear-install/pull/56",
+  "release": null,
+  "files": 2,
+  "additions": 102,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Windows force install can now replace an executable that is currently running",
+    "category": "fix",
+    "impact": "medium",
+    "what": "On Windows, when the destination already exists, `_move` first renames it to a uniquely named sibling (`<name>.onto.<fork>.<length>.<id>.<rand><ext>`), then puts the new file in place. If placing fails, or nothing ends up at the destination, the original is renamed back. Otherwise the installer tries to delete the renamed copy and leaves it on disk if it is still locked. Other platforms work as before.",
+    "why": "Windows won't let you overwrite the image of a running executable, but it does let you rename it. Without this, a force install failed while the app was running. A new test covers this case.",
+    "why_source": "tests",
+    "for_app_developers": "Force installs and upgrades on Windows now succeed while the installed app is running. Leftover `*.onto.*` files may stay next to the binary until the old process exits and something removes them."
+  }
+}

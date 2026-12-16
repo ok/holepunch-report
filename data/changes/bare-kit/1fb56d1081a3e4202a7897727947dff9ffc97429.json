@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit",
+  "sha": "1fb56d1081a3e4202a7897727947dff9ffc97429",
+  "date": "2026-12-15T09:18:58+01:00",
+  "subject": "Update Bare to v1.40.1 (#157)",
+  "pr": 157,
+  "url": "https://github.com/holepunchto/bare-kit/pull/157",
+  "release": "3.5.2",
+  "files": 2,
+  "additions": 38,
+  "deletions": 38,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled Bare runtime from v1.40.0 to v1.40.1",
+    "category": "fix",
+    "impact": "low",
+    "what": "CMakeLists.txt now fetches Bare v1.40.1 instead of v1.40.0, so bare-kit builds embed the newer runtime.",
+    "why": "Keeps bare-kit on the latest Bare patch release. The commit message gives no specific reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Rebuilding picks up Bare 1.40.1. This is a patch bump, so no API changes are expected. See the Bare release notes for the fixes it includes."
+  }
+}

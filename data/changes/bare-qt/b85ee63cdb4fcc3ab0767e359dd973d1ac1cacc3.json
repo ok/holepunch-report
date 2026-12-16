@@ -1,0 +1,23 @@
+{
+  "repo": "bare-qt",
+  "sha": "b85ee63cdb4fcc3ab0767e359dd973d1ac1cacc3",
+  "date": "2026-12-15T14:15:32+01:00",
+  "subject": "Don't build Android in offline mode",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-qt/commit/b85ee63cdb4fcc3ab0767e359dd973d1ac1cacc3",
+  "release": null,
+  "files": 1,
+  "additions": 3,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Allow Gradle downloads when building Qt for Android",
+    "category": "fix",
+    "impact": "low",
+    "what": "Android builds now pass QT_ALLOW_DOWNLOAD=ON so Gradle can download the dependencies the Java build needs.",
+    "why": "Qt lets Gradle download what the Android Java build needs only when explicitly allowed.",
+    "why_source": "code-comments",
+    "for_app_developers": "Building from source for Android now needs network access for Gradle."
+  }
+}

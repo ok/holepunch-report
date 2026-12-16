@@ -1,0 +1,23 @@
+{
+  "repo": "bare-async-context",
+  "sha": "c4dac65ee4f3e741882a6d69b75360db55ac7dbd",
+  "date": "2026-12-15T13:21:38+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-async-context/commit/c4dac65ee4f3e741882a6d69b75360db55ac7dbd",
+  "release": "0.1.0",
+  "files": 18,
+  "additions": 867,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial release: AsyncLocalStorage for Bare with a Node.js-compatible API",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds an AsyncLocalStorage class with run, exit, getStore, disable, name, and the static bind and snapshot methods. It is backed by a native addon that uses the JS engine's continuation variables, snapshots and scopes, and ships with TypeScript types, prebuild/publish workflows and tests.",
+    "why": "To carry a store through promise continuations and await in Bare, the way Node.js AsyncLocalStorage does.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Install bare-async-context and use `new AsyncLocalStorage().run(store, fn)` as you would in Node. Calling `run(undefined, ...)` or `exit()` makes `getStore()` return undefined rather than `defaultValue`, and `disable()` stays in effect until the next `run()`."
+  }
+}

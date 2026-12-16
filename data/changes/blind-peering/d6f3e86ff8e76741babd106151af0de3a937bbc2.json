@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peering",
+  "sha": "d6f3e86ff8e76741babd106151af0de3a937bbc2",
+  "date": "2026-12-15T11:11:10+01:00",
+  "subject": "create blind-peers lazily for notifications (#128)",
+  "pr": 128,
+  "url": "https://github.com/holepunchto/blind-peering/pull/128",
+  "release": "3.1.0",
+  "files": 8,
+  "additions": 74,
+  "deletions": 65,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "sendNotification creates blind peers only as it tries them; adds public getBlindPeer(address)",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Before, sendNotification created a client-side BlindPeer for every address in the list before sending. Now it ranks the addresses by whether an existing peer is connected and creates each peer only when it actually tries that address. If the first try succeeds, only one peer gets created. A new public method, getBlindPeer(address), returns the existing BlindPeer for an encoded HyperDHT address or a public key, or undefined if there is none.",
+    "why": "The commit title gives the reason: create blind peers lazily for notifications. This avoids creating peers that are never contacted. The new test checks that only the tried peer is created.",
+    "why_source": "commit-message",
+    "for_app_developers": "After sendNotification, blindPeering.blindPeers may hold fewer entries than the addresses you passed. Use getBlindPeer(address) to look up a peer instead of indexing blindPeers by a hex key."
+  }
+}

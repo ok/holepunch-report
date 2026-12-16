@@ -1,0 +1,23 @@
+{
+  "repo": "bare-qt",
+  "sha": "3d307418723a5255fc0d7473ca312b4c83652cb0",
+  "date": "2026-12-15T10:51:11+01:00",
+  "subject": "Add Windows patches",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-qt/commit/3d307418723a5255fc0d7473ca312b4c83652cb0",
+  "release": null,
+  "files": 3,
+  "additions": 39,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Patch Qt build for Windows: drop clang builtins link and disable windeployqt",
+    "category": "fix",
+    "impact": "low",
+    "what": "Adds a qtbase patch that removes Qt's explicit link to clang_rt.builtins for clang-cl builds. It also turns off the windeployqt feature.",
+    "why": "Qt links the clang-cl builtins under a name the toolchain's LLVM doesn't use, and the toolchain already links them. windeployqt needs the network module, which this build doesn't include.",
+    "why_source": "code-comments",
+    "for_app_developers": "Nothing to do. This lets Qt build on Windows with clang-cl."
+  }
+}

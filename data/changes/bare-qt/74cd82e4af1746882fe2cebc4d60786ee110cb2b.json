@@ -1,0 +1,23 @@
+{
+  "repo": "bare-qt",
+  "sha": "74cd82e4af1746882fe2cebc4d60786ee110cb2b",
+  "date": "2026-12-15T12:53:27+01:00",
+  "subject": "Forward `ANDROID_SDK_ROOT`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-qt/commit/74cd82e4af1746882fe2cebc4d60786ee110cb2b",
+  "release": null,
+  "files": 1,
+  "additions": 5,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Pass the Android SDK path to the Qt build",
+    "category": "fix",
+    "impact": "low",
+    "what": "For Android builds, Qt is now configured with ANDROID_SDK_ROOT set to ANDROID_HOME.",
+    "why": "Qt for Android builds its Java classes against the Android SDK.",
+    "why_source": "code-comments",
+    "for_app_developers": "If you build from source for Android, make sure ANDROID_HOME points to your SDK."
+  }
+}

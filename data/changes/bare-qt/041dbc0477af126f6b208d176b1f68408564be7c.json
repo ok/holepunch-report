@@ -1,0 +1,23 @@
+{
+  "repo": "bare-qt",
+  "sha": "041dbc0477af126f6b208d176b1f68408564be7c",
+  "date": "2026-12-15T13:37:13+01:00",
+  "subject": "Install newer JDK",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-qt/commit/041dbc0477af126f6b208d176b1f68408564be7c",
+  "release": null,
+  "files": 3,
+  "additions": 6,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Install a newer JDK in CI for Android builds",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a setup-java step for Android jobs in the integrate, prebuild and publish workflows.",
+    "why": "The Qt for Android Java build needs a newer JDK (inferred).",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

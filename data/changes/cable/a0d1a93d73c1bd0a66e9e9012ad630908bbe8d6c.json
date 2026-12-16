@@ -5,7 +5,7 @@
   "subject": "Add `cable/schema` (#2)",
   "pr": 2,
   "url": "https://github.com/holepunchto/cable/pull/2",
-  "release": null,
+  "release": "2.0.0-1",
   "files": 8,
   "additions": 32,
   "deletions": 21,

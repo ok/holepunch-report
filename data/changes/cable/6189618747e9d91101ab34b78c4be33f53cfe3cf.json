@@ -5,7 +5,7 @@
   "subject": "Don't obfuscate by default (#4)",
   "pr": 4,
   "url": "https://github.com/holepunchto/cable/pull/4",
-  "release": null,
+  "release": "2.0.0-1",
   "files": 7,
   "additions": 10,
   "deletions": 11,

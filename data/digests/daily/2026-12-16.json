@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-16",
+  "headline": "pear-install: force installs on Windows can now replace an executable that is still running",
+  "overview": "Only one change came in today. pear-install fixed Windows force installs and upgrades, which now work even while the installed app is running. Leftover `*.onto.*` files can stay next to the binary until the old process exits and something cleans them up.",
+  "highlights": [
+    {
+      "repo": "pear-install",
+      "sha": "2b41fe5ef0fbe2c974a2ac1662158327167e981c",
+      "reason": "Force installs and upgrades on Windows no longer fail when the app is running, but stray `*.onto.*` files may stay next to the binary until the old process exits and something removes them."
+    }
+  ],
+  "stats": {
+    "changes": 1,
+    "repos": 1,
+    "by_impact": {
+      "medium": 1
+    },
+    "by_category": {
+      "fix": 1
+    }
+  },
+  "model": "opus"
+}

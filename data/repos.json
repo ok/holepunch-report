@@ -11,7 +11,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-15T01:12:11Z"
+    "pushed_at": "2026-12-15T16:16:41Z"
   },
   "awesome-pears": {
     "description": "Official collection of awesome things regarding Pears",
@@ -32,7 +32,7 @@
     "language": "C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-15T08:02:51Z"
+    "pushed_at": "2026-12-15T08:42:28Z"
   },
   "bare-abort": {
     "description": "Cause abnormal program termination and generate a crash report",
@@ -92,10 +92,10 @@
   },
   "bare-async-context": {
     "description": "Async context propagation for Bare",
-    "language": null,
+    "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-11T08:31:25Z"
+    "pushed_at": "2026-12-15T13:30:33Z"
   },
   "bare-async-hooks": {
     "description": "`async_hooks` shim for Bare",
@@ -158,7 +158,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T10:14:08Z"
+    "pushed_at": "2026-12-15T19:41:30Z"
   },
   "bare-bundle": {
     "description": "Application bundle format for JavaScript, inspired by https://github.com/electron/asar",
@@ -522,7 +522,7 @@
     "language": "C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-07T09:01:44Z"
+    "pushed_at": "2026-12-15T08:33:16Z"
   },
   "bare-kit-dart": {
     "description": "Dart bindings for Bare Kit",
@@ -578,7 +578,7 @@
     "language": "Swift",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-04T09:16:35Z"
+    "pushed_at": "2026-12-15T09:47:17Z"
   },
   "bare-lief": {
     "description": "LIEF bindings for Bare",
@@ -809,7 +809,7 @@
     "language": "C++",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-15T07:56:32Z"
+    "pushed_at": "2026-12-15T14:21:55Z"
   },
   "bare-queue-microtask": {
     "description": "Microtask queuing for Bare",
@@ -1257,7 +1257,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-03T11:05:54Z"
+    "pushed_at": "2026-12-15T13:30:43Z"
   },
   "bare-tls": {
     "description": "Transport Layer Security (TLS) streams for JavaScript",
@@ -1278,7 +1278,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-15T04:58:21Z"
+    "pushed_at": "2026-12-16T00:19:48Z"
   },
   "bare-type": {
     "description": "Cross-realm type predicates for Bare",
@@ -1299,7 +1299,7 @@
     "language": "Objective-C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-14T13:25:27Z"
+    "pushed_at": "2026-12-15T14:26:58Z"
   },
   "bare-ui-kit-touch": {
     "description": "Synthesized UIKit touches for testing Bare apps on iOS",
@@ -1530,7 +1530,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-15T04:56:45Z"
+    "pushed_at": "2026-12-16T06:07:16Z"
   },
   "blind-peering-cli": {
     "description": "CLI for blind-peering",
@@ -1552,6 +1552,13 @@
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-10T08:56:58Z"
+  },
+  "blind-relay": {
+    "description": "Blind relay for UDX over Protomux channels",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-15T13:45:17Z"
   },
   "blind-relay-service": {
     "description": "CLI for running blind relays",
@@ -1579,7 +1586,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-14T12:21:06Z"
+    "pushed_at": "2026-12-15T10:05:10Z"
   },
   "canary-runner": {
     "description": "Run all tests of a list of repositories",
@@ -1670,7 +1677,7 @@
     "language": "CMake",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-15T07:54:26Z"
+    "pushed_at": "2026-12-15T14:30:03Z"
   },
   "cmake-prelude": {
     "description": "Common CMake patterns for Holepunch projects",
@@ -1691,7 +1698,7 @@
     "language": "CMake",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-14T16:04:51Z"
+    "pushed_at": "2026-12-15T08:58:10Z"
   },
   "compact-encoding": {
     "description": "A series of compact encoding schemes for building small and fast parsers and serializers",
@@ -1747,14 +1754,14 @@
     "language": "Swift",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-08T08:02:11Z"
+    "pushed_at": "2026-12-15T16:34:20Z"
   },
   "compact-encoding-test": {
     "description": "Cross-language conformance vectors and normative spec for compact-encoding",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-25T13:17:41Z"
+    "pushed_at": "2026-12-15T17:23:07Z"
   },
   "corestore": {
     "description": "A simple corestore that wraps a random-access-storage module",
@@ -2034,7 +2041,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T22:44:17Z"
+    "pushed_at": "2026-12-15T18:23:34Z"
   },
   "hyperbee2-bench": {
     "description": "Benchmark suite for hyperbee2",
@@ -2048,7 +2055,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-15T04:27:39Z"
+    "pushed_at": "2026-12-15T21:59:56Z"
   },
   "hypercore-sign": {
     "description": "Sign and verify Hypercores",
@@ -2118,7 +2125,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-15T00:55:33Z"
+    "pushed_at": "2026-12-15T23:03:36Z"
   },
   "hyperlogger": {
     "description": "Small, hardened logger for Holepunch modules, silent until the app turns it on",
@@ -2293,7 +2300,7 @@
     "language": "C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-14T18:26:54Z"
+    "pushed_at": "2026-12-15T13:42:15Z"
   },
   "libjsc": {
     "description": "ABI compatible replacement for https://github.com/holepunchto/libjs built on JavaScriptCore",
@@ -2559,7 +2566,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-14T18:51:22Z"
+    "pushed_at": "2026-12-15T19:55:49Z"
   },
   "pear-ci": {
     "description": "Stateless stage for pear-runtime apps",
@@ -2587,28 +2594,28 @@
     "language": null,
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-14T15:20:37Z"
+    "pushed_at": "2026-12-15T15:14:38Z"
   },
   "pear-install": {
     "description": "Install Pear and Pear Applications",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-14T23:36:42Z"
+    "pushed_at": "2026-12-16T00:13:15Z"
   },
   "pear-ipc": {
     "description": "IPC for Pear",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T20:56:33Z"
+    "pushed_at": "2026-12-15T15:26:25Z"
   },
   "pear-make": {
     "description": "Pear CLI app for building Pear CLI apps",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-14T16:24:25Z"
+    "pushed_at": "2026-12-15T19:54:03Z"
   },
   "pear-mobile": {
     "description": "Embeddable Pear runtime for mobile applications",

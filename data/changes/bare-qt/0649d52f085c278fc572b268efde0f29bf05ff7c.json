@@ -1,0 +1,23 @@
+{
+  "repo": "bare-qt",
+  "sha": "0649d52f085c278fc572b268efde0f29bf05ff7c",
+  "date": "2026-12-15T11:47:29+01:00",
+  "subject": "Build with the Chromium libc++",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-qt/commit/0649d52f085c278fc572b268efde0f29bf05ff7c",
+  "release": null,
+  "files": 2,
+  "additions": 60,
+  "deletions": 18,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build Qt for the target against Bare's C++ library",
+    "category": "internal",
+    "impact": "low",
+    "what": "Adds a generated toolchain file that builds Qt for the target with Bare's libc++ headers and static library instead of the platform's C++ library. The host build is unchanged. A later commit in this range reverts this.",
+    "why": "The runtime already links Bare's C++ library, so Qt is built against it too.",
+    "why_source": "code-comments",
+    "for_app_developers": "Nothing to do. This approach is reverted by 8baaf47 in the same range."
+  }
+}

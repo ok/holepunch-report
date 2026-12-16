@@ -5,7 +5,7 @@
   "subject": "Update dependencies (#295)",
   "pr": 295,
   "url": "https://github.com/holepunchto/bare/pull/295",
-  "release": null,
+  "release": "1.40.1",
   "files": 2,
   "additions": 96,
   "deletions": 96,

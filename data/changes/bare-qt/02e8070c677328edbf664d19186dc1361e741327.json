@@ -1,0 +1,23 @@
+{
+  "repo": "bare-qt",
+  "sha": "02e8070c677328edbf664d19186dc1361e741327",
+  "date": "2026-12-15T11:21:02+01:00",
+  "subject": "Disable submodules",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-qt/commit/02e8070c677328edbf664d19186dc1361e741327",
+  "release": null,
+  "files": 2,
+  "additions": 4,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Skip qtdeclarative git submodules when fetching Qt",
+    "category": "fix",
+    "impact": "low",
+    "what": "The qtdeclarative and qtdeclarative-host ports now fetch their source with submodules turned off.",
+    "why": "The only submodule is a test suite whose paths are too long for Windows.",
+    "why_source": "code-comments",
+    "for_app_developers": "Nothing to do. This fixes source checkout on Windows."
+  }
+}

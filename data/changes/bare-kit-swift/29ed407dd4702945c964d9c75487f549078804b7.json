@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-swift",
+  "sha": "29ed407dd4702945c964d9c75487f549078804b7",
+  "date": "2026-12-15T09:41:04+01:00",
+  "subject": "Update Bare Kit to v3.5.2 (#27)",
+  "pr": 27,
+  "url": "https://github.com/holepunchto/bare-kit-swift/pull/27",
+  "release": "2.6.1",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled Bare Kit from v3.5.0 to v3.5.2",
+    "category": "feature",
+    "impact": "low",
+    "what": "The CMake build now fetches bare-kit 3.5.2 instead of 3.5.0.",
+    "why": "The commit message only says it updates the Bare Kit version. The diff doesn't say which upstream fixes or changes it pulls in.",
+    "why_source": "commit-message",
+    "for_app_developers": "Rebuilding picks up Bare Kit 3.5.2. The Swift bindings didn't change, so check the bare-kit release notes for any changes in runtime behaviour."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "blind-relay",
+  "sha": "07a64522de0b733782f90f4a8c3324c0fde9c1b4",
+  "date": "2026-12-15T12:52:43+01:00",
+  "subject": "Track paired state on pair requests (#24)",
+  "pr": 24,
+  "url": "https://github.com/holepunchto/blind-relay/pull/24",
+  "release": "1.6.2",
+  "files": 2,
+  "additions": 26,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Client pair requests ignore repeated pair messages after the first",
+    "category": "fix",
+    "impact": "low",
+    "what": "BlindRelayRequest now has a `paired` flag. The client sets it the first time a matching pair message arrives. Any later pair message for the same token and initiator side is ignored, so the request stream pushes the remote id only once and then ends.",
+    "why": "A second pair message for an already-paired request would push data into a readable stream that had already ended. The new test shows that a request should emit exactly one remote id.",
+    "why_source": "tests",
+    "for_app_developers": "The readable returned by `client.pair()` now emits exactly one remote id, even if the relay sends a duplicate pair message. You don't need to change your code."
+  }
+}

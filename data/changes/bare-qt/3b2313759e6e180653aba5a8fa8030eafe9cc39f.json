@@ -1,0 +1,23 @@
+{
+  "repo": "bare-qt",
+  "sha": "3b2313759e6e180653aba5a8fa8030eafe9cc39f",
+  "date": "2026-12-15T15:21:45+01:00",
+  "subject": "Don't build Qt documentation",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-qt/commit/3b2313759e6e180653aba5a8fa8030eafe9cc39f",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Stop building Qt documentation",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds QT_BUILD_DOCS=OFF to the common Qt build arguments.",
+    "why": "The documentation isn't needed, so skipping it saves build work (inferred).",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-async-context",
+  "sha": "0f39a0779bb2fb0aeb618097d67e0a14be5a5cf0",
+  "date": "2026-12-15T13:25:28+01:00",
+  "subject": "Add `package.json#engines`",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-async-context/commit/0f39a0779bb2fb0aeb618097d67e0a14be5a5cf0",
+  "release": "0.1.0",
+  "files": 1,
+  "additions": 3,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Declare Bare >=1.38.0 in package.json engines",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Adds `engines.bare: \">=1.38.0\"` to package.json.",
+    "why": "The commit doesn't give a reason. It is probably the minimum Bare version with the continuation APIs the addon uses.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Run on Bare 1.38.0 or newer. Older runtimes may get engine warnings or fail to load the addon."
+  }
+}

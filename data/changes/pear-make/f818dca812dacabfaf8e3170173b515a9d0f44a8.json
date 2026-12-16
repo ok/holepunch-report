@@ -1,0 +1,23 @@
+{
+  "repo": "pear-make",
+  "sha": "f818dca812dacabfaf8e3170173b515a9d0f44a8",
+  "date": "2026-12-15T20:54:00+01:00",
+  "subject": "restore prod key (#20)",
+  "pr": 20,
+  "url": "https://github.com/holepunchto/pear-make/pull/20",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Restore the production upgrade key in package.json",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The `upgrade.production` link in package.json now points to pear://u3d888539k964t6omfzxdmf1a9c4jx4iiprm8jyt56x91izm78sy. Before this it was pear://khhsziry4be6crpn9nqyg5o5bsw4qfk9t4tkdswcr3b1bt5jw5sy. The stage and dev links are the same as before.",
+    "why": "The commit title says it restores the production key, which implies the earlier key had replaced the correct one.",
+    "why_source": "commit-message",
+    "for_app_developers": "Production installs of pear-make will now upgrade from the restored key. If you run or pin pear-make by its production link, make sure it matches the new key."
+  }
+}

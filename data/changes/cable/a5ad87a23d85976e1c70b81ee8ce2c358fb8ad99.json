@@ -5,7 +5,7 @@
   "subject": "Support schema namespaces (#3)",
   "pr": 3,
   "url": "https://github.com/holepunchto/cable/pull/3",
-  "release": null,
+  "release": "2.0.0-1",
   "files": 5,
   "additions": 169,
   "deletions": 13,

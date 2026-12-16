@@ -1,0 +1,23 @@
+{
+  "repo": "bare-qt",
+  "sha": "8baaf47aec4a5e254e1a4528b64544d71ab671e9",
+  "date": "2026-12-15T12:11:07+01:00",
+  "subject": "Include the addon in the runtime",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-qt/commit/8baaf47aec4a5e254e1a4528b64544d71ab671e9",
+  "release": null,
+  "files": 30,
+  "additions": 34,
+  "deletions": 175,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Link the native addon into the bare-qt runtime instead of shipping it separately",
+    "category": "breaking",
+    "impact": "high",
+    "what": "binding.cc is now compiled into the bare-qt runtime executable and registers itself as a builtin addon before main(). binding.js loads it with `new Bare.Addon('builtin:<name>@<version>')`. The per-platform npm packages drop their index.js, their `.` export and their `addon` flag, and package.json drops the `#binding` imports map. The runtime no longer exports Qt symbols, and the libc++ toolchain change from 0649d52 is reverted.",
+    "why": "With the addon linked into the runtime, the runtime no longer has to export Qt symbols for a separate addon to resolve.",
+    "why_source": "code-comments",
+    "for_app_developers": "The binding is only available inside the bare-qt runtime (`bare-qt/runtime`). Loading bare-qt in plain Bare will fail. Importing the per-platform packages' main entry (for example `bare-qt-linux-x64`) also stops working, but their `./runtime` export remains."
+  }
+}

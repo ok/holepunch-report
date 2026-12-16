@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-ports",
+  "sha": "6a04403576caca87429979caa6542a42953531eb",
+  "date": "2026-12-15T15:22:09+01:00",
+  "subject": "Output logs for `IMMEDIATE` builds (#33)",
+  "pr": 33,
+  "url": "https://github.com/holepunchto/cmake-ports/pull/33",
+  "release": "1.15.2",
+  "files": 1,
+  "additions": 32,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "IMMEDIATE port builds stream output live; verbose log levels send port step output to the terminal",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "IMMEDIATE ports now print their build output to the terminal as it runs, so the FATAL_ERROR on a failed build no longer includes the captured output. Regular ports normally still log each step to a file. When the message log level is VERBOSE, DEBUG or TRACE, they skip the log files and run every step with USES_TERMINAL instead. The log level passed to IMMEDIATE sub-builds now comes from cmake_language(GET_MESSAGE_LOG_LEVEL), so a level set with --log-level is passed on too, not just the CMAKE_MESSAGE_LOG_LEVEL variable.",
+    "why": "The code comments say this lets you follow the progress of long builds, and that verbose logging should show each step's output as it happens instead of writing it to a log file.",
+    "why_source": "code-comments",
+    "for_app_developers": "Run with --log-level=VERBOSE to watch port download, configure, build and install output live. If a script or CI step parsed the build output from the IMMEDIATE port error message, read it from the console output instead."
+  }
+}

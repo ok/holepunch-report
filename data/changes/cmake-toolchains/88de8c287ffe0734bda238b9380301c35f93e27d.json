@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-toolchains",
+  "sha": "88de8c287ffe0734bda238b9380301c35f93e27d",
+  "date": "2026-12-15T09:41:14+01:00",
+  "subject": "Fix querying host processor before `project()` (#70)",
+  "pr": 70,
+  "url": "https://github.com/holepunchto/cmake-toolchains/pull/70",
+  "release": "2.5.1",
+  "files": 3,
+  "additions": 27,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Host architecture is now detected when cmake-toolchains is found before project()",
+    "category": "fix",
+    "impact": "medium",
+    "what": "CMAKE_HOST_SYSTEM_PROCESSOR is only set after the first project() call. When it is still empty, the toolchain now gets the host processor from cmake_host_system_information(QUERY OS_PLATFORM) and uses that to work out the host arch. A new test checks that CMAKE_HOST_TOOLCHAIN_FILE exists when find_package runs before project().",
+    "why": "CMake does not know the host processor until the first project() call. Without a fallback, the host arch stayed unset and the host toolchain file could not be resolved.",
+    "why_source": "code-comments",
+    "for_app_developers": "You can now call find_package(cmake-toolchains) before project() and CMAKE_HOST_TOOLCHAIN_FILE will still point to a valid host toolchain. Projects that already call it after project() see no change."
+  }
+}

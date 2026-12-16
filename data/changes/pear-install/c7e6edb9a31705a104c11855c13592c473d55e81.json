@@ -5,7 +5,7 @@
   "subject": "--force (#53)",
   "pr": 53,
   "url": "https://github.com/holepunchto/pear-install/pull/53",
-  "release": null,
+  "release": "2.3.0",
   "files": 2,
   "additions": 8,
   "deletions": 3,

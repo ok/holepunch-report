@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "04ddec8f5645e9994d8607bfba2dbe7454aef147",
+  "date": "2026-12-15T14:42:13+01:00",
+  "subject": "Make continuation snapshots opaque (#95)",
+  "pr": 95,
+  "url": "https://github.com/holepunchto/libjs/pull/95",
+  "release": null,
+  "files": 5,
+  "additions": 381,
+  "deletions": 22,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Continuation snapshots are now opaque objects, and forged snapshots are rejected",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Continuation snapshots used to be plain arrays of keys and values. A non-empty snapshot is now an object with a null prototype that keeps its entries under a private symbol, and the empty snapshot is `undefined`. `js_open_continuation_scope()` now rejects any value that is not a real snapshot, `undefined` or `NULL`. It throws a `TypeError`, or keeps the exception that was already pending, and opens no scope. The private symbol is stored in V8 startup snapshots and restored on load.",
+    "why": "Snapshots can now be handed to JavaScript and passed back safely. JavaScript can't read or change the variables inside, and can't build a fake snapshot, whether a lookalike array, a getter trap or a Proxy.",
+    "why_source": "commit-message",
+    "for_app_developers": "Check the return value of `js_open_continuation_scope()`, since it can now fail when given a value that is not a snapshot. Don't read a snapshot as an array, because its entries are no longer visible."
+  }
+}
