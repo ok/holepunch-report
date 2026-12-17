@@ -1,0 +1,23 @@
+{
+  "repo": "bare-heif",
+  "sha": "fc3a28dca64cf788a85329392c22562aa5e6172b",
+  "date": "2026-12-16T14:12:39+01:00",
+  "subject": "chore: bump dav1d to 1.5.5 (#36)",
+  "pr": 36,
+  "url": "https://github.com/holepunchto/bare-heif/pull/36",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump bundled dav1d AV1 decoder from 1.5.4 to 1.5.5",
+    "category": "internal",
+    "impact": "low",
+    "what": "The dav1d build port now fetches dav1d tag 1.5.5 instead of 1.5.4. dav1d is the AV1 decoder that is statically linked into the addon.",
+    "why": "The commit does not give a reason. It looks like routine dependency maintenance to stay on the latest dav1d patch release.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "The JavaScript API is unchanged. Builds now include dav1d 1.5.5, and any decoding differences come from upstream dav1d, not from this repository."
+  }
+}

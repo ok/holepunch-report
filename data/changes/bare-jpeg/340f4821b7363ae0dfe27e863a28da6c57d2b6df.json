@@ -1,0 +1,23 @@
+{
+  "repo": "bare-jpeg",
+  "sha": "340f4821b7363ae0dfe27e863a28da6c57d2b6df",
+  "date": "2026-12-16T14:12:21+01:00",
+  "subject": "chore: bump libjpeg-turbo to 3.2.1 (#27)",
+  "pr": 27,
+  "url": "https://github.com/holepunchto/bare-jpeg/pull/27",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump bundled libjpeg-turbo from 3.2.0 to 3.2.1",
+    "category": "internal",
+    "impact": "low",
+    "what": "The bundled libjpeg-turbo dependency moves from version 3.2.0 to 3.2.1 in the CMake port definition.",
+    "why": "Routine dependency update. The commit message gives no specific reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "There are no API changes. Prebuilt and source builds now link libjpeg-turbo 3.2.1, so you get any upstream fixes in that release."
+  }
+}

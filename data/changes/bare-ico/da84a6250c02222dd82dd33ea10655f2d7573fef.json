@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ico",
+  "sha": "da84a6250c02222dd82dd33ea10655f2d7573fef",
+  "date": "2026-12-16T14:12:03+01:00",
+  "subject": "chore: bump stb to 2186693 (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/bare-ico/pull/17",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update the bundled stb library to commit 2186693",
+    "category": "internal",
+    "impact": "low",
+    "what": "The build now pulls nothing/stb at commit 2186693 instead of 802cd45. bare-ico's own code is unchanged.",
+    "why": "The commit message only says it is a routine bump of the stb dependency.",
+    "why_source": "commit-message",
+    "for_app_developers": "You don't need to change anything. ICO decoding and encoding now use the newer stb code, so any upstream stb fixes come along with it."
+  }
+}

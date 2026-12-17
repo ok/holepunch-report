@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "fb596a4d48e499dd077e2cf6013ef58f40d4075b",
+  "date": "2026-12-16T10:38:10+01:00",
+  "subject": "chore: bump dav1d to 1.5.5 (#286)",
+  "pr": 286,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/286",
+  "release": "1.7.7",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundled dav1d AV1 decoder updated from 1.5.4 to 1.5.5",
+    "category": "internal",
+    "impact": "low",
+    "what": "The dav1d build port now fetches version 1.5.5 instead of 1.5.4.",
+    "why": "The commit message gives no reason beyond the version bump. It is a patch-level dependency update.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action is needed. AV1 decoding now uses the newer dav1d patch release."
+  }
+}

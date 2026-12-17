@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "b213b80cb072e379c13e268b7ec7dd8a587098c0",
+  "date": "2026-12-16T11:37:48+01:00",
+  "subject": "ci: build for win32 (#126)",
+  "pr": 126,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/126",
+  "release": null,
+  "files": 5,
+  "additions": 23,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Windows builds added; Bluetooth, beacon and LWP3 checks left out on win32",
+    "category": "feature",
+    "impact": "low",
+    "what": "The doctor's module list now comes from a '#modules' import map in package.json. On win32 it resolves to index.win32.js, which includes only the os, videocapture and videoconverter modules. Other platforms keep the full list. CI now builds win32-x64 and win32-arm64.",
+    "why": "A code comment says Windows has no Bluetooth backend yet, so the modules that need one are excluded.",
+    "why_source": "code-comments",
+    "for_app_developers": "On Windows the doctor app does not run the bluetooth, beacon or lwp3 checks. To add a module, register it in native/modules/index.js, and also in index.win32.js if it should run on Windows."
+  }
+}

@@ -5,7 +5,7 @@
   "subject": "force install windows while app running (#56)",
   "pr": 56,
   "url": "https://github.com/holepunchto/pear-install/pull/56",
-  "release": null,
+  "release": "2.3.1",
   "files": 2,
   "additions": 102,
   "deletions": 1,

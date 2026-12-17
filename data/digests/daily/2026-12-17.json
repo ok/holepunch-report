@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-17",
+  "headline": "Suspend is now best effort: hyperjoin's presuspend() no longer waits for the DHT to flush, and hyperannounce tries each unannounce only once",
+  "overview": "Both changes today are about how apps suspend while the network is unreliable. hyperjoin 1.5.2 stops presuspend() from waiting on a DHT flush, so suspend() no longer hangs when the network is down. hyperannounce 1.3.2 tries an unannounce only once per announce, so a failed unannounce can leave a stale DHT record until the record expires or resume() clears it.",
+  "highlights": [
+    {
+      "repo": "hyperjoin",
+      "sha": "6347e3d37322ed21c59e9658c874e3257074e334",
+      "reason": "suspend() is now fast even offline, but pending DHT work such as unannounces may not be finished when presuspend/suspend resolves."
+    },
+    {
+      "repo": "hyperannounce",
+      "sha": "5d180663747cbaf2f8fd9e6c18a9712918d7e46d",
+      "reason": "If an unannounce fails during suspend(), destroy() won't retry it, so your peer may stay listed on the DHT until the record expires; the new test expects resume() to clear it."
+    }
+  ],
+  "stats": {
+    "changes": 2,
+    "repos": 2,
+    "by_impact": {
+      "low": 1,
+      "medium": 1
+    },
+    "by_category": {
+      "behaviour-change": 2
+    }
+  },
+  "model": "opus"
+}

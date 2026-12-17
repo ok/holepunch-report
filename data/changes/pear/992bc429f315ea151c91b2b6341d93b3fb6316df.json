@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "992bc429f315ea151c91b2b6341d93b3fb6316df",
+  "date": "2026-12-16T16:42:30+01:00",
+  "subject": "add dedup'd diff to stage and provision outputs (#1287)",
+  "pr": 1287,
+  "url": "https://github.com/holepunchto/pear/pull/1287",
+  "release": null,
+  "files": 6,
+  "additions": 39,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "pear stage and provision now report how many bytes were actually appended",
+    "category": "feature",
+    "impact": "low",
+    "what": "The stage 'summary' event and the provision 'staged' event now include byteLengthDiff, measured as the blob core's byteLength after mirroring minus before. The CLI prints this as a byte diff, labelled 'Appended'.",
+    "why": "Mirroring uses dedup, so the real number of appended bytes can differ from the per-file diffs. This shows the deduplicated cost of a stage or provision.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Tooling that reads stage or provision output can use data.byteLengthDiff.sizes[0] to get the bytes appended after dedup. Existing fields are unchanged."
+  }
+}

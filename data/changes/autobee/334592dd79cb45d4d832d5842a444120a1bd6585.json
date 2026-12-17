@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "334592dd79cb45d4d832d5842a444120a1bd6585",
+  "date": "2026-12-16T13:03:41-06:00",
+  "subject": "drop already-mapped cores at remap verify instead of copying them again (#426)",
+  "pr": 426,
+  "url": "https://github.com/holepunchto/autobee/pull/426",
+  "release": "2.17.3",
+  "files": 2,
+  "additions": 39,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remap skips cores that are already mapped instead of copying them again",
+    "category": "fix",
+    "impact": "low",
+    "what": "When the remapper verifies cores, it now checks each manifest. Cores whose manifest version is MAPPED_MANIFEST_VERSION or higher are dropped from the copy list rather than copied again, so the remap returns no mapping for them.",
+    "why": "The walk assumes that any core it has not seen before is unmapped. A peer that already remapped may serve the copy, and copying it would create a copy of a copy.",
+    "why_source": "code-comments",
+    "for_app_developers": "If a peer serves a core that is already mapped, remapping no longer makes a second copy of it, and the returned mappings leave that core out. No API changes are needed."
+  }
+}

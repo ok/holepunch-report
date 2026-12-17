@@ -1,0 +1,23 @@
+{
+  "repo": "hyperbee2",
+  "sha": "34d3c0f447f76ff113bc9e9378996e61b4b50315",
+  "date": "2026-12-16T20:23:07+01:00",
+  "subject": "Unmap cores wrongly mapped to a static core (#135)",
+  "pr": 135,
+  "url": "https://github.com/holepunchto/hyperbee2/pull/135",
+  "release": "2.22.2",
+  "files": 3,
+  "additions": 133,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Drop a core mapping when a read goes past the end of the static core it points to",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Some reads ask for a block past the end of a mapped core. When the mapped core is static (it has a prologue and no signers) and the block lies beyond its prologue, the mapping is removed and the read goes to the original core. The removed mapping is not re-added from the tree, and the writer leaves it out of its next checkpoint. To check this, the mapped core's manifest is loaded with a get that respects the read's wait and timeout options.",
+    "why": "A static core cannot hold blocks past its prologue, so that mapping is wrong and reads through it could never succeed.",
+    "why_source": "commit-message",
+    "for_app_developers": "Trees with a static-core mapping that is too short now read correctly from the original core instead of failing. cores() may now list the original key in place of the mapped one, and the writer's next checkpoint no longer includes that mapping."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "2a1bc25e9adc40cc88ebaddd180d0515b2d6c324",
+  "date": "2026-12-16T10:37:30+01:00",
+  "subject": "chore: bump svt-av1 to 4.3.0 (#288)",
+  "pr": 288,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/288",
+  "release": "1.7.7",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundled SVT-AV1 updated from 2.3.0 to 4.3.0 (two major versions)",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The SVT-AV1 build port now fetches version 4.3.0 instead of 2.3.0. SVT-AV1 is the bundled AV1 encoder, and this skips two major versions.",
+    "why": "The commit message gives no reason beyond the version bump. It appears to be routine dependency maintenance.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you encode AV1 through the SVT-AV1 encoder, re-test your encoder options and check output quality and performance. Major upstream releases can change defaults or accepted parameters."
+  }
+}

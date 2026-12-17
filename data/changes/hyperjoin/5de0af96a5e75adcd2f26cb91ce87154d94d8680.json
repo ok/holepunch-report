@@ -5,7 +5,7 @@
   "subject": "Don't abort discovery before the session opens (#132)",
   "pr": 132,
   "url": "https://github.com/holepunchto/hyperjoin/pull/132",
-  "release": null,
+  "release": "1.5.2",
   "files": 2,
   "additions": 18,
   "deletions": 1,

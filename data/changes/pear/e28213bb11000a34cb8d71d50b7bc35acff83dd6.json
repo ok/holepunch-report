@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "e28213bb11000a34cb8d71d50b7bc35acff83dd6",
+  "date": "2026-12-16T16:23:18+01:00",
+  "subject": "add pear install disclaimer param (#1289)",
+  "pr": 1289,
+  "url": "https://github.com/holepunchto/pear/pull/1289",
+  "release": null,
+  "files": 7,
+  "additions": 115,
+  "deletions": 11,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "pear install shows app disclaimers and asks for confirmation before installing",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The install sidecar op now passes 'notice' events through to the client. If the installer needs confirmation, the 'final' result includes a verlink pinned to the drive revision that was reviewed. In an interactive terminal, the CLI shows the disclaimer, asks the user to confirm, then retries the install against that pinned verlink with yes: true. With --json or non-TTY stdio, the CLI does not prompt and stops at the unconfirmed result. pear-install is bumped to ^2.3.2.",
+    "why": "Apps can declare a pear.disclaimer that the user has to accept. Pinning the retry to the reviewed revision means the user installs exactly the version they agreed to, even if the drive is updated in between.",
+    "why_source": "tests",
+    "for_app_developers": "Apps can set pear.disclaimer (text, prompt) in package.json so users must confirm before install. Scripts calling ipc.install should handle confirmationRequired, then retry with result.verlink and yes: true, or pass yes up front."
+  }
+}

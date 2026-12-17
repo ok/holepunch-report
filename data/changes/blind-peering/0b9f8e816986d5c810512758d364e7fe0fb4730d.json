@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peering",
+  "sha": "0b9f8e816986d5c810512758d364e7fe0fb4730d",
+  "date": "2026-12-16T10:00:49+01:00",
+  "subject": "registerMetrics (#132)",
+  "pr": 132,
+  "url": "https://github.com/holepunchto/blind-peering/pull/132",
+  "release": "3.2.0",
+  "files": 3,
+  "additions": 143,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add registerMetrics(promClient) to expose BlindPeering stats as Prometheus gauges",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a new `registerMetrics(promClient)` method to BlindPeering. It registers 13 Prometheus gauges with names prefixed `blind_peering_`. Each gauge reads its value from `this.stats` when collected. The gauges cover deduplicated addCore/addAutobase/addAutobee calls, sendNotification calls, addCores and notification wire requests, addCores retries, and how many core, autobase and autobee trackers were created and destroyed. `bare-prom-client` is added to package.json, and a test checks that each stat appears in the metrics output.",
+    "why": "The commit message says only \"registerMetrics\". The code suggests the aim is to let the existing internal stats be scraped by Prometheus.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Call `blindPeering.registerMetrics(promClient)` with your prom-client-compatible instance (for example `bare-prom-client`) to export the stats. The metric names are fixed, so call it only once per registry, or clear the registry first."
+  }
+}

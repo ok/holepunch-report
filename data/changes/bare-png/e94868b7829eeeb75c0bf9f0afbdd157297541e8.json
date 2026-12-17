@@ -1,0 +1,23 @@
+{
+  "repo": "bare-png",
+  "sha": "e94868b7829eeeb75c0bf9f0afbdd157297541e8",
+  "date": "2026-12-16T14:27:21+01:00",
+  "subject": "chore: bump zlib to 1.4 (#24)",
+  "pr": 24,
+  "url": "https://github.com/holepunchto/bare-png/pull/24",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump bundled zlib from 1.3.2 to 1.4",
+    "category": "internal",
+    "impact": "low",
+    "what": "The build now fetches zlib by the git ref v1.4 (\"#v1.4\") instead of the release version 1.3.2 (\"@1.3.2\"). This new zlib is compiled into the module statically.",
+    "why": "Routine dependency upgrade to the zlib 1.4 line. The commit message gives no specific reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to change in app code. If you build from source, the build now fetches zlib from the v1.4 git tag."
+  }
+}

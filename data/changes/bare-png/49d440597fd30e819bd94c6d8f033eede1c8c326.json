@@ -1,0 +1,23 @@
+{
+  "repo": "bare-png",
+  "sha": "49d440597fd30e819bd94c6d8f033eede1c8c326",
+  "date": "2026-12-16T14:08:27+01:00",
+  "subject": "chore: bump libpng to 1.6.59 (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/bare-png/pull/25",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump bundled libpng from 1.6.58 to 1.6.59",
+    "category": "internal",
+    "impact": "low",
+    "what": "The build now fetches libpng 1.6.59 instead of 1.6.58 and compiles it into the native module.",
+    "why": "Routine dependency upgrade. The commit message gives no specific reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to change; the next prebuilt release will include libpng 1.6.59. The JavaScript API is unchanged."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-webp",
+  "sha": "b42456e423df6dd4d5a2188d7e71c8d5eb5f5fd1",
+  "date": "2026-12-16T14:17:56+01:00",
+  "subject": "chore: bump libwebp to 1.6.0 (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/bare-webp/pull/19",
+  "release": null,
+  "files": 2,
+  "additions": 4,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump bundled libwebp from 1.5.0 to 1.6.0",
+    "category": "feature",
+    "impact": "low",
+    "what": "The bundled libwebp moves from 1.5.0 to 1.6.0. The Windows clang build patch was rebased onto the new cpu.cmake, which now includes AVX2 in its SIMD flag list.",
+    "why": "The commit message only says it bumps libwebp to 1.6.0. The patch had to be updated so it still applies to the new upstream file.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing changes on the JS side. Encoding and decoding now run on libwebp 1.6.0, which may enable AVX2 code paths on x86 builds, so re-test anything that depends on exact output bytes."
+  }
+}

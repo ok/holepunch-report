@@ -1,0 +1,23 @@
+{
+  "repo": "bare-svg",
+  "sha": "fef410ab75ee2b381a8718409bccc6b53c650fec",
+  "date": "2026-12-16T14:26:49+01:00",
+  "subject": "chore: bump resvg to 0.51.0 (#18)",
+  "pr": 18,
+  "url": "https://github.com/holepunchto/bare-svg/pull/18",
+  "release": null,
+  "files": 3,
+  "additions": 16,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump bundled resvg from 0.46.0 to 0.51.0",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Moves the bundled resvg from 0.46.0 to 0.51.0 and updates the panic-catching patch to match the new C API, which now passes resolvers when parsing a tree. An SVG whose filter offset overflows used to throw 'Failed to render SVG'. It now decodes successfully.",
+    "why": "Keeps the bundled renderer current. The updated test notes that the overflowing feOffset case panicked inside tiny-skia before resvg 0.51.",
+    "why_source": "tests",
+    "for_app_developers": "Some SVGs that used to make svg.decode() throw may now decode successfully, and output for other SVGs may change with the newer renderer. If you relied on decode throwing for these inputs, check your error handling."
+  }
+}

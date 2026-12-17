@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "d4f5bdcec18bff1d6aa9364a37319cb8248d092e",
+  "date": "2026-12-16T10:35:05+01:00",
+  "subject": "chore: bump libvpx to 1.17.0 (#287)",
+  "pr": 287,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/287",
+  "release": "1.7.7",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundled libvpx updated from 1.15.0 to 1.17.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "The libvpx build port now fetches libvpx 1.17.0 instead of 1.15.0. libvpx is the bundled VP8/VP9 codec library.",
+    "why": "The commit message gives no reason beyond the version bump. It appears to be routine dependency maintenance.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Prebuilt binaries will include the newer VP8/VP9 library. No API changes were made in this repo, but encoder output may differ slightly from earlier builds."
+  }
+}

@@ -1,22 +1,65 @@
 {
   "date": "2026-12-16",
-  "headline": "pear-install: force installs on Windows can now replace an executable that is still running",
-  "overview": "Only one change came in today. pear-install fixed Windows force installs and upgrades, which now work even while the installed app is running. Leftover `*.onto.*` files can stay next to the binary until the old process exits and something cleans them up.",
+  "headline": "pear make now runs the pear-make 2.x plugin directly and drops the old flags and ipc.make, and pear install can now ask users to confirm an app disclaimer",
+  "overview": "The biggest changes landed in Pear. pear make now hands its arguments to the pear-make 2.x plugin, and the old flags and the sidecar make op are gone. pear install and pear-install can now show an app's disclaimer and ask the user to confirm before installing, so non-interactive callers need to pass yes. In the Hypercore stack, hyperbee2 and autobee fixed core mapping, hypercore's read-stream timeout:0 now overrides the core timeout, and blind-peering added Prometheus metrics. Many bare media modules updated their bundled native libraries; the ones most likely to change output are SVT-AV1 in bare-ffmpeg and resvg in bare-svg.",
   "highlights": [
+    {
+      "repo": "pear",
+      "sha": "f68bc7a4ce7a734d716531ef73d76c95dba01b89",
+      "reason": "Breaking: the old pear make flags and ipc.make are gone, and in --json or non-TTY runs a missing pear-make now fails unless you pass -y."
+    },
+    {
+      "repo": "pear-install",
+      "sha": "3df149142cc1301937549bbde11e4794f157ae00",
+      "reason": "Code that installs apps with pear.disclaimer.prompt set must now pass yes: true or handle confirmationRequired, and scripts that match the exact install output may break."
+    },
+    {
+      "repo": "pear",
+      "sha": "e28213bb11000a34cb8d71d50b7bc35acff83dd6",
+      "reason": "Apps can set pear.disclaimer in package.json to require user confirmation, and scripts that call ipc.install must handle confirmationRequired."
+    },
+    {
+      "repo": "hypercore",
+      "sha": "cb6672b110ea6f6cc6adb9aab002a6210faed46e",
+      "reason": "createReadStream({ timeout: 0 }) now turns off the timeout even when the core or session sets one, so these streams may now wait with no limit."
+    },
+    {
+      "repo": "hyperbee2",
+      "sha": "34d3c0f447f76ff113bc9e9378996e61b4b50315",
+      "reason": "Fixes failing reads on trees whose static-core mapping is too short, and cores() output may change as a result."
+    },
     {
       "repo": "pear-install",
       "sha": "2b41fe5ef0fbe2c974a2ac1662158327167e981c",
-      "reason": "Force installs and upgrades on Windows no longer fail when the app is running, but stray `*.onto.*` files may stay next to the binary until the old process exits and something removes them."
+      "reason": "Force installs and upgrades on Windows now work while the app is running."
+    },
+    {
+      "repo": "bare-ffmpeg",
+      "sha": "2a1bc25e9adc40cc88ebaddd180d0515b2d6c324",
+      "reason": "SVT-AV1 jumped two major versions (2.3.0 to 4.3.0), so AV1 encoder options, quality and performance need re-testing."
+    },
+    {
+      "repo": "blind-peering",
+      "sha": "0b9f8e816986d5c810512758d364e7fe0fb4730d",
+      "reason": "New registerMetrics(promClient) exposes BlindPeering stats as Prometheus gauges."
     }
   ],
   "stats": {
-    "changes": 1,
-    "repos": 1,
+    "changes": 28,
+    "repos": 18,
     "by_impact": {
-      "medium": 1
+      "low": 16,
+      "medium": 7,
+      "none": 4,
+      "high": 1
     },
     "by_category": {
-      "fix": 1
+      "fix": 3,
+      "behaviour-change": 5,
+      "internal": 13,
+      "feature": 5,
+      "docs": 1,
+      "breaking": 1
     }
   },
   "model": "opus"

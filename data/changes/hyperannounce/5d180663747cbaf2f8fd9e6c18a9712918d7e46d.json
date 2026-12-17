@@ -1,0 +1,23 @@
+{
+  "repo": "hyperannounce",
+  "sha": "5d180663747cbaf2f8fd9e6c18a9712918d7e46d",
+  "date": "2026-12-16T19:56:48-06:00",
+  "subject": "attempt unnanounce only once (#26)",
+  "pr": 26,
+  "url": "https://github.com/holepunchto/hyperannounce/pull/26",
+  "release": "1.3.2",
+  "files": 2,
+  "additions": 77,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Unannounce is attempted only once per announce, even if it fails",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "A new `_unannounceAttempted` flag means an unannounce runs at most once after each announce. If that attempt fails, for example during `suspend()`, a later `destroy()` will not try again. The flag resets the next time the topic announces.",
+    "why": "The commit message says only that it should \"attempt unannounce only once\". The tests suggest the goal is to stop `destroy()` from repeating an unannounce that already failed, for example when the network has gone away.",
+    "why_source": "tests",
+    "for_app_developers": "If an unannounce fails during `suspend()`, `destroy()` won't retry it, so your peer may stay listed on the DHT until the record expires. The new test expects `resume()` to clear the stale announcement after a brief network failure."
+  }
+}

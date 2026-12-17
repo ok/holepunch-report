@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "cb6672b110ea6f6cc6adb9aab002a6210faed46e",
+  "date": "2026-12-16T17:44:12-06:00",
+  "subject": "Let read stream timeout: 0 override the core timeout (#983)",
+  "pr": 983,
+  "url": "https://github.com/holepunchto/hypercore/pull/983",
+  "release": "11.42.2",
+  "files": 2,
+  "additions": 21,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "createReadStream({ timeout: 0 }) now overrides the core or session timeout",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "ReadStream now uses the core timeout only when opts.timeout is undefined. Before, it used `opts.timeout || core.timeout`, so passing 0 fell back to the core's timeout.",
+    "why": "Because 0 counted as unset, a stream had no way to turn off a timeout set on the core or session. The new check matches how get() handles the option.",
+    "why_source": "commit-message",
+    "for_app_developers": "Passing timeout: 0 to createReadStream now turns off the timeout for that stream, even if the core or session has one set. Code that passed 0 and relied on the core timeout still applying will now wait with no timeout."
+  }
+}

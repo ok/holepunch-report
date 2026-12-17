@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "7129a5c418c1bf9475c89fbcbda11461489be27c",
+  "date": "2026-12-16T10:38:00+01:00",
+  "subject": "ci: integrate properly (#124)",
+  "pr": 124,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/124",
+  "release": null,
+  "files": 5,
+  "additions": 52,
+  "deletions": 72,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI reworked into one Integrate workflow; builds without a signing identity now come out unsigned instead of failing",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The build and ci workflows are replaced by a single integrate.yml that runs security checks, lint and builds for android-arm64, android-x64, ios-arm64 and darwin-arm64. In bark.config.js, iOS builds with no profile now set sign: false. darwin builds and signingIdentity() now return an unsigned config or null when the keychain has no identity, where they used to throw 'No signing identity in the keychain'. .cache/ is added to .gitignore.",
+    "why": "Code comments say CI has no keychain, so iOS and macOS builds have to run unsigned there.",
+    "why_source": "code-comments",
+    "for_app_developers": "Local darwin builds on a machine with no Apple signing identity now succeed as unsigned builds instead of failing. Check that your keychain identity is found if you need signed output."
+  }
+}

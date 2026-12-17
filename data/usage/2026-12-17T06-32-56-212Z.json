@@ -1,0 +1,260 @@
+{
+  "started": "2026-12-17T06:32:56.212Z",
+  "since": "2026-12-16T08:03:08.162Z",
+  "until": "2026-12-17T06:32:56.212Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "hyperjoin",
+      "prompt_chars": 1759,
+      "input_tokens": 2,
+      "cache_write_tokens": 2468,
+      "cache_read_tokens": 0,
+      "output_tokens": 353,
+      "list_price_usd": 0.026812000000000002,
+      "duration_ms": 3479
+    },
+    {
+      "kind": "changes",
+      "subject": "hypercore",
+      "prompt_chars": 2312,
+      "input_tokens": 2,
+      "cache_write_tokens": 1619,
+      "cache_read_tokens": 1072,
+      "output_tokens": 338,
+      "list_price_usd": 0.019934399999999998,
+      "duration_ms": 3163
+    },
+    {
+      "kind": "changes",
+      "subject": "hyperbee2",
+      "prompt_chars": 6707,
+      "input_tokens": 2,
+      "cache_write_tokens": 3565,
+      "cache_read_tokens": 1072,
+      "output_tokens": 396,
+      "list_price_usd": 0.0366624,
+      "duration_ms": 4369
+    },
+    {
+      "kind": "changes",
+      "subject": "hyperannounce",
+      "prompt_chars": 4488,
+      "input_tokens": 2,
+      "cache_write_tokens": 3651,
+      "cache_read_tokens": 0,
+      "output_tokens": 675,
+      "list_price_usd": 0.042716000000000004,
+      "duration_ms": 6388
+    },
+    {
+      "kind": "changes",
+      "subject": "autobee",
+      "prompt_chars": 2876,
+      "input_tokens": 2,
+      "cache_write_tokens": 1872,
+      "cache_read_tokens": 1072,
+      "output_tokens": 327,
+      "list_price_usd": 0.021738399999999998,
+      "duration_ms": 3625
+    },
+    {
+      "kind": "changes",
+      "subject": "keet-mobile-releases",
+      "prompt_chars": 2773,
+      "input_tokens": 2,
+      "cache_write_tokens": 1711,
+      "cache_read_tokens": 1072,
+      "output_tokens": 351,
+      "list_price_usd": 0.020930400000000002,
+      "duration_ms": 4184
+    },
+    {
+      "kind": "changes",
+      "subject": "pear",
+      "prompt_chars": 33244,
+      "input_tokens": 2,
+      "cache_write_tokens": 15831,
+      "cache_read_tokens": 1072,
+      "output_tokens": 1205,
+      "list_price_usd": 0.1509704,
+      "duration_ms": 11577
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-heif",
+      "prompt_chars": 717,
+      "input_tokens": 2,
+      "cache_write_tokens": 1029,
+      "cache_read_tokens": 1072,
+      "output_tokens": 459,
+      "list_price_usd": 0.0176344,
+      "duration_ms": 4403
+    },
+    {
+      "kind": "changes",
+      "subject": "pear-install",
+      "prompt_chars": 20020,
+      "input_tokens": 2,
+      "cache_write_tokens": 9644,
+      "cache_read_tokens": 1072,
+      "output_tokens": 1104,
+      "list_price_usd": 0.0994544,
+      "duration_ms": 10815
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-ffmpeg",
+      "prompt_chars": 2738,
+      "input_tokens": 2,
+      "cache_write_tokens": 2267,
+      "cache_read_tokens": 1072,
+      "output_tokens": 1169,
+      "list_price_usd": 0.041738399999999995,
+      "duration_ms": 10568
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-jpeg",
+      "prompt_chars": 714,
+      "input_tokens": 2,
+      "cache_write_tokens": 1035,
+      "cache_read_tokens": 1072,
+      "output_tokens": 277,
+      "list_price_usd": 0.0140424,
+      "duration_ms": 2892
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-ico",
+      "prompt_chars": 706,
+      "input_tokens": 2,
+      "cache_write_tokens": 1003,
+      "cache_read_tokens": 1072,
+      "output_tokens": 251,
+      "list_price_usd": 0.0132664,
+      "duration_ms": 2723
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-image-resample",
+      "prompt_chars": 775,
+      "input_tokens": 2,
+      "cache_write_tokens": 1024,
+      "cache_read_tokens": 1072,
+      "output_tokens": 604,
+      "list_price_usd": 0.0204944,
+      "duration_ms": 6613
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-webp",
+      "prompt_chars": 1632,
+      "input_tokens": 2,
+      "cache_write_tokens": 1606,
+      "cache_read_tokens": 1072,
+      "output_tokens": 342,
+      "list_price_usd": 0.0199104,
+      "duration_ms": 3566
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-svg",
+      "prompt_chars": 4410,
+      "input_tokens": 2,
+      "cache_write_tokens": 2872,
+      "cache_read_tokens": 1072,
+      "output_tokens": 369,
+      "list_price_usd": 0.0305784,
+      "duration_ms": 4080
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-tiff",
+      "prompt_chars": 652,
+      "input_tokens": 2,
+      "cache_write_tokens": 1006,
+      "cache_read_tokens": 1072,
+      "output_tokens": 447,
+      "list_price_usd": 0.0172104,
+      "duration_ms": 4610
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-gif",
+      "prompt_chars": 734,
+      "input_tokens": 2,
+      "cache_write_tokens": 1028,
+      "cache_read_tokens": 1072,
+      "output_tokens": 456,
+      "list_price_usd": 0.0175664,
+      "duration_ms": 4854
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-png",
+      "prompt_chars": 1238,
+      "input_tokens": 2,
+      "cache_write_tokens": 1358,
+      "cache_read_tokens": 1072,
+      "output_tokens": 735,
+      "list_price_usd": 0.0257864,
+      "duration_ms": 6967
+    },
+    {
+      "kind": "changes",
+      "subject": "blind-peering",
+      "prompt_chars": 6396,
+      "input_tokens": 2,
+      "cache_write_tokens": 3552,
+      "cache_read_tokens": 1072,
+      "output_tokens": 597,
+      "list_price_usd": 0.0405784,
+      "duration_ms": 5937
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-native-doctor",
+      "prompt_chars": 8680,
+      "input_tokens": 2,
+      "cache_write_tokens": 4543,
+      "cache_read_tokens": 1072,
+      "output_tokens": 1011,
+      "list_price_usd": 0.0567864,
+      "duration_ms": 9229
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-16",
+      "prompt_chars": 10727,
+      "input_tokens": 2,
+      "cache_write_tokens": 5793,
+      "cache_read_tokens": 0,
+      "output_tokens": 1100,
+      "list_price_usd": 0.06835200000000001,
+      "duration_ms": 11591
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-17",
+      "prompt_chars": 897,
+      "input_tokens": 2,
+      "cache_write_tokens": 957,
+      "cache_read_tokens": 813,
+      "output_tokens": 473,
+      "list_price_usd": 0.0172866,
+      "duration_ms": 4612
+    }
+  ],
+  "finished": "2026-12-17T06:34:00.793Z",
+  "totals": {
+    "calls": 22,
+    "errors": 0,
+    "input_tokens": 44,
+    "cache_write_tokens": 69434,
+    "cache_read_tokens": 20109,
+    "output_tokens": 13039,
+    "list_price_usd": 0.8204
+  }
+}

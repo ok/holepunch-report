@@ -1,0 +1,23 @@
+{
+  "repo": "pear-install",
+  "sha": "3df149142cc1301937549bbde11e4794f157ae00",
+  "date": "2026-12-16T15:38:17+01:00",
+  "subject": "add disclaimer option (#54)",
+  "pr": 54,
+  "url": "https://github.com/holepunchto/pear-install/pull/54",
+  "release": null,
+  "files": 9,
+  "additions": 206,
+  "deletions": 49,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Show an install notice from the app's package.json and require confirmation when the app requests it",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Install now reads `pear.disclaimer` and `pear.terms` from the app's package.json and emits a `notice` event/tag (`{ text, prompt }`) listing publisher, license, docs, terms and disclaimer text, with terminal control characters removed. If `pear.disclaimer.prompt` is true and `yes` is not set, install stops early and emits `final` with `success: false, confirmationRequired: true`. The CLI asks `Continue to install? (y/N)` on a TTY, and a new `--yes` flag skips the prompt. A malformed `prompt` (not a boolean, or true with no disclaimer text) now throws ERR_INVALID_MANIFEST. The text output also changed: success now prints `Installed.` and a failure with no message prints an empty line instead of `Failed`.",
+    "why": "Lets app publishers show a disclaimer and terms, and optionally require user confirmation, before their app is installed.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Programmatic callers installing apps that set `pear.disclaimer.prompt: true` must pass `yes: true` or handle a `final` event with `confirmationRequired`. The README documents a `confirm` callback and a `confirmation` event, but this diff's `Install` code implements neither, so don't rely on them. Scripts that match the exact `Installed`/`Failed` output or run non-interactively should be updated, for example by adding `--yes`."
+  }
+}

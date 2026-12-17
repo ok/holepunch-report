@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "f68bc7a4ce7a734d716531ef73d76c95dba01b89",
+  "date": "2026-12-16T19:55:01+01:00",
+  "subject": "command plugin extension, pear-make (#1288)",
+  "pr": 1288,
+  "url": "https://github.com/holepunchto/pear/pull/1288",
+  "release": null,
+  "files": 10,
+  "additions": 261,
+  "deletions": 187,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "pear make now runs the pear-make plugin directly; the sidecar make op and the old flags are removed",
+    "category": "breaking",
+    "impact": "high",
+    "what": "pear make is now a sloppy passthrough that spawns pear-make with the user's arguments and inherited stdio. The sidecar Make op and ipc.make are gone, along with the --host, --path, --name, --no-install and --version flags defined in Pear and the package.json copy into the output directory. A new Plugin mechanism checks that pear-make is installed at version 2.0.0 or newer from a new link. If it is missing, Pear asks [y/N] before installing it, or installs without asking when -y is passed. If pear-make is already installed but older than 2.0.0, Pear upgrades it without asking. Help text is loaded from the plugin's package.json 'command' definition. pear install also passes through a force flag.",
+    "why": "Turning make into an extensible command plugin lets pear-make own its CLI surface and stay versioned separately from Pear.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Arguments to pear make are now handled by pear-make 2.x, so check scripts that relied on the old flags. In --json or non-TTY runs, a missing pear-make now fails unless -y is passed. Anything calling ipc.make must stop doing so."
+  }
+}

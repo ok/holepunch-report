@@ -1,0 +1,23 @@
+{
+  "repo": "bare-image-resample",
+  "sha": "02afc6fbc14774ebad13f284d6e117073e00eb84",
+  "date": "2026-12-16T14:29:27+01:00",
+  "subject": "chore: bump stb_image_resize to 2.51 (#15)",
+  "pr": 15,
+  "url": "https://github.com/holepunchto/bare-image-resample/pull/15",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump vendored stb_image_resize to 2.51",
+    "category": "internal",
+    "impact": "low",
+    "what": "The build now fetches the native resampling code from the standalone nothings/stb_image_resize repository at commit a4f303e (version 2.51). It previously fetched the main nothings/stb repository at commit 802cd45.",
+    "why": "The commit message only says it bumps stb_image_resize to 2.51. It gives no further reason.",
+    "why_source": "commit-message",
+    "for_app_developers": "The JavaScript API is unchanged. Native builds now use stb_image_resize 2.51, so retest any code that depends on exact resampled pixel values after upgrading."
+  }
+}

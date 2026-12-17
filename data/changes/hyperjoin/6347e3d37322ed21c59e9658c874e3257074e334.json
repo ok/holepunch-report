@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "6347e3d37322ed21c59e9658c874e3257074e334",
+  "date": "2026-12-16T20:51:08-06:00",
+  "subject": "do not drain dht on `presuspend()` (#133)",
+  "pr": 133,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/133",
+  "release": "1.5.2",
+  "files": 2,
+  "additions": 24,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "presuspend() no longer waits for the DHT to flush, so suspend() won't hang on a dead network",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The presuspend path no longer calls `await this.flush()` after cancelling in-flight work. It now goes straight on to suspend the server. A new test checks that `suspend()` finishes within 5 seconds after `presuspend()`, even when the network has been destroyed.",
+    "why": "Waiting for the DHT to flush (for example, unannounce retries) could block suspension indefinitely when the network was unreachable. Suspension is meant to be best effort.",
+    "why_source": "tests",
+    "for_app_developers": "Suspending is now fast and best effort, even offline. Don't assume pending DHT work such as unannounces has finished when presuspend/suspend resolves."
+  }
+}
