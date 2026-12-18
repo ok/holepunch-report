@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-docker",
+  "sha": "e7219f6a233801c6d93453023a26d0643eca163c",
+  "date": "2026-12-17T20:52:45+01:00",
+  "subject": "Patch blind-relay and hypercore (#18)",
+  "pr": 18,
+  "url": "https://github.com/holepunchto/blind-peer-docker/pull/18",
+  "release": "1.18.0-r4",
+  "files": 1,
+  "additions": 8,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Commit with no message or diff available",
+    "category": "internal",
+    "impact": "none",
+    "what": "The input has no commit message and no diff for this commit, so what changed can't be determined.",
+    "why": "There is no message, code or test to show a reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to act on from this input. Read the commit in the repository to see whether it affects the blind-peer Docker image."
+  }
+}

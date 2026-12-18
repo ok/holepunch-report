@@ -1,0 +1,23 @@
+{
+  "repo": "pear-runtime",
+  "sha": "6a41ed02f76d553125c910a2ef37e029ee6bdb84",
+  "date": "2026-12-17T14:26:46+01:00",
+  "subject": "bump bare-sidecar to 1.0.0 (#39)",
+  "pr": 39,
+  "url": "https://github.com/holepunchto/pear-runtime/pull/39",
+  "release": "1.5.0",
+  "files": 2,
+  "additions": 2,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Upgrade bare-sidecar to 1.0.0 and default sidecar stdio to 'pipe'",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The bare-sidecar dependency moves from ^0.5.2 to ^1.0.0, a major version bump. The default run implementation now creates the Sidecar with `stdio: 'pipe'` unless the caller passes its own `stdio` in opts.",
+    "why": "The commit message only says it bumps bare-sidecar. Adding a `stdio: 'pipe'` default alongside the upgrade suggests 1.0.0 changed its own stdio default, and this keeps the runtime piping stdio either way.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Processes started through the default run path now pipe their stdio unless you pass a `stdio` option to override it. Check whether the major bare-sidecar upgrade changes anything else your app depends on."
+  }
+}

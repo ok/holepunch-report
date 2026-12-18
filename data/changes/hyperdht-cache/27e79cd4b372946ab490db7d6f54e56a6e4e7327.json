@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht-cache",
+  "sha": "27e79cd4b372946ab490db7d6f54e56a6e4e7327",
+  "date": "2026-12-17T15:13:13+01:00",
+  "subject": "Add suspend/resume handling (#3)",
+  "pr": 3,
+  "url": "https://github.com/holepunchto/hyperdht-cache/pull/3",
+  "release": "1.1.0",
+  "files": 4,
+  "additions": 88,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add suspend()/resume() so the cache stops using the db while it is suspended",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `await cache.suspend()`, `cache.resume()` and a `cache.suspended` flag. While suspended, reads come only from memory and return `null` on a miss, and writes stay in the dirty set with no background flush. `suspend()` resolves after any db reads already in progress finish. `resume()` starts a background flush if the dirty set is at or above `flushThreshold`. Adds a `refcounter` dependency.",
+    "why": "So apps can suspend the underlying db, for example when a mobile app goes to the background, without the cache trying to read from or write to it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Before suspending the db, call `flush()` to persist pending writes, then `await cache.suspend()`, because `suspend()` does not wait for a flush that is already running. Call `cache.resume()` after resuming the db. While suspended, peers that are not in memory come back as `null`."
+  }
+}

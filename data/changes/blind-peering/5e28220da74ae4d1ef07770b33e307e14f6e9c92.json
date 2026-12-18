@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peering",
+  "sha": "5e28220da74ae4d1ef07770b33e307e14f6e9c92",
+  "date": "2026-12-17T13:55:36+01:00",
+  "subject": "missing tests from blind-peer (#136)",
+  "pr": 136,
+  "url": "https://github.com/holepunchto/blind-peering/pull/136",
+  "release": null,
+  "files": 5,
+  "additions": 149,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add tests ported from blind-peer covering close cleanup, upload help and notifications",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds tests for timer and listener cleanup on close for autobase and autobee, for other clients helping upload a core, and for notifications from a peer that never added the core. Test helpers now accept storeOpts and a shared bootstrap.",
+    "why": "Brings over tests that blind-peer had and this repo was missing.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do; this commit only changes tests."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hyperbee2",
+  "sha": "2440b929f71ddf52bc4b349734e426f18839e06f",
+  "date": "2026-12-17T15:28:38Z",
+  "subject": "Always unmap static cores on table miss and inflation (#137)",
+  "pr": 137,
+  "url": "https://github.com/holepunchto/hyperbee2/pull/137",
+  "release": "2.22.3",
+  "files": 5,
+  "additions": 235,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Wrong static-core mappings are now dropped at the root core too, and the node cache stays consistent",
+    "category": "fix",
+    "impact": "medium",
+    "what": "Before, a wrong mapping was only undone for non-root cores. Now, when a mapping sends a core to a static (sealed) copy and a read, checkpoint or core-table lookup needs data past that copy's prologue, the mapping is removed even if the copy is core 0 (the root of a keyed checkout). The context then reopens the original core and reloads its core table. Cached nodes now record the id they were stored under, so removing them still works after an unmap changes the core id.",
+    "why": "Keyed checkouts that resolved through a mapping to a sealed copy could not read blocks or cores newer than the seal. Cache entries could also be left behind under their old core id after an unmap.",
+    "why_source": "commit-message",
+    "for_app_developers": "Keyed checkouts and moves onto a mapped head now read past a stale static copy instead of failing. When this happens, `context.core` switches from the copy back to the original key, and the mapping is removed from the bee's mappings."
+  }
+}

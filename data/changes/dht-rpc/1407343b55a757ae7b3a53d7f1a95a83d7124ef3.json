@@ -1,0 +1,23 @@
+{
+  "repo": "dht-rpc",
+  "sha": "1407343b55a757ae7b3a53d7f1a95a83d7124ef3",
+  "date": "2026-12-17T15:40:30+01:00",
+  "subject": "feat: add experimental `closest` option to queries (#150)",
+  "pr": 150,
+  "url": "https://github.com/holepunchto/dht-rpc/pull/150",
+  "release": null,
+  "files": 3,
+  "additions": 242,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add experimental `closest` query option to end and commit after the N closest nodes reply",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Queries take a new experimental `closest` option, an integer from 1 to k (default k, which is 20). The query ends once that many of the nodes closest to the target have replied, and it commits only to those nodes. Values outside that range are ignored and k is used. If the seeded `nodes` already reach the `closest` count, the query no longer tops up from the routing table or the bootstrap nodes. Setting `onlyClosestNodes` now also skips bootstrap resolution.",
+    "why": "The commit message gives no reason. From the diff and tests, the aim is to let callers finish lookups and commits sooner by contacting fewer nodes, and to stop silent seeds from stalling the query.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Pass `closest: N` for faster queries, but with N below 20 values end up on fewer nodes and can be harder or impossible to find. `closestNodes` and the cache then hold only those N nodes, and other nodes keep older values until they expire. If you use `onlyClosestNodes`, bootstrap nodes are no longer resolved."
+  }
+}

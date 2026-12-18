@@ -1,0 +1,23 @@
+{
+  "repo": "gip-transport",
+  "sha": "c7680e05336823774067f01173ed38a1751e2951",
+  "date": "2026-12-17T13:39:35+01:00",
+  "subject": "release fix/align (#12)",
+  "pr": 12,
+  "url": "https://github.com/holepunchto/gip-transport/pull/12",
+  "release": null,
+  "files": 8,
+  "additions": 145,
+  "deletions": 127,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "openRemote reuses open or opening remotes; build moves to the bare-build API with output in out/make/<host>",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "GipLocalDB.openRemote now returns an already-open, unpinned remote with the same key instead of opening it again. It also shares one in-flight promise between concurrent calls for the same key. Links that specify a length skip both. The build script now calls bare-build v2 directly, takes hosts as arguments or from a HOST env var, also builds git+pear, and writes to out/make/<host>/<bin>. The per-host make:<bin>:<host> scripts are gone and release reads from out/make. The chaos test timeout went from 180s to 300s.",
+    "why": "The commit message gives no reason. The openRemote change appears to stop duplicate opens of the same remote. The build change tracks bare-build v2's API and gives CI and release one output layout for every host. A code comment says the timeout was raised because the slower macOS CI runners had no margin at 180s.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Repeated or concurrent openRemote calls for the same key may now return the same remote object, so don't expect a fresh instance each time. If you build from source, use `npm run make -- <host>` or `HOST=<host>` instead of the removed make:<bin>:<host> scripts, and look for binaries in out/make/<host>/."
+  }
+}

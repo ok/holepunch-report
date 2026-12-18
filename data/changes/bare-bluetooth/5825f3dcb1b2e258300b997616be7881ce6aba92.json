@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth",
+  "sha": "5825f3dcb1b2e258300b997616be7881ce6aba92",
+  "date": "2026-12-17T11:40:20+01:00",
+  "subject": "feat: expose BlueZ device removal on Central (#48)",
+  "pr": 48,
+  "url": "https://github.com/holepunchto/bare-bluetooth/pull/48",
+  "release": null,
+  "files": 2,
+  "additions": 25,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Linux Central gains removeDevice() and a 'remove' event for BlueZ device removal",
+    "category": "feature",
+    "impact": "medium",
+    "what": "On Linux, Central now has removeDevice(peripheral), which queues a BlueZ removal of the device record. That record includes cached services and bonding. If the peripheral is unknown, the method emits 'error' instead. When BlueZ reports a removed device, Central drops it from its internal map, runs its disconnect handling and emits 'remove' with { id }. Both are typed in index.d.ts as Linux-only, and removeDevice is optional.",
+    "why": "The commit doesn't give a reason. From the diff, it lets apps clear BlueZ's stored state for a peripheral (cache and bonding) so the device is discovered again from scratch on its next advertisement.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Check that removeDevice exists before calling it, because it is undefined on other platforms. Listen for 'remove' to drop your own references; it also fires when a device is removed outside your app, and the same path runs the 'disconnect' handling."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hyperjoin",
+  "sha": "607590cf8a4975230df924957997bbd7e0a1278a",
+  "date": "2026-12-17T18:01:01+01:00",
+  "subject": "fix: cover Errors by ReadyResource closed before _open (#135)",
+  "pr": 135,
+  "url": "https://github.com/holepunchto/hyperjoin/pull/135",
+  "release": "1.5.3",
+  "files": 2,
+  "additions": 95,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Session methods no longer throw when the session closes before it opens",
+    "category": "fix",
+    "impact": "medium",
+    "what": "bump(), refresh(), flush(), suspend() and resume() on a ReplicatorSession now check that discovery exists before using it. If the session was closed before _open ran, these calls now do nothing instead of throwing. New tests cover close, bump and the other API calls on a session closed before opening, plus replicator.suspend() after replacing such a session.",
+    "why": "If a session closed before it opened, its discovery object was never created, so these calls hit errors on an undefined discovery.",
+    "why_source": "tests",
+    "for_app_developers": "You can now close a discover session right after replicator.join() without errors from later bump/refresh/flush/suspend/resume calls, including replicator.suspend(). On such a session these calls now do nothing instead of throwing."
+  }
+}

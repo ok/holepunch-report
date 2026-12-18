@@ -1,0 +1,183 @@
+{
+  "started": "2026-12-18T06:33:10.746Z",
+  "since": "2026-12-17T08:03:07.079Z",
+  "until": "2026-12-18T06:33:10.746Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "hyperlogger",
+      "prompt_chars": 899,
+      "input_tokens": 2,
+      "cache_write_tokens": 2096,
+      "cache_read_tokens": 0,
+      "output_tokens": 217,
+      "list_price_usd": 0.021116000000000003,
+      "duration_ms": 2949
+    },
+    {
+      "kind": "changes",
+      "subject": "hyperjoin",
+      "prompt_chars": 4964,
+      "input_tokens": 2,
+      "cache_write_tokens": 3752,
+      "cache_read_tokens": 0,
+      "output_tokens": 360,
+      "list_price_usd": 0.037224,
+      "duration_ms": 4598
+    },
+    {
+      "kind": "changes",
+      "subject": "blind-peer-docker",
+      "prompt_chars": 183,
+      "input_tokens": 2,
+      "cache_write_tokens": 1762,
+      "cache_read_tokens": 0,
+      "output_tokens": 315,
+      "list_price_usd": 0.020404,
+      "duration_ms": 4938
+    },
+    {
+      "kind": "changes",
+      "subject": "gip-transport",
+      "prompt_chars": 16131,
+      "input_tokens": 2,
+      "cache_write_tokens": 9060,
+      "cache_read_tokens": 0,
+      "output_tokens": 771,
+      "list_price_usd": 0.087908,
+      "duration_ms": 8454
+    },
+    {
+      "kind": "changes",
+      "subject": "hrpc",
+      "prompt_chars": 602,
+      "input_tokens": 2,
+      "cache_write_tokens": 922,
+      "cache_read_tokens": 1072,
+      "output_tokens": 450,
+      "list_price_usd": 0.0165984,
+      "duration_ms": 4867
+    },
+    {
+      "kind": "changes",
+      "subject": "hyperbee2",
+      "prompt_chars": 12364,
+      "input_tokens": 2,
+      "cache_write_tokens": 6089,
+      "cache_read_tokens": 1072,
+      "output_tokens": 443,
+      "list_price_usd": 0.057794399999999996,
+      "duration_ms": 5509
+    },
+    {
+      "kind": "changes",
+      "subject": "hypercore",
+      "prompt_chars": 1699,
+      "input_tokens": 2,
+      "cache_write_tokens": 1427,
+      "cache_read_tokens": 1072,
+      "output_tokens": 386,
+      "list_price_usd": 0.0193584,
+      "duration_ms": 4069
+    },
+    {
+      "kind": "changes",
+      "subject": "compact-encoding-swift",
+      "prompt_chars": 24151,
+      "input_tokens": 2,
+      "cache_write_tokens": 11957,
+      "cache_read_tokens": 1072,
+      "output_tokens": 920,
+      "list_price_usd": 0.1142784,
+      "duration_ms": 8835
+    },
+    {
+      "kind": "changes",
+      "subject": "pear-runtime",
+      "prompt_chars": 1088,
+      "input_tokens": 2,
+      "cache_write_tokens": 1172,
+      "cache_read_tokens": 1072,
+      "output_tokens": 473,
+      "list_price_usd": 0.0190584,
+      "duration_ms": 5084
+    },
+    {
+      "kind": "changes",
+      "subject": "hyperdht-cache",
+      "prompt_chars": 5936,
+      "input_tokens": 2,
+      "cache_write_tokens": 3206,
+      "cache_read_tokens": 1072,
+      "output_tokens": 431,
+      "list_price_usd": 0.034490400000000004,
+      "duration_ms": 5114
+    },
+    {
+      "kind": "changes",
+      "subject": "keet-mobile-releases",
+      "prompt_chars": 524,
+      "input_tokens": 2,
+      "cache_write_tokens": 903,
+      "cache_read_tokens": 1072,
+      "output_tokens": 255,
+      "list_price_usd": 0.012546400000000001,
+      "duration_ms": 3077
+    },
+    {
+      "kind": "changes",
+      "subject": "dht-rpc",
+      "prompt_chars": 11441,
+      "input_tokens": 2,
+      "cache_write_tokens": 5513,
+      "cache_read_tokens": 1072,
+      "output_tokens": 653,
+      "list_price_usd": 0.0573864,
+      "duration_ms": 7656
+    },
+    {
+      "kind": "changes",
+      "subject": "blind-peering",
+      "prompt_chars": 10501,
+      "input_tokens": 2,
+      "cache_write_tokens": 5495,
+      "cache_read_tokens": 1072,
+      "output_tokens": 269,
+      "list_price_usd": 0.0495624,
+      "duration_ms": 3846
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-bluetooth",
+      "prompt_chars": 2664,
+      "input_tokens": 2,
+      "cache_write_tokens": 1803,
+      "cache_read_tokens": 1072,
+      "output_tokens": 553,
+      "list_price_usd": 0.025706399999999997,
+      "duration_ms": 6287
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-17",
+      "prompt_chars": 7520,
+      "input_tokens": 2,
+      "cache_write_tokens": 4378,
+      "cache_read_tokens": 0,
+      "output_tokens": 1143,
+      "list_price_usd": 0.057892,
+      "duration_ms": 12782
+    }
+  ],
+  "finished": "2026-12-18T06:33:59.651Z",
+  "totals": {
+    "calls": 15,
+    "errors": 0,
+    "input_tokens": 30,
+    "cache_write_tokens": 59535,
+    "cache_read_tokens": 10720,
+    "output_tokens": 7639,
+    "list_price_usd": 0.6313
+  }
+}

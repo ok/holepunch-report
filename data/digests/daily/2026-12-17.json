@@ -1,28 +1,63 @@
 {
   "date": "2026-12-17",
-  "headline": "Suspend is now best effort: hyperjoin's presuspend() no longer waits for the DHT to flush, and hyperannounce tries each unannounce only once",
-  "overview": "Both changes today are about how apps suspend while the network is unreliable. hyperjoin 1.5.2 stops presuspend() from waiting on a DHT flush, so suspend() no longer hangs when the network is down. hyperannounce 1.3.2 tries an unannounce only once per announce, so a failed unannounce can leave a stale DHT record until the record expires or resume() clears it.",
+  "headline": "pear-runtime 1.5.0 now pipes sidecar stdio by default, hrpc moves to bare-rpc 2.x, and hyperjoin suspend no longer hangs when offline",
+  "overview": "The day was mostly behaviour changes and fixes around suspend and resume in the networking stack. hyperjoin, hyperannounce and hyperdht-cache all changed how suspend works, and pear-runtime and hrpc picked up major dependency upgrades. dht-rpc gained an experimental `closest` query option, and compact-encoding-swift added big-endian integer codecs. hyperbee2 and hypercore shipped fixes.",
   "highlights": [
+    {
+      "repo": "pear-runtime",
+      "sha": "6a41ed02f76d553125c910a2ef37e029ee6bdb84",
+      "reason": "In 1.5.0, sidecar processes pipe their stdio by default unless you pass a `stdio` option, and the bump to bare-sidecar 1.0.0 is a major upgrade."
+    },
+    {
+      "repo": "hrpc",
+      "sha": "3f3e432fe0c15ef2e2e6cb126f658ab989690232",
+      "reason": "hrpc now depends on bare-rpc 2.x, so check bare-rpc's changelog, consider upgrading both ends of a connection together, and test RPC behaviour after upgrading."
+    },
     {
       "repo": "hyperjoin",
       "sha": "6347e3d37322ed21c59e9658c874e3257074e334",
-      "reason": "suspend() is now fast even offline, but pending DHT work such as unannounces may not be finished when presuspend/suspend resolves."
+      "reason": "In 1.5.2, presuspend() no longer waits for the DHT to flush, so suspend is fast even offline but pending DHT work such as unannounces may not be done when it resolves."
+    },
+    {
+      "repo": "gip-transport",
+      "sha": "c7680e05336823774067f01173ed38a1751e2951",
+      "reason": "Repeated or concurrent openRemote calls for the same key may now return the same remote object, and building from source now uses `npm run make -- <host>` with binaries in out/make/<host>/."
     },
     {
       "repo": "hyperannounce",
       "sha": "5d180663747cbaf2f8fd9e6c18a9712918d7e46d",
-      "reason": "If an unannounce fails during suspend(), destroy() won't retry it, so your peer may stay listed on the DHT until the record expires; the new test expects resume() to clear it."
+      "reason": "In 1.3.2, a failed unannounce is not retried, so a peer may stay listed on the DHT until the record expires unless resume() clears it."
+    },
+    {
+      "repo": "hyperbee2",
+      "sha": "2440b929f71ddf52bc4b349734e426f18839e06f",
+      "reason": "In 2.22.3, keyed checkouts and moves onto a mapped head no longer fail on a stale static copy; the bad mapping is dropped and `context.core` switches back to the original key."
+    },
+    {
+      "repo": "hyperjoin",
+      "sha": "607590cf8a4975230df924957997bbd7e0a1278a",
+      "reason": "In 1.5.3, closing a session right after join() no longer makes later bump/refresh/flush/suspend/resume calls throw; on such a session they do nothing."
+    },
+    {
+      "repo": "dht-rpc",
+      "sha": "1407343b55a757ae7b3a53d7f1a95a83d7124ef3",
+      "reason": "The new experimental `closest: N` option makes queries faster, but with N below 20 values are stored on fewer nodes and can be harder or impossible to find."
     }
   ],
   "stats": {
-    "changes": 2,
-    "repos": 2,
+    "changes": 17,
+    "repos": 15,
     "by_impact": {
-      "low": 1,
-      "medium": 1
+      "medium": 11,
+      "none": 4,
+      "low": 2
     },
     "by_category": {
-      "behaviour-change": 2
+      "feature": 5,
+      "internal": 3,
+      "behaviour-change": 5,
+      "fix": 3,
+      "docs": 1
     }
   },
   "model": "opus"

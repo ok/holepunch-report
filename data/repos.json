@@ -11,7 +11,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T19:21:29Z"
+    "pushed_at": "2026-12-18T00:17:26Z"
   },
   "awesome-pears": {
     "description": "Official collection of awesome things regarding Pears",
@@ -116,7 +116,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-23T13:43:43Z"
+    "pushed_at": "2026-12-17T10:47:21Z"
   },
   "bare-bluetooth-android": {
     "description": "Android Bluetooth bindings for Bare",
@@ -669,7 +669,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T10:37:51Z"
+    "pushed_at": "2026-12-17T17:16:34Z"
   },
   "bare-native-query": {
     "description": "Query the nodes of a bare-native tree by what they show",
@@ -1488,7 +1488,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-02T08:47:51Z"
+    "pushed_at": "2026-12-17T22:48:05Z"
   },
   "blind-peer": {
     "description": "Peer that is blind",
@@ -1509,7 +1509,7 @@
     "language": "Dockerfile",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-14T22:22:15Z"
+    "pushed_at": "2026-12-17T20:17:10Z"
   },
   "blind-peer-muxer": {
     "description": "Protomux channel muxer for blind peers",
@@ -1530,7 +1530,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T09:09:05Z"
+    "pushed_at": "2026-12-17T12:55:38Z"
   },
   "blind-peering-cli": {
     "description": "CLI for blind-peering",
@@ -1754,7 +1754,7 @@
     "language": "Swift",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T14:58:37Z"
+    "pushed_at": "2026-12-17T16:39:48Z"
   },
   "compact-encoding-test": {
     "description": "Cross-language conformance vectors and normative spec for compact-encoding",
@@ -1810,7 +1810,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T09:24:02Z"
+    "pushed_at": "2026-12-17T14:40:33Z"
   },
   "dl-native": {
     "description": "Dynamic library JavaScript bindings for Node.js",
@@ -1880,21 +1880,21 @@
     "language": "Svelte",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T14:53:13Z"
+    "pushed_at": "2026-12-18T02:37:05Z"
   },
   "gip-remote": {
     "description": null,
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-25T15:41:55Z"
+    "pushed_at": "2026-12-18T02:03:06Z"
   },
   "gip-transport": {
     "description": null,
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-25T15:58:13Z"
+    "pushed_at": "2026-12-18T03:09:08Z"
   },
   "hello-pear-bare": {
     "description": "Integrating Pear into a hello world cli tool",
@@ -1950,7 +1950,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-14T08:17:42Z"
+    "pushed_at": "2026-12-17T16:41:54Z"
   },
   "hrpc-python": {
     "description": "Python code generation for HRPC",
@@ -2041,7 +2041,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T19:26:59Z"
+    "pushed_at": "2026-12-17T15:34:07Z"
   },
   "hyperbee2-bench": {
     "description": "Benchmark suite for hyperbee2",
@@ -2055,7 +2055,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T23:55:15Z"
+    "pushed_at": "2026-12-17T15:31:50Z"
   },
   "hypercore-sign": {
     "description": "Sign and verify Hypercores",
@@ -2083,21 +2083,21 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-01T20:55:55Z"
+    "pushed_at": "2026-12-17T15:43:15Z"
   },
   "hyperdht": {
     "description": "The DHT powering Hyperswarm",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-02T12:36:34Z"
+    "pushed_at": "2026-12-17T12:49:01Z"
   },
   "hyperdht-cache": {
     "description": "Persistent cache for the DHT",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-02T19:50:33Z"
+    "pushed_at": "2026-12-17T14:28:02Z"
   },
   "hyperdht-prometheus-bridge-docker": {
     "description": "Build and publish container for hyperdht-prometheus-bridge",
@@ -2125,14 +2125,14 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-17T03:17:03Z"
+    "pushed_at": "2026-12-18T00:41:50Z"
   },
   "hyperlogger": {
     "description": "Small, hardened logger for Holepunch modules, silent until the app turns it on",
     "language": null,
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T11:32:49Z"
+    "pushed_at": "2026-12-17T22:26:31Z"
   },
   "hyperschema-c": {
     "description": "C code generation for Hyperschema",
@@ -2216,7 +2216,7 @@
     "language": null,
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T16:05:19Z"
+    "pushed_at": "2026-12-17T13:21:28Z"
   },
   "libbase64": {
     "description": "Encoder and decoder for base64 in C",
@@ -2566,7 +2566,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T18:55:03Z"
+    "pushed_at": "2026-12-17T14:06:59Z"
   },
   "pear-ci": {
     "description": "Stateless stage for pear-runtime apps",
@@ -2594,7 +2594,7 @@
     "language": null,
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T22:07:37Z"
+    "pushed_at": "2026-12-17T13:57:04Z"
   },
   "pear-install": {
     "description": "Install Pear and Pear Applications",
@@ -2636,7 +2636,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-18T14:15:16Z"
+    "pushed_at": "2026-12-17T15:03:44Z"
   },
   "pear-runtime-react-native": {
     "description": "native scripts and configs for OTA updates with pear-runtime in react-native mobile apps",
@@ -2713,7 +2713,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T07:57:07Z"
+    "pushed_at": "2026-12-17T13:09:48Z"
   },
   "react-native-b4a": {
     "description": "Bridging the gap between buffers and typed arrays in React Native",
@@ -2818,7 +2818,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-27T18:43:01Z"
+    "pushed_at": "2026-12-17T14:33:19Z"
   },
   "sqlite3-native": {
     "description": "Asynchronous SQLite3 bindings for JavaScript with VFS support",

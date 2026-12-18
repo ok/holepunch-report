@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "c511021ff667f57e667967778d4c0aa7133d87d8",
+  "date": "2026-12-17T09:26:45-06:00",
+  "subject": "Never return less than the position from the bitfield's findFirst (#986)",
+  "pr": 986,
+  "url": "https://github.com/holepunchto/hypercore/pull/986",
+  "release": "11.42.3",
+  "files": 2,
+  "additions": 14,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bitfield findFirst(false) and firstUnset no longer return an index below the starting position",
+    "category": "fix",
+    "impact": "low",
+    "what": "When searching for an unset bit and nothing is found, `findFirst(false, position)` used to return the bitfield's capacity (`maxLength * BITS_PER_SEGMENT`), even if `position` was larger than that. It now returns whichever is larger, the capacity or `position`. `firstUnset` gets the same fix. Searching for a set bit still returns -1 when nothing is found.",
+    "why": "A starting position beyond the bitfield's capacity could produce a result lower than the requested position, which is wrong.",
+    "why_source": "commit-message",
+    "for_app_developers": "Searches for unset bits that start past the bitfield's capacity now return the starting position instead of a smaller number. Code that skips ahead using these results inside Hypercore behaves correctly in that case. No API changes."
+  }
+}

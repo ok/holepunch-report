@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-swift",
+  "sha": "3fca2f1a96a04c2e77ff50a348f40fada1e2a9c3",
+  "date": "2026-12-17T15:57:26+05:30",
+  "subject": "Add the fixed-width big-endian integer codecs (#31)",
+  "pr": 31,
+  "url": "https://github.com/holepunchto/compact-encoding-swift/pull/31",
+  "release": null,
+  "files": 5,
+  "additions": 329,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add fixed-width big-endian integer codecs (UInt16BE/32BE/64BE, Int16BE/32BE/64BE)",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `Primitive.UInt16BE`, `UInt32BE` and `UInt64BE`, which write fixed-width integers with the most significant byte first. Also adds `Int16BE`, `Int32BE` and `Int64BE`, which zigzag-encode the value and then write it big-endian. A short buffer throws `EncodingError.outOfBounds` on encode, and short input throws `DecodingError.outOfBounds` on decode.",
+    "why": "Brings these codecs in line with the JS compact-encoding `uint16be/32be/64be` and `int16be/32be/64be` codecs, so their conformance cases can now run.",
+    "why_source": "code-comments",
+    "for_app_developers": "Use these codecs when exchanging big-endian integers with JS compact-encoding peers. The signed variants are zigzag-encoded, so -1 encodes as `00 01`, not as two's complement."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding-swift",
+  "sha": "862a3ba172e32c81d1016343ed9a5cbfe2fda28d",
+  "date": "2026-12-17T22:09:45+05:30",
+  "subject": "Add the variable-length big-endian integer codecs (#32)",
+  "pr": 32,
+  "url": "https://github.com/holepunchto/compact-encoding-swift/pull/32",
+  "release": null,
+  "files": 5,
+  "additions": 137,
+  "deletions": 44,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add variable-length big-endian integer codecs UIntBE and IntBE",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `Primitive.UIntBE`, which uses the same varint prefixes as `UInt` (0xfd/0xfe/0xff) but writes the payload big-endian. Adds `Primitive.IntBE`, its zigzag-encoded signed version. `UInt` and `UIntBE` now share one varint helper, and `UInt`'s encoding is unchanged.",
+    "why": "Matches the JS `uintbe` and `intbe` codecs so the remaining conformance cases can run.",
+    "why_source": "code-comments",
+    "for_app_developers": "Use `UIntBE`/`IntBE` to interoperate with JS `uintbe`/`intbe`. The repo's TODO records a known issue: if `UInt` or `UIntBE` fails to encode into an undersized buffer, the prefix byte is already written, and a failed decode has already advanced `start` past the prefix."
+  }
+}

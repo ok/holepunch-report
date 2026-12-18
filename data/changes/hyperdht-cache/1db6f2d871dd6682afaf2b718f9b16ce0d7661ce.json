@@ -5,7 +5,7 @@
   "subject": "fix ci",
   "pr": null,
   "url": "https://github.com/holepunchto/hyperdht-cache/commit/1db6f2d871dd6682afaf2b718f9b16ce0d7661ce",
-  "release": null,
+  "release": "1.1.0",
   "files": 1,
   "additions": 8,
   "deletions": 1,

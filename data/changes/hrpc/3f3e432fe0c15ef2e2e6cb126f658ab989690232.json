@@ -1,0 +1,23 @@
+{
+  "repo": "hrpc",
+  "sha": "3f3e432fe0c15ef2e2e6cb126f658ab989690232",
+  "date": "2026-12-17T10:41:51-06:00",
+  "subject": "Bump bare-rpc to ^2.2.0 (#25)",
+  "pr": 25,
+  "url": "https://github.com/holepunchto/hrpc/pull/25",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Upgrade bare-rpc dependency from ^1.1.0 to ^2.2.0",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The bare-rpc dependency range moves from ^1.1.0 to ^2.2.0, which is a new major version. No hrpc source code changed in this commit.",
+    "why": "The commit message gives no reason. It looks like a move to the current bare-rpc major line.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "hrpc now pulls in bare-rpc 2.x. This commit doesn't show what changed between bare-rpc 1.x and 2.x, so check its changelog. If both ends of a connection use hrpc, consider upgrading them together, and test RPC behaviour after upgrading."
+  }
+}
