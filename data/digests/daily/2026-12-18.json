@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-18",
+  "headline": "Hyperlogger's first release adds levelled logging, timers, and JSON file output with rotation",
+  "overview": "One change landed across the organization today: the first release of Hyperlogger, a new logging library. It covers levelled logging, timers, JSON file output with size-based rotation, and reading logs back. On Node.js it doesn't write to the system logger, so apps must set a file or dev mode to see any output.",
+  "highlights": [
+    {
+      "repo": "hyperlogger",
+      "sha": "654500db3ef8b038d13f9135b4d90b169300ca14",
+      "reason": "This is a new logging library: create it with `new Hyperlogger({ file, level, dev, ... })` and read logs back with `Hyperlogger.readLogs(file)`. Invalid options throw a RangeError, the log folder must already exist, and on Node.js nothing appears unless `file` or `dev` is set."
+    }
+  ],
+  "stats": {
+    "changes": 1,
+    "repos": 1,
+    "by_impact": {
+      "high": 1
+    },
+    "by_category": {
+      "feature": 1
+    }
+  },
+  "model": "opus"
+}

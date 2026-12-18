@@ -1,0 +1,23 @@
+{
+  "repo": "hyperlogger",
+  "sha": "654500db3ef8b038d13f9135b4d90b169300ca14",
+  "date": "2026-12-18T09:17:37+02:00",
+  "subject": "version 1 (#1)",
+  "pr": 1,
+  "url": "https://github.com/holepunchto/hyperlogger/pull/1",
+  "release": null,
+  "files": 17,
+  "additions": 3447,
+  "deletions": 2,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "First release of Hyperlogger: levelled logging, timers, JSON file output with rotation, log reading",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the Hyperlogger class with debug/info/warn/error, verboseDebug/verboseInfo, time/timeLog/timeEnd, mute/unmute and close. It writes newline-delimited JSON records with an OpenTelemetry-style shape to an optional file, which rotates across the live file plus up to 9 copies (file.1 to file.9) within maxTotalSize. A trailing plain-object argument is turned into bounded, JSON-safe attributes, and static readLogs, parseLogs and LEVELS are exported.",
+    "why": "Holepunch modules need a small, hardened logger that stays silent unless the app turns it on, works on both Node.js and Bare, and can't be blown up by large, circular or hostile log attributes.",
+    "why_source": "commit-message",
+    "for_app_developers": "Create the logger with `new Hyperlogger({ file, level, dev, verbose, maxTotalSize, maxDepth, maxBytes })`. Invalid options throw a RangeError, and the log folder must already exist. Use one logger per file, and read logs back with `Hyperlogger.readLogs(file)`. On Node.js there is no system-logger output, so set `file` or `dev` to see anything."
+  }
+}

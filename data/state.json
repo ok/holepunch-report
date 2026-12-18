@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-18T06:33:10.746Z",
+  "last_run": "2026-12-18T08:03:10.642Z",
   "pending_digests": [],
   "retry": {},
   "heads": {
@@ -255,7 +255,7 @@
     "hyperdht-prometheus-bridge-docker": "b1ff3cb7038fe5d368fcfc2e205b89c86e5f0f61",
     "hyperdht-stats": "cfad9f5190f9b5defd8b455cfe597dbef7b37d30",
     "hyperjoin": "8de1dcf84742f1a74b15f5dd02de342a45a3e0de",
-    "hyperlogger": "4cbc3eae08555b68f6c902080468be29a2a2adba",
+    "hyperlogger": "654500db3ef8b038d13f9135b4d90b169300ca14",
     "hyperschema-c": "d7830937a1ba7e0dcc78ba86796d2b6416c927ea",
     "hyperschema-swift": "710508f3398f14020dd54ae6aec05cee581536be",
     "hyperscion": "e35ac7eafaf968533474f12f7dcb63d4c8183244",
