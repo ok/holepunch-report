@@ -5,7 +5,7 @@
   "subject": "Bump bare-rpc to ^2.2.0 (#25)",
   "pr": 25,
   "url": "https://github.com/holepunchto/hrpc/pull/25",
-  "release": null,
+  "release": "5.0.0",
   "files": 1,
   "additions": 1,
   "deletions": 1,

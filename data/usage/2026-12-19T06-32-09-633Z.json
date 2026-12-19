@@ -1,0 +1,238 @@
+{
+  "started": "2026-12-19T06:32:09.633Z",
+  "since": "2026-12-18T08:03:10.642Z",
+  "until": "2026-12-19T06:32:09.633Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "bare-bluetooth",
+      "prompt_chars": 7251,
+      "input_tokens": 2,
+      "cache_write_tokens": 4887,
+      "cache_read_tokens": 0,
+      "output_tokens": 444,
+      "list_price_usd": 0.047984,
+      "duration_ms": 5330
+    },
+    {
+      "kind": "changes",
+      "subject": "autobee",
+      "prompt_chars": 11517,
+      "input_tokens": 2,
+      "cache_write_tokens": 6677,
+      "cache_read_tokens": 0,
+      "output_tokens": 500,
+      "list_price_usd": 0.063424,
+      "duration_ms": 5875
+    },
+    {
+      "kind": "changes",
+      "subject": "hypertele",
+      "prompt_chars": 37285,
+      "input_tokens": 2,
+      "cache_write_tokens": 18240,
+      "cache_read_tokens": 1072,
+      "output_tokens": 860,
+      "list_price_usd": 0.1633424,
+      "duration_ms": 9191
+    },
+    {
+      "kind": "changes",
+      "subject": "hyperdb",
+      "prompt_chars": 1969,
+      "input_tokens": 2,
+      "cache_write_tokens": 1475,
+      "cache_read_tokens": 1072,
+      "output_tokens": 386,
+      "list_price_usd": 0.0197424,
+      "duration_ms": 4466
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-bluetooth-apple",
+      "prompt_chars": 26119,
+      "input_tokens": 2,
+      "cache_write_tokens": 13071,
+      "cache_read_tokens": 1072,
+      "output_tokens": 1410,
+      "list_price_usd": 0.1329904,
+      "duration_ms": 13653
+    },
+    {
+      "kind": "changes",
+      "subject": "hypercore",
+      "prompt_chars": 33023,
+      "input_tokens": 2,
+      "cache_write_tokens": 14744,
+      "cache_read_tokens": 1072,
+      "output_tokens": 707,
+      "list_price_usd": 0.1323144,
+      "duration_ms": 8107
+    },
+    {
+      "kind": "changes",
+      "subject": "bare",
+      "prompt_chars": 817,
+      "input_tokens": 2,
+      "cache_write_tokens": 1046,
+      "cache_read_tokens": 1072,
+      "output_tokens": 258,
+      "list_price_usd": 0.0137504,
+      "duration_ms": 3529
+    },
+    {
+      "kind": "changes",
+      "subject": "hypercore-storage",
+      "prompt_chars": 7371,
+      "input_tokens": 2,
+      "cache_write_tokens": 3978,
+      "cache_read_tokens": 1072,
+      "output_tokens": 540,
+      "list_price_usd": 0.0428464,
+      "duration_ms": 6328
+    },
+    {
+      "kind": "changes",
+      "subject": "libjs",
+      "prompt_chars": 3272,
+      "input_tokens": 2,
+      "cache_write_tokens": 2642,
+      "cache_read_tokens": 1072,
+      "output_tokens": 334,
+      "list_price_usd": 0.028038399999999998,
+      "duration_ms": 3956
+    },
+    {
+      "kind": "changes",
+      "subject": "hyperlogger",
+      "prompt_chars": 629,
+      "input_tokens": 2,
+      "cache_write_tokens": 900,
+      "cache_read_tokens": 1072,
+      "output_tokens": 202,
+      "list_price_usd": 0.011462400000000001,
+      "duration_ms": 3143
+    },
+    {
+      "kind": "changes",
+      "subject": "blind-relay",
+      "prompt_chars": 1868,
+      "input_tokens": 2,
+      "cache_write_tokens": 1450,
+      "cache_read_tokens": 1072,
+      "output_tokens": 346,
+      "list_price_usd": 0.0187424,
+      "duration_ms": 4870
+    },
+    {
+      "kind": "changes",
+      "subject": "keet-mobile-releases",
+      "prompt_chars": 521,
+      "input_tokens": 2,
+      "cache_write_tokens": 909,
+      "cache_read_tokens": 1072,
+      "output_tokens": 233,
+      "list_price_usd": 0.0121544,
+      "duration_ms": 3127
+    },
+    {
+      "kind": "changes",
+      "subject": "pear",
+      "prompt_chars": 182,
+      "input_tokens": 2,
+      "cache_write_tokens": 703,
+      "cache_read_tokens": 1072,
+      "output_tokens": 234,
+      "list_price_usd": 0.0105264,
+      "duration_ms": 3660
+    },
+    {
+      "kind": "changes",
+      "subject": "chromium-prebuilds",
+      "prompt_chars": 3144,
+      "input_tokens": 2,
+      "cache_write_tokens": 2184,
+      "cache_read_tokens": 1072,
+      "output_tokens": 913,
+      "list_price_usd": 0.0359544,
+      "duration_ms": 9792
+    },
+    {
+      "kind": "changes",
+      "subject": "speedtest-p2p",
+      "prompt_chars": 1127,
+      "input_tokens": 2,
+      "cache_write_tokens": 1072,
+      "cache_read_tokens": 1072,
+      "output_tokens": 324,
+      "list_price_usd": 0.015278400000000001,
+      "duration_ms": 3855
+    },
+    {
+      "kind": "changes",
+      "subject": "hyperdht-prometheus-client",
+      "prompt_chars": 4426,
+      "input_tokens": 2,
+      "cache_write_tokens": 2616,
+      "cache_read_tokens": 1072,
+      "output_tokens": 371,
+      "list_price_usd": 0.0285704,
+      "duration_ms": 4898
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-ffmpeg",
+      "prompt_chars": 1905,
+      "input_tokens": 2,
+      "cache_write_tokens": 1620,
+      "cache_read_tokens": 1072,
+      "output_tokens": 418,
+      "list_price_usd": 0.0215424,
+      "duration_ms": 4557
+    },
+    {
+      "kind": "changes",
+      "subject": "blind-peering",
+      "prompt_chars": 12783,
+      "input_tokens": 2,
+      "cache_write_tokens": 6538,
+      "cache_read_tokens": 1072,
+      "output_tokens": 438,
+      "list_price_usd": 0.061286400000000005,
+      "duration_ms": 5456
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-bluetooth-linux",
+      "prompt_chars": 12542,
+      "input_tokens": 2,
+      "cache_write_tokens": 6523,
+      "cache_read_tokens": 1072,
+      "output_tokens": 934,
+      "list_price_usd": 0.07108640000000001,
+      "duration_ms": 9686
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-18",
+      "prompt_chars": 11677,
+      "input_tokens": 2,
+      "cache_write_tokens": 6151,
+      "cache_read_tokens": 0,
+      "output_tokens": 1220,
+      "list_price_usd": 0.073616,
+      "duration_ms": 12634
+    }
+  ],
+  "finished": "2026-12-19T06:33:08.765Z",
+  "totals": {
+    "calls": 20,
+    "errors": 0,
+    "input_tokens": 40,
+    "cache_write_tokens": 97426,
+    "cache_read_tokens": 18224,
+    "output_tokens": 11072,
+    "list_price_usd": 1.0047
+  }
+}

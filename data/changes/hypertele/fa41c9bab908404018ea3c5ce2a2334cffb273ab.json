@@ -1,0 +1,23 @@
+{
+  "repo": "hypertele",
+  "sha": "fa41c9bab908404018ea3c5ce2a2334cffb273ab",
+  "date": "2026-12-18T22:00:24+01:00",
+  "subject": "Add publish workflow (#3)",
+  "pr": 3,
+  "url": "https://github.com/holepunchto/hypertele/pull/3",
+  "release": null,
+  "files": 1,
+  "additions": 17,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add a workflow that publishes to npm on version tags",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a GitHub Actions workflow that publishes to npm when a `v*` tag is pushed.",
+    "why": "Automates releases.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

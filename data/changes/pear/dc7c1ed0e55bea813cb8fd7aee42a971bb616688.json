@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "dc7c1ed0e55bea813cb8fd7aee42a971bb616688",
+  "date": "2026-12-18T17:49:11+01:00",
+  "subject": "bump deps (#1292)",
+  "pr": 1292,
+  "url": "https://github.com/holepunchto/pear/pull/1292",
+  "release": null,
+  "files": 1,
+  "additions": 50,
+  "deletions": 50,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Commit with no message or diff",
+    "category": "internal",
+    "impact": "none",
+    "what": "The input gave no commit message or diff for this commit, so no change can be described.",
+    "why": "The input does not say why this commit was made.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. This commit shows no visible change."
+  }
+}

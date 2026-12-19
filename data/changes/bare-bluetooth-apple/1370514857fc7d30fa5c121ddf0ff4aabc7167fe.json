@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-apple",
+  "sha": "1370514857fc7d30fa5c121ddf0ff4aabc7167fe",
+  "date": "2026-12-18T15:33:36+01:00",
+  "subject": "chore: bump bare-native-test to 0.3 (#115)",
+  "pr": 115,
+  "url": "https://github.com/holepunchto/bare-bluetooth-apple/pull/115",
+  "release": "0.8.5",
+  "files": 2,
+  "additions": 10,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump bare-native-test to 0.3 and update test build config",
+    "category": "internal",
+    "impact": "none",
+    "what": "Moves the dev dependency bare-native-test to ^0.3.1 and changes the test build config to the new per-platform format.",
+    "why": "Keeps the test tooling current.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

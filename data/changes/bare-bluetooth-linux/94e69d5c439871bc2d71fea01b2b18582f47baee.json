@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-linux",
+  "sha": "94e69d5c439871bc2d71fea01b2b18582f47baee",
+  "date": "2026-12-18T12:06:59+01:00",
+  "subject": "chore: release 0.10.0 (#84)",
+  "pr": 84,
+  "url": "https://github.com/holepunchto/bare-bluetooth-linux/pull/84",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Release 0.10.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Version bumped from 0.9.4 to 0.10.0.",
+    "why": "Publishes the LE bearer connect feature.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Upgrade to 0.10.0 to get `connect({ bearer: 'le' })`."
+  }
+}

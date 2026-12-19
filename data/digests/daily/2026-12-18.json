@@ -1,22 +1,66 @@
 {
   "date": "2026-12-18",
-  "headline": "Hyperlogger's first release adds levelled logging, timers, and JSON file output with rotation",
-  "overview": "One change landed across the organization today: the first release of Hyperlogger, a new logging library. It covers levelled logging, timers, JSON file output with size-based rotation, and reading logs back. On Node.js it doesn't write to the system logger, so apps must set a file or dev mode to see any output.",
+  "headline": "bare-ffmpeg drops 20 memory-unsafe filters, V8 hash-seeding fix for CVE-2026-21717 lands in Chromium prebuilds, and hypercore persists tailContiguousLength",
+  "overview": "bare-ffmpeg 1.7.8 is a breaking release: it removes 20 FFmpeg filters that have known memory safety bugs. Chromium prebuilds move to 159.0.8154.112 and add a V8 hash-seeding fix for CVE-2026-21717, and libjs and Bare pick up the new V8. On the data side, hypercore 11.43.0 and hypercore-storage 3.6.0 persist tailContiguousLength as a hint, autobee changes how it fast-forwards to top-weight writers, and blind-peering adds timeouts. The Bluetooth packages add Apple BLE flow control and LE-only connects on Linux, and two new tools appear: Hyperlogger and hypertele, imported from bitfinex.",
   "highlights": [
     {
-      "repo": "hyperlogger",
-      "sha": "654500db3ef8b038d13f9135b4d90b169300ca14",
-      "reason": "This is a new logging library: create it with `new Hyperlogger({ file, level, dev, ... })` and read logs back with `Hyperlogger.readLogs(file)`. Invalid options throw a RangeError, the log folder must already exist, and on Node.js nothing appears unless `file` or `dev` is set."
+      "repo": "bare-ffmpeg",
+      "sha": "6b508a61f243f51f5f60b2a5544d23478e464746",
+      "reason": "Breaking: 20 filters with known memory safety bugs are no longer built, so apps that create them or use them in filter graphs will stop working."
+    },
+    {
+      "repo": "chromium-prebuilds",
+      "sha": "8115b1c27f0db8e8c0bff08358b7ac9a3b181343",
+      "reason": "Security: V8 now seeds the hashes of integer-like strings (CVE-2026-21717), which protects apps that process untrusted input from hash-collision attacks."
+    },
+    {
+      "repo": "hypercore",
+      "sha": "3993a9037895dfb505d9b23e8ff4a34130bff311",
+      "reason": "Behaviour change: tailContiguousLength is persisted as a storage hint, close() may now write to storage, and blocks cleared in an atomic session stay cleared after atom.flush()."
+    },
+    {
+      "repo": "autobee",
+      "sha": "5d787547a4c2349c74058825295a4049fc804ee5",
+      "reason": "Behaviour change: peers may fast-forward to newly added top-weight writers even past the untrusted writer cap, isTrusted may be called again, and direct callers of writers.changed should pass the new second argument."
+    },
+    {
+      "repo": "hypercore-storage",
+      "sha": "052e414f79624cc533c476d38f4cb61cfc612891",
+      "reason": "getHints now returns an extra tailContiguousLength key, so update any code that deep-compares hint objects."
+    },
+    {
+      "repo": "blind-peering",
+      "sha": "932176b0e14a632b6eea8862fbe38149d8486dd0",
+      "reason": "New optional timeout for addCore, addAutobase and addAutobee rejects with REQUEST_TIMEOUT and stops tracking once no callers are left waiting."
+    },
+    {
+      "repo": "bare-bluetooth",
+      "sha": "df9dea6e8e18e5b62a25bf14d889d34b8d3aa5d7",
+      "reason": "Apple BLE flow control: write length limits, write-without-response readiness, and updateValue notifications to chosen centrals."
+    },
+    {
+      "repo": "bare-bluetooth-linux",
+      "sha": "55c5fc83e7df628e84b48d049336bfcd9a1343a8",
+      "reason": "connect({ bearer: 'le' }) reaches GATT on dual-mode peers, and passing null or an invalid bearer now throws."
     }
   ],
   "stats": {
-    "changes": 1,
-    "repos": 1,
+    "changes": 31,
+    "repos": 19,
     "by_impact": {
-      "high": 1
+      "medium": 13,
+      "low": 7,
+      "none": 9,
+      "high": 2
     },
     "by_category": {
-      "feature": 1
+      "behaviour-change": 4,
+      "internal": 9,
+      "feature": 10,
+      "fix": 5,
+      "breaking": 1,
+      "security": 1,
+      "docs": 1
     }
   },
   "model": "opus"

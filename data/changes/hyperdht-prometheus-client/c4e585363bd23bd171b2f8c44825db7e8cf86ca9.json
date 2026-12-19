@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdht-prometheus-client",
+  "sha": "c4e585363bd23bd171b2f8c44825db7e8cf86ca9",
+  "date": "2026-12-18T15:09:09+01:00",
+  "subject": "retry with backoff on failed registerAlias (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/hyperdht-prometheus-client/pull/8",
+  "release": "2.3.0",
+  "files": 2,
+  "additions": 73,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Retry failed alias registration with exponential backoff",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "When registerAlias fails, the client now retries, starting at a delay of registerRetryMinMs (new option, default 10s). The delay doubles after each failure, up to registerIntervalMs. After a success it waits the full registerIntervalMs before re-registering. This replaces the fixed setInterval.",
+    "why": "A failed registration used to wait a full interval (default 1 hour) before the next try, so a client could stay unregistered for a long time.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Expect more frequent 'register-alias-error' events while the server can't be reached. You can tune the first retry delay with the new registerRetryMinMs option. The refresh timer now restarts after each success instead of firing on a fixed schedule."
+  }
+}

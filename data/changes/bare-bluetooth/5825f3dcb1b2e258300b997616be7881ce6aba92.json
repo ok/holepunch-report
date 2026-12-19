@@ -5,7 +5,7 @@
   "subject": "feat: expose BlueZ device removal on Central (#48)",
   "pr": 48,
   "url": "https://github.com/holepunchto/bare-bluetooth/pull/48",
-  "release": null,
+  "release": "0.6.9",
   "files": 2,
   "additions": 25,
   "deletions": 0,

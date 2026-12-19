@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "3993a9037895dfb505d9b23e8ff4a34130bff311",
+  "date": "2026-12-18T14:37:21-06:00",
+  "subject": "Persist `.tailContiguousLength` (#979)",
+  "pr": 979,
+  "url": "https://github.com/holepunchto/hypercore/pull/979",
+  "release": "11.43.0",
+  "files": 5,
+  "additions": 595,
+  "deletions": 50,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Persist tailContiguousLength as a storage hint and keep cleared blocks when atomic appends commit",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`tailContiguousLength` is now saved with the stored hints and used on reopen, so no bitfield scan is needed. Empty cores start with a value of 0 and also skip the scan. Any write that moves the head now resets the stored hint to 0 in the same transaction: appends, truncates, remote upgrades, prologue copies and audits that drop bits. On close, the core flushes pending dirty hints unless storage is read-only. Clears inside an atomic session are now tracked, so committing the atom keeps the cleared blocks missing and emits append/truncate events only for the blocks that survived.",
+    "why": "Persisting the hint saves a bitfield scan on reopen. Tying it to head writes means a crash can never leave a stored hint that claims more contiguous blocks than really exist. Before this, committing an atomic append could bring back blocks that had been cleared in the same atom.",
+    "why_source": "commit-message",
+    "for_app_developers": "Reopened cores answer `tailContiguousLength` without scanning, and the value stays conservative after crashes. `close()` may now write hints to storage. If you clear blocks in an atomic session, they stay cleared after `atom.flush()`, and `append` listeners see the hole."
+  }
+}

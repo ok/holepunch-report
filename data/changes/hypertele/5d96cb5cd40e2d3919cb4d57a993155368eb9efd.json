@@ -1,0 +1,23 @@
+{
+  "repo": "hypertele",
+  "sha": "5d96cb5cd40e2d3919cb4d57a993155368eb9efd",
+  "date": "2026-12-18T15:38:30+01:00",
+  "subject": "Port from bitfinex (#1)",
+  "pr": 1,
+  "url": "https://github.com/holepunchto/hypertele/pull/1",
+  "release": null,
+  "files": 9,
+  "additions": 8280,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Import hypertele from bitfinex: HyperDHT TCP proxy server, client and pub tools",
+    "category": "feature",
+    "impact": "high",
+    "what": "Brings the hypertele codebase into holepunchto as version 1.1.4. It adds the `hypertele-server` and `hypertele` (client) CLIs, plus pub.js, which is in the repo but not listed under `bin`. The tools proxy TCP or Unix sockets over HyperDHT and support allow-lists, a `--private` seed-based mode, `--compress`, `--address`, identity files, a 5000 ms keep-alive and reusable sockets. The commit also adds end-to-end tests and CI.",
+    "why": "Moves the project from the bitfinex organisation into holepunchto.",
+    "why_source": "commit-message",
+    "for_app_developers": "Install with `npm install -g hypertele`. Run `hypertele-server -l PORT --seed SEED` on the machine with the service and `hypertele -p PORT -s PUBKEY` on the client. `--private` cannot be combined with an allow list or with `-i`. package.json still points to the bitfinexcom repository."
+  }
+}

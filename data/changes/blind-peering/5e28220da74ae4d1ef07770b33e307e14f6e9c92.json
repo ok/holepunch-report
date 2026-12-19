@@ -5,7 +5,7 @@
   "subject": "missing tests from blind-peer (#136)",
   "pr": 136,
   "url": "https://github.com/holepunchto/blind-peering/pull/136",
-  "release": null,
+  "release": "3.3.0",
   "files": 5,
   "additions": 149,
   "deletions": 6,

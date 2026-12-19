@@ -1,0 +1,23 @@
+{
+  "repo": "libjs",
+  "sha": "c2e87e6e4a3cc808b3702285222c4c494059a397",
+  "date": "2026-12-18T20:03:17+01:00",
+  "subject": "chore: update V8 to 159.0.8154.112 (#96)",
+  "pr": 96,
+  "url": "https://github.com/holepunchto/libjs/pull/96",
+  "release": null,
+  "files": 2,
+  "additions": 14,
+  "deletions": 14,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update bundled V8 prebuilds from 159.0.8154.28 to 159.0.8154.112",
+    "category": "internal",
+    "impact": "low",
+    "what": "The prebuild fetch in CMakeLists.txt now points at chromium-prebuilds 159.0.8154.112 instead of 159.0.8154.28. The SHA-256 checksums for all 13 platform archives were updated to match.",
+    "why": "Not stated in the commit message. It looks like a routine patch-level update within the same V8 159.0.8154 line.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Builds that use prebuilds will download and link V8 159.0.8154.112. The libjs API itself did not change, and builds from a local GN checkout are not affected."
+  }
+}

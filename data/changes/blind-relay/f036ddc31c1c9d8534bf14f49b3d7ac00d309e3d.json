@@ -1,0 +1,23 @@
+{
+  "repo": "blind-relay",
+  "sha": "f036ddc31c1c9d8534bf14f49b3d7ac00d309e3d",
+  "date": "2026-12-18T11:28:58-06:00",
+  "subject": "Ignore firewall calls once a link's stream is connected (#26)",
+  "pr": 26,
+  "url": "https://github.com/holepunchto/blind-relay/pull/26",
+  "release": "1.6.3",
+  "files": 2,
+  "additions": 27,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Relay links ignore extra firewall calls after their stream has connected",
+    "category": "fix",
+    "impact": "low",
+    "what": "BlindRelayLink._onfirewall now returns true and does nothing if the link has no stream or the stream is already connected. Before, every call tried to connect the stream again. A test checks that a second firewall call after connecting doesn't throw.",
+    "why": "Inferred from the diff and test: a repeated firewall call on a link that was already connected could call stream.connect again and throw, or fail if the stream was null.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Relayed streams handle repeated or late incoming packets without errors, and you don't need to change anything. After the stream connects, packets that reach the firewall are rejected and don't reconnect the stream."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "keet-mobile-releases",
+  "sha": "7971d0b80212617dc4a1e89ba4a2a7a9b72d0bea",
+  "date": "2026-12-18T19:06:07+02:00",
+  "subject": "Update CHANGELOG.md",
+  "pr": null,
+  "url": "https://github.com/holepunchto/keet-mobile-releases/commit/7971d0b80212617dc4a1e89ba4a2a7a9b72d0bea",
+  "release": null,
+  "files": 1,
+  "additions": 5,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add 4.28.2 changelog entry for general bug fixes",
+    "category": "docs",
+    "impact": "none",
+    "what": "Adds a 4.28.2 section to CHANGELOG.md that lists only general bug fixes and stability improvements.",
+    "why": "Records the Keet mobile 4.28.2 release.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do. The entry names no specific fixes."
+  }
+}

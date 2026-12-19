@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-apple",
+  "sha": "572cec9c509d58f632ee42640178219e78964080",
+  "date": "2026-12-18T16:29:49+01:00",
+  "subject": "test: cover updateValue centrals (#117)",
+  "pr": 117,
+  "url": "https://github.com/holepunchto/bare-bluetooth-apple/pull/117",
+  "release": "0.8.6",
+  "files": 1,
+  "additions": 15,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Test updateValue with omitted and empty centrals",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a test checking that updateValue returns a boolean when centrals is omitted and when it is an empty array.",
+    "why": "Extends test coverage for the new centrals argument.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

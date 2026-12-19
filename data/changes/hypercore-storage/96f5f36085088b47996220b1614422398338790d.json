@@ -5,7 +5,7 @@
   "subject": "expose flushWAL method (#136)",
   "pr": 136,
   "url": "https://github.com/holepunchto/hypercore-storage/pull/136",
-  "release": null,
+  "release": "3.6.0",
   "files": 6,
   "additions": 252,
   "deletions": 2,

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-apple",
+  "sha": "5daa7a6e50f5da84db16b9d829329736c2873324",
+  "date": "2026-12-18T16:38:26+01:00",
+  "subject": "fix: report not ready once destroyed (#118)",
+  "pr": 118,
+  "url": "https://github.com/holepunchto/bare-bluetooth-apple/pull/118",
+  "release": "0.8.6",
+  "files": 3,
+  "additions": 4,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "canSendWriteWithoutResponse returns false after destroy",
+    "category": "fix",
+    "impact": "low",
+    "what": "The `canSendWriteWithoutResponse` getter now returns false once the peripheral is destroyed, without calling into the native binding.",
+    "why": "Before this, reading it after destroy still called the binding on a destroyed handle. Now it gives a consistent 'not ready' result.",
+    "why_source": "commit-message",
+    "for_app_developers": "Expect false from `canSendWriteWithoutResponse` after `destroy()`."
+  }
+}

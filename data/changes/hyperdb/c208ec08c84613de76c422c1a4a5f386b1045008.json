@@ -1,0 +1,23 @@
+{
+  "repo": "hyperdb",
+  "sha": "c208ec08c84613de76c422c1a4a5f386b1045008",
+  "date": "2026-12-18T14:49:22-06:00",
+  "subject": "Add maybeClosed to exclusiveTransaction (#122)",
+  "pr": 122,
+  "url": "https://github.com/holepunchto/hyperdb/pull/122",
+  "release": "7.0.1",
+  "files": 2,
+  "additions": 24,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "exclusiveTransaction now rejects with 'Hyperdb is closed' when the db is already closed or closes while waiting",
+    "category": "fix",
+    "impact": "low",
+    "what": "exclusiveTransaction() now checks whether the database is closed before it tries to enter the engine. It also keeps a local reference to the engine, so the exit and transaction setup still work if the db closes while the call is waiting. Calling it on a closed db, or while waiting for the db to close, now rejects with a 'Hyperdb is closed' error.",
+    "why": "The commit message only says it adds a maybeClosed check and an async fix. The new tests show the goal: calls made on a closed or closing db should fail with the standard closed error.",
+    "why_source": "tests",
+    "for_app_developers": "Expect exclusiveTransaction() to reject with 'Hyperdb is closed' after close() or during close(), and handle that error if your code can start transactions around shutdown."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth",
+  "sha": "df9dea6e8e18e5b62a25bf14d889d34b8d3aa5d7",
+  "date": "2026-12-18T22:16:55+01:00",
+  "subject": "feat: expose Apple flow control APIs (#52)",
+  "pr": 52,
+  "url": "https://github.com/holepunchto/bare-bluetooth/pull/52",
+  "release": "0.6.10",
+  "files": 4,
+  "additions": 49,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Expose Apple BLE flow control: write length limits, write-without-response readiness, targeted updates",
+    "category": "feature",
+    "impact": "medium",
+    "what": "On Apple, Peripheral gains maximumWriteValueLength([withResponse]), a canSendWriteWithoutResponse getter and a readyToSendWriteWithoutResponse event. Server gains maximumUpdateValueLength(central), and updateValue takes an optional centrals array so an update goes only to those subscribers. The bare-bluetooth-apple dependency moves to ^0.8.6.",
+    "why": "The commit title says this exposes Apple's CoreBluetooth flow control APIs, so apps can size writes and updates and pace write-without-response traffic.",
+    "why_source": "commit-message",
+    "for_app_developers": "On Apple, check canSendWriteWithoutResponse and wait for readyToSendWriteWithoutResponse before queuing more writes, and use the max-length methods to size payloads. These APIs are undefined on other platforms, and the centrals argument to updateValue is ignored there."
+  }
+}

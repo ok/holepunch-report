@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "5d787547a4c2349c74058825295a4049fc804ee5",
+  "date": "2026-12-19T00:59:26+01:00",
+  "subject": "Check a writer added at the top weight for a fast-forward (#429)",
+  "pr": 429,
+  "url": "https://github.com/holepunchto/autobee/pull/429",
+  "release": null,
+  "files": 6,
+  "additions": 201,
+  "deletions": 15,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Writers added at bootstrap weight are checked for fast-forward even past the untrusted writer cap",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Once the flush that adds a writer at the bootstrap weight applies, that writer is treated as a likely fast-forward candidate. If the untrusted writer cap is already reached, it is tracked as fast-forward-only instead of being dropped. It gets a length hint so it isn't closed as idle before its head arrives, and its trust is checked again, including when a check that started before the grant is still running. A head that was refused before the view knew the writer is evaluated again. The internal `writers.changed(key)` method now takes a second `likelyTrusted` argument.",
+    "why": "A writer granted the top weight is probably trusted. Before this change, its head could be ignored past the cap or refused before its grant was known, so peers applied every block instead of fast-forwarding.",
+    "why_source": "commit-message",
+    "for_app_developers": "Peers with an `isTrusted` hook may now fast-forward to the head of a newly added top-weight writer instead of applying all its blocks, even with many untrusted writers around. Your `isTrusted` hook may be called again for such writers. Code that calls `writers.changed` directly should pass the new second argument."
+  }
+}

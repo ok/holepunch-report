@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "485f6af475fa7909a95fed0e0623222ae003acf4",
+  "date": "2026-12-18T20:21:55+01:00",
+  "subject": "chore: update libjs (#297)",
+  "pr": 297,
+  "url": "https://github.com/holepunchto/bare/pull/297",
+  "release": "1.40.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump the libjs engine dependency to c2e87e6",
+    "category": "internal",
+    "impact": "low",
+    "what": "The default BARE_ENGINE pin moves from holepunchto/libjs#b0b94f6 to #c2e87e6.",
+    "why": "Routine dependency update. The commit doesn't say what changed in libjs.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Bare builds now use a newer libjs revision. Check the libjs changes between these commits if you rely on engine-level behaviour."
+  }
+}

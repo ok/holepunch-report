@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-apple",
+  "sha": "ba95b1e171793833adb69fdf4bf6072ed1989686",
+  "date": "2026-12-18T15:37:25+01:00",
+  "subject": "feat: expose maximum value lengths (#112)",
+  "pr": 112,
+  "url": "https://github.com/holepunchto/bare-bluetooth-apple/pull/112",
+  "release": "0.8.5",
+  "files": 7,
+  "additions": 74,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add maximumWriteValueLength and maximumUpdateValueLength",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `Peripheral#maximumWriteValueLength(withResponse = true)`, which wraps CoreBluetooth's `maximumWriteValueLengthForType:`. Also adds `PeripheralManager#maximumUpdateValueLength(central)`, which returns the central's `maximumUpdateValueLength`. Both throw once the object is destroyed, and the Peripheral method rejects a `withResponse` that is not a boolean.",
+    "why": "Lets apps size writes and notifications to fit the negotiated link limits instead of guessing.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Call these to chunk data before writing or notifying. For `maximumUpdateValueLength`, pass the central handle from the 'subscribe' event."
+  }
+}

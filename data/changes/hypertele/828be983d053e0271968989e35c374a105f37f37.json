@@ -1,0 +1,23 @@
+{
+  "repo": "hypertele",
+  "sha": "828be983d053e0271968989e35c374a105f37f37",
+  "date": "2026-12-18T18:54:45+01:00",
+  "subject": "Use Prettier and lunte + no lockfile + cleanup CI (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/hypertele/pull/2",
+  "release": null,
+  "files": 11,
+  "additions": 114,
+  "deletions": 7644,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Switch to Prettier and lunte, drop the lockfile and simplify CI",
+    "category": "internal",
+    "impact": "none",
+    "what": "Replaces standard with Prettier and lunte, reformats the code, stops committing package-lock.json and moves CI to the shared holepunchto actions.",
+    "why": "Brings the repo in line with Holepunch tooling conventions.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

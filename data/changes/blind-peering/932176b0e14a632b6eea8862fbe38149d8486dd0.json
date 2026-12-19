@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peering",
+  "sha": "932176b0e14a632b6eea8862fbe38149d8486dd0",
+  "date": "2026-12-18T09:46:02+01:00",
+  "subject": "timeout (#137)",
+  "pr": 137,
+  "url": "https://github.com/holepunchto/blind-peering/pull/137",
+  "release": "3.3.0",
+  "files": 7,
+  "additions": 139,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add optional timeout to addCore, addAutobase and addAutobee",
+    "category": "feature",
+    "impact": "medium",
+    "what": "There is a new `timeout` constructor option, default 0 (no timeout), and a per-call `timeout` option that overrides it. When the blind peers don't accept in time, the call rejects with a REQUEST_TIMEOUT error. Once every caller waiting on that entry has timed out, the entry and its tracker are removed. All waiters on an entry now share one settle callback.",
+    "why": "Callers had no way to limit how long an add waited on a blind peer that never responded. The commit message says the shared callback replaces one callback per waiter.",
+    "why_source": "commit-message",
+    "for_app_developers": "Pass `timeout` (ms) to the constructor or to each add call to get a REQUEST_TIMEOUT rejection. Be aware that a timeout stops tracking once no callers are left waiting, so re-add later if needed. Without a timeout, or with `timeout: 0`, adds behave as before, and calls for entries that were already sent still resolve right away."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "6b508a61f243f51f5f60b2a5544d23478e464746",
+  "date": "2026-12-18T09:46:44+01:00",
+  "subject": "fix: disable filters with known bugs (#291)",
+  "pr": 291,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/291",
+  "release": "1.7.8",
+  "files": 2,
+  "additions": 30,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Build FFmpeg without 20 filters that have known memory safety bugs",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "The bundled FFmpeg build now turns off 20 filters with --disable-filter: adrawgraph, aecho, amovie, dctdnoiz, drawgraph, flanger, headphone, histogram, mcompand, movie, removegrain, removelogo, showfreqs, showvolume, swapuv, thistogram, tremolo, v360, vibrato and waveform. The docs for `new ffmpeg.Filter(name)` now list these filters as not built.",
+    "why": "These filters have memory safety bugs that are fixed on FFmpeg master but not in any release yet. The list is meant to be removed once the pinned FFmpeg release includes the fixes.",
+    "why_source": "code-comments",
+    "for_app_developers": "These filters are no longer in the build, so apps that create any of them or use them in filter graphs will stop working. Move those apps to other filters or implement the processing another way."
+  }
+}

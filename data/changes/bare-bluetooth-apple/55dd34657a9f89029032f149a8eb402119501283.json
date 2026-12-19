@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-apple",
+  "sha": "55dd34657a9f89029032f149a8eb402119501283",
+  "date": "2026-12-18T15:53:50+01:00",
+  "subject": "feat: notify chosen centrals only (#114)",
+  "pr": 114,
+  "url": "https://github.com/holepunchto/bare-bluetooth-apple/pull/114",
+  "release": "0.8.5",
+  "files": 4,
+  "additions": 30,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "updateValue can notify only chosen centrals",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`PeripheralManager#updateValue` takes an optional third argument, `centrals`: an array of central handles. Only those centrals are notified. If it is omitted, every subscribed central is notified as before. A value that is not an array, including null, throws 'centrals must be an array'.",
+    "why": "Lets a peripheral send a notification to particular subscribers instead of all of them.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "To target specific subscribers, pass the central handles from 'subscribe' events. Existing two-argument calls work as before."
+  }
+}

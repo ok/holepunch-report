@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "4c27872c3f41391bcec9ec65ed943d2938c9a443",
+  "date": "2026-12-18T14:51:14+01:00",
+  "subject": "chore: update Chromium to 159.0.8154.112 (#19)",
+  "pr": 19,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/pull/19",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Update Chromium to 159.0.8154.112",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The pinned Chromium version in DEPS moves from 159.0.8154.28 to 159.0.8154.112.",
+    "why": "Not stated. It moves the prebuilds to a newer patch release on the same 159 branch.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "New prebuilds include the upstream Chromium and V8 changes from this patch release. Check that your native modules still work against it."
+  }
+}

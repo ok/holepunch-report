@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "fe8f9539385c4d170e9ccdea904e9539892170b6",
+  "date": "2026-12-18T17:23:51+01:00",
+  "subject": "fix: disable V8 static roots (#21)",
+  "pr": 21,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/pull/21",
+  "release": null,
+  "files": 1,
+  "additions": 5,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Disable V8 static roots so the seeded hash build works",
+    "category": "fix",
+    "impact": "low",
+    "what": "The V8 build now sets v8_enable_static_roots = false.",
+    "why": "The seeded hash makes the hash seed in the read-only heap larger. That moves the roots away from the addresses V8 pregenerates for its default configuration.",
+    "why_source": "code-comments",
+    "for_app_developers": "No API change. Without static roots, V8 may run slightly slower on some root accesses."
+  }
+}

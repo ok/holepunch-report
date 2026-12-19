@@ -1,0 +1,23 @@
+{
+  "repo": "chromium-prebuilds",
+  "sha": "8115b1c27f0db8e8c0bff08358b7ac9a3b181343",
+  "date": "2026-12-18T14:32:06+01:00",
+  "subject": "fix: seed the array index hash in V8 (#18)",
+  "pr": 18,
+  "url": "https://github.com/holepunchto/chromium-prebuilds/pull/18",
+  "release": null,
+  "files": 1,
+  "additions": 9,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Seed V8 hashes of integer-like strings to address CVE-2026-21717",
+    "category": "security",
+    "impact": "medium",
+    "what": "The V8 build now sets v8_enable_seeded_array_index_hash = true and v8_use_default_hasher_secret = false. Integer-like strings such as \"123\" get seeded hashes, and the hash secrets come from the random hash seed instead of a hard-coded default.",
+    "why": "Without a seed, these strings hash to their numeric value, so an attacker can predict string table collisions (CVE-2026-21717).",
+    "why_source": "code-comments",
+    "for_app_developers": "Apps that process untrusted input get protection against hash-collision attacks once they use the new prebuilds. The JavaScript API is unchanged."
+  }
+}

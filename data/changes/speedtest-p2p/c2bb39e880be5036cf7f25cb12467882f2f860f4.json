@@ -1,0 +1,23 @@
+{
+  "repo": "speedtest-p2p",
+  "sha": "c2bb39e880be5036cf7f25cb12467882f2f860f4",
+  "date": "2026-12-18T11:50:45-04:00",
+  "subject": "pear install disclaimer (#8)",
+  "pr": 8,
+  "url": "https://github.com/holepunchto/speedtest-p2p/pull/8",
+  "release": null,
+  "files": 1,
+  "additions": 7,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Show an 'experimental' disclaimer prompt when installing the app via Pear",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "Adds a `pear.disclaimer` block to package.json. It labels the app as a Pear Labs experimental project with no promise of maintenance, backwards compatibility or security response, and sets `prompt: true`.",
+    "why": "The commit title only says \"pear install disclaimer\", but the text suggests the goal is to tell users the app is experimental before they install it.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Installing speedtest-p2p through Pear now shows this disclaimer and asks the user to respond to it. Don't rely on the app for anything critical."
+  }
+}

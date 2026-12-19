@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-linux",
+  "sha": "55c5fc83e7df628e84b48d049336bfcd9a1343a8",
+  "date": "2026-12-18T10:45:20+01:00",
+  "subject": "feat: connect a device over the LE bearer (#83)",
+  "pr": 83,
+  "url": "https://github.com/holepunchto/bare-bluetooth-linux/pull/83",
+  "release": null,
+  "files": 7,
+  "additions": 180,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "device.connect() accepts { bearer: 'le' } to connect over LE only",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`device.connect()` now takes an optional `{ bearer: 'le' }`, which calls BlueZ's `org.bluez.Bearer.LE1.Connect`. If the device is already connected, the call resolves. If BlueZ does not have that interface, it falls back to opening an L2CAP channel on an unused PSM (0x00ff) to bring up an LE link and treats ECONNREFUSED as success. D-Bus method errors now carry the D-Bus error name in `err.code`, and L2CAP connect errors carry a libuv code such as `ECONNREFUSED`. `connect()` now validates its argument: it throws synchronously if `opts` is not an object or `bearer` is anything other than `'le'`.",
+    "why": "Left to choose, bluetoothd connects a dual-mode peer over BR/EDR. This option forces the LE link, for example to reach GATT services, as the new vhci test shows.",
+    "why_source": "tests",
+    "for_app_developers": "Use `device.connect({ bearer: 'le' })` to reach GATT on dual-mode peers. Plain `connect()` works as before, but passing `null` or an invalid `bearer` now throws instead of being ignored."
+  }
+}

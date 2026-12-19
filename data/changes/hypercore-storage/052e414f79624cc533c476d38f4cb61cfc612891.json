@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore-storage",
+  "sha": "052e414f79624cc533c476d38f4cb61cfc612891",
+  "date": "2026-12-18T13:55:01-06:00",
+  "subject": "Add `tailContiguousLength` hint (#145)",
+  "pr": 145,
+  "url": "https://github.com/holepunchto/hypercore-storage/pull/145",
+  "release": "3.6.0",
+  "files": 5,
+  "additions": 45,
+  "deletions": 16,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add `tailContiguousLength` to core hints",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Core hints have a new optional `tailContiguousLength` uint field, stored under flag bit 8. `setHints` persists it and `getHints` now always returns it, as `0` when it was never set. The regenerated schema code also changes `@corestore/head`: the outer encoder reads the version once and sets it on the result, and encoding uses version 2 when `m.version` is missing.",
+    "why": "The commit message gives no reason for the new hint. It is added at schema version 1 so older records decode to `0` with no version bump. The head changes come from rebuilding the hyperschema output, which fixes version decoding so versioned structs can be framed.",
+    "why_source": "commit-message",
+    "for_app_developers": "You can store and read `tailContiguousLength` through `setHints`/`getHints`, and existing data stays compatible. Objects from `getHints` now have an extra key, so update any code that deep-compares them."
+  }
+}

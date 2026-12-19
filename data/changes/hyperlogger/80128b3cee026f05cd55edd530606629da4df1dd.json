@@ -1,0 +1,23 @@
+{
+  "repo": "hyperlogger",
+  "sha": "80128b3cee026f05cd55edd530606629da4df1dd",
+  "date": "2026-12-18T20:31:41+02:00",
+  "subject": "chore: bump version (#4)",
+  "pr": 4,
+  "url": "https://github.com/holepunchto/hyperlogger/pull/4",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump package version to 0.1.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "The version in package.json goes from 0.0.0 to 0.1.0.",
+    "why": "Release housekeeping. The diff has no code changes.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed. You can now depend on version 0.1.0."
+  }
+}

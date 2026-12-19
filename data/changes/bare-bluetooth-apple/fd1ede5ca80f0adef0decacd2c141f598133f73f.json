@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-apple",
+  "sha": "fd1ede5ca80f0adef0decacd2c141f598133f73f",
+  "date": "2026-12-18T15:45:36+01:00",
+  "subject": "feat: expose ready to send write without response (#113)",
+  "pr": 113,
+  "url": "https://github.com/holepunchto/bare-bluetooth-apple/pull/113",
+  "release": "0.8.5",
+  "files": 4,
+  "additions": 81,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add canSendWriteWithoutResponse and readyToSendWriteWithoutResponse event",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Peripheral gains a `canSendWriteWithoutResponse` getter and emits 'readyToSendWriteWithoutResponse' when CoreBluetooth calls `peripheralIsReadyToSendWriteWithoutResponse`.",
+    "why": "Gives apps flow control for writes without response, so they can wait when the outgoing queue is full.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Before a write without response, check `canSendWriteWithoutResponse`. If it is false, wait for the 'readyToSendWriteWithoutResponse' event and then send."
+  }
+}
