@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-20",
+  "headline": "Linux bare-bluetooth now connects only over LE, bare-sidecar moves to Bare 1.40.2, and a Windows bare-pipe ACL timing fix",
+  "overview": "It was a light day with four changes. bare-bluetooth 0.6.11 makes Linux central connections always go over Bluetooth Low Energy, and bare-sidecar now ships Bare 1.40.2. bare-pipe fixes Windows ACL checks that could wrongly reject peer processes connecting right after they start. bare-kit-kotlin also moved its bundled Bare Kit from 3.5.0 to 3.5.2.",
+  "highlights": [
+    {
+      "repo": "bare-bluetooth",
+      "sha": "8fd81ef095055c2064fd51adf609c8fae017dfa4",
+      "reason": "On Linux, connections to dual-mode devices now always use LE, so you can no longer get a classic Bluetooth connection through this path."
+    },
+    {
+      "repo": "bare-sidecar",
+      "sha": "4a98d05c311b011687fcda34ad9122d7a684e443",
+      "reason": "Sidecar processes now run on Bare 1.40.2 instead of 1.39.0, so retest any code that relies on specific runtime behaviour."
+    },
+    {
+      "repo": "bare-pipe",
+      "sha": "326fe2c16965e7a215a910a4b7454db3e515e563",
+      "reason": "On Windows, ACL checks no longer wrongly treat peer processes that connect right after starting as newer than the connection."
+    }
+  ],
+  "stats": {
+    "changes": 4,
+    "repos": 4,
+    "by_impact": {
+      "medium": 2,
+      "low": 2
+    },
+    "by_category": {
+      "fix": 2,
+      "internal": 1,
+      "feature": 1
+    }
+  },
+  "model": "opus"
+}

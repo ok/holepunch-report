@@ -1,0 +1,23 @@
+{
+  "repo": "bare-kit-kotlin",
+  "sha": "2de4d6186f9711383fd89859854c6e0e8111dccf",
+  "date": "2026-12-20T11:03:14+01:00",
+  "subject": "Update Bare Kit to v3.5.2 (#39)",
+  "pr": 39,
+  "url": "https://github.com/holepunchto/bare-kit-kotlin/pull/39",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundled Bare Kit updated from v3.5.0 to v3.5.2",
+    "category": "internal",
+    "impact": "low",
+    "what": "The CMake build now fetches bare-kit 3.5.2 in place of 3.5.0.",
+    "why": "The commit only bumps the dependency version. It doesn't say what 3.5.1 and 3.5.2 change.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Rebuilding picks up Bare Kit 3.5.2. Check the bare-kit release notes for 3.5.1 and 3.5.2 for any change in native behaviour."
+  }
+}

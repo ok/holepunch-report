@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pipe",
+  "sha": "326fe2c16965e7a215a910a4b7454db3e515e563",
+  "date": "2026-12-20T10:27:40+01:00",
+  "subject": "Take the time a pipe connected from the precise clock (#49)",
+  "pr": 49,
+  "url": "https://github.com/holepunchto/bare-pipe/pull/49",
+  "release": null,
+  "files": 1,
+  "additions": 4,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Windows pipe ACL now takes connection timestamps from the precise system clock",
+    "category": "fix",
+    "impact": "low",
+    "what": "On Windows, bare_pipe_acl_timestamp now calls GetSystemTimePreciseAsFileTime instead of GetSystemTimeAsFileTime. It records when a pipe connected.",
+    "why": "The coarse clock can run up to a tick behind the precise clock. That could stamp a connection as happening before the creation of a peer process that connected right after it started.",
+    "why_source": "code-comments",
+    "for_app_developers": "On Windows, ACL checks should no longer wrongly treat peer processes that connect right after they start as newer than the connection. No API changes."
+  }
+}

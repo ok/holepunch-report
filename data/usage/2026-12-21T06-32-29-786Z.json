@@ -1,0 +1,73 @@
+{
+  "started": "2026-12-21T06:32:29.786Z",
+  "since": "2026-12-20T06:32:27.839Z",
+  "until": "2026-12-21T06:32:29.786Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "bare-sidecar",
+      "prompt_chars": 494,
+      "input_tokens": 2,
+      "cache_write_tokens": 1928,
+      "cache_read_tokens": 0,
+      "output_tokens": 284,
+      "list_price_usd": 0.021112,
+      "duration_ms": 3408
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-kit-kotlin",
+      "prompt_chars": 700,
+      "input_tokens": 2,
+      "cache_write_tokens": 2095,
+      "cache_read_tokens": 0,
+      "output_tokens": 286,
+      "list_price_usd": 0.022488,
+      "duration_ms": 3552
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-bluetooth",
+      "prompt_chars": 763,
+      "input_tokens": 2,
+      "cache_write_tokens": 2046,
+      "cache_read_tokens": 0,
+      "output_tokens": 337,
+      "list_price_usd": 0.023116,
+      "duration_ms": 4090
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-pipe",
+      "prompt_chars": 1068,
+      "input_tokens": 2,
+      "cache_write_tokens": 2187,
+      "cache_read_tokens": 0,
+      "output_tokens": 312,
+      "list_price_usd": 0.023744,
+      "duration_ms": 4174
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-20",
+      "prompt_chars": 1551,
+      "input_tokens": 2,
+      "cache_write_tokens": 2067,
+      "cache_read_tokens": 0,
+      "output_tokens": 626,
+      "list_price_usd": 0.029064,
+      "duration_ms": 6580
+    }
+  ],
+  "finished": "2026-12-21T06:32:48.967Z",
+  "totals": {
+    "calls": 5,
+    "errors": 0,
+    "input_tokens": 10,
+    "cache_write_tokens": 10323,
+    "cache_read_tokens": 0,
+    "output_tokens": 1845,
+    "list_price_usd": 0.1195
+  }
+}

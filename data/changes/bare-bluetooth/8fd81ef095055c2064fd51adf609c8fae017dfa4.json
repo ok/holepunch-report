@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth",
+  "sha": "8fd81ef095055c2064fd51adf609c8fae017dfa4",
+  "date": "2026-12-20T22:59:33+01:00",
+  "subject": "fix(linux): connect over the LE bearer (#51)",
+  "pr": 51,
+  "url": "https://github.com/holepunchto/bare-bluetooth/pull/51",
+  "release": "0.6.11",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Linux central now connects to peripherals over the LE bearer",
+    "category": "fix",
+    "impact": "medium",
+    "what": "On Linux, Central now calls device.connect({ bearer: 'le' }) when connecting to a discovered peripheral. Before, it called connect() with no options.",
+    "why": "The commit message only says the connection should go over the LE bearer. Presumably a plain connect() could pick BR/EDR (classic) on dual-mode devices, which breaks BLE GATT access.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "On Linux, connecting to dual-mode devices should now reliably use Bluetooth Low Energy, and you don't need to change any code. Connections always go over LE, so you can no longer get a classic connection through this path."
+  }
+}
