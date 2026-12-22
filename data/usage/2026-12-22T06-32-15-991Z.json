@@ -1,0 +1,172 @@
+{
+  "started": "2026-12-22T06:32:15.991Z",
+  "since": "2026-12-21T06:32:29.786Z",
+  "until": "2026-12-22T06:32:15.991Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "blind-peer-docker",
+      "prompt_chars": 681,
+      "input_tokens": 2,
+      "cache_write_tokens": 2035,
+      "cache_read_tokens": 0,
+      "output_tokens": 356,
+      "list_price_usd": 0.023407999999999998,
+      "duration_ms": 3150
+    },
+    {
+      "kind": "changes",
+      "subject": "dht-rpc",
+      "prompt_chars": 2205,
+      "input_tokens": 2,
+      "cache_write_tokens": 1591,
+      "cache_read_tokens": 1071,
+      "output_tokens": 364,
+      "list_price_usd": 0.0202302,
+      "duration_ms": 3436
+    },
+    {
+      "kind": "changes",
+      "subject": "autobee",
+      "prompt_chars": 62588,
+      "input_tokens": 2,
+      "cache_write_tokens": 29098,
+      "cache_read_tokens": 1071,
+      "output_tokens": 819,
+      "list_price_usd": 0.2493862,
+      "duration_ms": 6668
+    },
+    {
+      "kind": "changes",
+      "subject": "hypertele",
+      "prompt_chars": 1705,
+      "input_tokens": 2,
+      "cache_write_tokens": 1520,
+      "cache_read_tokens": 1071,
+      "output_tokens": 408,
+      "list_price_usd": 0.0205422,
+      "duration_ms": 3542
+    },
+    {
+      "kind": "changes",
+      "subject": "rocksdb-native",
+      "prompt_chars": 3458,
+      "input_tokens": 2,
+      "cache_write_tokens": 2335,
+      "cache_read_tokens": 1071,
+      "output_tokens": 364,
+      "list_price_usd": 0.0261822,
+      "duration_ms": 3473
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-bluetooth",
+      "prompt_chars": 3092,
+      "input_tokens": 2,
+      "cache_write_tokens": 2019,
+      "cache_read_tokens": 1071,
+      "output_tokens": 400,
+      "list_price_usd": 0.0243742,
+      "duration_ms": 3395
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-bluetooth-android",
+      "prompt_chars": 10282,
+      "input_tokens": 2,
+      "cache_write_tokens": 5415,
+      "cache_read_tokens": 1071,
+      "output_tokens": 598,
+      "list_price_usd": 0.055502199999999995,
+      "duration_ms": 4914
+    },
+    {
+      "kind": "changes",
+      "subject": "librocksdb",
+      "prompt_chars": 4627,
+      "input_tokens": 2,
+      "cache_write_tokens": 2939,
+      "cache_read_tokens": 1071,
+      "output_tokens": 400,
+      "list_price_usd": 0.031734200000000004,
+      "duration_ms": 4004
+    },
+    {
+      "kind": "changes",
+      "subject": "multisig-rehearsal",
+      "prompt_chars": 501,
+      "input_tokens": 2,
+      "cache_write_tokens": 845,
+      "cache_read_tokens": 1071,
+      "output_tokens": 175,
+      "list_price_usd": 0.0104822,
+      "duration_ms": 1959
+    },
+    {
+      "kind": "changes",
+      "subject": "hypercore",
+      "prompt_chars": 25909,
+      "input_tokens": 2,
+      "cache_write_tokens": 12628,
+      "cache_read_tokens": 1071,
+      "output_tokens": 2126,
+      "list_price_usd": 0.1437662,
+      "duration_ms": 15605
+    },
+    {
+      "kind": "changes",
+      "subject": "hyperscion-rehearsal",
+      "prompt_chars": 497,
+      "input_tokens": 2,
+      "cache_write_tokens": 853,
+      "cache_read_tokens": 1071,
+      "output_tokens": 180,
+      "list_price_usd": 0.010646200000000001,
+      "duration_ms": 1968
+    },
+    {
+      "kind": "changes",
+      "subject": "blind-peering",
+      "prompt_chars": 739,
+      "input_tokens": 2,
+      "cache_write_tokens": 933,
+      "cache_read_tokens": 1071,
+      "output_tokens": 220,
+      "list_price_usd": 0.012086200000000002,
+      "duration_ms": 2202
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-21",
+      "prompt_chars": 8033,
+      "input_tokens": 2,
+      "cache_write_tokens": 4538,
+      "cache_read_tokens": 0,
+      "output_tokens": 1078,
+      "list_price_usd": 0.05787200000000001,
+      "duration_ms": 7805
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-22",
+      "prompt_chars": 441,
+      "input_tokens": 2,
+      "cache_write_tokens": 783,
+      "cache_read_tokens": 812,
+      "output_tokens": 268,
+      "list_price_usd": 0.0117944,
+      "duration_ms": 2576
+    }
+  ],
+  "finished": "2026-12-22T06:32:53.983Z",
+  "totals": {
+    "calls": 14,
+    "errors": 0,
+    "input_tokens": 28,
+    "cache_write_tokens": 67532,
+    "cache_read_tokens": 12593,
+    "output_tokens": 7756,
+    "list_price_usd": 0.698
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "340d6bd4cbe9f612635f216ebfc8634de3514f8c",
+  "date": "2026-12-21T23:01:02+01:00",
+  "subject": "Tidy up recoverFromRemoteProof state handling",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hypercore/commit/340d6bd4cbe9f612635f216ebfc8634de3514f8c",
+  "release": "11.43.1",
+  "files": 2,
+  "additions": 72,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "recoverFromRemoteProof rejects mismatched proofs and restores core state afterwards",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`recoverFromRemoteProof()` now returns false, without writing anything, if the proof is for a different core or fork. It also restores the previous repair mode when it finishes, and restores the previous push-only setting if recovery did not succeed.",
+    "why": "The tests check that proofs from another core or fork leave the stored tree untouched, and that the core can be appended to after a successful recovery.",
+    "why_source": "tests",
+    "for_app_developers": "Check the return value, and generate the proof from the same core at the same fork. After a failed recovery the core no longer stays in push-only mode unless it was already in it."
+  }
+}

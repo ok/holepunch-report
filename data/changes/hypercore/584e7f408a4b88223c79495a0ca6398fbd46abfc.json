@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "584e7f408a4b88223c79495a0ca6398fbd46abfc",
+  "date": "2026-12-21T13:33:09+01:00",
+  "subject": "Exclude encryption padding from snapshot byteLength (#980)",
+  "pr": 980,
+  "url": "https://github.com/holepunchto/hypercore/pull/980",
+  "release": "11.43.1",
+  "files": 2,
+  "additions": 20,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Snapshots of encrypted cores now report the correct byteLength",
+    "category": "fix",
+    "impact": "medium",
+    "what": "`byteLength` on a snapshot of an encrypted core now subtracts the per-block encryption padding, matching the live getter. `createByteStream()` on such a snapshot now completes.",
+    "why": "The snapshot path returned the raw stored size, so byte streams read past the end of the snapshot and failed with SNAPSHOT_NOT_AVAILABLE.",
+    "why_source": "commit-message",
+    "for_app_developers": "Expect smaller, correct `byteLength` values on encrypted snapshots. Remove any workaround that subtracts the padding yourself."
+  }
+}

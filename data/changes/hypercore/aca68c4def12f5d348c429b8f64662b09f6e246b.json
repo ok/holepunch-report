@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "aca68c4def12f5d348c429b8f64662b09f6e246b",
+  "date": "2026-12-21T23:11:26+01:00",
+  "subject": "Detach any-range wants when a peer is destroyed. (#977)",
+  "pr": 977,
+  "url": "https://github.com/holepunchto/hypercore/pull/977",
+  "release": "11.43.1",
+  "files": 2,
+  "additions": 32,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Closed peers are released from open seek and fork requests",
+    "category": "fix",
+    "impact": "low",
+    "what": "Destroying a peer's local wants now also detaches its any-range wants, which seeks and forks use. Previously only batch wants were released.",
+    "why": "A closed peer stayed reachable from any request that was still open, keeping it in memory.",
+    "why_source": "commit-message",
+    "for_app_developers": "No code change is needed. Apps with many short-lived peers and long-pending seeks should retain less memory."
+  }
+}

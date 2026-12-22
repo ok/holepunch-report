@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "2997de18aa8cd00aec02c59aa2502fd00e926a91",
+  "date": "2026-12-21T23:06:08+01:00",
+  "subject": "Assert error codes in tests that used t.pass (#981)",
+  "pr": 981,
+  "url": "https://github.com/holepunchto/hypercore/pull/981",
+  "release": "11.43.1",
+  "files": 1,
+  "additions": 5,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Tests now actually check error codes",
+    "category": "internal",
+    "impact": "none",
+    "what": "Five test assertions in `test/basic.js` use `t.is()` instead of `t.pass()`.",
+    "why": "`t.pass()` only takes a message, so the checks passed for any error.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

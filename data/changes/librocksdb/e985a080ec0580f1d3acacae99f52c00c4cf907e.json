@@ -1,0 +1,23 @@
+{
+  "repo": "librocksdb",
+  "sha": "e985a080ec0580f1d3acacae99f52c00c4cf907e",
+  "date": "2026-12-21T13:15:49+01:00",
+  "subject": "Expose `ttl` (#53)",
+  "pr": 53,
+  "url": "https://github.com/holepunchto/librocksdb/pull/53",
+  "release": null,
+  "files": 4,
+  "additions": 92,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `ttl` column family option controls when old files are compacted downwards",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds a `ttl` field, in seconds, to `rocksdb_column_family_options_t` and passes it to RocksDB on open. Files above the bottommost level whose keys are all older than `ttl` are compacted downwards; zero disables this, and the default `UINT64_MAX - 1` lets RocksDB pick, which is 30 days.",
+    "why": "The bindings previously gave no way to set RocksDB's `ttl`, so it always resolved to RocksDB's own 30-day choice.",
+    "why_source": "tests",
+    "for_app_developers": "Set `ttl` on the column family options to change or disable age-based compaction; it does not expire or delete keys. The default keeps the 30-day behaviour, but the field is added mid-struct, so recompile code that uses the header and initialise options with `rocksdb_column_family_options_init`."
+  }
+}

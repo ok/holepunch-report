@@ -5,7 +5,7 @@
   "subject": "`npm run make` align with make-pear-app (based on `pear-make` repo) (#3)",
   "pr": 3,
   "url": "https://github.com/holepunchto/speedtest-p2p/pull/3",
-  "release": null,
+  "release": "1.0.0",
   "files": 7,
   "additions": 50,
   "deletions": 49,

@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "e916611b09bd16ccdda6e06cf5ca7492e8c653a7",
+  "date": "2026-12-21T23:03:52+01:00",
+  "subject": "Name truncate in truncate() error messages (#982)",
+  "pr": 982,
+  "url": "https://github.com/holepunchto/hypercore/pull/982",
+  "release": "11.43.1",
+  "files": 2,
+  "additions": 17,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "truncate() errors now say \"truncate\" instead of \"append\"",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The error messages from `truncate()` on a closed session or non-writable core now refer to truncating. The error codes SESSION_CLOSED and SESSION_NOT_WRITABLE are unchanged.",
+    "why": "`truncate()` reused the `append()` messages, which made failures misleading.",
+    "why_source": "commit-message",
+    "for_app_developers": "Update any code or tests that match the old message text. Matching on `err.code` keeps working."
+  }
+}

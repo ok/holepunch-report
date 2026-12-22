@@ -1,0 +1,23 @@
+{
+  "repo": "multisig-rehearsal",
+  "sha": "67c74f46e768371104e7bae05f191059da5533d1",
+  "date": "2026-12-21T11:01:39+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/multisig-rehearsal/commit/67c74f46e768371104e7bae05f191059da5533d1",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README only",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a two-line README with the project name and description.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do; this commit contains no code."
+  }
+}

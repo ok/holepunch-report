@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "970c3663c9d468cb7a5eb7a7912834fc7f808ca7",
+  "date": "2026-12-21T22:08:14+01:00",
+  "subject": "Use session fork for encryption in atomic default sessions and fix compat key reload",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hypercore/commit/970c3663c9d468cb7a5eb7a7912834fc7f808ca7",
+  "release": "11.43.1",
+  "files": 3,
+  "additions": 69,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Atomic truncate-and-append on encrypted cores now encrypts with the new fork",
+    "category": "security",
+    "impact": "medium",
+    "what": "Default sessions, including atomic ones, now use their own fork number for encryption instead of the fork in the core header; named sessions still use the core's fork. Reloading default encryption keys after a compat change now also sets the block and blinding keys correctly, where it previously read property names that did not match the derived keys.",
+    "why": "The tests check that a block rewritten in an atomic truncate and append does not reuse the keystream of the block it replaced, and that keys reload correctly when compat changes.",
+    "why_source": "tests",
+    "for_app_developers": "Upgrade if you truncate and append to encrypted cores inside an atom. No API change is needed."
+  }
+}

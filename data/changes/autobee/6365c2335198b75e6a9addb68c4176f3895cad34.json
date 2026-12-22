@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "6365c2335198b75e6a9addb68c4176f3895cad34",
+  "date": "2026-12-21T15:34:24+01:00",
+  "subject": "add `trustedPeers` hook, tried as fast-forward candidates at the writ… (#430)",
+  "pr": 430,
+  "url": "https://github.com/holepunchto/autobee/pull/430",
+  "release": null,
+  "files": 4,
+  "additions": 307,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New optional `trustedPeers` hook lets capped untrusted peers find fast-forward targets themselves",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a `trustedPeers(reference)` option that returns the keys of every writer you trust. Once a wakeup finds an untrusted peer tracking at least half its writer cap, the hook is called and each returned writer's newest head is tried as a fast-forward candidate. Listed writers are kept open while the peer stays past half the cap, and ones not already tracked are added as fast-forward only, so they take no ordinary writer slots.",
+    "why": "Past the writer cap a fast-forward is an untrusted peer's only way forward, and previously it had to wait for a trusted writer to announce itself.",
+    "why_source": "commit-message",
+    "for_app_developers": "If your app uses `isTrusted` and may have many writers, consider implementing `trustedPeers`; without it nothing changes. Returned keys are trusted as if `isTrusted` had accepted them, and the hook can be called repeatedly, including after a fast-forward or a rejection."
+  }
+}

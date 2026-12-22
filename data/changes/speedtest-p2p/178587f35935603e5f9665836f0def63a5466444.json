@@ -5,7 +5,7 @@
   "subject": "Update README.md (#7)",
   "pr": 7,
   "url": "https://github.com/holepunchto/speedtest-p2p/pull/7",
-  "release": null,
+  "release": "1.0.0",
   "files": 1,
   "additions": 33,
   "deletions": 1,

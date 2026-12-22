@@ -1,0 +1,23 @@
+{
+  "repo": "rocksdb-native",
+  "sha": "66db35ceb5fc88a8ac72a696af028fb96f5d4259",
+  "date": "2026-12-21T13:37:29+01:00",
+  "subject": "Expose `ttl` (#147)",
+  "pr": 147,
+  "url": "https://github.com/holepunchto/rocksdb-native/pull/147",
+  "release": "3.21.2",
+  "files": 4,
+  "additions": 28,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `ttl` column family option, defaulting to 30 days",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds a `ttl` option, in seconds, that is passed through to RocksDB's own `ttl` setting. It defaults to 2592000 (30 days) and is now always set explicitly. The commit also moves the librocksdb dependency from bfd1244 to e985a08.",
+    "why": "The setting could not previously be configured from JavaScript. The commit message says only \"Expose `ttl`\", so this is inferred from the diff.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Pass `ttl` in seconds, for example `new RocksDB(dir, { ttl: 60 * 60 })`, to change it. If you do not set it, 30 days is applied; the diff does not show what value was in effect before."
+  }
+}

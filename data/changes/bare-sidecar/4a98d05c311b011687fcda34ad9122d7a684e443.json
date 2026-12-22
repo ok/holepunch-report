@@ -5,7 +5,7 @@
   "subject": "Update Bare and dependencies (#57)",
   "pr": 57,
   "url": "https://github.com/holepunchto/bare-sidecar/pull/57",
-  "release": null,
+  "release": "1.0.1",
   "files": 2,
   "additions": 66,
   "deletions": 73,

@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "907a544d12ba4f9068139b0d40012f16b1b2a4a6",
+  "date": "2026-12-21T19:18:50+01:00",
+  "subject": "Mailbox index (#431)",
+  "pr": 431,
+  "url": "https://github.com/holepunchto/autobee/pull/431",
+  "release": null,
+  "files": 15,
+  "additions": 1148,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Writers publish an encryption mailbox by default; oplog format moves to version 5",
+    "category": "breaking",
+    "impact": "high",
+    "what": "Adds a per-writer index of mailbox public keys, set through `host.addWriter(key, { mailbox })`, `db.append(value, { mailbox })` or the `mailbox` constructor option. By default a key pair is generated, stored with the local writer, exposed as `db.mailboxKeyPair`, and its public key is published with the first non-empty append if the index is out of date. New oplog messages are written as version 5, and older clients freeze a writer at its first v5 node.",
+    "why": "Writers can now signal how to share an encrypted message with them. The version bump stops older clients from applying these nodes without the mailbox index.",
+    "why_source": "commit-message",
+    "for_app_developers": "Upgrade all peers together, because older clients stop applying a writer once it appends with this version, even with `mailbox: false`. Pass `mailbox: false` to publish no key by default, and note that removing a writer deletes its mailbox."
+  }
+}

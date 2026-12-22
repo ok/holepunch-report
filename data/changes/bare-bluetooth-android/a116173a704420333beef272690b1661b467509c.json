@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth-android",
+  "sha": "a116173a704420333beef272690b1661b467509c",
+  "date": "2026-12-21T11:01:34+01:00",
+  "subject": "fix: handle pre-API 33 gatt callbacks (#126)",
+  "pr": 126,
+  "url": "https://github.com/holepunchto/bare-bluetooth-android/pull/126",
+  "release": "0.11.12",
+  "files": 1,
+  "additions": 12,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Characteristic reads and change notifications now handled on Android versions before API 33",
+    "category": "fix",
+    "impact": "high",
+    "what": "GattCallback now also overrides the older onCharacteristicRead and onCharacteristicChanged signatures, which do not receive the value as an argument. They take the value from characteristic.getValue() and forward it to the same native handlers as the newer overloads.",
+    "why": "The commit title says it handles pre-API 33 GATT callbacks; previously only the overloads that receive the value were implemented, so the older callbacks were not forwarded.",
+    "why_source": "commit-message",
+    "for_app_developers": "If your app acts as a central on devices below API 33, update to receive characteristic read results and notifications there. No code changes are needed."
+  }
+}

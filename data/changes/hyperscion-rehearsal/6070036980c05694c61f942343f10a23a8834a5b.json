@@ -1,0 +1,23 @@
+{
+  "repo": "hyperscion-rehearsal",
+  "sha": "6070036980c05694c61f942343f10a23a8834a5b",
+  "date": "2026-12-21T11:01:20+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hyperscion-rehearsal/commit/6070036980c05694c61f942343f10a23a8834a5b",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a README only",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a two-line README with the project name and a one-line description.",
+    "why": "Sets up the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do; this commit contains no code."
+  }
+}

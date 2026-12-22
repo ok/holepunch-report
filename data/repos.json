@@ -11,7 +11,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-19T10:57:33Z"
+    "pushed_at": "2026-12-21T21:57:04Z"
   },
   "awesome-pears": {
     "description": "Official collection of awesome things regarding Pears",
@@ -32,7 +32,7 @@
     "language": "C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-18T19:40:13Z"
+    "pushed_at": "2026-12-21T11:57:28Z"
   },
   "bare-abort": {
     "description": "Cause abnormal program termination and generate a crash report",
@@ -116,14 +116,14 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-20T22:02:54Z"
+    "pushed_at": "2026-12-21T12:56:36Z"
   },
   "bare-bluetooth-android": {
     "description": "Android Bluetooth bindings for Bare",
     "language": "C++",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-18T17:10:10Z"
+    "pushed_at": "2026-12-21T12:26:46Z"
   },
   "bare-bluetooth-apple": {
     "description": "CoreBluetooth bindings for Bare",
@@ -1012,7 +1012,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-20T17:28:32Z"
+    "pushed_at": "2026-12-21T12:26:11Z"
   },
   "bare-sidecar-dotnet": {
     "description": "Start and manage Bare sidecar processes from .NET",
@@ -1509,7 +1509,7 @@
     "language": "Dockerfile",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-17T20:17:10Z"
+    "pushed_at": "2026-12-22T04:06:41Z"
   },
   "blind-peer-muxer": {
     "description": "Protomux channel muxer for blind peers",
@@ -1530,7 +1530,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-21T06:20:40Z"
+    "pushed_at": "2026-12-21T07:59:21Z"
   },
   "blind-peering-cli": {
     "description": "CLI for blind-peering",
@@ -1705,7 +1705,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-08T12:39:26Z"
+    "pushed_at": "2026-12-21T17:17:46Z"
   },
   "compact-encoding-dart": {
     "description": "Compact encoding schemes for Dart with the same ABI as https://github.com/holepunchto/compact-encoding",
@@ -1810,7 +1810,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-17T14:40:33Z"
+    "pushed_at": "2026-12-21T17:10:14Z"
   },
   "dl-native": {
     "description": "Dynamic library JavaScript bindings for Node.js",
@@ -2062,7 +2062,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-18T20:54:03Z"
+    "pushed_at": "2026-12-21T22:15:24Z"
   },
   "hypercore-sign": {
     "description": "Sign and verify Hypercores",
@@ -2139,7 +2139,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-18T00:41:50Z"
+    "pushed_at": "2026-12-22T02:09:04Z"
   },
   "hyperlogger": {
     "description": "Small, hardened logger for Holepunch modules, silent until the app turns it on",
@@ -2176,6 +2176,13 @@
     "default_branch": "main",
     "pushed_at": "2026-11-28T22:52:18Z"
   },
+  "hyperscion-rehearsal": {
+    "description": "Rehearse hyperscion (hs) workflows in a simulated terminal",
+    "language": null,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-21T10:01:20Z"
+  },
   "hyperswarm-stats": {
     "description": "Stats for Hyperswarm and the connections it swarms, with Prometheus support",
     "language": "JavaScript",
@@ -2188,7 +2195,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-20T21:17:06Z"
+    "pushed_at": "2026-12-21T15:30:23Z"
   },
   "hypertele-server-docker": {
     "description": "Docker image for hypertele server",
@@ -2440,7 +2447,7 @@
     "language": "C++",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-01T11:55:06Z"
+    "pushed_at": "2026-12-21T12:15:52Z"
   },
   "librpc": {
     "description": "Low-level RPC codec implemented in C for wide language support",
@@ -2540,6 +2547,13 @@
     "default_branch": "main",
     "pushed_at": "2026-11-26T11:13:53Z"
   },
+  "multisig-rehearsal": {
+    "description": "Rehearse a Pear app's move to multisig in a simulated terminal",
+    "language": null,
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-21T10:01:40Z"
+  },
   "musl-sysroot": {
     "description": "Prebuilt musl sysroots for the llvm-runtime compiler",
     "language": "CMake",
@@ -2580,7 +2594,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-19T16:45:33Z"
+    "pushed_at": "2026-12-21T11:19:33Z"
   },
   "pear-ci": {
     "description": "Stateless stage for pear-runtime apps",
@@ -2608,7 +2622,7 @@
     "language": null,
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-18T19:24:56Z"
+    "pushed_at": "2026-12-21T15:56:42Z"
   },
   "pear-install": {
     "description": "Install Pear and Pear Applications",
@@ -2629,7 +2643,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-15T19:54:03Z"
+    "pushed_at": "2026-12-21T11:17:42Z"
   },
   "pear-mobile": {
     "description": "Embeddable Pear runtime for mobile applications",
@@ -2755,7 +2769,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-10T07:54:11Z"
+    "pushed_at": "2026-12-21T12:58:16Z"
   },
   "rpc": {
     "description": "RPC over the Hyperswarm DHT",
@@ -2832,7 +2846,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-18T15:50:47Z"
+    "pushed_at": "2026-12-21T23:23:58Z"
   },
   "sqlite3-native": {
     "description": "Asynchronous SQLite3 bindings for JavaScript with VFS support",

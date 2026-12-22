@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-21",
+  "headline": "Autobee moves to oplog version 5 with writer mailboxes on by default, and Hypercore 11.43.1 brings encryption, proof and snapshot fixes",
+  "overview": "Autobee has a breaking oplog format change: writers now publish an encryption mailbox by default, so all peers need to upgrade together. Hypercore 11.43.1 fixes encryption in atomic truncate-and-append, corrects byteLength on encrypted snapshots, and tightens proof checking and recovery. On Android, bare-bluetooth-android 0.11.12 handles characteristic reads and notifications below API 33 and can notify a single subscribed device. dht-rpc's destroy() no longer rejects after a failed bind, and rocksdb-native 3.21.2 adds a ttl option.",
+  "highlights": [
+    {
+      "repo": "autobee",
+      "sha": "907a544d12ba4f9068139b0d40012f16b1b2a4a6",
+      "reason": "Older clients stop applying a writer once it appends with this version, even with `mailbox: false`, so all peers must be upgraded together."
+    },
+    {
+      "repo": "hypercore",
+      "sha": "970c3663c9d468cb7a5eb7a7912834fc7f808ca7",
+      "reason": "Apps that truncate and append to encrypted cores inside an atom should upgrade so the new blocks are encrypted with the new fork."
+    },
+    {
+      "repo": "bare-bluetooth-android",
+      "sha": "a116173a704420333beef272690b1661b467509c",
+      "reason": "Apps acting as a central on Android versions before API 33 need this update to receive characteristic read results and notifications."
+    },
+    {
+      "repo": "hypercore",
+      "sha": "584e7f408a4b88223c79495a0ca6398fbd46abfc",
+      "reason": "Encrypted snapshots now report a smaller, correct `byteLength`, so any workaround that subtracts the padding should be removed."
+    },
+    {
+      "repo": "dht-rpc",
+      "sha": "2a4a5c2466fd36bb0f67d9d986c5744998912502",
+      "reason": "destroy() no longer rejects after a failed bind, so errors such as EADDRINUSE must be detected through bind() or fullyBootstrapped()."
+    },
+    {
+      "repo": "hypercore",
+      "sha": "340d6bd4cbe9f612635f216ebfc8634de3514f8c",
+      "reason": "recoverFromRemoteProof now rejects mismatched proofs, so callers should check its return value and generate proofs from the same core at the same fork."
+    },
+    {
+      "repo": "hypercore",
+      "sha": "abeae442b20c5083a326c10ae6f363ecbd3eaa22",
+      "reason": "Sparsely replicated cores should no longer have valid proofs treated as conflicts when local tree roots are missing."
+    },
+    {
+      "repo": "autobee",
+      "sha": "6365c2335198b75e6a9addb68c4176f3895cad34",
+      "reason": "Apps that use `isTrusted` with many writers can implement the optional `trustedPeers` hook so capped untrusted peers find fast-forward targets themselves."
+    }
+  ],
+  "stats": {
+    "changes": 21,
+    "repos": 11,
+    "by_impact": {
+      "medium": 9,
+      "high": 2,
+      "none": 4,
+      "low": 6
+    },
+    "by_category": {
+      "feature": 5,
+      "breaking": 1,
+      "fix": 5,
+      "internal": 4,
+      "behaviour-change": 4,
+      "security": 2
+    }
+  },
+  "model": "opus"
+}

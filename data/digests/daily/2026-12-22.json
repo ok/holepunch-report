@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-22",
+  "headline": "Quiet day: blind-peer-docker 1.18.0-r5 raises its minimum hypercore version to 11.43.1",
+  "overview": "The only summarised change today is an internal, low-impact dependency update in blind-peer-docker. Release 1.18.0-r5 raises the minimum hypercore version to 11.43.1 and adds explicit storage dependency versions. If you run the blind-peer Docker image, images built from this commit use the newer Hypercore stack; the diff shows no configuration or blind-peer-cli version range changes.",
+  "highlights": [],
+  "stats": {
+    "changes": 1,
+    "repos": 1,
+    "by_impact": {
+      "low": 1
+    },
+    "by_category": {
+      "internal": 1
+    }
+  },
+  "model": "opus"
+}

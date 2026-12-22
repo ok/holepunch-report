@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "a0cd32c4ae05e25bdb3561c33714b5bfb0da92ee",
+  "date": "2026-12-21T23:01:02+01:00",
+  "subject": "Clean up fork requests when no peer is on that fork",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hypercore/commit/a0cd32c4ae05e25bdb3561c33714b5bfb0da92ee",
+  "release": "11.43.1",
+  "files": 2,
+  "additions": 72,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Replicator drops pending fork requests that no connected peer is on",
+    "category": "fix",
+    "impact": "low",
+    "what": "Pending reorg entries without an active batch are now removed when no connected peer reports that fork, checked on peer disconnect and fork updates. Incoming reorg data without a verified upgrade no longer creates a new entry.",
+    "why": "The test shows that entries should not remain after a peer sends data for many forks, moves to another fork or disconnects.",
+    "why_source": "tests",
+    "for_app_developers": "No code change is needed. Long-running replicating processes no longer accumulate these stale entries."
+  }
+}

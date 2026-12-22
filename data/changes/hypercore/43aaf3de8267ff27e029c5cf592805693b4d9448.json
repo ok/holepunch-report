@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "43aaf3de8267ff27e029c5cf592805693b4d9448",
+  "date": "2026-12-21T23:01:02+01:00",
+  "subject": "Include node size in tree node comparisons",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hypercore/commit/43aaf3de8267ff27e029c5cf592805693b4d9448",
+  "release": "11.43.1",
+  "files": 2,
+  "additions": 76,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Merkle proof checks now compare node size as well as hash",
+    "category": "security",
+    "impact": "low",
+    "what": "Verifying a proof against a stored tree node now throws INVALID_CHECKSUM if the node's size differs, even when the hash matches. Reorg updates likewise ignore nodes whose size does not match.",
+    "why": "Previously only hashes were compared, so a proof node with a wrong size could pass these checks.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action is needed for valid proofs. Proofs with incorrect node sizes that were previously accepted are now rejected."
+  }
+}

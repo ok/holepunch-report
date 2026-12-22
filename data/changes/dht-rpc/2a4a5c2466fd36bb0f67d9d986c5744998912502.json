@@ -1,0 +1,23 @@
+{
+  "repo": "dht-rpc",
+  "sha": "2a4a5c2466fd36bb0f67d9d986c5744998912502",
+  "date": "2026-12-21T17:56:14+01:00",
+  "subject": "fix(io): close the network interfaces watcher when the bind fails (#154)",
+  "pr": 154,
+  "url": "https://github.com/holepunchto/dht-rpc/pull/154",
+  "release": null,
+  "files": 2,
+  "additions": 22,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "destroy() no longer rejects after a failed bind, and closes the network interfaces watcher",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Destroying a node whose socket bind failed now ignores the bind error and completes cleanup, including closing the network interfaces watcher. Cleanup also tolerates server and client sockets that were never created.",
+    "why": "Previously the bind error was rethrown inside destroy, so cleanup was skipped and the network interfaces watcher was left open. The error is ignored there because it already reaches callers through bind() and fullyBootstrapped().",
+    "why_source": "code-comments",
+    "for_app_developers": "You can call destroy() to clean up after a bind failure such as EADDRINUSE without it rejecting with that error. Detect bind failures through bind() or fullyBootstrapped(), not destroy()."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-bluetooth",
+  "sha": "cbfbcc985e55992a54560c16c3c57fa7437441d1",
+  "date": "2026-12-21T13:31:47+01:00",
+  "subject": "feat: expose Android notifyCharacteristicChanged (#55)",
+  "pr": 55,
+  "url": "https://github.com/holepunchto/bare-bluetooth/pull/55",
+  "release": "0.6.12",
+  "files": 4,
+  "additions": 26,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Android servers can send a notification or indication to a single device",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `server.notifyCharacteristicChanged(deviceAddress, characteristic, confirm, data)` on Android, with README docs and type definitions. It returns `true` if the send was requested and `false` if the native server is not available. The `bare-bluetooth-android` dependency moves from ^0.11.6 to ^0.11.12.",
+    "why": "The Android `updateValue` wrapper passes only the characteristic and data to the native layer, so it gave no way to pick one device or choose between an indication and a notification.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "On Android, pass a `peer` from the `subscribe` event as `deviceAddress`, and set `confirm` to `true` for an indication or `false` for a notification. The method is `undefined` on other platforms, so check that it exists before calling it in cross-platform code."
+  }
+}

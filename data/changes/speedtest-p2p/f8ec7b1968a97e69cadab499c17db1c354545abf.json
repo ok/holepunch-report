@@ -5,7 +5,7 @@
   "subject": "add pear.json (#4)",
   "pr": 4,
   "url": "https://github.com/holepunchto/speedtest-p2p/pull/4",
-  "release": null,
+  "release": "1.0.0",
   "files": 1,
   "additions": 13,
   "deletions": 0,

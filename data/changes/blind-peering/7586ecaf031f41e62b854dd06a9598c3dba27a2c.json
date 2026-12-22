@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peering",
+  "sha": "7586ecaf031f41e62b854dd06a9598c3dba27a2c",
+  "date": "2026-12-21T08:59:18+01:00",
+  "subject": "ready core (#139)",
+  "pr": 139,
+  "url": "https://github.com/holepunchto/blind-peering/pull/139",
+  "release": null,
+  "files": 1,
+  "additions": 1,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Notifications test waits for the core to be ready before joining a peer",
+    "category": "internal",
+    "impact": "none",
+    "what": "A notifications test now awaits `copy.ready()` before calling `swarm2.joinPeer()`.",
+    "why": "The added comment says that for passive stores, the core needs to be ready before joining.",
+    "why_source": "code-comments",
+    "for_app_developers": "No action needed, as only a test changed."
+  }
+}

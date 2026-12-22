@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "abeae442b20c5083a326c10ae6f363ecbd3eaa22",
+  "date": "2026-12-21T22:13:06+01:00",
+  "subject": "Skip tree comparison in checkConflict when local roots are unavailable",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hypercore/commit/abeae442b20c5083a326c10ae6f363ecbd3eaa22",
+  "release": "11.43.1",
+  "files": 2,
+  "additions": 55,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Valid proofs are no longer treated as conflicts when local tree roots are missing",
+    "category": "fix",
+    "impact": "medium",
+    "what": "`checkConflict` now returns false when the local roots at the proof's length are not in storage, instead of comparing the remote tree hash against an empty set of roots.",
+    "why": "A sparse core may lack the roots for a given length, and the test shows that a valid proof at such a length must not count as a conflict or freeze the core.",
+    "why_source": "tests",
+    "for_app_developers": "Sparsely replicated cores should no longer hit this false conflict. No code change is needed."
+  }
+}
