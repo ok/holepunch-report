@@ -1,0 +1,23 @@
+{
+  "repo": "multisig-rehearsal",
+  "sha": "5bc48151b306eae626b31f05fefea0e44d9afe95",
+  "date": "2026-12-22T16:27:03-06:00",
+  "subject": "rebase main",
+  "pr": null,
+  "url": "https://github.com/holepunchto/multisig-rehearsal/commit/5bc48151b306eae626b31f05fefea0e44d9afe95",
+  "release": null,
+  "files": 22,
+  "additions": 5542,
+  "deletions": 0,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "First version of the multisig rehearsal: practise moving a Pear app to multisig in a fake terminal",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds the whole tool: a simulated terminal that accepts real `pear` commands, checks them against command definitions adapted from pear 3.8.1, and fakes their effects on a made-up network. A sixteen-step course covers a single-key release, signing keys and `pear.json`, the bridge release, a routine multisig release, and a repeat without hints. It also has tab completion, saved progress, and a `report` command that writes the session to a JSON file.",
+    "why": "The README says it is for practising the order of operations, including mistakes that real pear accepts silently, and for finding where the multisig flow loses people.",
+    "why_source": "code-comments",
+    "for_app_developers": "Run `npm install` and `npm start` to practise the migration before doing it for real; nothing is staged, seeded or signed. At this commit bare-rehearsal is a `file:` dependency, so it must be cloned next to this folder first."
+  }
+}

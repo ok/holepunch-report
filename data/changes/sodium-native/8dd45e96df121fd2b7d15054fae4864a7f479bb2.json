@@ -1,0 +1,23 @@
+{
+  "repo": "sodium-native",
+  "sha": "8dd45e96df121fd2b7d15054fae4864a7f479bb2",
+  "date": "2026-12-22T09:56:44+01:00",
+  "subject": "feat: add crypto_box beforenm and afternm (#262)",
+  "pr": 262,
+  "url": "https://github.com/holepunchto/sodium-native/pull/262",
+  "release": "5.3.0",
+  "files": 3,
+  "additions": 255,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add crypto_box functions that reuse a precomputed shared key",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `crypto_box_beforenm` to compute a shared key from a public and secret key, and `crypto_box_easy_afternm` and `crypto_box_open_easy_afternm` to encrypt and decrypt with it. Also adds the `crypto_box_BEFORENMBYTES` constant.",
+    "why": "To expose libsodium's precomputed-key interface, which lets callers derive the shared key once and use it for multiple messages.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you exchange many messages with the same peer, call `crypto_box_beforenm` once and reuse the key; the output is identical to `crypto_box_easy`. `crypto_box_open_easy_afternm` returns `false` on failed authentication instead of throwing, so check its result."
+  }
+}

@@ -5,7 +5,7 @@
   "subject": "Handle `__proto__` in `any` and `record` (#109)",
   "pr": 109,
   "url": "https://github.com/holepunchto/compact-encoding/pull/109",
-  "release": null,
+  "release": "3.7.2",
   "files": 2,
   "additions": 57,
   "deletions": 30,

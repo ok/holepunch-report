@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rehearsal",
+  "sha": "7f6e1209018d5102a48f14d36ed20cdb24896a82",
+  "date": "2026-12-22T15:39:31+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rehearsal/commit/7f6e1209018d5102a48f14d36ed20cdb24896a82",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a two-line README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README with the project name and one-line description.",
+    "why": "Creates the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing to do; there is no code in this commit."
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "started": "2026-12-23T06:32:58.097Z",
+  "since": "2026-12-22T06:32:15.991Z",
+  "until": "2026-12-23T06:32:58.097Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "cmake-toolchains",
+      "prompt_chars": 17313,
+      "input_tokens": 2,
+      "cache_write_tokens": 10940,
+      "cache_read_tokens": 0,
+      "output_tokens": 522,
+      "list_price_usd": 0.097968,
+      "duration_ms": 4280
+    },
+    {
+      "kind": "changes",
+      "subject": "hypercore",
+      "prompt_chars": 31419,
+      "input_tokens": 2,
+      "cache_write_tokens": 15261,
+      "cache_read_tokens": 0,
+      "output_tokens": 456,
+      "list_price_usd": 0.131216,
+      "duration_ms": 4293
+    },
+    {
+      "kind": "changes",
+      "subject": "multisig-rehearsal",
+      "prompt_chars": 102817,
+      "input_tokens": 2,
+      "cache_write_tokens": 42906,
+      "cache_read_tokens": 0,
+      "output_tokens": 718,
+      "list_price_usd": 0.357616,
+      "duration_ms": 6014
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-rehearsal",
+      "prompt_chars": 100581,
+      "input_tokens": 2,
+      "cache_write_tokens": 38303,
+      "cache_read_tokens": 1071,
+      "output_tokens": 574,
+      "list_price_usd": 0.31812619999999997,
+      "duration_ms": 4815
+    },
+    {
+      "kind": "changes",
+      "subject": "blind-peer-docker",
+      "prompt_chars": 624,
+      "input_tokens": 2,
+      "cache_write_tokens": 933,
+      "cache_read_tokens": 1071,
+      "output_tokens": 291,
+      "list_price_usd": 0.013506200000000001,
+      "duration_ms": 2821
+    },
+    {
+      "kind": "changes",
+      "subject": "react-native-bare",
+      "prompt_chars": 97903,
+      "input_tokens": 2,
+      "cache_write_tokens": 44986,
+      "cache_read_tokens": 1071,
+      "output_tokens": 569,
+      "list_price_usd": 0.3714902,
+      "duration_ms": 4827
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-native-doctor",
+      "prompt_chars": 11627,
+      "input_tokens": 2,
+      "cache_write_tokens": 5934,
+      "cache_read_tokens": 1071,
+      "output_tokens": 500,
+      "list_price_usd": 0.0576942,
+      "duration_ms": 4785
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-rehearsal",
+      "prompt_chars": 104477,
+      "input_tokens": 2,
+      "cache_write_tokens": 41371,
+      "cache_read_tokens": 1071,
+      "output_tokens": 663,
+      "list_price_usd": 0.3444502,
+      "duration_ms": 5702
+    },
+    {
+      "kind": "changes",
+      "subject": "hypertracker",
+      "prompt_chars": 649,
+      "input_tokens": 2,
+      "cache_write_tokens": 956,
+      "cache_read_tokens": 1071,
+      "output_tokens": 287,
+      "list_price_usd": 0.0136102,
+      "duration_ms": 2783
+    },
+    {
+      "kind": "changes",
+      "subject": "compact-encoding",
+      "prompt_chars": 5084,
+      "input_tokens": 2,
+      "cache_write_tokens": 3393,
+      "cache_read_tokens": 1071,
+      "output_tokens": 520,
+      "list_price_usd": 0.0377662,
+      "duration_ms": 4493
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-ndk",
+      "prompt_chars": 5999,
+      "input_tokens": 2,
+      "cache_write_tokens": 3452,
+      "cache_read_tokens": 1071,
+      "output_tokens": 603,
+      "list_price_usd": 0.0398982,
+      "duration_ms": 4923
+    },
+    {
+      "kind": "changes",
+      "subject": "sodium-native",
+      "prompt_chars": 106566,
+      "input_tokens": 2,
+      "cache_write_tokens": 63966,
+      "cache_read_tokens": 1071,
+      "output_tokens": 1090,
+      "list_price_usd": 0.5337502,
+      "duration_ms": 8756
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-22",
+      "prompt_chars": 8416,
+      "input_tokens": 2,
+      "cache_write_tokens": 4813,
+      "cache_read_tokens": 0,
+      "output_tokens": 1237,
+      "list_price_usd": 0.063252,
+      "duration_ms": 8688
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-23",
+      "prompt_chars": 435,
+      "input_tokens": 2,
+      "cache_write_tokens": 769,
+      "cache_read_tokens": 812,
+      "output_tokens": 312,
+      "list_price_usd": 0.012562400000000001,
+      "duration_ms": 2739
+    }
+  ],
+  "finished": "2026-12-23T06:33:40.750Z",
+  "totals": {
+    "calls": 14,
+    "errors": 0,
+    "input_tokens": 28,
+    "cache_write_tokens": 277983,
+    "cache_read_tokens": 10451,
+    "output_tokens": 8342,
+    "list_price_usd": 2.3929
+  }
+}

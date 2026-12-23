@@ -1,0 +1,23 @@
+{
+  "repo": "sodium-native",
+  "sha": "3884c49c0fd1793da4b51f7e4fe8fc89216cb374",
+  "date": "2026-12-22T07:45:13+01:00",
+  "subject": "Add `crypto_aead_aegis256_*` bindings (#261)",
+  "pr": 261,
+  "url": "https://github.com/holepunchto/sodium-native/pull/261",
+  "release": "5.3.0",
+  "files": 5,
+  "additions": 946,
+  "deletions": 0,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Add AEGIS-256 authenticated encryption bindings",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `crypto_aead_aegis256_keygen`, `encrypt`, `decrypt`, `encrypt_detached` and `decrypt_detached`, plus the matching size constants.",
+    "why": "To expose libsodium's AEGIS-256 cipher alongside the existing ChaCha20-Poly1305 AEAD bindings.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "AEGIS-256 is now available as another AEAD option; pass `null` for `nsec` and size buffers with the `crypto_aead_aegis256_*` constants. Decryption throws 'could not verify data' if the ciphertext, tag, nonce or additional data does not match."
+  }
+}

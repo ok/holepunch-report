@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rehearsal",
+  "sha": "f0e9640586abf278ce289fc5a50371b5a8ff5603",
+  "date": "2026-12-22T13:02:02-06:00",
+  "subject": "1.0.0 publish (#1)",
+  "pr": 1,
+  "url": "https://github.com/holepunchto/bare-rehearsal/pull/1",
+  "release": null,
+  "files": 4,
+  "additions": 63,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Version set to 1.0.0, with CI and npm publish workflows added",
+    "category": "internal",
+    "impact": "none",
+    "what": "Sets the version to 1.0.0, adds the repository field and CI and publish workflows, and widens the test screen for macOS.",
+    "why": "To prepare the 1.0.0 publish and fix a test on macOS.",
+    "why_source": "commit-message",
+    "for_app_developers": "No code changes are needed, but note that Windows is not supported yet and its CI job is disabled."
+  }
+}

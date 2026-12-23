@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "239c202a0999498d960b3369e7fc79e655ebdc95",
+  "date": "2026-12-22T13:23:36+01:00",
+  "subject": "Make focus tests independent of touch mode (#43)",
+  "pr": 43,
+  "url": "https://github.com/holepunchto/bare-ndk/pull/43",
+  "release": "0.4.5",
+  "files": 4,
+  "additions": 18,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Views gain setFocusableInTouchMode()",
+    "category": "feature",
+    "impact": "low",
+    "what": "Adds `setFocusableInTouchMode(focusable)` to `NDKView`, bound to Android's method of the same name, with a TypeScript declaration. It returns the view for chaining. The focus tests were also adjusted to pass whether or not the device is in touch mode.",
+    "why": "The focus tests depended on touch mode: once the screen has been touched, Android only gives focus to views made for it, so a view such as `ScrollView` refuses focus.",
+    "why_source": "code-comments",
+    "for_app_developers": "Call `setFocusableInTouchMode(true)` on views such as `ScrollView` that need to take focus after the screen has been touched. Existing code is unaffected."
+  }
+}

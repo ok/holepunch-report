@@ -5,7 +5,7 @@
   "subject": "Unpin deps, fix package.json, bump hyper-cmd-lib-keys (#4)",
   "pr": 4,
   "url": "https://github.com/holepunchto/hypertele/pull/4",
-  "release": null,
+  "release": "1.2.0",
   "files": 1,
   "additions": 11,
   "deletions": 11,

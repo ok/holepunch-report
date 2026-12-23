@@ -11,7 +11,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-21T21:57:04Z"
+    "pushed_at": "2026-12-23T02:35:02Z"
   },
   "awesome-pears": {
     "description": "Official collection of awesome things regarding Pears",
@@ -669,7 +669,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-18T08:59:46Z"
+    "pushed_at": "2026-12-22T14:27:04Z"
   },
   "bare-native-query": {
     "description": "Query the nodes of a bare-native tree by what they show",
@@ -704,7 +704,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-09T09:44:34Z"
+    "pushed_at": "2026-12-22T12:54:52Z"
   },
   "bare-node-fetch": {
     "description": "Cross runtime fetch module",
@@ -852,6 +852,13 @@
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-03T07:18:47Z"
+  },
+  "bare-rehearsal": {
+    "description": "Build terminal rehearsals on bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-22T19:09:56Z"
   },
   "bare-rpc": {
     "description": "https://github.com/holepunchto/librpc ABI compatible RPC for Bare",
@@ -1509,7 +1516,7 @@
     "language": "Dockerfile",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-22T04:06:41Z"
+    "pushed_at": "2026-12-22T13:42:04Z"
   },
   "blind-peer-muxer": {
     "description": "Protomux channel muxer for blind peers",
@@ -1698,14 +1705,14 @@
     "language": "CMake",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-15T08:58:10Z"
+    "pushed_at": "2026-12-22T21:19:55Z"
   },
   "compact-encoding": {
     "description": "A series of compact encoding schemes for building small and fast parsers and serializers",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-21T17:17:46Z"
+    "pushed_at": "2026-12-22T12:53:44Z"
   },
   "compact-encoding-dart": {
     "description": "Compact encoding schemes for Dart with the same ABI as https://github.com/holepunchto/compact-encoding",
@@ -1901,7 +1908,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-25T15:21:01Z"
+    "pushed_at": "2026-12-23T05:32:17Z"
   },
   "hello-pear-bare-tui": {
     "description": "TUI mode Pear Runtime CLI boilerplate using Bare with OTA updater support",
@@ -2062,7 +2069,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-21T22:15:24Z"
+    "pushed_at": "2026-12-22T18:48:01Z"
   },
   "hypercore-sign": {
     "description": "Sign and verify Hypercores",
@@ -2195,7 +2202,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-21T15:30:23Z"
+    "pushed_at": "2026-12-22T09:41:42Z"
   },
   "hypertele-server-docker": {
     "description": "Docker image for hypertele server",
@@ -2209,7 +2216,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-09T09:56:07Z"
+    "pushed_at": "2026-12-22T11:24:00Z"
   },
   "instrumented-dht-node": {
     "description": "A DHT node exposing Prometheus metrics",
@@ -2549,10 +2556,10 @@
   },
   "multisig-rehearsal": {
     "description": "Rehearse a Pear app's move to multisig in a simulated terminal",
-    "language": null,
+    "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-21T10:01:40Z"
+    "pushed_at": "2026-12-23T03:16:59Z"
   },
   "musl-sysroot": {
     "description": "Prebuilt musl sysroots for the llvm-runtime compiler",
@@ -2594,7 +2601,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-21T11:19:33Z"
+    "pushed_at": "2026-12-23T03:05:13Z"
   },
   "pear-ci": {
     "description": "Stateless stage for pear-runtime apps",
@@ -2622,7 +2629,7 @@
     "language": null,
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-21T15:56:42Z"
+    "pushed_at": "2026-12-22T15:56:38Z"
   },
   "pear-install": {
     "description": "Install Pear and Pear Applications",
@@ -2636,7 +2643,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-15T15:26:25Z"
+    "pushed_at": "2026-12-22T15:46:39Z"
   },
   "pear-make": {
     "description": "Pear CLI app for building Pear CLI apps",
@@ -2750,6 +2757,13 @@
     "default_branch": "main",
     "pushed_at": "2026-10-27T16:22:47Z"
   },
+  "react-native-bare": {
+    "description": "Bare for React Native",
+    "language": "C++",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-22T15:27:32Z"
+  },
   "react-native-bare-kit": {
     "description": "https://github.com/holepunchto/bare-kit for React Native",
     "language": "C++",
@@ -2839,7 +2853,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-04T18:58:35Z"
+    "pushed_at": "2026-12-22T09:54:23Z"
   },
   "speedtest-p2p": {
     "description": "Pear TUI app for testing peer-to-peer network speeds",

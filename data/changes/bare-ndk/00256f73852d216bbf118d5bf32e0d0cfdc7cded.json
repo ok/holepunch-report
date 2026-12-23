@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ndk",
+  "sha": "00256f73852d216bbf118d5bf32e0d0cfdc7cded",
+  "date": "2026-12-22T13:31:29+01:00",
+  "subject": "Retain the JNI registry for the NDK state (#42)",
+  "pr": 42,
+  "url": "https://github.com/holepunchto/bare-ndk/pull/42",
+  "release": "0.4.5",
+  "files": 3,
+  "additions": 44,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Retain the JNI registry for the lifetime of the NDK state",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The NDK state now calls `bare_jni_registry_retain` on the JNI registry when it is created. A new post-test step relaunches the test app, closes it with the back key and fails unless Android records that the process exited by itself.",
+    "why": "The state stored the registry without retaining it. The accompanying test suggests this could stop an app from tearing down cleanly, which earlier test runs missed because they force-stopped the app.",
+    "why_source": "tests",
+    "for_app_developers": "No code changes are needed. Update if your Android app ends abnormally when the user closes it, as the new test covers that scenario."
+  }
+}

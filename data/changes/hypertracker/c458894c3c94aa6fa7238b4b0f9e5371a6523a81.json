@@ -1,0 +1,23 @@
+{
+  "repo": "hypertracker",
+  "sha": "c458894c3c94aa6fa7238b4b0f9e5371a6523a81",
+  "date": "2026-12-22T18:18:21+07:00",
+  "subject": "bump hyperdb to next major (#45)",
+  "pr": 45,
+  "url": "https://github.com/holepunchto/hypertracker/pull/45",
+  "release": "2.5.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "HyperDB dependency upgraded from v6 to v7",
+    "category": "internal",
+    "impact": "low",
+    "what": "The hyperdb dependency range moves from ^6.6.3 to ^7.0.0. No hypertracker source code changes in this commit.",
+    "why": "To move hypertracker onto the next major version of hyperdb; the commit gives no further reason.",
+    "why_source": "commit-message",
+    "for_app_developers": "If your app also depends on hyperdb v6, expect a second major version in your dependency tree. Check the hyperdb v7 release notes before upgrading, as this commit does not describe what changed there."
+  }
+}

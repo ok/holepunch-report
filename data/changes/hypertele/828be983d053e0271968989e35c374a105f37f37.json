@@ -5,7 +5,7 @@
   "subject": "Use Prettier and lunte + no lockfile + cleanup CI (#2)",
   "pr": 2,
   "url": "https://github.com/holepunchto/hypertele/pull/2",
-  "release": null,
+  "release": "1.2.0",
   "files": 11,
   "additions": 114,
   "deletions": 7644,

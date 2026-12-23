@@ -1,0 +1,23 @@
+{
+  "repo": "react-native-bare",
+  "sha": "35602642f678483f1e4dcecac93fc8fd12950960",
+  "date": "2026-12-22T16:27:27+01:00",
+  "subject": ":rocket:",
+  "pr": null,
+  "url": "https://github.com/holepunchto/react-native-bare/commit/35602642f678483f1e4dcecac93fc8fd12950960",
+  "release": null,
+  "files": 51,
+  "additions": 3228,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First implementation: run Bare processes on the React Native JavaScript thread (iOS and Android)",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds a `Bare` class, a streamx duplex stream that starts a Bare process from a file path or in-memory source and exchanges bytes with `Bare.IPC` inside it. The process runs on the React Native JavaScript thread, with its event loop driven by that thread's existing run loop. It also adds `suspend`, `wakeup`, `unsuspend`, `update` and `terminate`, and started processes automatically suspend when the app goes to the background and unsuspend when it becomes active.",
+    "why": "It lets React Native apps run Bare using the run loop that is already there, according to the README.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Create a process with `new Bare()`, call `start(filename, source)`, and use the stream to talk to `Bare.IPC`; Android needs minSdk 29, and the package version is still 0.0.0. Because the process shares the JavaScript thread, long synchronous work in it will block your app's JavaScript."
+  }
+}

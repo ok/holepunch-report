@@ -5,7 +5,7 @@
   "subject": "Use `libnapish` (#257)",
   "pr": 257,
   "url": "https://github.com/holepunchto/sodium-native/pull/257",
-  "release": null,
+  "release": "5.3.0",
   "files": 2,
   "additions": 4,
   "deletions": 18,

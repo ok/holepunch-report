@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-toolchains",
+  "sha": "48b9fd8c51e27fe76fe1f54bee4c7c65bc40f605",
+  "date": "2026-12-22T21:33:26+01:00",
+  "subject": "Support FreeRTOS semihosting tests (#72)",
+  "pr": 72,
+  "url": "https://github.com/holepunchto/cmake-toolchains/pull/72",
+  "release": null,
+  "files": 9,
+  "additions": 326,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Run FreeRTOS tests on a real RP2350 board through OpenOCD",
+    "category": "feature",
+    "impact": "low",
+    "what": "The `freertos-armv8m` toolchain accepts `-DFREERTOS_BOARD=rp2350`, which makes CTest write each test to the board's flash and run it there through a debug probe and OpenOCD, using semihosting for console, command line and exit status. `FREERTOS_OPENOCD_HOST` runs OpenOCD on another machine over SSH, and `FREERTOS_OPENOCD_SERIAL` selects a probe when several are attached. Setting both `FREERTOS_QEMU` and `FREERTOS_BOARD`, or naming an unknown board, is a configure error.",
+    "why": "FreeRTOS tests could previously run only under QEMU; this lets them run on real hardware.",
+    "why_source": "code-comments",
+    "for_app_developers": "To test on a Raspberry Pi Pico 2, configure with `--toolchain freertos-armv8m.cmake -DFREERTOS_BOARD=rp2350`, with a CMSIS-DAP probe and an `openocd` on `PATH` that supports the board. Remote hosts need passwordless SSH, and a remote run first stops matching OpenOCD processes already running there."
+  }
+}

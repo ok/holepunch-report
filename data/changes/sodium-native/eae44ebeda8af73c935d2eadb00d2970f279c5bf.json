@@ -5,7 +5,7 @@
   "subject": "Drop `which-runtime` as a production dependency (#258)",
   "pr": 258,
   "url": "https://github.com/holepunchto/sodium-native/pull/258",
-  "release": null,
+  "release": "5.3.0",
   "files": 2,
   "additions": 5,
   "deletions": 18,

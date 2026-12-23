@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rehearsal",
+  "sha": "9e45282826e1a27934d9803d721d6361a6a2580d",
+  "date": "2026-12-22T12:30:29-06:00",
+  "subject": "add a way to submit results",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rehearsal/commit/9e45282826e1a27934d9803d721d6361a6a2580d",
+  "release": null,
+  "files": 17,
+  "additions": 2702,
+  "deletions": 88,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Learners can add notes and write a session report; authors can digest and replay it",
+    "category": "feature",
+    "impact": "high",
+    "what": "Every rehearsal now keeps a local journal of commands, output, hints, slips and steps, stored beside the saved state or in memory when nothing is saved. Learners get F2 and `feedback` for notes and `report` to write the session to a JSON file; authors get `digest`, `replay` and `about` CLI commands, plus `play` and `replay` in `bare-rehearsal/testing`. `check` output is now plain text when piped or when `NO_COLOR` is set, and `--fresh` also deletes the journal.",
+    "why": "To show workshop authors where people get stuck with a tool, using a file that can be read, replayed against the workshop and evaluated.",
+    "why_source": "code-comments",
+    "for_app_developers": "Set `toolVersion` and `source: { dir, package }` so reports identify the workshop version, and add `normalize`, `shareState` or `reportTo` where needed. Expect a journal file beside the saved state by default: passwords typed at a prompt are stored as stand-ins, but command lines and `io.ask` answers are kept as typed."
+  }
+}

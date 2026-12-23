@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding",
+  "sha": "86c96593ef9fbc82ebd5ba26f73fb7ee5dab8ebb",
+  "date": "2026-12-22T13:33:01+01:00",
+  "subject": "Support an IPv4 tail in `ipv6` encode (#114)",
+  "pr": 114,
+  "url": "https://github.com/holepunchto/compact-encoding/pull/114",
+  "release": "3.7.2",
+  "files": 2,
+  "additions": 86,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`ipv6` encodes addresses with an IPv4 tail; `ipv4` now rejects non-digit characters",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`ipv6.encode` (and `ip.encode`) now accepts addresses ending in dotted IPv4 form, such as `::ffff:127.0.0.1`, and writes the tail as four decimal octets. `ipv4.encode` now throws a RangeError (`ipv4 has an invalid character`) for any non-digit within a part, such as `10.0.0.1x` or ` 1.2.3.4`. An IPv4 tail with no room left, too few parts or a part above 255 also throws a RangeError.",
+    "why": "To support IPv4-mapped and similar IPv6 addresses, as the commit title states. The digit check appears intended to stop malformed IPv4 strings and tails, such as `::ffff:10.0.0.1:0`, from being encoded.",
+    "why_source": "tests",
+    "for_app_developers": "You can pass addresses like `::ffff:127.0.0.1` directly, but they decode as hex groups (`0:0:0:0:0:ffff:7f00:1`), so do not expect the original string back. Trim and validate IPv4 strings before encoding, or handle the new RangeError."
+  }
+}

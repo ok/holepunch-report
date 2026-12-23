@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "ccc186723866e10785c57bcfcce296c2e9f23b72",
+  "date": "2026-12-22T15:27:01+01:00",
+  "subject": "feat: debug driver and bluetooth fixes (#127)",
+  "pr": 127,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/127",
+  "release": null,
+  "files": 6,
+  "additions": 218,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Adds a --debug socket driver for the desktop app and makes Bluetooth scanning and reconnects sturdier",
+    "category": "feature",
+    "impact": "low",
+    "what": "With --debug on desktop, the app listens on /tmp/bare-doctor.sock for `tap`, `type` and `texts` commands that drive and read the UI. The Bluetooth screen now drops peers not seen for about 10 seconds, resumes scanning after more failures, and, where `central.removeDevice` exists, removes a peer after a failed connection or retries once when its service is missing. It also bumps bare-bluetooth to ^0.6.9 and bare-native to ^0.4.0, and adds a `native:linux` script.",
+    "why": "A code comment says BlueZ may answer service discovery from a stale cache, so the peer is forgotten once and reconnected after rediscovery. The driver appears intended for scripted control of the UI while debugging.",
+    "why_source": "code-comments",
+    "for_app_developers": "This is a diagnostic app, so no library API changes; native/modules/bluetooth.js is a useful reference for handling stale BlueZ peers. `native:macos` and `native:linux` now pass --debug, which opens the control socket, and --debug throws on non-desktop platforms."
+  }
+}

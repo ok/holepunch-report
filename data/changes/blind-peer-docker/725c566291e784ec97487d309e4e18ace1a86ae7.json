@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peer-docker",
+  "sha": "725c566291e784ec97487d309e4e18ace1a86ae7",
+  "date": "2026-12-22T19:18:12+07:00",
+  "subject": "hypercore v11.43.2 (#22)",
+  "pr": 22,
+  "url": "https://github.com/holepunchto/blind-peer-docker/pull/22",
+  "release": "1.18.0-r6",
+  "files": 2,
+  "additions": 5,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Minimum hypercore version raised to 11.43.2",
+    "category": "internal",
+    "impact": "low",
+    "what": "The hypercore dependency range in package.json moves from ^11.43.1 to ^11.43.2. No other files change.",
+    "why": "The commit title only names the new version; the diff suggests the aim is to make the image use at least hypercore 11.43.2.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No configuration or code changes are shown in this commit. If you run the blind-peer image, use one built from this commit or later to get hypercore 11.43.2 or newer; see the hypercore release for what it contains."
+  }
+}

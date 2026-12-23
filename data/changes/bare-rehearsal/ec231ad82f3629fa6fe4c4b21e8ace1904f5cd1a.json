@@ -1,0 +1,23 @@
+{
+  "repo": "bare-rehearsal",
+  "sha": "ec231ad82f3629fa6fe4c4b21e8ace1904f5cd1a",
+  "date": "2026-12-22T12:30:11-06:00",
+  "subject": "fix conflicts",
+  "pr": null,
+  "url": "https://github.com/holepunchto/bare-rehearsal/commit/ec231ad82f3629fa6fe4c4b21e8ace1904f5cd1a",
+  "release": null,
+  "files": 33,
+  "additions": 7139,
+  "deletions": 1,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "First version of bare-rehearsal: build simulated-terminal workshops for CLI tools",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds the whole module, although the commit is titled \"fix conflicts\": a simulated shell that parses commands with a tool's own paparam definition, a course engine with goals, hints, slips and a final drill, a bare-tui screen, tab completion and saved state. It also adds a `bare-rehearsal` CLI with `start` and `check`, a `bare-rehearsal/testing` entry, two example workshops and an authoring guide.",
+    "why": "The README says it is for teaching complex CLI procedures safely: learners practise a real tool's commands in order without touching the network or their machine.",
+    "why_source": "code-comments",
+    "for_app_developers": "To build a workshop, copy `examples/jot`, follow `docs/authoring.md`, and run `bare-rehearsal check <workshop.js>` until it passes. The included notes list npm publication and macOS runs as not done, and saved state is unencrypted, so never store secrets a learner types."
+  }
+}

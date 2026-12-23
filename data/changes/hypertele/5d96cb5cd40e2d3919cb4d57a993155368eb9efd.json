@@ -5,7 +5,7 @@
   "subject": "Port from bitfinex (#1)",
   "pr": 1,
   "url": "https://github.com/holepunchto/hypertele/pull/1",
-  "release": null,
+  "release": "1.2.0",
   "files": 9,
   "additions": 8280,
   "deletions": 1,

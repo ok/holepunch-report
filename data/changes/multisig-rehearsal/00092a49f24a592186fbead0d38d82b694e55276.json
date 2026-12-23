@@ -1,0 +1,23 @@
+{
+  "repo": "multisig-rehearsal",
+  "sha": "00092a49f24a592186fbead0d38d82b694e55276",
+  "date": "2026-12-22T21:16:57-06:00",
+  "subject": "update to the bare-rehearsal module and clean the readme (#1)",
+  "pr": 1,
+  "url": "https://github.com/holepunchto/multisig-rehearsal/pull/1",
+  "release": null,
+  "files": 2,
+  "additions": 5,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Install bare-rehearsal from the registry instead of a sibling folder; shorter README",
+    "category": "fix",
+    "impact": "medium",
+    "what": "The `bare-rehearsal` dependency changes from `file:../bare-rehearsal` to the pinned version `1.0.0`. The README introduction is shortened, and its descriptions of `--state` and `--no-save` are removed, though this commit does not touch the code for those flags.",
+    "why": "The earlier README said the `file:` dependency was only needed until bare-rehearsal was published; the commit message says to update to the module and clean the README.",
+    "why_source": "commit-message",
+    "for_app_developers": "You no longer need to clone bare-rehearsal alongside this repository before running `npm install`. If you have an existing checkout, reinstall dependencies after pulling."
+  }
+}

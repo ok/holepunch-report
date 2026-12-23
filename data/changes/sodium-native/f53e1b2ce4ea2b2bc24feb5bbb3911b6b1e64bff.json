@@ -1,0 +1,23 @@
+{
+  "repo": "sodium-native",
+  "sha": "f53e1b2ce4ea2b2bc24feb5bbb3911b6b1e64bff",
+  "date": "2026-12-22T07:44:58+01:00",
+  "subject": "Add `crypto_kem_*` bindings (#260)",
+  "pr": 260,
+  "url": "https://github.com/holepunchto/sodium-native/pull/260",
+  "release": "5.3.0",
+  "files": 6,
+  "additions": 777,
+  "deletions": 1,
+  "truncated": true,
+  "model": "opus",
+  "summary": {
+    "title": "Add key encapsulation (crypto_kem) bindings for X-Wing and ML-KEM-768",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `crypto_kem_*`, `crypto_kem_xwing_*` and `crypto_kem_mlkem768_*` functions for keypair generation (random or seeded), encapsulation and decapsulation, plus their size constants. The X-Wing and ML-KEM-768 variants also get `enc_deterministic`. The bundled libsodium is moved from commit 79a59b7 to 05de1ce.",
+    "why": "To expose libsodium's `crypto_kem_*` API to JavaScript. The libsodium bump appears to be there to supply those functions.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use `crypto_kem_*` (X-Wing by default) to establish a shared secret from a public key. In the tests, a tampered ciphertext yields a different shared secret rather than an error, so confirm the secret matches by other means; invalid public keys and low-order X25519 points do throw."
+  }
+}

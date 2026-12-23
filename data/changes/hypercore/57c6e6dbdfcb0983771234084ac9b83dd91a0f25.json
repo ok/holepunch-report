@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "57c6e6dbdfcb0983771234084ac9b83dd91a0f25",
+  "date": "2026-12-22T13:01:28+01:00",
+  "subject": "Revert tailContiguousLength (#995)",
+  "pr": 995,
+  "url": "https://github.com/holepunchto/hypercore/pull/995",
+  "release": "11.43.2",
+  "files": 5,
+  "additions": 52,
+  "deletions": 573,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Persisted tailContiguousLength hint and atomic clear tracking reverted",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The `tailContiguousLength` property stays, but its value is no longer saved to storage: any stored hint is reset to 0 on open, and the first read scans the bitfield before caching the result in memory. Closing a core no longer flushes pending hints. The revert also removes the code that applied clears made in an atomic session to the parent core's in-memory bitfield, contiguous length and replication announcements when the atom flushes.",
+    "why": "The commit message only says it reverts tailContiguousLength and cleans up the hints payload; it gives no reason for the revert. The diff shows it removing the persistence logic and the related atomic clear handling.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Expect the first `tailContiguousLength` read after opening a core to cost a scan; no API call changes are needed. If you call `clear()` inside an atomic session, do not rely on the open parent core reflecting the cleared blocks right after the flush, as the code marks this case as a todo."
+  }
+}

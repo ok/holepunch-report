@@ -1,0 +1,23 @@
+{
+  "repo": "react-native-bare",
+  "sha": "ce522deebc22b314e2a7f8bd59a2dc5d87e4485d",
+  "date": "2026-12-22T15:40:41+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/react-native-bare/commit/ce522deebc22b314e2a7f8bd59a2dc5d87e4485d",
+  "release": null,
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Create the repository with a placeholder README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a two-line README.",
+    "why": "It is the initial commit of the repository.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

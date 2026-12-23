@@ -1,16 +1,63 @@
 {
   "date": "2026-12-22",
-  "headline": "Quiet day: blind-peer-docker 1.18.0-r5 raises its minimum hypercore version to 11.43.1",
-  "overview": "The only summarised change today is an internal, low-impact dependency update in blind-peer-docker. Release 1.18.0-r5 raises the minimum hypercore version to 11.43.1 and adds explicit storage dependency versions. If you run the blind-peer Docker image, images built from this commit use the newer Hypercore stack; the diff shows no configuration or blind-peer-cli version range changes.",
-  "highlights": [],
+  "headline": "hypercore 11.43.2 reverts the persisted tailContiguousLength hint, compact-encoding tightens IPv4 parsing, and react-native-bare gets its first implementation",
+  "overview": "Two releases change behaviour: hypercore 11.43.2 reverts the persisted tailContiguousLength hint and atomic clear tracking, and compact-encoding 3.7.2 rejects non-digit characters in IPv4 strings while accepting IPv6 addresses with an IPv4 tail. sodium-native 5.3.0 adds key encapsulation, AEGIS-256 and precomputed-key crypto_box bindings, and bare-ndk 0.4.5 fixes the lifetime of its JNI registry. New projects also landed: react-native-bare runs Bare processes on the React Native JavaScript thread, and bare-rehearsal builds simulated-terminal workshops, with a multisig migration rehearsal for Pear apps built on it.",
+  "highlights": [
+    {
+      "repo": "hypercore",
+      "sha": "57c6e6dbdfcb0983771234084ac9b83dd91a0f25",
+      "reason": "The first tailContiguousLength read after opening a core now costs a scan, and an open parent core may not reflect blocks cleared in an atomic session right after the flush."
+    },
+    {
+      "repo": "compact-encoding",
+      "sha": "86c96593ef9fbc82ebd5ba26f73fb7ee5dab8ebb",
+      "reason": "Encoding an IPv4 string with non-digit characters now throws a RangeError, so validate input first; addresses like ::ffff:127.0.0.1 now encode but decode as hex groups."
+    },
+    {
+      "repo": "bare-ndk",
+      "sha": "00256f73852d216bbf118d5bf32e0d0cfdc7cded",
+      "reason": "Upgrade to 0.4.5 if your Android app ends abnormally when the user closes it; no code changes are needed."
+    },
+    {
+      "repo": "react-native-bare",
+      "sha": "35602642f678483f1e4dcecac93fc8fd12950960",
+      "reason": "You can run Bare processes inside React Native apps on iOS and Android, but they share the JavaScript thread, so long synchronous work blocks your app; the version is still 0.0.0."
+    },
+    {
+      "repo": "sodium-native",
+      "sha": "f53e1b2ce4ea2b2bc24feb5bbb3911b6b1e64bff",
+      "reason": "New crypto_kem bindings for X-Wing and ML-KEM-768 establish shared secrets from a public key, but a tampered ciphertext can yield a different secret instead of an error, so confirm it matches."
+    },
+    {
+      "repo": "sodium-native",
+      "sha": "8dd45e96df121fd2b7d15054fae4864a7f479bb2",
+      "reason": "Apps exchanging many messages with one peer can reuse a precomputed key, but crypto_box_open_easy_afternm returns false on failed authentication, so check its result."
+    },
+    {
+      "repo": "sodium-native",
+      "sha": "3884c49c0fd1793da4b51f7e4fe8fc89216cb374",
+      "reason": "AEGIS-256 is now available as another authenticated encryption option, and decryption throws if the data does not verify."
+    },
+    {
+      "repo": "multisig-rehearsal",
+      "sha": "5bc48151b306eae626b31f05fefea0e44d9afe95",
+      "reason": "Pear developers can practise moving an app to multisig in a fake terminal before doing it for real, though bare-rehearsal must be cloned next to it first."
+    }
+  ],
   "stats": {
-    "changes": 1,
-    "repos": 1,
+    "changes": 19,
+    "repos": 11,
     "by_impact": {
-      "low": 1
+      "low": 6,
+      "medium": 8,
+      "none": 3,
+      "high": 2
     },
     "by_category": {
-      "internal": 1
+      "feature": 10,
+      "fix": 1,
+      "internal": 6,
+      "behaviour-change": 2
     }
   },
   "model": "opus"
