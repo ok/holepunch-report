@@ -5,7 +5,7 @@
   "subject": "fix(io): close the network interfaces watcher when the bind fails (#154)",
   "pr": 154,
   "url": "https://github.com/holepunchto/dht-rpc/pull/154",
-  "release": null,
+  "release": "6.32.0",
   "files": 2,
   "additions": 22,
   "deletions": 2,

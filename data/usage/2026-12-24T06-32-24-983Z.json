@@ -1,0 +1,106 @@
+{
+  "started": "2026-12-24T06:32:24.983Z",
+  "since": "2026-12-23T06:32:58.097Z",
+  "until": "2026-12-24T06:32:24.983Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "keet-mobile-releases",
+      "prompt_chars": 521,
+      "input_tokens": 2,
+      "cache_write_tokens": 1977,
+      "cache_read_tokens": 0,
+      "output_tokens": 237,
+      "list_price_usd": 0.020564,
+      "duration_ms": 2314
+    },
+    {
+      "kind": "changes",
+      "subject": "hyperswarm",
+      "prompt_chars": 773,
+      "input_tokens": 2,
+      "cache_write_tokens": 966,
+      "cache_read_tokens": 1071,
+      "output_tokens": 203,
+      "list_price_usd": 0.0120102,
+      "duration_ms": 2885
+    },
+    {
+      "kind": "changes",
+      "subject": "dht-rpc",
+      "prompt_chars": 10945,
+      "input_tokens": 2,
+      "cache_write_tokens": 6579,
+      "cache_read_tokens": 0,
+      "output_tokens": 616,
+      "list_price_usd": 0.06496,
+      "duration_ms": 5482
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-native-doctor",
+      "prompt_chars": 3417,
+      "input_tokens": 2,
+      "cache_write_tokens": 2243,
+      "cache_read_tokens": 1071,
+      "output_tokens": 468,
+      "list_price_usd": 0.0275262,
+      "duration_ms": 4697
+    },
+    {
+      "kind": "changes",
+      "subject": "pear",
+      "prompt_chars": 4422,
+      "input_tokens": 2,
+      "cache_write_tokens": 2599,
+      "cache_read_tokens": 1071,
+      "output_tokens": 440,
+      "list_price_usd": 0.0298142,
+      "duration_ms": 3847
+    },
+    {
+      "kind": "changes",
+      "subject": "hello-pear-bare",
+      "prompt_chars": 1876,
+      "input_tokens": 2,
+      "cache_write_tokens": 1418,
+      "cache_read_tokens": 1071,
+      "output_tokens": 370,
+      "list_price_usd": 0.018966200000000003,
+      "duration_ms": 3258
+    },
+    {
+      "kind": "changes",
+      "subject": "cmake-toolchains",
+      "prompt_chars": 23956,
+      "input_tokens": 2,
+      "cache_write_tokens": 13470,
+      "cache_read_tokens": 1071,
+      "output_tokens": 591,
+      "list_price_usd": 0.1198022,
+      "duration_ms": 4898
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-23",
+      "prompt_chars": 3911,
+      "input_tokens": 2,
+      "cache_write_tokens": 2992,
+      "cache_read_tokens": 0,
+      "output_tokens": 984,
+      "list_price_usd": 0.043624,
+      "duration_ms": 7087
+    }
+  ],
+  "finished": "2026-12-24T06:32:50.899Z",
+  "totals": {
+    "calls": 8,
+    "errors": 0,
+    "input_tokens": 16,
+    "cache_write_tokens": 32244,
+    "cache_read_tokens": 5355,
+    "output_tokens": 3909,
+    "list_price_usd": 0.3373
+  }
+}

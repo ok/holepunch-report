@@ -1,22 +1,58 @@
 {
   "date": "2026-12-23",
-  "headline": "multisig-rehearsal now installs bare-rehearsal from the registry, so no sibling clone is needed",
-  "overview": "It was a quiet day, with one summarised change across the organization. multisig-rehearsal now pulls bare-rehearsal from the registry instead of a sibling folder, and its README is shorter. If you have an existing checkout, reinstall dependencies after pulling.",
+  "headline": "dht-rpc 6.32.0 sends queued requests sooner and stops resending answered ones; pear info now shows app descriptions",
+  "overview": "dht-rpc 6.32.0 changes how requests behave under congestion: queued requests go out as soon as the window has room, and requests that already got a reply are no longer resent. The pear info command now prints the app description, and bare-native-doctor's drive interface moved to loopback TCP port 9222. cmake-toolchains gained ESP32-C5 support for FreeRTOS, multisig-rehearsal now installs without a sibling checkout, and the hello-pear-bare template gained an AGENTS.md guide.",
   "highlights": [
+    {
+      "repo": "dht-rpc",
+      "sha": "0b2a50344cf5438b51a2c1083ea69c626598694c",
+      "reason": "Queued requests now go out as soon as the congestion window has room, so code should not rely on the earlier send timing."
+    },
+    {
+      "repo": "dht-rpc",
+      "sha": "e8f639a3616fc193c5a293baef7fec38998c07e2",
+      "reason": "Remote request handlers should see fewer duplicates under congestion, though normal retries can still deliver a request more than once."
+    },
+    {
+      "repo": "bare-native-doctor",
+      "sha": "b2a7d7fa5784ed05f31646217540dd5e7c9e7bce",
+      "reason": "The app now uses loopback TCP port 9222 and listen() returns the TCP server instead of the pipe server; on devices, forward the port with adb or iproxy."
+    },
     {
       "repo": "multisig-rehearsal",
       "sha": "00092a49f24a592186fbead0d38d82b694e55276",
-      "reason": "You can run `npm install` without first cloning bare-rehearsal alongside the repository; existing checkouts need a dependency reinstall after pulling."
+      "reason": "npm install no longer needs bare-rehearsal cloned alongside the repository; existing checkouts should reinstall dependencies after pulling."
+    },
+    {
+      "repo": "cmake-toolchains",
+      "sha": "07d17157a413edf5c43ab9111e8343b0e4468b24",
+      "reason": "FreeRTOS executables and tests can now run on ESP32-C5 boards via FREERTOS_BOARD=esp32c5, and builds using FREERTOS_QEMU or FREERTOS_BOARD need Git installed."
+    },
+    {
+      "repo": "pear",
+      "sha": "cd14615f046ee77a3b6489026db0fb3695f3568d",
+      "reason": "Setting description in package.json makes it appear in pear info, and scripts that parse the text output should allow for the extra line."
+    },
+    {
+      "repo": "hello-pear-bare",
+      "sha": "3abcb0bb0b69f4170fbc162872eb6e9b96e46281",
+      "reason": "The new AGENTS.md covers template pitfalls such as undeclared flags crashing the app and dynamic require() paths failing in builds."
     }
   ],
   "stats": {
-    "changes": 1,
-    "repos": 1,
+    "changes": 10,
+    "repos": 8,
     "by_impact": {
-      "medium": 1
+      "low": 3,
+      "medium": 4,
+      "none": 3
     },
     "by_category": {
-      "fix": 1
+      "behaviour-change": 2,
+      "feature": 2,
+      "fix": 2,
+      "docs": 2,
+      "internal": 2
     }
   },
   "model": "opus"

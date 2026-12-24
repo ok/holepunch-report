@@ -1,0 +1,23 @@
+{
+  "repo": "dht-rpc",
+  "sha": "0b2a50344cf5438b51a2c1083ea69c626598694c",
+  "date": "2026-12-23T16:52:47+01:00",
+  "subject": "fix: send queued requests as soon as replies make room (#157)",
+  "pr": 157,
+  "url": "https://github.com/holepunchto/dht-rpc/pull/157",
+  "release": "6.32.0",
+  "files": 3,
+  "additions": 122,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Queued requests are sent as soon as the congestion window has room",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Requests held back by a full congestion window are now sent, oldest first, when a reply, a timeout or a session destroy makes room, instead of only on the next periodic drain. Destroying a request that was never sent no longer frees a slot in the window. After a session is destroyed, the queue is flushed in a microtask rather than inside `destroy()`.",
+    "why": "Queued requests previously waited for the next drain tick even when there was already room to send them. Destroying unsent requests also released window slots they had never used.",
+    "why_source": "code-comments",
+    "for_app_developers": "No API changes are needed. Expect queued requests to go out sooner when many are in flight, so do not rely on the earlier send timing."
+  }
+}

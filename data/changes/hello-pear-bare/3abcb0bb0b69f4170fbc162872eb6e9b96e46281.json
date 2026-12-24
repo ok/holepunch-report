@@ -1,0 +1,23 @@
+{
+  "repo": "hello-pear-bare",
+  "sha": "3abcb0bb0b69f4170fbc162872eb6e9b96e46281",
+  "date": "2026-12-23T10:32:04+01:00",
+  "subject": "AGENTS.md (#61)",
+  "pr": 61,
+  "url": "https://github.com/holepunchto/hello-pear-bare/pull/61",
+  "release": null,
+  "files": 1,
+  "additions": 33,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add AGENTS.md with guidance for adapting, extending and releasing the template",
+    "category": "docs",
+    "impact": "low",
+    "what": "Adds a 33-line AGENTS.md covering how to turn the template into your own app, rules for adding code, how updates behave, and checks to run before finishing a task. No code changes.",
+    "why": "The commit gives no reason; the content suggests it is meant to give coding agents the project's conventions and common pitfalls in one place.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you build from this template, read it for pitfalls such as undeclared flags crashing the app, dynamic `require()` paths failing in builds, and replication being off when updates are off. Set your own `name`, `version` and `upgrade` in `package.json`, and your own `publicKeys` and `namespace` in `pear.json` before using multisig."
+  }
+}

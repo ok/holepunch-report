@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "cd14615f046ee77a3b6489026db0fb3695f3568d",
+  "date": "2026-12-23T12:42:05+01:00",
+  "subject": "add pear app info from package.json (#1293)",
+  "pr": 1293,
+  "url": "https://github.com/holepunchto/pear/pull/1293",
+  "release": null,
+  "files": 2,
+  "additions": 5,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`pear info` now shows the app description from package.json",
+    "category": "feature",
+    "impact": "low",
+    "what": "The sidecar's info operation now includes the `description` field from the app's package.json in its data. `pear info` prints it as a \"Description:\" line after the product name, and omits the line when no description is set.",
+    "why": "To show more of the app's package.json information in `pear info`.",
+    "why_source": "commit-message",
+    "for_app_developers": "Set `description` in your package.json if you want it to appear in `pear info`. Scripts that parse the text output should allow for the extra line."
+  }
+}

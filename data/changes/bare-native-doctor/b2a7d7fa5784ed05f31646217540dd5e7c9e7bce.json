@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "b2a7d7fa5784ed05f31646217540dd5e7c9e7bce",
+  "date": "2026-12-23T13:10:34+01:00",
+  "subject": "feat(drive): over tcp (#128)",
+  "pr": 128,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/128",
+  "release": null,
+  "files": 3,
+  "additions": 31,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Drive interface now listens on loopback TCP port 9222, including on Android and iOS",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "drive.listen() now starts a TCP server on 127.0.0.1:9222 on every platform and returns it, instead of throwing on non-desktop platforms; desktop also keeps the /tmp/bare-doctor.sock pipe. Socket errors on drive connections are now ignored so a dropped client does not crash the app. The Bluetooth module also now scans with allowDuplicates on iOS and macOS.",
+    "why": "Loopback TCP lets the app be driven on mobile devices through a bridge such as adb forward or iproxy. Bluetooth peers are dropped unless seen again within 10 seconds, and Apple platforms report each peer only once by default.",
+    "why_source": "code-comments",
+    "for_app_developers": "To drive the doctor app on a device, forward port 9222 with adb forward (Android) or iproxy (iOS); the desktop socket path still works. If you run the app locally, note that it now uses TCP port 9222, and that listen() returns the TCP server rather than the pipe server."
+  }
+}

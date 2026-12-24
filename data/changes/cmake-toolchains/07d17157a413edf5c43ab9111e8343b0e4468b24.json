@@ -1,0 +1,23 @@
+{
+  "repo": "cmake-toolchains",
+  "sha": "07d17157a413edf5c43ab9111e8343b0e4468b24",
+  "date": "2026-12-23T10:14:01+01:00",
+  "subject": "Support ESP32-C5 tests (#73)",
+  "pr": 73,
+  "url": "https://github.com/holepunchto/cmake-toolchains/pull/73",
+  "release": null,
+  "files": 12,
+  "additions": 266,
+  "deletions": 47,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Run FreeRTOS executables and tests on ESP32-C5 boards via FREERTOS_BOARD=esp32c5",
+    "category": "feature",
+    "impact": "medium",
+    "what": "The `freertos-riscv32` toolchain now accepts `-DFREERTOS_BOARD=esp32c5`, which flashes and runs executables through the chip's built-in USB JTAG using OpenOCD. A new `FREERTOS_OPENOCD` option selects an OpenOCD other than the one on `PATH`. FreeRTOS kernel builds now require Git, because a patch adding RISC-V CLIC support is applied to the fetched kernel, and `freertos-riscv32` now fails if `FREERTOS_BOARD` is unknown or combined with `FREERTOS_QEMU`.",
+    "why": "To let tests run on real ESP32-C5 hardware. The chip routes its timer interrupt through a CLIC, which the pinned FreeRTOS kernel release does not support, and only Espressif's OpenOCD supports the chip.",
+    "why_source": "code-comments",
+    "for_app_developers": "To target an ESP32-C5, configure with `--toolchain freertos-riscv32.cmake -DFREERTOS_BOARD=esp32c5` and point `FREERTOS_OPENOCD` at Espressif's OpenOCD if it is not the one on `PATH`. Make sure Git is installed wherever you build with `FREERTOS_QEMU` or `FREERTOS_BOARD`."
+  }
+}

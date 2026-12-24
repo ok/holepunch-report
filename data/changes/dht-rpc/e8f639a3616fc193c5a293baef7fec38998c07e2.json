@@ -1,0 +1,23 @@
+{
+  "repo": "dht-rpc",
+  "sha": "e8f639a3616fc193c5a293baef7fec38998c07e2",
+  "date": "2026-12-23T16:47:39+01:00",
+  "subject": "fix: don't resend a request that was already answered (#153)",
+  "pr": 153,
+  "url": "https://github.com/holepunchto/dht-rpc/pull/153",
+  "release": "6.32.0",
+  "files": 2,
+  "additions": 68,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Requests that already got a reply are no longer resent from the retry queue",
+    "category": "fix",
+    "impact": "medium",
+    "what": "A request that is answered while its retry waits in the congestion queue is now marked resolved and is not sent again. A reply is also no longer matched to a queued request that was never sent, even if it shares the same transaction id and destination.",
+    "why": "A retry queued behind a full congestion window could still go out after the reply arrived, so the remote node received the request twice. An unsent request could also be settled by a reply meant for another request.",
+    "why_source": "code-comments",
+    "for_app_developers": "No code changes are needed. Remote request handlers should see fewer duplicates under congestion, but normal retries can still deliver a request more than once."
+  }
+}

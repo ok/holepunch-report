@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "d7eafdef1c408c054ec3e18f8352ea4d18b39c2f",
+  "date": "2026-12-23T10:30:39+01:00",
+  "subject": "add AGENTS.md (#1294)",
+  "pr": 1294,
+  "url": "https://github.com/holepunchto/pear/pull/1294",
+  "release": null,
+  "files": 1,
+  "additions": 47,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add AGENTS.md contributor guide to the Pear repository",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds an AGENTS.md covering the repository's commands, architecture, schema rules and test workflow.",
+    "why": "It appears intended to guide coding agents and contributors working on the Pear CLI and sidecar.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}

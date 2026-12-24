@@ -1,0 +1,23 @@
+{
+  "repo": "hyperswarm",
+  "sha": "0823b25e34223b902c2d9fb91b189151f1859a09",
+  "date": "2026-12-23T15:28:21+01:00",
+  "subject": "chore(peer-discovery): remove stale announce TODOs (#243)",
+  "pr": 243,
+  "url": "https://github.com/holepunchto/hyperswarm/pull/243",
+  "release": null,
+  "files": 1,
+  "additions": 0,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remove stale announce TODO comments from peer discovery",
+    "category": "internal",
+    "impact": "none",
+    "what": "Deletes two TODO comments above `_refresh()` in `lib/peer-discovery.js`; no code changed.",
+    "why": "The commit message describes the TODOs as stale.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}
