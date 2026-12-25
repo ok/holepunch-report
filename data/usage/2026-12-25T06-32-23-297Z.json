@@ -1,0 +1,51 @@
+{
+  "started": "2026-12-25T06:32:23.297Z",
+  "since": "2026-12-24T06:32:24.983Z",
+  "until": "2026-12-25T06:32:23.297Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "bare-native-doctor",
+      "prompt_chars": 6129,
+      "input_tokens": 2,
+      "cache_write_tokens": 4532,
+      "cache_read_tokens": 0,
+      "output_tokens": 394,
+      "list_price_usd": 0.044143999999999996,
+      "duration_ms": 3549
+    },
+    {
+      "kind": "changes",
+      "subject": "dht-rpc",
+      "prompt_chars": 5651,
+      "input_tokens": 2,
+      "cache_write_tokens": 4163,
+      "cache_read_tokens": 0,
+      "output_tokens": 395,
+      "list_price_usd": 0.041212,
+      "duration_ms": 3867
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-24",
+      "prompt_chars": 994,
+      "input_tokens": 2,
+      "cache_write_tokens": 1795,
+      "cache_read_tokens": 0,
+      "output_tokens": 462,
+      "list_price_usd": 0.023607999999999997,
+      "duration_ms": 4174
+    }
+  ],
+  "finished": "2026-12-25T06:32:38.237Z",
+  "totals": {
+    "calls": 3,
+    "errors": 0,
+    "input_tokens": 6,
+    "cache_write_tokens": 10490,
+    "cache_read_tokens": 0,
+    "output_tokens": 1251,
+    "list_price_usd": 0.109
+  }
+}

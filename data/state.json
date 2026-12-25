@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-24T06:32:24.983Z",
+  "last_run": "2026-12-25T06:32:23.297Z",
   "pending_digests": [],
   "retry": {},
   "heads": {
@@ -81,7 +81,7 @@
     "bare-module-lexer": "e7ba9bee8f6679e19c1850aba4a972e8741a66a0",
     "bare-module-traverse": "ee43b6fe1232d033741bbbe439bad42b8c7f5f94",
     "bare-native": "5389855524e1cf7d0303f2b1d26ab22c9f4742f3",
-    "bare-native-doctor": "b2a7d7fa5784ed05f31646217540dd5e7c9e7bce",
+    "bare-native-doctor": "8a0954952efc1fd112218f265b245a2c2a3b7b3d",
     "bare-native-query": "90a782921fad3d8b9198cdca0e2f548a7c517152",
     "bare-native-react": "2972576b11964c25a0d39ce986992dfdfe6f1fa9",
     "bare-native-test": "fd172155d0b3c6ba798383ae59935ff1437bfd0d",
@@ -217,7 +217,7 @@
     "compact-encoding-test": "0331cc15ce59f8ada2859f35a85e533c44165b66",
     "corestore": "0939467fe027dcf91268f70d24769b5e1a3d714b",
     "crc-native": "e64a4d6abd926885104f74fc66976a2139318e74",
-    "dht-rpc": "180af95114dfd0db1ff93ce4e2edcd8a5d498fda",
+    "dht-rpc": "cf48f0fbf1105632c858f4d47d0951de2182596c",
     "dl-native": "dc06b19bea4bf1aff8329becb38abf858b652291",
     "electron-forge-maker-flatpak": "73b79d2882d49045f35de03242f3487fcaf7227b",
     "electron-forge-maker-snap": "c8ca0c3603464b774ea990252caad7916e99ca70",

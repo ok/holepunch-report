@@ -1,0 +1,23 @@
+{
+  "repo": "dht-rpc",
+  "sha": "cf48f0fbf1105632c858f4d47d0951de2182596c",
+  "date": "2026-12-24T22:52:55+01:00",
+  "subject": "fix: retry until `ephemeral: false` nodes turn persistent (#156)",
+  "pr": 156,
+  "url": "https://github.com/holepunchto/dht-rpc/pull/156",
+  "release": null,
+  "files": 3,
+  "additions": 71,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Nodes created with `ephemeral: false` keep retrying until they become persistent",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "An `ephemeral: false` node that is still ephemeral after bootstrap now rechecks its network state periodically (about hourly per the README), even on a network it already checked. If it learns a new address, it checks on the next tick. Adaptive nodes still skip a network they have already checked.",
+    "why": "Such a node was never rechecked after a failed firewall check during bootstrap unless its address changed, and one that learned its address after bootstrapping could wait up to an hour for a check.",
+    "why_source": "commit-message",
+    "for_app_developers": "With `ephemeral: false`, the `persistent` event can now fire well after bootstrap, so listen for it rather than assuming the state is final once bootstrapped. Nodes that previously stayed ephemeral may now turn persistent and be added to other nodes' routing tables."
+  }
+}

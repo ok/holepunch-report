@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-doctor",
+  "sha": "8a0954952efc1fd112218f265b245a2c2a3b7b3d",
+  "date": "2026-12-24T11:05:55+01:00",
+  "subject": "feat(win32): run driver, camera and converter (#129)",
+  "pr": 129,
+  "url": "https://github.com/holepunchto/bare-native-doctor/pull/129",
+  "release": null,
+  "files": 5,
+  "additions": 37,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Doctor app driver, camera capture and video converter now support Windows",
+    "category": "feature",
+    "impact": "low",
+    "what": "On win32 the driver uses the named pipe \\\\.\\pipe\\bare-doctor, and VideoCapture opens a dshow camera by name with non-blocking reads. VideoConverter is enabled on Windows using VP9 (libvpx-vp9) instead of H264 VideoToolbox, and a native:win32 script is added.",
+    "why": "To run the driver, camera and converter on Windows. Code comments note that dshow opens cameras by name rather than index, and that its blocking reads would starve the event loop.",
+    "why_source": "code-comments",
+    "for_app_developers": "Run the doctor app on Windows with the native:win32 script. If you capture video with FFmpeg on Windows, the code is a useful reference: list devices, open video=<name>, and set fflags to 4 so reads do not block the event loop."
+  }
+}

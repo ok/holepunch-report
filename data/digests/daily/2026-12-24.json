@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-24",
+  "headline": "dht-rpc nodes created with `ephemeral: false` now keep retrying until they become persistent; bare-native-doctor gains Windows support",
+  "overview": "Two changes were summarised across the organization. In dht-rpc, nodes created with `ephemeral: false` now keep retrying until they become persistent, so the `persistent` event can fire well after bootstrap. In bare-native-doctor, the app driver, camera capture and video converter now support Windows.",
+  "highlights": [
+    {
+      "repo": "dht-rpc",
+      "sha": "cf48f0fbf1105632c858f4d47d0951de2182596c",
+      "reason": "With `ephemeral: false`, listen for the `persistent` event instead of treating the state as final after bootstrap, as nodes that previously stayed ephemeral may now turn persistent and join other nodes' routing tables."
+    },
+    {
+      "repo": "bare-native-doctor",
+      "sha": "8a0954952efc1fd112218f265b245a2c2a3b7b3d",
+      "reason": "The doctor app now runs on Windows via the native:win32 script, and its code is a useful reference for capturing video with FFmpeg there without blocking the event loop."
+    }
+  ],
+  "stats": {
+    "changes": 2,
+    "repos": 2,
+    "by_impact": {
+      "low": 1,
+      "medium": 1
+    },
+    "by_category": {
+      "feature": 1,
+      "behaviour-change": 1
+    }
+  },
+  "model": "opus"
+}
