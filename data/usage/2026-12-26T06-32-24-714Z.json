@@ -1,0 +1,40 @@
+{
+  "started": "2026-12-26T06:32:24.714Z",
+  "since": "2026-12-25T06:32:23.297Z",
+  "until": "2026-12-26T06:32:24.714Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "bare-build",
+      "prompt_chars": 9904,
+      "input_tokens": 2,
+      "cache_write_tokens": 6149,
+      "cache_read_tokens": 0,
+      "output_tokens": 471,
+      "list_price_usd": 0.05862,
+      "duration_ms": 4202
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-25",
+      "prompt_chars": 573,
+      "input_tokens": 2,
+      "cache_write_tokens": 1629,
+      "cache_read_tokens": 0,
+      "output_tokens": 366,
+      "list_price_usd": 0.02036,
+      "duration_ms": 3251
+    }
+  ],
+  "finished": "2026-12-26T06:32:37.682Z",
+  "totals": {
+    "calls": 2,
+    "errors": 0,
+    "input_tokens": 4,
+    "cache_write_tokens": 7778,
+    "cache_read_tokens": 0,
+    "output_tokens": 837,
+    "list_price_usd": 0.079
+  }
+}

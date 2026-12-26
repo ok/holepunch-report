@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-25",
+  "headline": "bare-build now bundles the shared libraries and frameworks that Apple and Linux app runtimes depend on",
+  "overview": "The one summarised change today is in bare-build: Apple and Linux apps now ship the `.framework`, `.dylib` or `.so` dependencies listed by their runtime's prebuilds. Dependencies with an extension not supported on the target platform are left out silently, so check your runtime's list. Runtimes with such dependencies still need a format other than `executable`. No release is listed for this change.",
+  "highlights": [
+    {
+      "repo": "bare-build",
+      "sha": "95ba0fdb0fc6a3e79262c248f6394e6b6af9a921",
+      "reason": "You can now build Apple and Linux apps on runtimes with shared library or framework dependencies, but unsupported extensions are skipped silently and the `executable` format should still be avoided for them."
+    }
+  ],
+  "stats": {
+    "changes": 1,
+    "repos": 1,
+    "by_impact": {
+      "medium": 1
+    },
+    "by_category": {
+      "feature": 1
+    }
+  },
+  "model": "opus"
+}

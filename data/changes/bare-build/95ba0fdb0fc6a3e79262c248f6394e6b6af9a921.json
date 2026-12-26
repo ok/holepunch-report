@@ -1,0 +1,23 @@
+{
+  "repo": "bare-build",
+  "sha": "95ba0fdb0fc6a3e79262c248f6394e6b6af9a921",
+  "date": "2026-12-25T15:48:07+01:00",
+  "subject": "Support `.so`, `.dylib`, and `.framework` dependencies (#94)",
+  "pr": 94,
+  "url": "https://github.com/holepunchto/bare-build/pull/94",
+  "release": null,
+  "files": 5,
+  "additions": 180,
+  "deletions": 19,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Apple and Linux apps now ship the shared libraries and frameworks their runtime depends on",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Runtime prebuild dependencies are now copied into Apple apps (`.framework` and `.dylib`, placed in the app's frameworks directory, merged across hosts and signed) and Linux apps (`.so`, including versioned names, placed in `usr/lib`). Builds with such dependencies previously threw a \"can't ship\" error on these platforms; now only the `executable` format does. Dependencies with any other file extension are skipped without an error on Apple and Linux.",
+    "why": "Previously only Android and Windows apps and packages had a place for the files a prebuild depends on, so runtimes that link shared libraries could not be built into Apple or Linux apps.",
+    "why_source": "code-comments",
+    "for_app_developers": "You can now build Apple and Linux apps with a runtime whose prebuilds list `.framework`, `.dylib` or `.so` dependencies. Check that every dependency uses one of the extensions supported on its platform, since others are left out silently, and keep using a format other than `executable` for these runtimes."
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-25T06:32:23.297Z",
+  "last_run": "2026-12-26T06:32:24.714Z",
   "pending_digests": [],
   "retry": {},
   "heads": {
@@ -20,7 +20,7 @@
     "bare-bluetooth-linux": "94e69d5c439871bc2d71fea01b2b18582f47baee",
     "bare-bmp": "3ae59fd0e9c0f9b984664e2b2c3f6e6546b37bed",
     "bare-buffer": "0c1785209f78f195df45f8113a54c89816f1738a",
-    "bare-build": "64c4da26406d3147dc2bf7eb9c44e16da2d68591",
+    "bare-build": "95ba0fdb0fc6a3e79262c248f6394e6b6af9a921",
     "bare-bundle": "c70863584b2cd8a4e8c68f367de6768c256c3133",
     "bare-bundle-compile": "d48bfb893c610bb50c9f7f4755b774d130552ad2",
     "bare-bundle-compress": "b1dac073bfb008ab839471ee7b6884cba8f903a1",
