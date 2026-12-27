@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "18cdd3ae334c60573511f8b39aefa636efe3cee8",
+  "date": "2026-12-26T19:10:28+01:00",
+  "subject": "Record anchor cores as removed (#440)",
+  "pr": 440,
+  "url": "https://github.com/holepunchto/autobee/pull/440",
+  "release": null,
+  "files": 2,
+  "additions": 5,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Anchor cores are recorded as removed instead of as added writers",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "The system record for an anchor core is now marked as removed rather than added. Anchor cores are still loaded when a node links them and still order the nodes that link them.",
+    "why": "The old record made an anchor core look like a member, and caused apply to be called with an empty batch for its node.",
+    "why_source": "commit-message",
+    "for_app_developers": "Apply should no longer be called with an empty batch for an anchor's node. If you read writer records through `system.get`, expect anchor cores to have `isRemoved` set to true."
+  }
+}

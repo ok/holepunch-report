@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-26",
+  "headline": "Autobee changes writer handling: `indexer: false` is now honoured in addWriter, and anchor cores are recorded as removed",
+  "overview": "Two behaviour changes landed in autobee, both affecting how writers are recorded. addWriter now accepts Autobase's legacy `indexer` option as an alias for `isIndexer`, and anchor cores are recorded as removed rather than as added writers. Neither change is tied to a release in today's data.",
+  "highlights": [
+    {
+      "repo": "autobee",
+      "sha": "cce588903008cc0705d0e2fe90e028cab2332375",
+      "reason": "Apply functions ported from Autobase can keep passing `indexer`, but existing calls with `indexer: false` will now add non-indexers with weight 1 instead of 2 unless `isIndexer` or `weight` is set explicitly."
+    },
+    {
+      "repo": "autobee",
+      "sha": "18cdd3ae334c60573511f8b39aefa636efe3cee8",
+      "reason": "Apply should no longer be called with an empty batch for an anchor's node, and code reading writer records through `system.get` will see anchor cores with `isRemoved` set to true."
+    }
+  ],
+  "stats": {
+    "changes": 2,
+    "repos": 1,
+    "by_impact": {
+      "medium": 2
+    },
+    "by_category": {
+      "behaviour-change": 2
+    }
+  },
+  "model": "opus"
+}

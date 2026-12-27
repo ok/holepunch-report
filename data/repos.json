@@ -11,7 +11,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-24T23:46:16Z"
+    "pushed_at": "2026-12-26T18:10:31Z"
   },
   "awesome-pears": {
     "description": "Official collection of awesome things regarding Pears",
@@ -2069,7 +2069,14 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-22T18:48:01Z"
+    "pushed_at": "2026-12-27T00:08:16Z"
+  },
+  "hypercore-encryption": {
+    "description": "Configurable block encryption for Hypercore",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-26T23:06:10Z"
   },
   "hypercore-sign": {
     "description": "Sign and verify Hypercores",

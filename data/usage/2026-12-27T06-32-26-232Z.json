@@ -1,0 +1,40 @@
+{
+  "started": "2026-12-27T06:32:26.232Z",
+  "since": "2026-12-26T06:32:24.714Z",
+  "until": "2026-12-27T06:32:26.232Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "autobee",
+      "prompt_chars": 3887,
+      "input_tokens": 2,
+      "cache_write_tokens": 3432,
+      "cache_read_tokens": 0,
+      "output_tokens": 603,
+      "list_price_usd": 0.039524000000000004,
+      "duration_ms": 4950
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-26",
+      "prompt_chars": 899,
+      "input_tokens": 2,
+      "cache_write_tokens": 1768,
+      "cache_read_tokens": 0,
+      "output_tokens": 457,
+      "list_price_usd": 0.023292,
+      "duration_ms": 3955
+    }
+  ],
+  "finished": "2026-12-27T06:32:41.215Z",
+  "totals": {
+    "calls": 2,
+    "errors": 0,
+    "input_tokens": 4,
+    "cache_write_tokens": 5200,
+    "cache_read_tokens": 0,
+    "output_tokens": 1060,
+    "list_price_usd": 0.0628
+  }
+}

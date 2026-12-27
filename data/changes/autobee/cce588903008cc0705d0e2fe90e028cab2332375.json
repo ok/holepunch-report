@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "cce588903008cc0705d0e2fe90e028cab2332375",
+  "date": "2026-12-26T15:28:00+01:00",
+  "subject": "support legacy flag also for more compat (#439)",
+  "pr": 439,
+  "url": "https://github.com/holepunchto/autobee/pull/439",
+  "release": null,
+  "files": 2,
+  "additions": 24,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "addWriter accepts Autobase's legacy `indexer` option as an alias for `isIndexer`",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`host.addWriter(key, opts)` now reads `indexer` as the default for `isIndexer`, which still takes precedence if both are given. Previously `indexer` was ignored, so `{ indexer: false }` added the writer as an indexer with weight 2; it now adds it with weight 1.",
+    "why": "To improve compatibility with code that uses the legacy Autobase option name.",
+    "why_source": "commit-message",
+    "for_app_developers": "Apply functions ported from Autobase can keep passing `indexer`. If you already pass `indexer: false`, expect those writers to be added as non-indexers with weight 1 instead of 2, unless you set `isIndexer` or `weight` explicitly."
+  }
+}
