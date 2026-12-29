@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "8f6e30323fd9d4c10fb56905e2d2d9cef287e9d5",
+  "date": "2026-12-28T22:34:04+01:00",
+  "subject": "fix(linux): load libpulse with dlopen (#278)",
+  "pr": 278,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/278",
+  "release": null,
+  "files": 5,
+  "additions": 89,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Linux: `pulse` format loads libpulse on demand and throws if it is missing",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "On Linux, creating an `InputFormat` or `OutputFormat` named `pulse` now loads `libpulse.so.0` at runtime. If the library cannot be loaded, the constructor throws an \"is not available\" error that includes the loader's message.",
+    "why": "The Linux prebuilds call libpulse without linking it, so using it before its symbols were loaded killed the process with a \"symbol lookup error\".",
+    "why_source": "code-comments",
+    "for_app_developers": "Make sure `libpulse.so.0` is installed on Linux systems where you use `pulse`. Catch the constructor error if you want to fall back when it is absent."
+  }
+}

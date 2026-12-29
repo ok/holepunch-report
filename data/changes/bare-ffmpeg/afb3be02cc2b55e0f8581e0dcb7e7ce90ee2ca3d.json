@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "afb3be02cc2b55e0f8581e0dcb7e7ce90ee2ca3d",
+  "date": "2026-12-28T12:00:02+01:00",
+  "subject": "ci: pin vulkan-sdk to 1.4.363.1 (#299)",
+  "pr": 299,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/299",
+  "release": "1.7.9",
+  "files": 1,
+  "additions": 5,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI pins the Vulkan SDK to 1.4.363.1 on Windows",
+    "category": "internal",
+    "impact": "none",
+    "what": "The Windows CI dependency step now installs Vulkan SDK 1.4.363.1 instead of the latest version.",
+    "why": "FFmpeg n9.1 does not build against the Vulkan SDK 1.4.370 headers.",
+    "why_source": "code-comments",
+    "for_app_developers": "No action needed."
+  }
+}

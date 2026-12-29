@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-27",
+  "headline": "Hyperschema 1.27.0 now decodes records as plain objects and adds a fixed48 type; compact-encoding 3.8.0 gains a matching fixed48 encoder",
+  "overview": "Two related releases add first-class support for fixed 48-byte buffers: compact-encoding 3.8.0 ships a `fixed48` encoder and hyperschema 1.27.0 exposes it as a builtin type. Hyperschema 1.27.0 also changes decoding so that records are always plain objects, which can affect code or tests that relied on a null prototype.",
+  "highlights": [
+    {
+      "repo": "hyperschema",
+      "sha": "6e9b3e922a873d0f0209c0f0db9ca1780ad41778",
+      "reason": "Decoded records are now always plain objects, so check `in` checks and strict deep-equality assertions that rely on a null prototype; you can also use `type: 'fixed48'`, which throws on buffers of any other size."
+    },
+    {
+      "repo": "compact-encoding",
+      "sha": "cdd57f221f637c3745fbafc562d8180c7181545c",
+      "reason": "You can use the built-in `cenc.fixed48` instead of defining `cenc.fixed(48)` yourself, with no changes to existing encoders."
+    }
+  ],
+  "stats": {
+    "changes": 2,
+    "repos": 2,
+    "by_impact": {
+      "low": 1,
+      "medium": 1
+    },
+    "by_category": {
+      "feature": 1,
+      "behaviour-change": 1
+    }
+  },
+  "model": "opus"
+}

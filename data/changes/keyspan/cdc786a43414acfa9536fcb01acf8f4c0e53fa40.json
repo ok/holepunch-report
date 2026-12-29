@@ -1,0 +1,23 @@
+{
+  "repo": "keyspan",
+  "sha": "cdc786a43414acfa9536fcb01acf8f4c0e53fa40",
+  "date": "2026-12-28T19:57:21+01:00",
+  "subject": "docs",
+  "pr": null,
+  "url": "https://github.com/holepunchto/keyspan/commit/cdc786a43414acfa9536fcb01acf8f4c0e53fa40",
+  "release": null,
+  "files": 1,
+  "additions": 129,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Document usage, the key tree, encoded sizes and the full API",
+    "category": "docs",
+    "impact": "low",
+    "what": "Expands the README with a usage example, an explanation of the GGM tree design, a table of encoded sizes and an API reference.",
+    "why": "The README previously held only a one-line description.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Encoded spans contain secrets, so encrypt them to the receiver before sending. Store the depth next to the seed if you change it from the default, and prefer ranges starting at 0 when size matters, since other ranges can need about twice as many nodes."
+  }
+}

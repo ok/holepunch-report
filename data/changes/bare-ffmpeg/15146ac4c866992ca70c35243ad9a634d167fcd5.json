@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "15146ac4c866992ca70c35243ad9a634d167fcd5",
+  "date": "2026-12-28T23:26:34+01:00",
+  "subject": "fix(linux): load libasound with dlopen (#301)",
+  "pr": 301,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/301",
+  "release": null,
+  "files": 5,
+  "additions": 60,
+  "deletions": 50,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Linux: `alsa` format loads libasound on demand and throws if it is missing",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "On Linux, creating an `InputFormat` or `OutputFormat` named `alsa` now loads `libasound.so.2` at runtime, as `pulse` already does with libpulse. If the library cannot be loaded, the constructor throws an \"is not available\" error.",
+    "why": "The Linux prebuilds call libasound without linking it, so its symbols must be loaded before first use or the process dies with a \"symbol lookup error\".",
+    "why_source": "code-comments",
+    "for_app_developers": "Make sure `libasound.so.2` is installed on Linux systems where you use `alsa`. Catch the constructor error if you want to fall back when it is absent."
+  }
+}

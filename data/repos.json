@@ -11,7 +11,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-26T18:10:31Z"
+    "pushed_at": "2026-12-28T22:05:51Z"
   },
   "awesome-pears": {
     "description": "Official collection of awesome things regarding Pears",
@@ -116,7 +116,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-24T12:36:06Z"
+    "pushed_at": "2026-12-29T05:20:52Z"
   },
   "bare-bluetooth-android": {
     "description": "Android Bluetooth bindings for Bare",
@@ -354,7 +354,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-18T09:15:13Z"
+    "pushed_at": "2026-12-29T10:05:14Z"
   },
   "bare-ffmpeg-encodings": {
     "description": "hyperschema for bare-ffmpeg types",
@@ -452,7 +452,7 @@
     "language": "C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T13:32:51Z"
+    "pushed_at": "2026-12-28T10:34:22Z"
   },
   "bare-host-parser": {
     "description": "Parse and format Bare host identifiers",
@@ -494,7 +494,7 @@
     "language": "C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T13:32:30Z"
+    "pushed_at": "2026-12-28T10:34:42Z"
   },
   "bare-inspect": {
     "description": "Inspect objects as strings for debugging",
@@ -515,7 +515,7 @@
     "language": "C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T13:32:41Z"
+    "pushed_at": "2026-12-28T10:34:32Z"
   },
   "bare-kit": {
     "description": "Bare for native application development",
@@ -1537,7 +1537,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-21T07:59:21Z"
+    "pushed_at": "2026-12-29T07:47:04Z"
   },
   "blind-peering-cli": {
     "description": "CLI for blind-peering",
@@ -1565,7 +1565,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-23T15:39:29Z"
+    "pushed_at": "2026-12-28T15:22:07Z"
   },
   "blind-relay-service": {
     "description": "CLI for running blind relays",
@@ -1712,7 +1712,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-22T12:53:44Z"
+    "pushed_at": "2026-12-27T11:36:11Z"
   },
   "compact-encoding-dart": {
     "description": "Compact encoding schemes for Dart with the same ABI as https://github.com/holepunchto/compact-encoding",
@@ -1908,7 +1908,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-25T08:01:58Z"
+    "pushed_at": "2026-12-28T12:33:22Z"
   },
   "hello-pear-bare-tui": {
     "description": "TUI mode Pear Runtime CLI boilerplate using Bare with OTA updater support",
@@ -2111,7 +2111,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-23T17:44:50Z"
+    "pushed_at": "2026-12-29T08:53:24Z"
   },
   "hyperdht-cache": {
     "description": "Persistent cache for the DHT",
@@ -2161,6 +2161,13 @@
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-18T18:31:46Z"
+  },
+  "hyperschema": {
+    "description": "Create registries of declarative compact-encoding schemas",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-27T11:45:42Z"
   },
   "hyperschema-c": {
     "description": "C code generation for Hyperschema",
@@ -2216,14 +2223,14 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-22T09:41:42Z"
+    "pushed_at": "2026-12-29T05:34:30Z"
   },
   "hypertele-server-docker": {
     "description": "Docker image for hypertele server",
     "language": null,
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-03T10:53:19Z"
+    "pushed_at": "2026-12-29T05:57:47Z"
   },
   "hypertracker": {
     "description": "Peer discovery powered by HyperDHT",
@@ -2259,6 +2266,13 @@
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-23T14:46:56Z"
+  },
+  "keyspan": {
+    "description": "Derive numbered keys from a seed and share any range of them as a few small secrets",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-28T18:57:38Z"
   },
   "libbase64": {
     "description": "Encoder and decoder for base64 in C",
@@ -2489,7 +2503,7 @@
     "language": "C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-23T08:20:06Z"
+    "pushed_at": "2026-12-28T11:54:42Z"
   },
   "liburl": {
     "description": "WHATWG URL parser in C",
@@ -2643,7 +2657,7 @@
     "language": null,
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-23T11:32:11Z"
+    "pushed_at": "2026-12-27T17:46:11Z"
   },
   "pear-install": {
     "description": "Install Pear and Pear Applications",

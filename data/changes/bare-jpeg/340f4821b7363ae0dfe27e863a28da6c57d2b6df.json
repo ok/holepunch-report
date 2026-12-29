@@ -5,7 +5,7 @@
   "subject": "chore: bump libjpeg-turbo to 3.2.1 (#27)",
   "pr": 27,
   "url": "https://github.com/holepunchto/bare-jpeg/pull/27",
-  "release": null,
+  "release": "1.2.2",
   "files": 1,
   "additions": 1,
   "deletions": 1,

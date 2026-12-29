@@ -5,7 +5,7 @@
   "subject": "Handle wider `TypedArray` views (#26)",
   "pr": 26,
   "url": "https://github.com/holepunchto/bare-jpeg/pull/26",
-  "release": null,
+  "release": "1.2.2",
   "files": 2,
   "additions": 37,
   "deletions": 1,

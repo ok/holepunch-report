@@ -5,7 +5,7 @@
   "subject": "chore: bump stb_image_resize to 2.51 (#15)",
   "pr": 15,
   "url": "https://github.com/holepunchto/bare-image-resample/pull/15",
-  "release": null,
+  "release": "1.1.2",
   "files": 1,
   "additions": 1,
   "deletions": 1,

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "b492b4df76a1135a135115153e3b110ef38304d3",
+  "date": "2026-12-28T13:04:50+01:00",
+  "subject": "chore: bump libva to 2.24.1 (#296)",
+  "pr": 296,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/296",
+  "release": "1.7.9",
+  "files": 1,
+  "additions": 5,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "libva updated from 2.23.0 to 2.24.1",
+    "category": "internal",
+    "impact": "low",
+    "what": "The libva port now builds version 2.24.1 instead of 2.23.0, and the versioned library file names were updated to match. The sonames `libva.so.2` and `libva-drm.so.2` are unchanged.",
+    "why": "Routine dependency bump; the commit gives no specific reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API change in this module. Only tooling that refers to the full file names, such as `libva.so.2.2300.0`, would need updating."
+  }
+}

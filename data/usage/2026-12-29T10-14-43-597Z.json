@@ -1,0 +1,139 @@
+{
+  "started": "2026-12-29T10:14:43.597Z",
+  "since": "2026-12-27T06:32:26.232Z",
+  "until": "2026-12-29T10:14:43.597Z",
+  "model": "opus",
+  "calls": [
+    {
+      "kind": "changes",
+      "subject": "blind-peering",
+      "prompt_chars": 1930,
+      "input_tokens": 2,
+      "cache_write_tokens": 2562,
+      "cache_read_tokens": 0,
+      "output_tokens": 373,
+      "list_price_usd": 0.027964000000000003,
+      "duration_ms": 4318
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-image-resample",
+      "prompt_chars": 788,
+      "input_tokens": 2,
+      "cache_write_tokens": 1027,
+      "cache_read_tokens": 1071,
+      "output_tokens": 280,
+      "list_price_usd": 0.014038199999999999,
+      "duration_ms": 4563
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-jpeg",
+      "prompt_chars": 714,
+      "input_tokens": 2,
+      "cache_write_tokens": 1031,
+      "cache_read_tokens": 1071,
+      "output_tokens": 315,
+      "list_price_usd": 0.0147702,
+      "duration_ms": 4203
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-heif",
+      "prompt_chars": 717,
+      "input_tokens": 2,
+      "cache_write_tokens": 1024,
+      "cache_read_tokens": 1071,
+      "output_tokens": 303,
+      "list_price_usd": 0.0144742,
+      "duration_ms": 3689
+    },
+    {
+      "kind": "changes",
+      "subject": "bare-ffmpeg",
+      "prompt_chars": 28214,
+      "input_tokens": 2,
+      "cache_write_tokens": 14325,
+      "cache_read_tokens": 1071,
+      "output_tokens": 1765,
+      "list_price_usd": 0.15012219999999998,
+      "duration_ms": 13080
+    },
+    {
+      "kind": "changes",
+      "subject": "keyspan",
+      "prompt_chars": 29209,
+      "input_tokens": 2,
+      "cache_write_tokens": 12813,
+      "cache_read_tokens": 1071,
+      "output_tokens": 1222,
+      "list_price_usd": 0.1271662,
+      "duration_ms": 10509
+    },
+    {
+      "kind": "changes",
+      "subject": "hyperschema",
+      "prompt_chars": 3159,
+      "input_tokens": 2,
+      "cache_write_tokens": 2141,
+      "cache_read_tokens": 1071,
+      "output_tokens": 552,
+      "list_price_usd": 0.028390199999999997,
+      "duration_ms": 5270
+    },
+    {
+      "kind": "changes",
+      "subject": "compact-encoding",
+      "prompt_chars": 2751,
+      "input_tokens": 2,
+      "cache_write_tokens": 2082,
+      "cache_read_tokens": 1071,
+      "output_tokens": 330,
+      "list_price_usd": 0.0234782,
+      "duration_ms": 5553
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-27",
+      "prompt_chars": 833,
+      "input_tokens": 2,
+      "cache_write_tokens": 1762,
+      "cache_read_tokens": 0,
+      "output_tokens": 490,
+      "list_price_usd": 0.023903999999999998,
+      "duration_ms": 4301
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-28",
+      "prompt_chars": 4944,
+      "input_tokens": 2,
+      "cache_write_tokens": 2712,
+      "cache_read_tokens": 812,
+      "output_tokens": 793,
+      "list_price_usd": 0.0377264,
+      "duration_ms": 6367
+    },
+    {
+      "kind": "digest",
+      "subject": "2026-12-29",
+      "prompt_chars": 875,
+      "input_tokens": 2,
+      "cache_write_tokens": 953,
+      "cache_read_tokens": 812,
+      "output_tokens": 472,
+      "list_price_usd": 0.0172344,
+      "duration_ms": 4251
+    }
+  ],
+  "finished": "2026-12-29T10:15:38.390Z",
+  "totals": {
+    "calls": 11,
+    "errors": 0,
+    "input_tokens": 22,
+    "cache_write_tokens": 42432,
+    "cache_read_tokens": 9121,
+    "output_tokens": 6895,
+    "list_price_usd": 0.4793
+  }
+}

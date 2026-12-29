@@ -1,0 +1,23 @@
+{
+  "repo": "blind-peering",
+  "sha": "07acda05c961588e487c8c2de8f6c77e29ab4d09",
+  "date": "2026-12-29T14:40:27+07:00",
+  "subject": "summarize notification error (#140)",
+  "pr": 140,
+  "url": "https://github.com/holepunchto/blind-peering/pull/140",
+  "release": "3.3.1",
+  "files": 2,
+  "additions": 7,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "NOTIFICATION_FAILED error message now lists why each blind peer failed",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "The message of the NOTIFICATION_FAILED error now ends with a parenthesised, comma-separated list of each tried blind peer's error code, or its message if it has no code. For example: \"No blind peer accepted the notification (CONNECT_TIMEOUT)\". The error code and the AggregateError cause are unchanged.",
+    "why": "It summarises the underlying failures in the error message itself, so the reasons are visible without inspecting the cause.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Failed sendNotification calls are easier to diagnose from logs. If you match on the exact message text, switch to checking the NOTIFICATION_FAILED code, and read the individual errors from err.cause.errors."
+  }
+}

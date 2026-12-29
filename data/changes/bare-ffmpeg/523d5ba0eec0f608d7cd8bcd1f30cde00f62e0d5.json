@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "523d5ba0eec0f608d7cd8bcd1f30cde00f62e0d5",
+  "date": "2026-12-28T12:15:40+01:00",
+  "subject": "chore: bump dav1d to 1.6.0 (#295)",
+  "pr": 295,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/295",
+  "release": "1.7.9",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundled dav1d updated from 1.5.5 to 1.6.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "The dav1d port, the AV1 decoder library built into the module, now builds version 1.6.0 instead of 1.5.5.",
+    "why": "Routine dependency bump; the commit gives no specific reason.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No API change in this module. If you decode AV1 through dav1d, you will be running the newer decoder version."
+  }
+}

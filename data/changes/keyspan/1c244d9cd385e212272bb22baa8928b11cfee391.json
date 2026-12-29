@@ -1,0 +1,23 @@
+{
+  "repo": "keyspan",
+  "sha": "1c244d9cd385e212272bb22baa8928b11cfee391",
+  "date": "2026-12-28T19:49:20+01:00",
+  "subject": "first commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/keyspan/commit/1c244d9cd385e212272bb22baa8928b11cfee391",
+  "release": "1.0.0",
+  "files": 5,
+  "additions": 283,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial Keyspan implementation: derive numbered keys from a seed and share ranges",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds the `Keyspan` class with `seed`, `from`, `decode`, `has`, `get`, `slice` and `encode`. A 32-byte seed is expanded through a hash tree into 2 ** depth numbered 32-byte keys (depth 32 by default, 52 at most), and any contiguous range can be encoded as a short list of 32-byte nodes.",
+    "why": "Lets a seed holder share a range of keys as a few small secrets, without giving access to keys outside that range.",
+    "why_source": "tests",
+    "for_app_developers": "Use `Keyspan.from(seed).slice(start, end).encode()` to share a range (`end` is exclusive) and `Keyspan.decode(buffer).get(n)` to derive keys from it. `get` returns null outside the span, `slice` throws if you try to widen it, and changing `depth` changes the keys."
+  }
+}

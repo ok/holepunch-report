@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-28",
+  "headline": "Keyspan 1.0.0 debuts for sharing ranges of seed-derived keys, and bare-ffmpeg now loads ALSA and PulseAudio on demand on Linux",
+  "overview": "A new module, keyspan, reached 1.0.0: it derives numbered keys from a seed and lets you share a chosen range of them, with full usage and API docs added alongside. In bare-ffmpeg, the Linux `alsa` and `pulse` formats now load their system libraries on demand and throw if they are missing; these two changes are not yet tied to a release. The rest was mostly bundled dependency updates with no API changes, including dav1d 1.6.0 in bare-ffmpeg and bare-heif, libjpeg-turbo 3.2.2 in bare-jpeg and stb_image_resize 2.53 in bare-image-resample.",
+  "highlights": [
+    {
+      "repo": "bare-ffmpeg",
+      "sha": "15146ac4c866992ca70c35243ad9a634d167fcd5",
+      "reason": "On Linux, using the `alsa` format now throws from the constructor if `libasound.so.2` is not installed, so make sure it is present or catch the error to fall back."
+    },
+    {
+      "repo": "bare-ffmpeg",
+      "sha": "8f6e30323fd9d4c10fb56905e2d2d9cef287e9d5",
+      "reason": "On Linux, using the `pulse` format now throws from the constructor if `libpulse.so.0` is not installed, so make sure it is present or catch the error to fall back."
+    },
+    {
+      "repo": "keyspan",
+      "sha": "1c244d9cd385e212272bb22baa8928b11cfee391",
+      "reason": "New module for deriving numbered keys from a seed and sharing just a range of them via `slice(start, end).encode()`; note that `end` is exclusive and changing `depth` changes the keys."
+    },
+    {
+      "repo": "keyspan",
+      "sha": "cdc786a43414acfa9536fcb01acf8f4c0e53fa40",
+      "reason": "The new docs cover essential security guidance: encoded spans contain secrets and must be encrypted to the receiver, and a non-default depth should be stored next to the seed."
+    }
+  ],
+  "stats": {
+    "changes": 15,
+    "repos": 5,
+    "by_impact": {
+      "medium": 2,
+      "low": 7,
+      "none": 5,
+      "high": 1
+    },
+    "by_category": {
+      "behaviour-change": 2,
+      "internal": 11,
+      "feature": 1,
+      "docs": 1
+    }
+  },
+  "model": "opus"
+}

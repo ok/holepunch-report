@@ -1,0 +1,23 @@
+{
+  "repo": "bare-image-resample",
+  "sha": "b60c40163f16b56d650afd46765c328f8a456a45",
+  "date": "2026-12-28T11:29:32+01:00",
+  "subject": "chore: bump stb_image_resize to 2.53 (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/bare-image-resample/pull/17",
+  "release": "1.1.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundled stb_image_resize library updated to 2.53",
+    "category": "internal",
+    "impact": "low",
+    "what": "The native build now fetches stb_image_resize at commit 72be8ed instead of a4f303e, which the commit title describes as version 2.53. No binding or JavaScript code changed.",
+    "why": "To move the bundled resize library to version 2.53; the commit gives no further reason.",
+    "why_source": "commit-message",
+    "for_app_developers": "No API changes, so no code changes are needed. The diff does not show what changed inside the library, so check resized output after upgrading if you depend on exact pixel results."
+  }
+}

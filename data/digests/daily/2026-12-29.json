@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-29",
+  "headline": "bare-ffmpeg audio calls now throw on unallocated frames; blind-peering 3.3.1 details why each blind peer failed in NOTIFICATION_FAILED errors",
+  "overview": "Two behaviour changes landed, both around error handling. bare-ffmpeg audio calls now throw when given a frame that has not been allocated; no release is listed for this change yet. blind-peering 3.3.1 expands the NOTIFICATION_FAILED error message to list why each blind peer failed.",
+  "highlights": [
+    {
+      "repo": "bare-ffmpeg",
+      "sha": "e2b03050f7a317811a376f9df4f2414a1ed78e0d",
+      "reason": "Code that passes a frame with samples to audio calls without first calling `frame.alloc()` or attaching a buffer with `Samples.fill()` will now get an exception."
+    },
+    {
+      "repo": "blind-peering",
+      "sha": "07acda05c961588e487c8c2de8f6c77e29ab4d09",
+      "reason": "Failed sendNotification calls are easier to diagnose, but code matching the exact message text should check the NOTIFICATION_FAILED code and read individual errors from `err.cause.errors`."
+    }
+  ],
+  "stats": {
+    "changes": 2,
+    "repos": 2,
+    "by_impact": {
+      "medium": 1,
+      "low": 1
+    },
+    "by_category": {
+      "behaviour-change": 2
+    }
+  },
+  "model": "opus"
+}

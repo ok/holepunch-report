@@ -1,0 +1,23 @@
+{
+  "repo": "hyperschema",
+  "sha": "6e9b3e922a873d0f0209c0f0db9ca1780ad41778",
+  "date": "2026-12-27T12:41:42+01:00",
+  "subject": "Add fixed48 builtin type",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hyperschema/commit/6e9b3e922a873d0f0209c0f0db9ca1780ad41778",
+  "release": "1.27.0",
+  "files": 3,
+  "additions": 30,
+  "deletions": 17,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add fixed48 builtin type; decoded records are now always plain objects",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Adds `fixed48`, a builtin type for 48-byte buffers, usable as a single field or an array. The minimum compact-encoding version rises from 3.5.0 to 3.8.0, so decoded records are plain objects rather than the null-prototype objects returned before compact-encoding 3.7.2.",
+    "why": "compact-encoding 3.8.0 is the first version required for its `fixed48` export. The record change comes from compact-encoding 3.7.2 and is now guaranteed by the higher minimum version.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use `type: 'fixed48'` for 48-byte values; encoding a buffer of another size throws. If you decode records, check any code or tests that rely on them having a null prototype, such as `in` checks or strict deep-equality assertions."
+  }
+}

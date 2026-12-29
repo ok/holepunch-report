@@ -1,0 +1,23 @@
+{
+  "repo": "bare-jpeg",
+  "sha": "ff228399a53aee97161ab39e182a8850af86ef4f",
+  "date": "2026-12-28T11:28:44+01:00",
+  "subject": "chore: bump libjpeg-turbo to 3.2.2 (#29)",
+  "pr": 29,
+  "url": "https://github.com/holepunchto/bare-jpeg/pull/29",
+  "release": "1.2.2",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundled libjpeg-turbo updated from 3.2.1 to 3.2.2",
+    "category": "internal",
+    "impact": "low",
+    "what": "The native libjpeg-turbo library that bare-jpeg builds against moves from 3.2.1 to 3.2.2. No bare-jpeg source or API code changes.",
+    "why": "The commit only states the version bump; it appears to be routine upkeep to track the upstream patch release.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No code changes are needed. JPEG handling will use libjpeg-turbo 3.2.2 once you take a bare-jpeg build that includes this commit; see the upstream release notes for what changed in the library."
+  }
+}

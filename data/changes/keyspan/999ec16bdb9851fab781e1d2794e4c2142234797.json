@@ -1,0 +1,23 @@
+{
+  "repo": "keyspan",
+  "sha": "999ec16bdb9851fab781e1d2794e4c2142234797",
+  "date": "2026-12-28T19:57:21+01:00",
+  "subject": "include license",
+  "pr": null,
+  "url": "https://github.com/holepunchto/keyspan/commit/999ec16bdb9851fab781e1d2794e4c2142234797",
+  "release": null,
+  "files": 2,
+  "additions": 214,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add Apache 2.0 LICENSE and NOTICE files",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds the Apache 2.0 license text and a Holepunch copyright notice.",
+    "why": "Includes the text of the license already declared in `package.json`.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No code changes; the module is licensed under Apache-2.0."
+  }
+}

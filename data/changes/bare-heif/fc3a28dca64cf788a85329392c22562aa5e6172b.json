@@ -5,7 +5,7 @@
   "subject": "chore: bump dav1d to 1.5.5 (#36)",
   "pr": 36,
   "url": "https://github.com/holepunchto/bare-heif/pull/36",
-  "release": null,
+  "release": "1.2.4",
   "files": 1,
   "additions": 1,
   "deletions": 1,

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-heif",
+  "sha": "216024d467af4a77b589fa9295246c0c0f25d692",
+  "date": "2026-12-28T11:28:01+01:00",
+  "subject": "chore: bump dav1d to 1.6.0 (#38)",
+  "pr": 38,
+  "url": "https://github.com/holepunchto/bare-heif/pull/38",
+  "release": "1.2.4",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bundled dav1d AV1 decoder updated from 1.5.5 to 1.6.0",
+    "category": "internal",
+    "impact": "low",
+    "what": "The CMake port for dav1d, the AV1 decoder library built into the native addon, now points to tag 1.6.0 instead of 1.5.5. No bare-heif source or JavaScript API changes are included.",
+    "why": "The commit is labelled as a routine dependency bump and gives no further reason.",
+    "why_source": "commit-message",
+    "for_app_developers": "No code changes are needed for this commit. The diff does not describe what differs in dav1d 1.6.0, so check its release notes if you depend on AV1 decoding."
+  }
+}

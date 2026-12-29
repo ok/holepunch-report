@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "e2b03050f7a317811a376f9df4f2414a1ed78e0d",
+  "date": "2026-12-29T11:05:14+01:00",
+  "subject": "fix(audio): throw when a frame passed to the resampler or fifo is not allocated (#293)",
+  "pr": 293,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/293",
+  "release": null,
+  "files": 7,
+  "additions": 115,
+  "deletions": 13,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Audio calls now throw when given a frame that has not been allocated",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`Resampler.convert()` and `flush()`, `AudioFIFO.write()`, `read()` and `peek()`, and `Samples.read()` and `copy()` now throw \"Audio frame is not allocated\" if samples are involved but the frame has no buffer. Unallocated frames are still accepted when there are no samples to move, for example an empty output frame passed to `convert()`.",
+    "why": "These calls previously passed the frame's data pointers to FFmpeg without checking that a buffer existed. The new check turns that misuse into a catchable error.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Call `frame.alloc()`, or attach a buffer with `Samples.fill()`, before passing a frame with samples to these methods. Code that skipped this step will now get an exception."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "keyspan",
+  "sha": "13b7a3ea67491a219a236568afbabb0585b603ff",
+  "date": "2026-12-28T19:47:07+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/keyspan/commit/13b7a3ea67491a219a236568afbabb0585b603ff",
+  "release": "1.0.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Create the repository with a stub README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a README containing the project name and one-line description.",
+    "why": "Sets up the repository.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "No action needed."
+  }
+}
