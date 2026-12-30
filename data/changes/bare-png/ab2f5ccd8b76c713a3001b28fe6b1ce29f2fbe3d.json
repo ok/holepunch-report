@@ -5,7 +5,7 @@
   "subject": "Handle wider `TypedArray` views (#23)",
   "pr": 23,
   "url": "https://github.com/holepunchto/bare-png/pull/23",
-  "release": null,
+  "release": "1.1.2",
   "files": 2,
   "additions": 37,
   "deletions": 1,

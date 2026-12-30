@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stdio",
+  "sha": "e7adb27c3dbe94da30da18d651c5e33e8937771e",
+  "date": "2026-12-29T16:50:22+01:00",
+  "subject": "ci: use macos 15 (#9)",
+  "pr": 9,
+  "url": "https://github.com/holepunchto/bare-stdio/pull/9",
+  "release": "1.0.4",
+  "files": 2,
+  "additions": 10,
+  "deletions": 10,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "CI builds for macOS and iOS now run on macOS 15",
+    "category": "internal",
+    "impact": "none",
+    "what": "The prebuild and publish workflows use macos-15 runners instead of macos-14 for darwin and ios targets.",
+    "why": "The commit only states the move to macOS 15, not a reason.",
+    "why_source": "commit-message",
+    "for_app_developers": "No action needed."
+  }
+}

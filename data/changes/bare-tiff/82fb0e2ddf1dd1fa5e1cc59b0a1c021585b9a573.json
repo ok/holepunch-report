@@ -5,7 +5,7 @@
   "subject": "chore: bump zlib to 1.4 (#21)",
   "pr": 21,
   "url": "https://github.com/holepunchto/bare-tiff/pull/21",
-  "release": null,
+  "release": "1.1.2",
   "files": 1,
   "additions": 1,
   "deletions": 1,

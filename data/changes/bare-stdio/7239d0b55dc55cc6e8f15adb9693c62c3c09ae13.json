@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stdio",
+  "sha": "7239d0b55dc55cc6e8f15adb9693c62c3c09ae13",
+  "date": "2026-12-29T16:04:41+01:00",
+  "subject": "Do not read piped stdout and stderr (#7)",
+  "pr": 7,
+  "url": "https://github.com/holepunchto/bare-stdio/pull/7",
+  "release": "1.0.4",
+  "files": 2,
+  "additions": 3,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Piped stdout and stderr are no longer read from",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "When stdout or stderr is a named pipe, the readable side of its stream is now ended immediately with `push(null)`. The pipe test, previously skipped on Windows, now runs there too.",
+    "why": "The commit title says piped stdout and stderr should not be read. Re-enabling the Windows pipe test suggests this fixes a problem with piped output on Windows, though the commit does not describe the failure.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Writing to piped stdout and stderr is still supported, and piped output is now tested on Windows. Do not rely on reading from these streams when they are pipes, as their readable side ends straight away."
+  }
+}

@@ -5,7 +5,7 @@
   "subject": "chore: bump resvg to 0.51.0 (#18)",
   "pr": 18,
   "url": "https://github.com/holepunchto/bare-svg/pull/18",
-  "release": null,
+  "release": "1.1.3",
   "files": 3,
   "additions": 16,
   "deletions": 13,

@@ -5,7 +5,7 @@
   "subject": "fix(audio): throw when a frame passed to the resampler or fifo is not allocated (#293)",
   "pr": 293,
   "url": "https://github.com/holepunchto/bare-ffmpeg/pull/293",
-  "release": null,
+  "release": "1.7.10",
   "files": 7,
   "additions": 115,
   "deletions": 13,

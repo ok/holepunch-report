@@ -5,7 +5,7 @@
   "subject": "Handle wider `TypedArray` views (#18)",
   "pr": 18,
   "url": "https://github.com/holepunchto/bare-webp/pull/18",
-  "release": null,
+  "release": "1.4.3",
   "files": 2,
   "additions": 98,
   "deletions": 8,

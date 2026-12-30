@@ -1,0 +1,23 @@
+{
+  "repo": "bare-subprocess",
+  "sha": "241cfb26867bc020871f305a0a56ed06c7e6d1e0",
+  "date": "2026-12-29T16:43:08+01:00",
+  "subject": "Use directional flags for stdio pipes (#28)",
+  "pr": 28,
+  "url": "https://github.com/holepunchto/bare-subprocess/pull/28",
+  "release": "6.2.4",
+  "files": 3,
+  "additions": 17,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Piped stdin, stdout and stderr are now one-directional for the child process",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`spawn` previously created every stdio pipe as both readable and writable. Now fd 0 is created with only the readable flag and fds 1 and 2 with only the writable flag, while fds above 2 keep both. A test for reading a child's piped stdout was also added.",
+    "why": "The commit message only says to use directional flags for stdio pipes; the diff matches each standard stream's flags to its conventional direction.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Normal use (writing to the child's stdin, reading its stdout and stderr) needs no changes. If you relied on two-way traffic over fds 0-2, use an extra stdio pipe at index 3 or higher, which still has both flags."
+  }
+}

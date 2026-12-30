@@ -5,7 +5,7 @@
   "subject": "Handle wider `TypedArray` views (#20)",
   "pr": 20,
   "url": "https://github.com/holepunchto/bare-tiff/pull/20",
-  "release": null,
+  "release": "1.1.2",
   "files": 2,
   "additions": 37,
   "deletions": 1,

@@ -5,7 +5,7 @@
   "subject": "fix(linux): load libpulse with dlopen (#278)",
   "pr": 278,
   "url": "https://github.com/holepunchto/bare-ffmpeg/pull/278",
-  "release": null,
+  "release": "1.7.10",
   "files": 5,
   "additions": 89,
   "deletions": 3,

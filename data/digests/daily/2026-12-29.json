@@ -1,28 +1,45 @@
 {
   "date": "2026-12-29",
-  "headline": "bare-ffmpeg audio calls now throw on unallocated frames; blind-peering 3.3.1 details why each blind peer failed in NOTIFICATION_FAILED errors",
-  "overview": "Two behaviour changes landed, both around error handling. bare-ffmpeg audio calls now throw when given a frame that has not been allocated; no release is listed for this change yet. blind-peering 3.3.1 expands the NOTIFICATION_FAILED error message to list why each blind peer failed.",
+  "headline": "Piped stdio is now one-directional in bare-subprocess and bare-stdio, and bare-ffmpeg throws on invalid channel layouts and unallocated audio frames",
+  "overview": "Most of the day's changes tighten behaviour in the Bare modules. bare-subprocess 6.2.4 and bare-stdio 1.0.4 make piped standard streams one-directional, while bare-ffmpeg 1.7.10 adds exceptions for invalid channel layouts and unallocated audio frames. blind-peering 3.3.1 makes failed notifications easier to diagnose by listing why each blind peer failed.",
   "highlights": [
+    {
+      "repo": "bare-subprocess",
+      "sha": "241cfb26867bc020871f305a0a56ed06c7e6d1e0",
+      "reason": "Piped stdin, stdout and stderr are now one-directional for the child, so apps that relied on two-way traffic over fds 0-2 must move to an extra stdio pipe at index 3 or higher."
+    },
     {
       "repo": "bare-ffmpeg",
       "sha": "e2b03050f7a317811a376f9df4f2414a1ed78e0d",
-      "reason": "Code that passes a frame with samples to audio calls without first calling `frame.alloc()` or attaching a buffer with `Samples.fill()` will now get an exception."
+      "reason": "Audio calls now throw on unallocated frames, so call `frame.alloc()` or attach a buffer with `Samples.fill()` before passing a frame with samples."
+    },
+    {
+      "repo": "bare-ffmpeg",
+      "sha": "35f4628817f45573ea1b68bcd7e87d672fe7035c",
+      "reason": "`ChannelLayout.from()` now throws a TypeError for anything but a valid name, mask or `ChannelLayout` instance, which affects code that may pass undefined or layout-like objects."
+    },
+    {
+      "repo": "bare-stdio",
+      "sha": "7239d0b55dc55cc6e8f15adb9693c62c3c09ae13",
+      "reason": "The readable side of piped stdout and stderr now ends straight away, so code must not read from these streams, though writing to them still works."
     },
     {
       "repo": "blind-peering",
       "sha": "07acda05c961588e487c8c2de8f6c77e29ab4d09",
-      "reason": "Failed sendNotification calls are easier to diagnose, but code matching the exact message text should check the NOTIFICATION_FAILED code and read individual errors from `err.cause.errors`."
+      "reason": "The NOTIFICATION_FAILED message now lists why each blind peer failed, so code matching the exact text should check the error code and read `err.cause.errors` instead."
     }
   ],
   "stats": {
-    "changes": 2,
-    "repos": 2,
+    "changes": 6,
+    "repos": 4,
     "by_impact": {
-      "medium": 1,
+      "medium": 4,
+      "none": 1,
       "low": 1
     },
     "by_category": {
-      "behaviour-change": 2
+      "behaviour-change": 5,
+      "internal": 1
     }
   },
   "model": "opus"

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-ffmpeg",
+  "sha": "35f4628817f45573ea1b68bcd7e87d672fe7035c",
+  "date": "2026-12-29T11:36:25+01:00",
+  "subject": "fix(channel-layout): throw when the value is not a layout (#294)",
+  "pr": 294,
+  "url": "https://github.com/holepunchto/bare-ffmpeg/pull/294",
+  "release": "1.7.10",
+  "files": 5,
+  "additions": 37,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "ChannelLayout.from() now throws a TypeError for values that are not a layout",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`ChannelLayout.from()` now accepts only a layout name, a channel mask or a `ChannelLayout` instance, and throws a `TypeError` for anything else, such as `undefined`, `null`, `{}` or `true`. Setting `frame.channelLayout = undefined` also throws a `TypeError`. The documentation now lists this error.",
+    "why": "Previously, values such as `undefined`, `null` or booleans skipped conversion and were wrapped directly in a `ChannelLayout`, so invalid input was not rejected at that point.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Make sure you pass a valid name, mask or `ChannelLayout` instance, and check code that may assign an undefined layout to a frame. Layout-like objects that are not `ChannelLayout` instances are no longer copied through their `_handle`."
+  }
+}
