@@ -1,0 +1,47 @@
+{
+  "date": "2027-01-01",
+  "headline": "bare-app-kit makes `View.flipped` read-only again, hyperschema 1.29.1 decoders throw `DecodingError`, and hypercore adds `core.createRequest()`",
+  "overview": "bare-app-kit reverted its `View.flipped` setter, so apps that assign it need to change. Generated hyperschema decoders now throw `DecodingError`, and keyspan 1.0.1 returns copies of key buffers instead of sharing them. Hypercore gained `core.createRequest()` for tying custom async work to a session's cancellation and timeouts, and autobee should replicate new remote-writer appends with one fewer round trip, with no code changes needed.",
+  "highlights": [
+    {
+      "repo": "bare-app-kit",
+      "sha": "d0958d5ff49f7df10ef010763528e515025b1ee3",
+      "reason": "Breaking: `view.flipped = true` is no longer supported, so replace it with a `View` subclass that overrides `get flipped()`."
+    },
+    {
+      "repo": "hyperschema",
+      "sha": "ef2545ff6c42b09d874775edb750e464b6487e7b",
+      "reason": "After regenerating schema code, decode errors are named `DecodingError` rather than `Error`, and the generated code needs compact-encoding 3.9.0 or later within 3.x."
+    },
+    {
+      "repo": "keyspan",
+      "sha": "0b91c998ef03aaab087fa9afe498fe9791e2d43b",
+      "reason": "`get()`, `slice()` and `decode()` now return copies, so buffers are safe to reuse, but wiping them no longer clears the span's own copy of the secrets."
+    },
+    {
+      "repo": "hypercore",
+      "sha": "29f81d8682ff8fe677fb4a23844f2ef0f0b0678b",
+      "reason": "The new `core.createRequest()` lets custom async operations stop when a session closes or times out; call it only after `ready()`, as it can throw synchronously."
+    },
+    {
+      "repo": "autobee",
+      "sha": "a87aacd24ce2bf9648162f4016c83e7f8ae38b61",
+      "reason": "New appends from remote writers should take one fewer round trip to replicate, with no app code changes."
+    }
+  ],
+  "stats": {
+    "changes": 5,
+    "repos": 5,
+    "by_impact": {
+      "low": 2,
+      "medium": 3
+    },
+    "by_category": {
+      "performance": 1,
+      "breaking": 1,
+      "feature": 1,
+      "behaviour-change": 2
+    }
+  },
+  "model": "opus"
+}

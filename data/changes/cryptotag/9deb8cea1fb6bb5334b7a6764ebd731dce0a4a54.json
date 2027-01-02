@@ -1,0 +1,23 @@
+{
+  "repo": "cryptotag",
+  "sha": "9deb8cea1fb6bb5334b7a6764ebd731dce0a4a54",
+  "date": "2026-12-31T13:27:47+01:00",
+  "subject": "Add mldsa44 signing algorithm and upgrade sodium-native to 5.4.0 (#5)",
+  "pr": 5,
+  "url": "https://github.com/holepunchto/cryptotag/pull/5",
+  "release": "1.2.0",
+  "files": 6,
+  "additions": 111,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add post-quantum mldsa44 signatures and require sodium-native 5.4.0",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds ML-DSA-44 as algorithm value 4, usable through `signing()`, `keyPair`, `sign` and `verify`. The minimum `sodium-native` version rises from ^5.3.0 to ^5.4.0.",
+    "why": "Adds a post-quantum signing option alongside ed25519.",
+    "why_source": "code-comments",
+    "for_app_developers": "Use `keyPair(ALGORITHMS.mldsa44)` and allow for 1312-byte public keys and 2420-byte signatures, which differ each time even for the same message. Rebuild your schema to get the new enum value, and update peers before sending them mldsa44 keys."
+  }
+}

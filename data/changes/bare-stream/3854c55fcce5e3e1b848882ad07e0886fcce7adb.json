@@ -1,0 +1,23 @@
+{
+  "repo": "bare-stream",
+  "sha": "3854c55fcce5e3e1b848882ad07e0886fcce7adb",
+  "date": "2026-12-30T14:51:07+01:00",
+  "subject": "fix: settle pending read on close and destroy (#37)",
+  "pr": 37,
+  "url": "https://github.com/holepunchto/bare-stream/pull/37",
+  "release": "2.13.5",
+  "files": 2,
+  "additions": 54,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Web ReadableStream: close, error and cancel no longer wait on a pull() that never settles",
+    "category": "fix",
+    "impact": "medium",
+    "what": "When a web `ReadableStream` is closed, errored or cancelled while the source's `pull()` promise is still pending, the internal read is now settled immediately. Previously it was settled only once `pull()` resolved or rejected. A `pull()` result that arrives after the read has been settled is ignored.",
+    "why": "A closed or destroyed stream cannot wait on a `pull()` that may never settle.",
+    "why_source": "code-comments",
+    "for_app_developers": "Pending `reader.read()` calls now finish with `done: true` on close or reject on error, and `reader.cancel()` resolves, even if `pull()` is stuck. Note that a rejection from `pull()` after the stream has been closed or destroyed no longer surfaces as a stream error."
+  }
+}

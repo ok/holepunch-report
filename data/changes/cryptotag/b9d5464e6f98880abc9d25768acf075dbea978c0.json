@@ -1,0 +1,23 @@
+{
+  "repo": "cryptotag",
+  "sha": "b9d5464e6f98880abc9d25768acf075dbea978c0",
+  "date": "2026-12-30T16:06:35+01:00",
+  "subject": "Name the xwing namespace after its construction",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cryptotag/commit/b9d5464e6f98880abc9d25768acf075dbea978c0",
+  "release": "1.0.1",
+  "files": 3,
+  "additions": 4,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "xwing key derivation namespace changed; older xwing ciphertexts no longer decrypt",
+    "category": "breaking",
+    "impact": "high",
+    "what": "The namespace hashed into the xwing key and nonce derivation changes from `cryptotag/xwing` to `crypto_kem_xwing_aead_xchacha20poly1305_ietf`. Ciphertexts made before and after this commit are incompatible, and the xwing test vector was replaced; key pairs and x25519 are unaffected.",
+    "why": "To name the namespace after the cryptographic construction it uses rather than after the module.",
+    "why_source": "commit-message",
+    "for_app_developers": "`decrypt` returns `null` for xwing data encrypted with the earlier code, so re-encrypt any such data and keep all peers on the same side of this change. Independent implementations must use the new namespace string."
+  }
+}

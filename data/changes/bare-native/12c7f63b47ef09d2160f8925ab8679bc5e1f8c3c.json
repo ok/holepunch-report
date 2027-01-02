@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native",
+  "sha": "12c7f63b47ef09d2160f8925ab8679bc5e1f8c3c",
+  "date": "2026-12-31T12:26:09+01:00",
+  "subject": "Detach a text fragment before destroying its children (#53)",
+  "pr": 53,
+  "url": "https://github.com/holepunchto/bare-native/pull/53",
+  "release": "0.4.1",
+  "files": 2,
+  "additions": 38,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Destroying a text fragment no longer restyles the nested fragments being discarded",
+    "category": "performance",
+    "impact": "low",
+    "what": "`TextFragment.destroy()` now detaches the fragment from its parent before destroying its children, instead of afterwards. The paragraph is no longer rebuilt as each nested child is removed.",
+    "why": "Removing children while the fragment was still attached rebuilt the paragraph with runs that were about to be discarded.",
+    "why_source": "tests",
+    "for_app_developers": "No code changes are needed. Destroying a fragment with nested children does less work."
+  }
+}

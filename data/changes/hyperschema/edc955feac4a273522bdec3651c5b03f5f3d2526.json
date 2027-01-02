@@ -1,0 +1,23 @@
+{
+  "repo": "hyperschema",
+  "sha": "edc955feac4a273522bdec3651c5b03f5f3d2526",
+  "date": "2026-12-30T14:55:30+01:00",
+  "subject": "Always length check flags when decoding (#82)",
+  "pr": 82,
+  "url": "https://github.com/holepunchto/hyperschema/pull/82",
+  "release": "1.28.0",
+  "files": 1,
+  "additions": 0,
+  "deletions": 18,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Struct decoders always treat missing flags as 0 instead of reading past the end",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Generated decoders for non-inlined structs now always check that bytes remain before reading the flags field, and use 0 if none do. Previously the check was skipped for structs whose first optional field had the same version as every field before it.",
+    "why": "The commit title asks for flags to always be length checked; the diff does this by removing the `alwaysOptional` shortcut that skipped the check. No further motivation is given.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Regenerate your schema code to pick this up. Data that ends before the flags now decodes as if no flags were set, so do not rely on a decode error at that point to detect truncated input."
+  }
+}

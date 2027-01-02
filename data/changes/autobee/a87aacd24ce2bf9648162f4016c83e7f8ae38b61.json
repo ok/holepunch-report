@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "a87aacd24ce2bf9648162f4016c83e7f8ae38b61",
+  "date": "2027-01-01T21:19:11+01:00",
+  "subject": "Fetch the latest block with upgrades on remote writers (#378)",
+  "pr": 378,
+  "url": "https://github.com/holepunchto/autobee/pull/378",
+  "release": null,
+  "files": 2,
+  "additions": 23,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Remote writers receive the latest block together with the upgrade",
+    "category": "performance",
+    "impact": "low",
+    "what": "Autobee now calls `setAlwaysLatestBlock(true)` on the cores of remote writers, so an upgrade carries the newest block. The new test expects one wire request for the upgrade and block after a remote append.",
+    "why": "It saves a network round trip for each remote append, because the block previously needed a second request after the upgrade.",
+    "why_source": "code-comments",
+    "for_app_developers": "No code changes are needed in your app. New appends from remote writers should take one fewer round trip to replicate."
+  }
+}

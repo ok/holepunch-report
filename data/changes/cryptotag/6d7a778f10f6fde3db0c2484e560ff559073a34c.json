@@ -1,0 +1,23 @@
+{
+  "repo": "cryptotag",
+  "sha": "6d7a778f10f6fde3db0c2484e560ff559073a34c",
+  "date": "2026-12-30T15:50:16+01:00",
+  "subject": "Add tagged keys, algorithms and hyperschema builder",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cryptotag/commit/6d7a778f10f6fde3db0c2484e560ff559073a34c",
+  "release": "1.0.0",
+  "files": 10,
+  "additions": 583,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "First implementation: algorithm-tagged keys, signing, encryption and hyperschema types",
+    "category": "feature",
+    "impact": "high",
+    "what": "Adds `signing(algorithm)` (ed25519) and `encryption(algorithm)` (x25519 sealed boxes and the post-quantum hybrid xwing), each with `keyPair` plus sign/verify or encrypt/decrypt. `cryptotag/build` exports `schema(hyperschema)`, which registers the `@cryptotag` algorithm enum and the public-key, signing-key, encryption-key and key-pair types.",
+    "why": "Lets a stored or transmitted key carry its algorithm, so code that only has the tagged key can pick the right implementation.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Call `cryptotag.schema(schema)` from `cryptotag/build` in your schema build, then use the `@cryptotag/*` types in your structs. The key types do not restrict which algorithm they hold; a mismatch throws only when you resolve the algorithm."
+  }
+}

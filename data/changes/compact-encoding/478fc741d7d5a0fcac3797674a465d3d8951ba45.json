@@ -1,0 +1,23 @@
+{
+  "repo": "compact-encoding",
+  "sha": "478fc741d7d5a0fcac3797674a465d3d8951ba45",
+  "date": "2026-12-30T13:42:02+01:00",
+  "subject": "Add DecodingError (#116)",
+  "pr": 116,
+  "url": "https://github.com/holepunchto/compact-encoding/pull/116",
+  "release": "3.9.0",
+  "files": 8,
+  "additions": 141,
+  "deletions": 79,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Decoders now throw DecodingError (code DECODING_ERROR) for invalid data",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Decoders, including the raw and lexint ones, now throw a new exported `DecodingError` with `err.code` set to `DECODING_ERROR` when they reject data. It replaces the plain `Error` for out-of-bounds reads, oversized arrays and unknown `any` types, the `RangeError` for integers outside the safe range, and the `SyntaxError` from malformed JSON. Messages are unchanged, and encoders throw the same errors as before.",
+    "why": "It gives everything a decoder refuses a single error type; a new test checks that decoders throw nothing but decoding errors.",
+    "why_source": "commit-message",
+    "for_app_developers": "Check `err.code === 'DECODING_ERROR'` to detect invalid input when decoding. Update any code that catches `RangeError` or `SyntaxError` from decoders, since `DecodingError` extends `Error` directly and those checks no longer match."
+  }
+}

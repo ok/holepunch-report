@@ -5,7 +5,7 @@
   "subject": "Use new event hooks (#41)",
   "pr": 41,
   "url": "https://github.com/holepunchto/bare-app-kit/pull/41",
-  "release": null,
+  "release": "0.5.1",
   "files": 9,
   "additions": 78,
   "deletions": 12,

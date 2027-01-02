@@ -1,0 +1,23 @@
+{
+  "repo": "cryptotag",
+  "sha": "7b630b8cdf99e73e5f63e54b150dff7e86ca29a6",
+  "date": "2026-12-30T15:29:18+01:00",
+  "subject": "Initial commit",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cryptotag/commit/7b630b8cdf99e73e5f63e54b150dff7e86ca29a6",
+  "release": "1.0.0",
+  "files": 1,
+  "additions": 2,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Initial commit with a placeholder README",
+    "category": "internal",
+    "impact": "none",
+    "what": "Adds a two-line README under the earlier name `tagkey`.",
+    "why": "Creates the repository.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

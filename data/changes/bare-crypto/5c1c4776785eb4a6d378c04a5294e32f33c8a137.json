@@ -1,0 +1,23 @@
+{
+  "repo": "bare-crypto",
+  "sha": "5c1c4776785eb4a6d378c04a5294e32f33c8a137",
+  "date": "2026-12-30T14:45:08+01:00",
+  "subject": "fix: harden web key import and usages (#63)",
+  "pr": 63,
+  "url": "https://github.com/holepunchto/bare-crypto/pull/63",
+  "release": "1.18.1",
+  "files": 5,
+  "additions": 56,
+  "deletions": 9,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Web Crypto keys now have frozen usages, and importKey rejects key data that is not a buffer",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "`CryptoKey` now stores a frozen copy of the usages array, and JWK exports for HMAC and Ed25519 return a copy in `key_ops`. `subtle.importKey()` with `raw`, `pkcs8` or `spki` now rejects with a `TypeError` when the key data is not a buffer source, such as a number, string, plain array or null.",
+    "why": "Previously a key's permitted usages could be widened by mutating the caller's array, `key.usages` or an exported JWK's `key_ops`. Non-buffer key data was also passed straight to `new Uint8Array()`, so a value like `16` became 16 zero bytes of key material.",
+    "why_source": "tests",
+    "for_app_developers": "Pass a Buffer, typed array or ArrayBuffer to `importKey()` for binary formats; plain arrays of bytes no longer work. Do not mutate `key.usages`, as it now throws; request all needed usages when creating the key."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-app-kit",
+  "sha": "d0958d5ff49f7df10ef010763528e515025b1ee3",
+  "date": "2027-01-01T23:37:03+01:00",
+  "subject": "revert: set view flipped without JS call (#44)",
+  "pr": 44,
+  "url": "https://github.com/holepunchto/bare-app-kit/pull/44",
+  "release": null,
+  "files": 4,
+  "additions": 20,
+  "deletions": 111,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Revert the `View.flipped` setter; `flipped` is read-only again",
+    "category": "breaking",
+    "impact": "medium",
+    "what": "Removes the `flipped` setter and its native storage, and restores `readonly flipped` in the type definitions. The check that rejected subclasses overriding a setter without its getter is also removed.",
+    "why": "The commit message only says it reverts the earlier change (#42) and gives no reason.",
+    "why_source": "commit-message",
+    "for_app_developers": "Replace any `view.flipped = true` with a `View` subclass that overrides `get flipped()`. AppKit's queries on such a view call into JavaScript again."
+  }
+}

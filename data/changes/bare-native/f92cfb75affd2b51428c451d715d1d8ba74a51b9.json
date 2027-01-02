@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native",
+  "sha": "f92cfb75affd2b51428c451d715d1d8ba74a51b9",
+  "date": "2026-12-31T16:12:21+01:00",
+  "subject": "Build Android paragraphs once and share adjacent text spans (#60)",
+  "pr": 60,
+  "url": "https://github.com/holepunchto/bare-native/pull/60",
+  "release": null,
+  "files": 2,
+  "additions": 81,
+  "deletions": 7,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Android builds rich text with fewer native calls",
+    "category": "performance",
+    "impact": "low",
+    "what": "On Android, a paragraph's text is now appended in one call instead of once per run. Adjacent runs with the same typeface or colour share a single span.",
+    "why": "Runs often share a typeface or colour even when their sizes differ, so separate spans for each were redundant.",
+    "why_source": "code-comments",
+    "for_app_developers": "No code changes are needed. Text made of many fragments takes fewer native calls to build on Android."
+  }
+}

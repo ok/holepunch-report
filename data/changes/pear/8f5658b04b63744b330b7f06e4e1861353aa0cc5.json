@@ -1,0 +1,23 @@
+{
+  "repo": "pear",
+  "sha": "8f5658b04b63744b330b7f06e4e1861353aa0cc5",
+  "date": "2026-12-30T11:05:18+01:00",
+  "subject": "Bump version 3.10.0 rc.0 (#1297)",
+  "pr": 1297,
+  "url": "https://github.com/holepunchto/pear/pull/1297",
+  "release": null,
+  "files": 3,
+  "additions": 22,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Bump version to 3.10.0-rc.0 and add the v3.9.0 changelog",
+    "category": "internal",
+    "impact": "none",
+    "what": "Sets the package version to 3.10.0-rc.0 and adds v3.9.0 release notes to CHANGELOG.md, with no code changes.",
+    "why": "To start the 3.10.0 release candidate and document v3.9.0.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Nothing changes in this commit itself, but read the v3.9.0 notes if you use `pear make`, `install`, `seed`, `stage` or `provision`."
+  }
+}

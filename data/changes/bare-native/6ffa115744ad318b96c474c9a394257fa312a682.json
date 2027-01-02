@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native",
+  "sha": "6ffa115744ad318b96c474c9a394257fa312a682",
+  "date": "2026-12-31T15:20:43+01:00",
+  "subject": "Only forward cancellations for active Windows pointers (#57)",
+  "pr": 57,
+  "url": "https://github.com/holepunchto/bare-native/pull/57",
+  "release": null,
+  "files": 2,
+  "additions": 91,
+  "deletions": 61,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Windows only reports `pointercancel` for pointers that were pressed on the view",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "On Windows, a view now emits `pointercancel` only for a pointer it saw pressed and not yet released, and at most once per press. Presses and last positions are now tracked per pointer ID rather than with one shared state per view.",
+    "why": "XAML can cancel a pointer before the view has seen a press, which previously produced stray `pointercancel` events.",
+    "why_source": "code-comments",
+    "for_app_developers": "On Windows, expect `pointercancel` only after a matching `pointerdown`, and do not rely on cancellations for pointers that were never pressed. Guards against stray cancellations may no longer be needed."
+  }
+}

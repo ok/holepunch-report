@@ -1,0 +1,23 @@
+{
+  "repo": "sodium-native",
+  "sha": "b502b9604c5d07ea38ec269cb396f0df9cc155e5",
+  "date": "2026-12-30T18:26:19+01:00",
+  "subject": "feat: add crypto_pqsign bindings (#266)",
+  "pr": 266,
+  "url": "https://github.com/holepunchto/sodium-native/pull/266",
+  "release": "5.4.0",
+  "files": 6,
+  "additions": 711,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add post-quantum signatures; libsodium bump changes some ed25519 scalar add/sub results",
+    "category": "behaviour-change",
+    "impact": "high",
+    "what": "Adds keypair, seeded keypair, detached sign and verify functions for ML-DSA-44 (`crypto_pqsign_mldsa44_*`) and SLH-DSA-SHA2-128s (`crypto_pqsign_slhdsa_sha2128s_*`), with `_ctx` variants that take a context of up to 255 bytes. It also moves the bundled libsodium from `05de1ce` to `b31e160`, and the expected outputs of existing `crypto_core_ed25519_scalar_add` and `crypto_core_ed25519_scalar_sub` tests changed with it.",
+    "why": "The commit adds the `crypto_pqsign` bindings, and the libsodium bump appears to be needed to provide them. The commit message does not mention or explain the changed scalar results.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "If you use `crypto_core_ed25519_scalar_add` or `crypto_core_ed25519_scalar_sub`, compare results before upgrading, especially where outputs are stored or must match peers on older versions. For the new signatures, allow for their size: 2,420 bytes for ML-DSA-44 and 7,856 bytes for SLH-DSA-SHA2-128s."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native",
+  "sha": "d0f431a9c77fb6b5bc8c90d2365597489dad1161",
+  "date": "2026-12-31T17:01:01+01:00",
+  "subject": "Answer whether a view is flipped without JavaScript on macOS (#61)",
+  "pr": 61,
+  "url": "https://github.com/holepunchto/bare-native/pull/61",
+  "release": null,
+  "files": 4,
+  "additions": 36,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "macOS no longer calls into JavaScript to check whether a view is flipped",
+    "category": "performance",
+    "impact": "low",
+    "what": "On macOS, views now set `flipped` once in the constructor instead of answering through a JavaScript getter. The minimum `bare-app-kit` version rises to 0.5.1.",
+    "why": "AppKit's checks of a view's orientation called into JavaScript, including during scrolling. The new test confirms that a scroll step makes no such calls.",
+    "why_source": "tests",
+    "for_app_developers": "No code changes are needed. If you pin `bare-app-kit`, make sure it resolves to a version compatible with ^0.5.1."
+  }
+}

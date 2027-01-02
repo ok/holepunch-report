@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-react",
+  "sha": "c850aee8f361553c2c5fc63c68f432c59a8c95f8",
+  "date": "2026-12-31T13:23:56+01:00",
+  "subject": "Store offsets only for measured rows in virtualized lists (#17)",
+  "pr": 17,
+  "url": "https://github.com/holepunchto/bare-native-react/pull/17",
+  "release": "0.2.1",
+  "files": 3,
+  "additions": 224,
+  "deletions": 37,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Virtualized lists store offsets only for measured rows",
+    "category": "performance",
+    "impact": "low",
+    "what": "The internal list metrics now keep sizes and offsets only for rows that have been measured, and estimate the gaps between them from the average measured size. Previously an offset was stored for every row and all of them were rebuilt after a measurement. The average is also clamped so rounding cannot make it negative.",
+    "why": "It avoids storing and rebuilding an offset for every row in large lists, including after jumps to distant rows.",
+    "why_source": "tests",
+    "for_app_developers": "No code changes are needed. Large lists without getItemLayout should need less bookkeeping as rows are measured; unmeasured rows are still positioned by estimate."
+  }
+}

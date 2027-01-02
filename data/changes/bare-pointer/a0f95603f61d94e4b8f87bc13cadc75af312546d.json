@@ -1,0 +1,23 @@
+{
+  "repo": "bare-pointer",
+  "sha": "a0f95603f61d94e4b8f87bc13cadc75af312546d",
+  "date": "2026-12-31T09:49:50+01:00",
+  "subject": "Recognize pointer movement inside Windows text boxes (#35)",
+  "pr": 35,
+  "url": "https://github.com/holepunchto/bare-pointer/pull/35",
+  "release": "0.3.3",
+  "files": 3,
+  "additions": 55,
+  "deletions": 6,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Pointer movement inside Windows text boxes is now detected",
+    "category": "fix",
+    "impact": "medium",
+    "what": "On Windows, the hover check now listens for `pointerMoved` on a view's `ContentElement` template child as well as on the XAML root content. Listeners are swapped when either element changes and removed on destroy. A new test checks that tapping a `TextBox` focuses it.",
+    "why": "The hover step relies on seeing a pointer move to know that a press will reach the view, and movement inside a text box was not recognised when only the root was watched.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Simulated taps on WinUI `TextBox` views should now register and focus the text box. No API changes are needed in your tests."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "hyperschema",
+  "sha": "ef2545ff6c42b09d874775edb750e464b6487e7b",
+  "date": "2027-01-01T15:14:56+01:00",
+  "subject": "Throw `DecodingError` when decoding (#86)",
+  "pr": 86,
+  "url": "https://github.com/holepunchto/hyperschema/pull/86",
+  "release": "1.29.1",
+  "files": 3,
+  "additions": 22,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Generated decoders throw `DecodingError` instead of plain `Error`",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Decode failures for strict enums, unsupported struct versions and truncated bool arrays now throw `c.DecodingError` from compact-encoding. The messages are unchanged, and the compact-encoding dependency moves from ^3.8.0 to ^3.9.0.",
+    "why": "The reason is not stated; the change and its tests give these failures a distinct error name, `DecodingError`, that callers can identify.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "After regenerating your schema code, you can check for `err.name === 'DecodingError'`; update any code that depends on the name being `Error`. Make sure the compact-encoding your generated code loads is 3.9.0 or later within 3.x."
+  }
+}

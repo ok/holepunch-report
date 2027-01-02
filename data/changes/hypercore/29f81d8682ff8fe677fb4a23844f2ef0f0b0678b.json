@@ -1,0 +1,23 @@
+{
+  "repo": "hypercore",
+  "sha": "29f81d8682ff8fe677fb4a23844f2ef0f0b0678b",
+  "date": "2027-01-01T11:18:43+01:00",
+  "subject": "add external request for external composition",
+  "pr": null,
+  "url": "https://github.com/holepunchto/hypercore/commit/29f81d8682ff8fe677fb4a23844f2ef0f0b0678b",
+  "release": null,
+  "files": 3,
+  "additions": 105,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New core.createRequest() ties your own async work to a session's cancellation and timeouts",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `createRequest({ activeRequests, oncancel, timeout })`, which returns a request with a `promise` that you settle yourself via `resolve` or `reject`. The request is tracked in the session's active requests, so closing the session rejects it with `REQUEST_CANCELLED`, and a timeout (the session's default unless overridden) rejects it with `REQUEST_TIMEOUT`. The optional `oncancel(err)` callback runs in both cases.",
+    "why": "The commit message says it is for \"external composition\": code outside Hypercore can create requests that follow the same lifecycle as the built-in ones.",
+    "why_source": "commit-message",
+    "for_app_developers": "Use it when building custom operations on a core that should stop when the session closes or times out, and clean up in `oncancel`. Call it only after `ready()`, as it throws synchronously if the session is unopened or closing, or if the request group is already destroyed."
+  }
+}

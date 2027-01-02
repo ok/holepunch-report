@@ -1,0 +1,23 @@
+{
+  "repo": "bare",
+  "sha": "fb64be2350f924e316b4e1379bee77e03b0b555d",
+  "date": "2026-12-30T16:33:33+01:00",
+  "subject": "chore: bump bare-console to 6.2.1 (#300)",
+  "pr": 300,
+  "url": "https://github.com/holepunchto/bare/pull/300",
+  "release": "1.41.0",
+  "files": 1,
+  "additions": 3,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Commit with no message or diff provided",
+    "category": "internal",
+    "impact": "none",
+    "what": "The input contains no commit message and no diff for this commit, so its changes cannot be described.",
+    "why": "No reason is stated, and there is no diff to infer one from.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Impact could not be assessed from the input; check the commit in the holepunchto/bare repository if you need details."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native",
+  "sha": "83701d52fcb87f4c30af400c59d22b529a654c0f",
+  "date": "2026-12-31T15:05:11+01:00",
+  "subject": "Skip paragraph rebuilds for edits inside hidden text fragments (#56)",
+  "pr": 56,
+  "url": "https://github.com/holepunchto/bare-native/pull/56",
+  "release": null,
+  "files": 2,
+  "additions": 89,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Edits inside hidden text fragments no longer rebuild the paragraph",
+    "category": "performance",
+    "impact": "low",
+    "what": "Changing the text, style or children of a hidden `TextFragment`, or of anything nested inside it, no longer rebuilds the paragraph. The edits appear when the fragment is shown again.",
+    "why": "Hidden fragments do not contribute to the paragraph, so rebuilding it for their edits has no visible effect.",
+    "why_source": "tests",
+    "for_app_developers": "No code changes are needed. You can update a hidden fragment cheaply and then show it, which applies the edits."
+  }
+}

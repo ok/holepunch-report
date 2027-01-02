@@ -1,0 +1,23 @@
+{
+  "repo": "autobee",
+  "sha": "003d9d2480e4aabecf04a320ea5339e2c3e94215",
+  "date": "2026-12-30T16:37:38+01:00",
+  "subject": "Trust lookup deduplication fix for boot deadlock (#441)",
+  "pr": 441,
+  "url": "https://github.com/holepunchto/autobee/pull/441",
+  "release": null,
+  "files": 4,
+  "additions": 30,
+  "deletions": 34,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Fix boot deadlock during migration by no longer deduplicating trust lookups",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Concurrent trust lookups for the same key no longer share one pending promise; each lookup that is not already settled calls the trust hook itself. Answers are still cached unless the trust cache was cleared while the lookup was in flight.",
+    "why": "The commit message describes a trust hook deadlock during migrations. A new test checks that a trust lookup made while a migration boots does not hold up the boot.",
+    "why_source": "commit-message",
+    "for_app_developers": "If you use an `isTrusted` hook and migrate legacy views, pick up this fix. Expect the hook to be called more than once for the same key when lookups overlap, so keep it cheap and safe to repeat."
+  }
+}

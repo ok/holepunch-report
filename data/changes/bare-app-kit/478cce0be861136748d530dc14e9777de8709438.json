@@ -1,0 +1,23 @@
+{
+  "repo": "bare-app-kit",
+  "sha": "478cce0be861136748d530dc14e9777de8709438",
+  "date": "2026-12-31T16:29:22+01:00",
+  "subject": "Let a `View` be set flipped without a call into JavaScript (#42)",
+  "pr": 42,
+  "url": "https://github.com/holepunchto/bare-app-kit/pull/42",
+  "release": "0.5.1",
+  "files": 4,
+  "additions": 111,
+  "deletions": 20,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "`View.flipped` becomes settable, avoiding a JavaScript call each time AppKit asks",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`flipped` gains a setter on a plain `View`, with the value stored natively. Setting it throws on other view types such as `Button`, on views that already have subviews, and for non-boolean values. Constructing a subclass that overrides the setter of an overridable property such as `flipped` without its getter now throws a `TypeError`.",
+    "why": "AppKit asks every view whether it is flipped many times a frame, and previously a flipped view needed a JavaScript override that was called each time.",
+    "why_source": "code-comments",
+    "for_app_developers": "Do not adopt this setter: it is reverted by the next commit, d0958d5. Overriding the `flipped` getter in a `View` subclass works both with and without this change."
+  }
+}

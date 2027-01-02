@@ -1,0 +1,23 @@
+{
+  "repo": "cryptotag",
+  "sha": "48d8d892f080d7ce2ddfc88a1831cd8bb4915f93",
+  "date": "2026-12-30T16:47:28+01:00",
+  "subject": "Add top level keyPair, sign, verify, encrypt and decrypt taking tagged keys (#3)",
+  "pr": 3,
+  "url": "https://github.com/holepunchto/cryptotag/pull/3",
+  "release": "1.1.0",
+  "files": 3,
+  "additions": 106,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add top-level keyPair, sign, verify, encrypt and decrypt that take tagged keys",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `keyPair(algorithm, [seed])`, `sign`, `verify`, `encrypt` and `decrypt` as direct exports. All but `keyPair` read the algorithm from the tagged key you pass; `signing()` and `encryption()` still work as before.",
+    "why": "So the algorithm always comes from the key it is used with, rather than being resolved separately by the caller.",
+    "why_source": "code-comments",
+    "for_app_developers": "Prefer these for tagged keys, e.g. `verify(message, signature, identity)`. They throw if the key's algorithm is unknown or wrong for the operation, so handle that for untrusted keys as well as a `false` or `null` result."
+  }
+}

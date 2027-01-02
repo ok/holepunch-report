@@ -1,0 +1,23 @@
+{
+  "repo": "hyperschema",
+  "sha": "f2d28d2d72e35d64d66c104fdbbae7af09a02379",
+  "date": "2026-12-31T17:46:19+01:00",
+  "subject": "Add strict option to enums (#84)",
+  "pr": 84,
+  "url": "https://github.com/holepunchto/hyperschema/pull/84",
+  "release": "1.29.0",
+  "files": 4,
+  "additions": 55,
+  "deletions": 3,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `strict` option makes enums throw when decoding undeclared values",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Enums can be registered with `strict: true`, which makes decoding throw `Unknown enum` for any value the enum does not declare. Without it, string enums still decode unknown values to `null` and numeric enums return the raw number. The option is saved in the schema JSON only when enabled.",
+    "why": "It lets decoding reject undeclared values the same way encoding already does.",
+    "why_source": "commit-message",
+    "for_app_developers": "Set `strict: true` on enums where unknown values should be rejected, and handle the decode error. Strict readers will also reject values added in newer schema versions until they are updated; existing enums are unaffected."
+  }
+}

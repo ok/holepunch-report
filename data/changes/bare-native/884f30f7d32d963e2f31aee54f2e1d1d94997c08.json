@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native",
+  "sha": "884f30f7d32d963e2f31aee54f2e1d1d94997c08",
+  "date": "2026-12-31T15:59:42+01:00",
+  "subject": "Add `Text.batch()` for mounting and editing rich text (#58)",
+  "pr": 58,
+  "url": "https://github.com/holepunchto/bare-native/pull/58",
+  "release": null,
+  "files": 9,
+  "additions": 141,
+  "deletions": 5,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "New `text.batch()` applies several rich text changes in one paragraph rebuild",
+    "category": "feature",
+    "impact": "medium",
+    "what": "`Text` gains `batch(callback)`, which groups synchronous changes and applies them to the native paragraph once, when the outermost batch returns or throws. It returns the callback's return value.",
+    "why": "Adding or editing several fragments otherwise rebuilds the paragraph for each change.",
+    "why_source": "commit-message",
+    "for_app_developers": "Wrap multi-fragment mounts and edits in `text.batch()`. Changes made after an `await` are not grouped, and measurements taken inside the batch do not reflect pending changes."
+  }
+}

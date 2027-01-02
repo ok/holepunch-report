@@ -1,0 +1,23 @@
+{
+  "repo": "sodium-native",
+  "sha": "5862f743baeb199f43366588dcd9c954927e3950",
+  "date": "2026-12-30T14:42:59+01:00",
+  "subject": "feat: add crypto_kdf_hkdf_sha256 bindings (#264)",
+  "pr": 264,
+  "url": "https://github.com/holepunchto/sodium-native/pull/264",
+  "release": "5.3.1",
+  "files": 4,
+  "additions": 188,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add HKDF-SHA-256 key derivation (extract and expand)",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `crypto_kdf_hkdf_sha256_extract(prk, salt, ikm)` and `crypto_kdf_hkdf_sha256_expand(out, ctx, prk)`, plus the `KEYBYTES` (32), `BYTES_MIN` (0) and `BYTES_MAX` (8160) constants. Tests check the output against RFC 5869 vectors.",
+    "why": "It exposes libsodium's HKDF-SHA-256 functions, which had no bindings in this module.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can now derive keys with standard HKDF-SHA-256 directly from sodium-native. `salt` may be null, but `ctx` must be a typed array, so pass an empty buffer if you have no context."
+  }
+}

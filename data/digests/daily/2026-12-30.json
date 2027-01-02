@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-30",
+  "headline": "cryptotag 1.0.1 breaks decryption of older xwing data, sodium-native 5.4.0 changes some ed25519 scalar results, and bare-crypto adds AES-GCM to Web Crypto",
+  "overview": "Cryptography dominated the day: the new cryptotag module went from first implementation to 1.1.0 with a breaking xwing change along the way, sodium-native gained HKDF-SHA-256 and post-quantum signatures, and bare-crypto added AES-GCM to Web Crypto. Several behaviour changes need a check before upgrading, including new decoding error types in compact-encoding, more lenient flag decoding in hyperschema, and stricter key handling in bare-crypto. Autobee fixed a boot deadlock during migration, and bare-stream fixed web streams hanging on a stuck pull().",
+  "highlights": [
+    {
+      "repo": "cryptotag",
+      "sha": "b9d5464e6f98880abc9d25768acf075dbea978c0",
+      "reason": "xwing data encrypted with earlier code now decrypts to null, so re-encrypt it and keep all peers on the same side of this change."
+    },
+    {
+      "repo": "sodium-native",
+      "sha": "b502b9604c5d07ea38ec269cb396f0df9cc155e5",
+      "reason": "The libsodium bump changes some ed25519 scalar add/sub results, which can break stored outputs or agreement with older peers; the release also adds ML-DSA-44 and SLH-DSA-SHA2-128s signatures."
+    },
+    {
+      "repo": "compact-encoding",
+      "sha": "478fc741d7d5a0fcac3797674a465d3d8951ba45",
+      "reason": "Decoders now throw DecodingError with code DECODING_ERROR, so code that catches RangeError or SyntaxError for invalid data no longer matches."
+    },
+    {
+      "repo": "bare-crypto",
+      "sha": "5c1c4776785eb4a6d378c04a5294e32f33c8a137",
+      "reason": "importKey() now rejects plain byte arrays for binary formats and mutating key.usages throws, which can break existing Web Crypto code."
+    },
+    {
+      "repo": "hyperschema",
+      "sha": "edc955feac4a273522bdec3651c5b03f5f3d2526",
+      "reason": "After regenerating schemas, data that ends before the flags decodes as if no flags were set, so a decode error there can no longer be used to detect truncation."
+    },
+    {
+      "repo": "autobee",
+      "sha": "003d9d2480e4aabecf04a320ea5339e2c3e94215",
+      "reason": "Fixes a boot deadlock when migrating legacy views with an isTrusted hook, which may now be called more than once for the same key."
+    },
+    {
+      "repo": "bare-crypto",
+      "sha": "5f8d9443032c25389dd6174eb8f85ba15a8983c6",
+      "reason": "AES-GCM is now available through subtle.encrypt() and subtle.decrypt() with 128 or 256-bit keys, and getAuthTag() output may differ for createCipheriv() users with a short authTagLength."
+    },
+    {
+      "repo": "bare-stream",
+      "sha": "3854c55fcce5e3e1b848882ad07e0886fcce7adb",
+      "reason": "Web ReadableStream reads and cancels no longer hang when pull() never settles, though pull() rejections after close or destroy no longer surface as stream errors."
+    }
+  ],
+  "stats": {
+    "changes": 19,
+    "repos": 10,
+    "by_impact": {
+      "medium": 8,
+      "none": 7,
+      "high": 4
+    },
+    "by_category": {
+      "behaviour-change": 5,
+      "internal": 7,
+      "feature": 5,
+      "fix": 1,
+      "breaking": 1
+    }
+  },
+  "model": "opus"
+}

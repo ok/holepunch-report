@@ -11,7 +11,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-28T22:05:51Z"
+    "pushed_at": "2027-01-01T20:19:14Z"
   },
   "awesome-pears": {
     "description": "Official collection of awesome things regarding Pears",
@@ -32,7 +32,7 @@
     "language": "C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-21T11:57:28Z"
+    "pushed_at": "2026-12-30T16:26:13Z"
   },
   "bare-abort": {
     "description": "Cause abnormal program termination and generate a crash report",
@@ -88,7 +88,7 @@
     "language": "Objective-C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-10T16:13:09Z"
+    "pushed_at": "2027-01-01T22:38:14Z"
   },
   "bare-async-context": {
     "description": "Async context propagation for Bare",
@@ -138,6 +138,13 @@
     "archived": false,
     "default_branch": "main",
     "pushed_at": "2026-12-18T11:07:02Z"
+  },
+  "bare-bluetooth-win32": {
+    "description": "Windows bluetooth bindings for Bare",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2027-01-02T02:58:45Z"
   },
   "bare-bmp": {
     "description": "Native BMP codec for Bare",
@@ -230,6 +237,13 @@
     "default_branch": "main",
     "pushed_at": "2026-11-19T14:44:04Z"
   },
+  "bare-console": {
+    "description": "WHATWG debugging console for JavaScript",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-30T14:27:20Z"
+  },
   "bare-core-animation": {
     "description": "Core Animation bindings for Bare",
     "language": "Objective-C",
@@ -263,7 +277,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-10T12:18:50Z"
+    "pushed_at": "2026-12-30T14:27:10Z"
   },
   "bare-daemon": {
     "description": "Create and manage daemon processes in JavaScript",
@@ -662,7 +676,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T11:33:34Z"
+    "pushed_at": "2026-12-31T16:45:41Z"
   },
   "bare-native-doctor": {
     "description": "The Bare Native doctor application",
@@ -683,7 +697,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T13:45:06Z"
+    "pushed_at": "2026-12-31T14:20:34Z"
   },
   "bare-native-test": {
     "description": "Run tests inside native apps built with Bare",
@@ -774,7 +788,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-11T19:07:22Z"
+    "pushed_at": "2026-12-31T10:59:41Z"
   },
   "bare-posix": {
     "description": "POSIX-specific bindings for Bare",
@@ -998,7 +1012,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-18T21:14:20Z"
+    "pushed_at": "2026-12-30T17:25:31Z"
   },
   "bare-sandbox": {
     "description": "Process sandboxing for JavaScript",
@@ -1194,7 +1208,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-01T14:52:44Z"
+    "pushed_at": "2026-12-30T14:25:46Z"
   },
   "bare-string-decoder": {
     "description": "`string_decoder` shim for Bare",
@@ -1313,7 +1327,7 @@
     "language": "Objective-C",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-15T14:26:58Z"
+    "pushed_at": "2026-12-30T09:25:10Z"
   },
   "bare-ui-kit-touch": {
     "description": "Synthesized UIKit touches for testing Bare apps on iOS",
@@ -1509,7 +1523,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-14T15:02:31Z"
+    "pushed_at": "2026-12-31T07:42:09Z"
   },
   "blind-peer-cli": {
     "description": "CLI for running a blind peer",
@@ -1544,7 +1558,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-29T07:47:04Z"
+    "pushed_at": "2026-12-30T14:00:21Z"
   },
   "blind-peering-cli": {
     "description": "CLI for blind-peering",
@@ -1719,7 +1733,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-27T11:36:11Z"
+    "pushed_at": "2026-12-30T14:03:17Z"
   },
   "compact-encoding-dart": {
     "description": "Compact encoding schemes for Dart with the same ABI as https://github.com/holepunchto/compact-encoding",
@@ -1782,7 +1796,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-11-25T08:40:19Z"
+    "pushed_at": "2026-12-30T19:51:04Z"
   },
   "crc-native": {
     "description": "https://github.com/holepunchto/libcrc JavaScript bindings for Node.js",
@@ -1818,6 +1832,13 @@
     "archived": true,
     "default_branch": "main",
     "pushed_at": "2026-10-27T17:27:18Z"
+  },
+  "cryptotag": {
+    "description": "Public keys and key pairs tagged with their algorithm, with hyperschema builders",
+    "language": "JavaScript",
+    "archived": false,
+    "default_branch": "main",
+    "pushed_at": "2026-12-31T16:29:44Z"
   },
   "dht-rpc": {
     "description": "Make RPC calls over a Kademlia based DHT.",
@@ -1957,7 +1978,7 @@
     "language": "TypeScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-25T08:12:56Z"
+    "pushed_at": "2026-12-31T06:43:26Z"
   },
   "hello-pear-worker": {
     "description": "The worker used in all 'hello-pear' boilerplates that use a worker",
@@ -2062,7 +2083,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-18T20:52:15Z"
+    "pushed_at": "2027-01-01T01:14:06Z"
   },
   "hyperbee2-bench": {
     "description": "Benchmark suite for hyperbee2",
@@ -2076,14 +2097,14 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-27T00:08:16Z"
+    "pushed_at": "2027-01-01T20:40:35Z"
   },
   "hypercore-encryption": {
     "description": "Configurable block encryption for Hypercore",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-26T23:06:10Z"
+    "pushed_at": "2027-01-01T23:00:47Z"
   },
   "hypercore-sign": {
     "description": "Sign and verify Hypercores",
@@ -2104,7 +2125,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-18T20:18:16Z"
+    "pushed_at": "2026-12-31T16:25:37Z"
   },
   "hyperdb": {
     "description": "P2P first database",
@@ -2132,7 +2153,7 @@
     "language": "Dockerfile",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-14T10:29:20Z"
+    "pushed_at": "2026-12-30T18:37:08Z"
   },
   "hyperdht-prometheus-client": {
     "description": "Expose Prometheus metrics over a hyperdht server",
@@ -2174,7 +2195,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-27T11:45:42Z"
+    "pushed_at": "2027-01-01T14:44:03Z"
   },
   "hyperschema-c": {
     "description": "C code generation for Hyperschema",
@@ -2279,7 +2300,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-28T18:57:38Z"
+    "pushed_at": "2027-01-01T16:04:03Z"
   },
   "libbase64": {
     "description": "Encoder and decoder for base64 in C",
@@ -2636,7 +2657,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-30T05:33:13Z"
+    "pushed_at": "2026-12-30T23:55:09Z"
   },
   "pear-ci": {
     "description": "Stateless stage for pear-runtime apps",
@@ -2664,7 +2685,7 @@
     "language": null,
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-27T17:46:11Z"
+    "pushed_at": "2026-12-30T13:30:23Z"
   },
   "pear-install": {
     "description": "Install Pear and Pear Applications",
@@ -2692,7 +2713,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-16T08:59:38Z"
+    "pushed_at": "2026-12-31T06:43:26Z"
   },
   "pear-repo": {
     "description": "Build, install, OTA update applications from source",
@@ -2713,14 +2734,14 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-18T06:45:55Z"
+    "pushed_at": "2026-12-31T06:43:26Z"
   },
   "pear-runtime-updater": {
     "description": "Listens for OTA Pear App updates",
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-04T20:50:16Z"
+    "pushed_at": "2026-12-31T06:43:26Z"
   },
   "picolibc-sysroot": {
     "description": "Prebuilt picolibc sysroots for the llvm-runtime compiler",
@@ -2888,7 +2909,7 @@
     "language": "JavaScript",
     "archived": false,
     "default_branch": "main",
-    "pushed_at": "2026-12-22T09:54:23Z"
+    "pushed_at": "2026-12-31T14:20:27Z"
   },
   "speedtest-p2p": {
     "description": "Pear TUI app for testing peer-to-peer network speeds",

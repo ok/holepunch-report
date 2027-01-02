@@ -5,7 +5,7 @@
   "subject": "bare on ci also",
   "pr": null,
   "url": "https://github.com/holepunchto/keyspan/commit/74535cad08c1c1b0403e8aec4250d1df62347358",
-  "release": null,
+  "release": "1.0.1",
   "files": 2,
   "additions": 4,
   "deletions": 2,

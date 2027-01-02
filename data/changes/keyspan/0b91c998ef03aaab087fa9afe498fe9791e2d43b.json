@@ -1,0 +1,23 @@
+{
+  "repo": "keyspan",
+  "sha": "0b91c998ef03aaab087fa9afe498fe9791e2d43b",
+  "date": "2027-01-01T16:48:56+01:00",
+  "subject": "Copy keys instead of sharing buffers (#2)",
+  "pr": 2,
+  "url": "https://github.com/holepunchto/keyspan/pull/2",
+  "release": "1.0.1",
+  "files": 2,
+  "additions": 33,
+  "deletions": 2,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "get(), slice() and decode() now return copies instead of sharing key buffers",
+    "category": "behaviour-change",
+    "impact": "low",
+    "what": "`Keyspan.decode()` now copies the input buffer before reading it, and `get()` and `slice()` copy the stored node key before deriving from it. Tests were added that pin key and encoding output and check that a span does not share memory. Derived keys and the encoding format are unchanged.",
+    "why": "Previously a decoded span could share memory with the buffer passed in, and returned keys could share memory with the span, so overwriting either could corrupt the span's keys. The new test zeroes both and checks that the keys still match.",
+    "why_source": "tests",
+    "for_app_developers": "You can now safely zero or reuse a buffer after `decode()`, and modify or wipe a key from `get()`, without affecting the span. Wiping those buffers no longer clears the span's own copy of the secrets, so do not rely on that."
+  }
+}

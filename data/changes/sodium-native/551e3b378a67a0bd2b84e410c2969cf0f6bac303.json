@@ -1,0 +1,23 @@
+{
+  "repo": "sodium-native",
+  "sha": "551e3b378a67a0bd2b84e410c2969cf0f6bac303",
+  "date": "2026-12-31T14:56:02+01:00",
+  "subject": "feat: add async sign and verify (#268)",
+  "pr": 268,
+  "url": "https://github.com/holepunchto/sodium-native/pull/268",
+  "release": "5.5.0",
+  "files": 7,
+  "additions": 700,
+  "deletions": 0,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add async detached sign and verify functions that run on the thread pool",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `_async` variants of detached sign and verify for `crypto_sign`, `crypto_pqsign_mldsa44` and `crypto_pqsign_slhdsa_sha2128s`, including the post-quantum `_ctx` forms. They take the same arguments plus an optional callback, and return a promise when no callback is given.",
+    "why": "It lets signing and verification run on the thread pool instead of blocking the JavaScript thread.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "Use these to keep signing and verification off the main thread, and do not modify the buffers until the call completes. Signing resolves with nothing and rejects on failure, verifying resolves with a boolean, and invalid arguments throw synchronously."
+  }
+}

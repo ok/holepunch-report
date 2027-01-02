@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native-react",
+  "sha": "da4a4da7ad7fc6dcbe0da48c3c0dbac372602a8e",
+  "date": "2026-12-31T13:31:15+01:00",
+  "subject": "Read section items as they enter the list window (#18)",
+  "pr": 18,
+  "url": "https://github.com/holepunchto/bare-native-react/pull/18",
+  "release": "0.2.1",
+  "files": 5,
+  "additions": 295,
+  "deletions": 70,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "SectionList reads items lazily, and onEndReached waits for a batch of row measurements",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "SectionList now looks up items as they enter the window instead of flattening all sections up front; the flat array is built only when getItemLayout is used. Row measurements are batched in a microtask before the window and onEndReached are updated. Rendered rows are also reused until the list's props, item count or visible range change.",
+    "why": "Distant items no longer need to be read before they are shown. Batching stops an empty section header, measured first at zero height, from making a long list appear to be at its end.",
+    "why_source": "tests",
+    "for_app_developers": "Expect onEndReached not to fire early on long sections with empty headers, and do not rely on it running synchronously during row layout. Omit getItemLayout on SectionList if you want fully lazy item reads; when supplied, it still receives the same flat array of entries."
+  }
+}

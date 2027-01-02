@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-31",
+  "headline": "bare-native changes child reordering and Windows pointercancel, SectionList reads items lazily, and cryptotag adds post-quantum mldsa44 signatures",
+  "overview": "UI work dominated the day: bare-native changed how reordered children and Windows pointer cancellations behave, added `text.batch()`, and made rich text cheaper to build and edit across platforms. bare-native-react 0.2.1 makes SectionList read items lazily and changes when onEndReached fires. On the cryptography side, cryptotag gained mldsa44 signatures and blake2b hashing, and sodium-native 5.5.0 added async detached signing and verification. hyperschema 1.29.0 added an opt-in `strict` mode for enums.",
+  "highlights": [
+    {
+      "repo": "bare-native-react",
+      "sha": "da4a4da7ad7fc6dcbe0da48c3c0dbac372602a8e",
+      "reason": "onEndReached now waits for a batch of row measurements, so code relying on it running synchronously during row layout will break, while early firing on long sections with empty headers should stop."
+    },
+    {
+      "repo": "bare-native",
+      "sha": "4ad9d117b94b8f52c10146285866510e52d7da00",
+      "reason": "Inputs inside reordered rows keep focus on macOS, iOS and Linux, though a move that changes the order can still drop focus on Android and Windows."
+    },
+    {
+      "repo": "bare-native",
+      "sha": "6ffa115744ad318b96c474c9a394257fa312a682",
+      "reason": "Windows now reports `pointercancel` only for pointers pressed on the view, so handlers must not rely on cancellations without a matching `pointerdown`."
+    },
+    {
+      "repo": "cryptotag",
+      "sha": "9deb8cea1fb6bb5334b7a6764ebd731dce0a4a54",
+      "reason": "Post-quantum mldsa44 signatures are available, but they need sodium-native 5.4.0, a schema rebuild, room for much larger keys and signatures, and updated peers."
+    },
+    {
+      "repo": "sodium-native",
+      "sha": "551e3b378a67a0bd2b84e410c2969cf0f6bac303",
+      "reason": "New async detached sign and verify functions keep signature work off the main thread, provided buffers are left unmodified until the call completes."
+    },
+    {
+      "repo": "hyperschema",
+      "sha": "f2d28d2d72e35d64d66c104fdbbae7af09a02379",
+      "reason": "Setting `strict: true` on an enum rejects undeclared values at decode time, but strict readers also reject values from newer schema versions until updated."
+    },
+    {
+      "repo": "bare-native",
+      "sha": "884f30f7d32d963e2f31aee54f2e1d1d94997c08",
+      "reason": "Wrapping multi-fragment rich text edits in `text.batch()` rebuilds the paragraph once, though changes after an `await` are not grouped."
+    },
+    {
+      "repo": "cryptotag",
+      "sha": "364ca83942ab8c1735b9be7326eb6a7bd0db9e5c",
+      "reason": "blake2b hashing is now available through `hash()` and `hashing()`, and code that loops over `ALGORITHMS` to create key pairs must skip the new `blake2b` entry."
+    }
+  ],
+  "stats": {
+    "changes": 18,
+    "repos": 7,
+    "by_impact": {
+      "medium": 10,
+      "low": 8
+    },
+    "by_category": {
+      "feature": 6,
+      "performance": 8,
+      "behaviour-change": 3,
+      "fix": 1
+    }
+  },
+  "model": "opus"
+}

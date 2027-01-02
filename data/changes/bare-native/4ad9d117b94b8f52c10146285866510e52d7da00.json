@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native",
+  "sha": "4ad9d117b94b8f52c10146285866510e52d7da00",
+  "date": "2026-12-31T12:18:02+01:00",
+  "subject": "Keep native views attached when reordering children (#52)",
+  "pr": 52,
+  "url": "https://github.com/holepunchto/bare-native/pull/52",
+  "release": "0.4.1",
+  "files": 8,
+  "additions": 113,
+  "deletions": 12,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reordering a child within its parent no longer detaches its native view on macOS, iOS and Linux",
+    "category": "behaviour-change",
+    "impact": "medium",
+    "what": "Moving a child within the same parent with `insertChild`, `insertBefore` or `appendChild` now reorders the native view in place on macOS, iOS and Linux. Android and Windows still detach and reattach it. On every platform, moving a child to the position it already holds does nothing.",
+    "why": "Detaching a view can take focus away from a control inside it, such as a text input in a reordered row.",
+    "why_source": "code-comments",
+    "for_app_developers": "Inputs inside reordered rows keep focus on macOS, iOS and Linux, so workarounds that refocus them may be unnecessary there. On Android and Windows, a move that changes the order can still drop focus."
+  }
+}

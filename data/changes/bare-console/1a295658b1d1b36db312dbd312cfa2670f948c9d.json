@@ -1,0 +1,23 @@
+{
+  "repo": "bare-console",
+  "sha": "1a295658b1d1b36db312dbd312cfa2670f948c9d",
+  "date": "2026-12-30T14:50:57+01:00",
+  "subject": "feat: add group, dir and dirxml (#31)",
+  "pr": 31,
+  "url": "https://github.com/holepunchto/bare-console/pull/31",
+  "release": "6.2.1",
+  "files": 3,
+  "additions": 118,
+  "deletions": 4,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Add console.group, groupCollapsed, groupEnd, dir and dirxml",
+    "category": "feature",
+    "impact": "medium",
+    "what": "Adds `group()`, `groupCollapsed()`, `groupEnd()`, `dir()` and `dirxml()`, with type definitions. Output inside a group is indented two spaces per level, including each line of multi-line messages. `groupCollapsed` is the same function as `group`, `dirxml` is the same as `log`, and `dir(item)` logs one value with `%o` object formatting.",
+    "why": "The commit message gives no reason; the code links each method to its section of the WHATWG console spec, which suggests the aim is fuller spec coverage.",
+    "why_source": "inferred-from-diff",
+    "for_app_developers": "You can now use these methods on a `Console` instance; `dir` takes only the item, with no options argument. If you pass a custom logger, it needs a `format()` method for `dir()` and for output inside a group, where it receives one pre-formatted string instead of the original arguments."
+  }
+}

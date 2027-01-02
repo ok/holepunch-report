@@ -1,0 +1,23 @@
+{
+  "repo": "cryptotag",
+  "sha": "99049ace30473ccc08ce72ce9e459c83d0a3b5d9",
+  "date": "2026-12-30T15:54:46+01:00",
+  "subject": "Reset version",
+  "pr": null,
+  "url": "https://github.com/holepunchto/cryptotag/commit/99049ace30473ccc08ce72ce9e459c83d0a3b5d9",
+  "release": "1.0.0",
+  "files": 1,
+  "additions": 1,
+  "deletions": 1,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Reset package version to 0.0.0",
+    "category": "internal",
+    "impact": "none",
+    "what": "Changes the `package.json` version from 1.0.0 to 0.0.0.",
+    "why": "The commit gives no reason beyond resetting the version.",
+    "why_source": "commit-message",
+    "for_app_developers": "Nothing to do."
+  }
+}

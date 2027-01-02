@@ -1,0 +1,23 @@
+{
+  "repo": "bare-native",
+  "sha": "8f71a2f1e6c67bfe368319e1b90778584795b912",
+  "date": "2026-12-31T12:50:11+01:00",
+  "subject": "Rebuild a paragraph only once when moving a text fragment (#54)",
+  "pr": 54,
+  "url": "https://github.com/holepunchto/bare-native/pull/54",
+  "release": "0.4.1",
+  "files": 2,
+  "additions": 133,
+  "deletions": 8,
+  "truncated": false,
+  "model": "opus",
+  "summary": {
+    "title": "Moving a text fragment rebuilds its paragraph once instead of twice",
+    "category": "performance",
+    "impact": "low",
+    "what": "Moving a `TextFragment` within a parent, or between groups of the same text, now triggers one paragraph rebuild. Moving it to the position it already holds triggers none. Moving it to a different text still rebuilds both texts.",
+    "why": "A move was previously a removal followed by an insertion, which built an intermediate paragraph that was immediately replaced.",
+    "why_source": "tests",
+    "for_app_developers": "No code changes are needed. Reordering fragments in rich text is cheaper, and the resulting order is the same."
+  }
+}
